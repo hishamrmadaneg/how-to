@@ -1,0 +1,741 @@
+[
+  {
+    "slug": "clean-stove-grease",
+    "titleAr": "إزاي تنضّف البوتاجاز من الدهون",
+    "titleEn": "How to Clean Grease Off Your Stove",
+    "introAr": "البوتاجاز هو أكتر جهاز بيشتغل في المطبخ كل يوم، ومع كل طبخة بتتطاير عليه نقط زيت ودهون وبواقي أكل. مع الوقت الدهون دي بتنشف وتلزق وتبقى طبقة صعبة، وشكل البوتاجاز بيبقى وحش حتى لو المطبخ كله نضيف.\n\nالدهون المتراكمة مش مشكلة شكل بس. الدهون القديمة ممكن تتحرق وتطلع دخان وريحة وحشة وانت بتطبخ، وبتخلي العيون تشتغل أضعف لأن الدهون بتسد الفتحات الصغيرة. كمان سطح متسخ بيجذب الحشرات وبيخلي المطبخ أقل صحة.\n\nالخبر الحلو إنك مش محتاج منظفات غالية ولا مجهود خارق. ببيكربونات الصوديوم والخل الأبيض وصابون الأطباق — حاجات موجودة في كل بيت — تقدر ترجّع البوتاجاز يلمع من تاني. في الدليل ده هتتعلم تنضف السطح والعيون والشبك والمفاتيح خطوة بخطوة، وإزاي تحافظ عليه نضيف بعد كده بمسحة سريعة بعد كل طبخة.",
+    "introEn": "The stove is the hardest-working appliance in the kitchen, and every meal splatters it with oil drops, grease and food bits. Over time that grease dries, sticks and turns into a stubborn layer, and the stove looks dirty even when the rest of the kitchen is clean.\n\nBuilt-up grease is not just a looks problem. Old grease can burn and give off smoke and a bad smell while you cook, and it makes the burners weaker because grease blocks the small gas holes. A dirty surface also attracts insects and makes the kitchen less healthy.\n\nThe good news is that you do not need expensive cleaners or superhuman effort. With baking soda, white vinegar and dish soap — things found in every home — you can make the stove shine again. In this guide you will learn how to clean the surface, the burners, the grates and the knobs step by step, and how to keep it clean afterwards with a quick wipe after every meal.",
+    "needsAr": ["بيكربونات صوديوم (كربوناتو)", "خل أبيض", "صابون أطباق سائل", "مية سخنة", "إسفنجة خشنة وسلك ناعم", "فوطة قطن نضيفة", "بخاخة فاضية", "جوانتي مطبخ", "فرشاة أسنان قديمة للزوايا"],
+    "needsEn": ["Baking soda", "White vinegar", "Liquid dish soap", "Hot water", "A scrub sponge and a soft scouring pad", "A clean cotton cloth", "An empty spray bottle", "Kitchen gloves", "An old toothbrush for the corners"],
+    "stepsAr": [
+      {
+        "title": "اطفي البوتاجاز وسيبه يبرد",
+        "text": "قبل ما تبدأ أي تنضيف، اطفي كل العيون والفرن واتأكد إن البوتاجاز بارد تماماً. التنضيف على سطح سخن خطر عليك، والمنظفات بتتبخر بسرعة ومبتشتغلش صح. استنى على الأقل نص ساعة بعد آخر طبخة، وجرّب تلمس السطح من بعيد الأول عشان تتأكد إنه بارد."
+      },
+      {
+        "title": "شيلي الشبك والعيون",
+        "text": "ارفع الشبك الحديد وعيون النار والغطيان الصغيرة بتاعتها وحطهم على جنب. لو الشبك تقيل، ارفعه بإيدين اتنين عشان ميقعش ويجرح السطح. الخطوة دي مهمة لأن الدهون بتستخبى تحت الشبك، ومش هتعرف تنضف السطح كويس وهو راكب."
+      },
+      {
+        "title": "انقع الشبك والعيون في مية سخنة وصابون",
+        "text": "حط الشبك والعيون في حوض أو طشت كبير فيه مية سخنة ومعلقتين صابون أطباق، وسيبهم منقوعين ربع ساعة على الأقل. المية السخنة بتسيّح الدهون والصابون بيفكّها، فالفرك بعد كده يبقى أسهل بكتير. لو الدهون قديمة جداً، سيبهم ساعة كاملة أو من بالليل للصبح."
+      },
+      {
+        "title": "امسح الدهون السايبة من على السطح",
+        "text": "بفوطة ورق أو قماشة قديمة، امسح أي دهون سايبة وبواقي أكل من على سطح البوتاجاز قبل ما تحط أي منظف. الخطوة دي بتوفّر عليك مجهود كبير، لأنك كده بتشيل الطبقة الخارجية الأول. ارمي الورق في الزبالة على طول عشان الدهون متتنقلش لحتة تانية."
+      },
+      {
+        "title": "اعمل عجينة من الكربوناتو",
+        "text": "اخلط حوالي نص كوباية بيكربونات صوديوم مع شوية مية لحد ما تبقى عجينة سميكة زي معجون الأسنان. الكربوناتو مادة كاشطة خفيفة وآمنة على معظم الأسطح، وبتفك الدهون من غير ما تخدش الاستانلس أو الزجاج. وزّع العجينة على الأماكن اللي فيها دهون متراكمة بمعلقة أو بإيدك وانت لابس جوانتي."
+      },
+      {
+        "title": "رش الخل وسيب الخليط يتفاعل",
+        "text": "رش خل أبيض من البخاخة فوق عجينة الكربوناتو، وهتلاقيها بتفور وتعمل رغوة. التفاعل ده بيساعد على تفتيت الدهون الناشفة. سيب الخليط يشتغل من 10 لـ 20 دقيقة، ولو الدهون قديمة أوي سيبه نص ساعة. متستعجلش وتفرك على طول، لأن وقت النقع هو اللي بيعمل معظم الشغل."
+      },
+      {
+        "title": "افرك الدهون بالإسفنجة",
+        "text": "بإسفنجة خشنة أو سلك ناعم، افرك الأماكن اللي فيها دهون بحركات دائرية. هتلاقي الدهون بتطلع بسهولة بعد النقع. للأماكن الضيقة حوالين العيون استخدم فرشاة أسنان قديمة. لو لقيت بقعة عنيدة لسه ماسكة، حط عليها شوية عجينة كربوناتو تاني وسيبها 10 دقايق وافركها من تاني."
+      },
+      {
+        "title": "نضف العيون والشبك المنقوع",
+        "text": "ارجع للشبك والعيون اللي في النقع وافركهم بالإسفنجة أو السلك الناعم. نضف فتحات العيون الصغيرة بدبوس أو بإبرة رفيعة عشان الغاز يطلع مظبوط، بس اعمل ده بلطف عشان متوسّعش الفتحات. اشطف كل حاجة بمية نضيفة وحطها على فوطة تنشف."
+      },
+      {
+        "title": "امسح السطح بمية سخنة ونشفه",
+        "text": "بفوطة مبلولة بمية سخنة ومعصورة، امسح سطح البوتاجاز كويس عشان تشيل كل بقايا الكربوناتو والخل. ممكن تحتاج تمسح مرتين لحد ما السطح يبقى نضيف تماماً. بعد كده نشّف بفوطة قطن ناشفة، لأن التنشيف هو اللي بيدي اللمعة وبيمنع بقع المية."
+      },
+      {
+        "title": "رجّع كل حاجة مكانها",
+        "text": "لما الشبك والعيون ينشفوا تماماً، رجّعهم مكانهم: العيون الأول وبعدين الشبك فوقها. اتأكد إن كل عين قاعدة مظبوط في مكانها قبل ما تشغّل النار، عشان اللهب يطلع متساوي. جرّب تشغّل كل عين ثواني وتطفيها عشان تتأكد إن كل حاجة شغالة صح."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Turn the stove off and let it cool",
+        "text": "Before you start cleaning, switch off all the burners and the oven and make sure the stove is completely cool. Cleaning a hot surface is dangerous for you, and cleaners evaporate quickly and do not work well on heat. Wait at least half an hour after the last meal, and test the surface from a distance first to be sure it is cool."
+      },
+      {
+        "title": "Remove the grates and burners",
+        "text": "Lift off the iron grates, the burner heads and their small caps and set them aside. If a grate is heavy, lift it with both hands so it does not fall and scratch the surface. This step matters because grease hides under the grates, and you cannot clean the surface properly while they are in place."
+      },
+      {
+        "title": "Soak the grates and burners in hot soapy water",
+        "text": "Put the grates and burners in a sink or a large basin of hot water with two spoonfuls of dish soap, and leave them to soak for at least fifteen minutes. The hot water melts the grease and the soap loosens it, so scrubbing afterwards is much easier. If the grease is very old, leave them for a full hour or overnight."
+      },
+      {
+        "title": "Wipe the loose grease off the surface",
+        "text": "With paper towels or an old cloth, wipe away any loose grease and food bits from the stove surface before you apply any cleaner. This step saves you a lot of effort, because you remove the outer layer first. Throw the paper in the trash right away so the grease does not spread somewhere else."
+      },
+      {
+        "title": "Make a baking soda paste",
+        "text": "Mix about half a cup of baking soda with a little water until you get a thick paste like toothpaste. Baking soda is a gentle abrasive that is safe on most surfaces, and it breaks down grease without scratching stainless steel or glass. Spread the paste over the greasy areas with a spoon, or with your gloved hand."
+      },
+      {
+        "title": "Spray vinegar and let it fizz",
+        "text": "Spray white vinegar from the bottle over the baking soda paste, and you will see it fizz and foam. That reaction helps break up dried-on grease. Leave the mixture to work for 10 to 20 minutes, or half an hour if the grease is very old. Do not rush to scrub right away, because the soaking time does most of the work."
+      },
+      {
+        "title": "Scrub the grease with the sponge",
+        "text": "With a scrub sponge or a soft scouring pad, rub the greasy areas in circular motions. You will find the grease comes off easily after soaking. For the tight spots around the burners, use an old toothbrush. If a stubborn spot is still stuck, put a little more baking soda paste on it, leave it for 10 minutes and scrub it again."
+      },
+      {
+        "title": "Clean the soaked burners and grates",
+        "text": "Go back to the grates and burners soaking in the sink and scrub them with the sponge or the soft pad. Clean the burners' tiny gas holes with a pin or a thin needle so the gas flows evenly, but do this gently so you do not widen the holes. Rinse everything with clean water and set it on a towel to dry."
+      },
+      {
+        "title": "Wipe the surface with hot water and dry it",
+        "text": "With a cloth wrung out in hot water, wipe the stove surface well to remove all the baking soda and vinegar residue. You may need to wipe twice until the surface is completely clean. Then dry it with a dry cotton cloth, because drying is what gives the shine and prevents water spots."
+      },
+      {
+        "title": "Put everything back in place",
+        "text": "When the grates and burners are fully dry, put them back: the burners first, then the grates on top. Make sure each burner sits correctly in its place before you turn the gas on, so the flame comes out evenly. Test each burner for a few seconds and turn it off to confirm everything works properly."
+      }
+    ],
+    "stepImages": ["steps/clean-stove-grease-step1.jpg", "steps/clean-stove-grease-step2.jpg", "steps/clean-stove-grease-step3.jpg", "steps/clean-stove-grease-step4.jpg", "steps/clean-stove-grease-step5.jpg", "steps/clean-stove-grease-step6.jpg", "steps/clean-stove-grease-step7.jpg", "steps/clean-stove-grease-step8.jpg", "steps/clean-stove-grease-step9.jpg", "steps/clean-stove-grease-step10.jpg"],
+    "mistakesAr": [
+      "تنضيف البوتاجاز وهو سخن: المنظفات بتتبخر بسرعة وممكن تحرق إيدك، ده غير إن الخل على سطح سخن بيطلع بخار مزعج. استنى لحد ما يبرد تماماً قبل ما تبدأ.",
+      "خلط الخل مع الكلور: الخليط ده بيطلع غاز سام خطر جداً على التنفس. استخدم الخل والكربوناتو بس، ومتخلطش أي منظفات مع بعض أبداً.",
+      "استخدام سلك خشن أو سكينة على السطح: بيخدش الاستانلس والزجاج، والخدوش دي بتجمع دهون أكتر بعد كده. استخدم إسفنجة خشنة أو سلك ناعم بس.",
+      "نسيان فتحات العيون: الدهون بتسد الفتحات الصغيرة فالنار بتطلع ضعيفة أو مش متساوية. نضفها بدبوس بلطف كل مرة تنضف فيها البوتاجاز."
+    ],
+    "mistakesEn": [
+      "Cleaning the stove while it is hot: cleaners evaporate quickly and can burn your hands, and vinegar on a hot surface gives off irritating steam. Wait until it is completely cool before you start.",
+      "Mixing vinegar with bleach: that mixture releases a gas that is very dangerous to breathe. Use only vinegar and baking soda, and never mix cleaners together.",
+      "Using a rough steel scourer or a knife on the surface: it scratches stainless steel and glass, and those scratches collect even more grease later. Use a scrub sponge or a soft pad only.",
+      "Forgetting the burner holes: grease blocks the tiny holes, so the flame comes out weak or uneven. Clean them gently with a pin every time you clean the stove."
+    ],
+    "faqAr": [
+      {
+        "q": "ممكن أستخدم الكلور في تنضيف البوتاجاز؟",
+        "a": "الأفضل لأ، الكلور قوي وممكن يبوظ سطح الاستانلس ويغيّر لونه، ده غير ريحته القوية وانت قريب من النار والأكل. الخل والكربوناتو وصابون الأطباق كفاية وآمنة."
+      },
+      {
+        "q": "الدهون القديمة جداً مش بتطلع، أعمل إيه؟",
+        "a": "سيب عجينة الكربوناتو والخل عليها وقت أطول، من ساعة لليلة كاملة، وغطيها بكيس بلاستيك عشان متنشفش. تاني يوم افركها وهتطلع أسهل بكتير."
+      },
+      {
+        "q": "أنضف البوتاجاز كل قد إيه؟",
+        "a": "مسحة سريعة بعد كل طبخة، وتنضيف عميق زي اللي في الدليل ده مرة كل أسبوع أو أسبوعين حسب استخدامك. كده الدهون مش هتلحق تتراكم."
+      },
+      {
+        "q": "الطريقة دي تنفع للبوتاجاز الزجاج؟",
+        "a": "أيوه، الكربوناتو والخل آمنين على الزجاج، بس استخدم إسفنجة ناعمة بس ومتستخدمش سلك خالص عشان الزجاج بيتخدش بسهولة."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I use bleach to clean the stove?",
+        "a": "Better not. Bleach is strong and can damage the stainless steel surface and change its colour, and its smell is harsh when you are close to the flame and the food. Vinegar, baking soda and dish soap are enough and safe."
+      },
+      {
+        "q": "Very old grease will not come off — what should I do?",
+        "a": "Leave the baking soda and vinegar paste on it for longer, from an hour to a full night, and cover it with a plastic bag so it does not dry out. The next day, scrub it and it will come off much more easily."
+      },
+      {
+        "q": "How often should I clean the stove?",
+        "a": "A quick wipe after every meal, and a deep clean like the one in this guide once every week or two, depending on how much you cook. That way grease never gets a chance to build up."
+      },
+      {
+        "q": "Does this method work on a glass stove top?",
+        "a": "Yes, baking soda and vinegar are safe on glass, but use only a soft sponge and no scouring pad at all, because glass scratches easily."
+      }
+    ],
+    "tipsAr": "امسح البوتاجاز بفوطة مبلولة بعد كل طبخة وهو لسه دافي شوية، الدهون الطازة بتطلع بمسحة واحدة. حط ورق فويل حوالين العيون لو بتقلي كتير، بيحمي السطح وبيترمي بعد الطبخة. خلي بخاخة فيها خل ومية جاهزة في المطبخ للمسحات السريعة. ولو الدهون بتنزل تحت الشبك كتير، نضف تحت الشبك مرة في الأسبوع قبل ما تتراكم وتبقى صعبة.",
+    "tipsEn": "Wipe the stove with a damp cloth after every meal while it is still slightly warm — fresh grease comes off with a single wipe. Put foil around the burners if you fry a lot; it protects the surface and you throw it away after cooking. Keep a spray bottle of vinegar and water ready in the kitchen for quick wipes. And if grease often runs under the grates, clean under them once a week before it builds up and gets hard.",
+    "warningAr": "متخلطش الخل مع الكلور أو أي منظف تاني أبداً، لأن الخليط بيطلع غاز سام. ومتستخدمش سلك خشن على الأسطح الزجاج أو الاستانلس اللامع عشان ميتخدشش. لو البوتاجاز فيه تسريب غاز أو ريحة غاز قوية، متشغلش النار وافتح الشبابيك واتصل بشركة الغاز فوراً.",
+    "warningEn": "Never mix vinegar with bleach or any other cleaner — the mixture releases a toxic gas. And do not use a rough scourer on glass or shiny stainless steel surfaces, or they will scratch. If the stove leaks gas or you smell gas strongly, do not light the burners, open the windows and call the gas company immediately.",
+    "image": "clean-stove-grease.jpg"
+  }
+,
+  {
+    "slug": "change-flat-tire",
+    "titleAr": "إزاي تغيّر كاوتش عربية مخروم",
+    "titleEn": "How to Change a Flat Car Tire",
+    "introAr": "كاوتش مخروم في الطريق موقف بيحصل لأي سواق في أي وقت، وغالباً في أسوأ لحظة: وانت مستعجل، أو بالليل، أو على طريق بعيد. الخضة الأولى طبيعية، بس الحقيقة إن تغيير الكاوتش مهارة بسيطة أي حد يقدر يتعلمها، وبتاخد حوالي ربع ساعة لو معاك العدة الصح وعارف الخطوات.\n\nالمهم في الموقف ده مش السرعة، الأمان هو الأول. كاوتش بيتغير على جنب الطريق وانت قريب من عربيات ماشية بسرعة، فأي غلطة صغيرة ممكن تبقى خطر. عشان كده أول خطوة دايماً هي اختيار مكان آمن وتشغيل الانتظار، قبل ما تفكر في الكوريك والصواميل.\n\nفي الدليل ده هتتعلم كل حاجة من الأول: إيه العدة اللي لازم تبقى في شنطة عربيتك، إزاي تفك الصواميل وترفع العربية بالكوريك بأمان، وإزاي تركّب الاستبن وتشد الصواميل صح. وهتعرف كمان إمتى متكملش بنفسك وتتصل بالمساعدة على الطريق بدل ما تخاطر.",
+    "introEn": "A flat tire can happen to any driver at any time, usually at the worst moment: when you are in a hurry, at night, or on a faraway road. The first shock is normal, but the truth is that changing a tire is a simple skill anyone can learn, and it takes about fifteen minutes if you have the right tools and know the steps.\n\nWhat matters most in this situation is not speed — safety comes first. You will be changing a tire at the side of a road with cars passing fast, so a small mistake can be dangerous. That is why the first step is always to choose a safe place and switch on the hazard lights, before you even think about the jack and the nuts.\n\nIn this guide you will learn everything from the start: which tools must be in your trunk, how to loosen the nuts and lift the car safely with the jack, and how to fit the spare tire and tighten the nuts properly. You will also learn when to stop and call roadside assistance instead of taking a risk.",
+    "needsAr": ["استبن (كاوتش احتياطي) منفوخ كويس", "كوريك (رافعة العربية)", "مفتاح عجل", "حجر أو طوبة أو مثلث تحذير", "كشاف لو بالليل", "جوانتي", "فوطة قديمة أو كيس للكاوتش البايظ"],
+    "needsEn": ["A spare tire inflated properly", "A car jack", "A wheel wrench", "A rock, a brick or a warning triangle", "A flashlight if it is dark", "Gloves", "An old towel or a bag for the flat tire"],
+    "stepsAr": [
+      {
+        "title": "اركن في مكان آمن ومستوي",
+        "text": "أول ما تحس إن الكاوتش مخروم، هدّي السرعة بالتدريج وشغّل الانتظار، ودور على مكان آمن ومستوي بعيد عن حركة المرور. جراج أو جنب رصيف أو مكان واسع على جنب الطريق أحسن بكتير من نص الطريق. متوقفش أبداً على منحدر أو على طريق سريع لو تقدر تكمل شوية لمكان أأمن، حتى لو الكاوتش بيتبهدل أكتر."
+      },
+      {
+        "title": "شد فرامل اليد وأمّن العربية",
+        "text": "بطّل العربية وشد فرامل اليد على الآخر، وحط الفتيس على الأول أو على الـ P لو العربية أوتوماتيك. حط حجر أو طوبة ورا وقدام الكاوتش اللي في الناحية التانية من الكاوتش المخروم، عشان العربية متتحركش وانت شغال. ولو معاك ركاب، نزّلهم وخلّيهم يقفوا بعيد عن الطريق في مكان آمن."
+      },
+      {
+        "title": "طلّع الاستبن والعدة من الشنطة",
+        "text": "افتح شنطة العربية وطلّع الاستبن والكوريك ومفتاح العجل. في أغلب العربيات العدة دي بتبقى تحت فرش الشنطة أو متثبتة في الجنب. اتأكد إن الاستبن منفوخ كويس قبل ما تبدأ، دوس عليه بإيدك أو شوف شكله. لو الاستبن فاضي هو كمان، يبقى لازم تتصل بالمساعدة على الطريق."
+      },
+      {
+        "title": "فكّ الصواميل شوية والكاوتش على الأرض",
+        "text": "قبل ما ترفع العربية، فكّ صواميل الكاوتش المخروم شوية بس — حوالي نص لفة — من غير ما تشيلها. فكّها بالتبادل، يعني صامولة وبعدين اللي قصادها، مش اللي جنبها على طول. الفك والكاوتش لسه على الأرض أسهل بكتير، لأن وزن العربية بيمنع الكاوتش من اللف وانت بتفك."
+      },
+      {
+        "title": "حط الكوريك في المكان المخصص وارفع العربية",
+        "text": "بص تحت العربية جنب الكاوتش المخروم، هتلاقي مكان مخصص للكوريك — غالباً حتة معدن مقواة أو علامة في الشاسيه، ومكتوب مكانها في كتالوج العربية. حط الكوريك تحته بالظبط وابدأ ارفع ببطء لحد ما الكاوتش يبعد عن الأرض حوالي 10 سنتي. متدخلش أي جزء من جسمك تحت العربية وهي مرفوعة بالكوريك بس."
+      },
+      {
+        "title": "فك الصواميل وشيل الكاوتش المخروم",
+        "text": "دلوقتي فكّ الصواميل كلها وشيلها وحطها في جيبك أو في مكان آمن عشان متضيعش. اسحب الكاوتش المخروم لبرّه بإيدين اتنين وحطه على جنب نايم على الأرض. لو الكاوتش لازق ومش عايز يطلع، خبط عليه برجلك من ورا بخبطات خفيفة لحد ما يتحرك."
+      },
+      {
+        "title": "ركّب الاستبن في مكانه",
+        "text": "ارفع الاستبن وحطه على المسامير، واتأكد إن فتحات الجنط داخلة في المسامير كلها. الاستبن ليه وش وظهر، فاتأكد إن صمام الهوا باين لبرّه. اربط الصواميل بإيدك الأول لحد ما تمسك، وبعدين شدّها بمفتاح العجل بالتبادل من غير ما تشد على الآخر لسه."
+      },
+      {
+        "title": "نزّل العربية وشدّ الصواميل كويس",
+        "text": "نزّل العربية بالكوريك ببطء لحد ما الكاوتش يلمس الأرض ويتحمل وزن العربية، وبعدين شيل الكوريك. دلوقتي شدّ الصواميل على الآخر بمفتاح العجل، بالتبادل على شكل نجمة: صامولة واللي قصادها. شد بقوة جسمك كلها، بس متقفش على المفتاح برجلك عشان متكسرش المسمار."
+      },
+      {
+        "title": "اتأكد إن كل حاجة ثابتة",
+        "text": "بص على الكاوتش الجديد واتأكد إنه قاعد مظبوط وكل الصواميل مشدودة ومفيش صامولة ناقصة. ارجع شدّ على كل صامولة مرة تانية للتأكيد. لو عندك مقياس ضغط، قيس ضغط الاستبن — الاستبن الصغير المؤقت مكتوب عليه السرعة القصوى بتاعته، غالباً 80 كم/ساعة، فالتزم بيها."
+      },
+      {
+        "title": "حط الكاوتش البايظ في الشنطة وروح الورشة",
+        "text": "حط الكاوتش المخروم والكوريك والمفتاح في الشنطة، ومتسيبش أي عدة على الطريق. امشي على مهلك لأقرب ورشة كاوتش وصلّح الكاوتش المخروم أو غيّره، واطلب من الورشة يراجع شد الصواميل بمفتاح العزم. ولو كان الاستبن مؤقت صغير، متسوقش بيه مسافات طويلة ولا سرعات عالية."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Pull over somewhere safe and flat",
+        "text": "As soon as you feel the tire is flat, slow down gradually, switch on the hazard lights, and look for a safe, flat place away from traffic. A parking area, the side of a pavement, or a wide shoulder is much better than the middle of the road. Never stop on a slope or a highway if you can drive a little further to a safer spot, even if the tire gets more damaged."
+      },
+      {
+        "title": "Pull the handbrake and secure the car",
+        "text": "Switch the engine off and pull the handbrake all the way up, then put the gear in first or in P if the car is automatic. Put a rock or a brick in front of and behind the tire diagonally opposite the flat one, so the car cannot roll while you work. If you have passengers, let them out and have them stand away from the road in a safe place."
+      },
+      {
+        "title": "Take the spare and the tools out of the trunk",
+        "text": "Open the trunk and take out the spare tire, the jack and the wheel wrench. In most cars these sit under the trunk mat or are fixed to the side. Check that the spare is well inflated before you start — press it with your hand or look at its shape. If the spare is flat too, you need to call roadside assistance."
+      },
+      {
+        "title": "Loosen the nuts a little while the tire is on the ground",
+        "text": "Before lifting the car, loosen the flat tire's nuts just a little — about half a turn — without removing them. Loosen them in turns, one nut and then the one opposite it, not the one right next to it. Loosening while the tire is still on the ground is much easier, because the car's weight stops the wheel from spinning as you turn the wrench."
+      },
+      {
+        "title": "Place the jack at the right point and lift the car",
+        "text": "Look under the car next to the flat tire and you will find a marked jacking point — usually a reinforced metal spot or a mark on the chassis, shown in the car's manual. Place the jack exactly under it and lift slowly until the tire is about 10 centimetres off the ground. Never put any part of your body under a car that is held up by a jack alone."
+      },
+      {
+        "title": "Remove the nuts and take the flat tire off",
+        "text": "Now unscrew all the nuts and put them in your pocket or another safe place so they do not get lost. Pull the flat tire off with both hands and lay it flat on the ground beside you. If the tire is stuck and will not come off, tap it gently from behind with your foot until it loosens."
+      },
+      {
+        "title": "Fit the spare tire in place",
+        "text": "Lift the spare tire and slide it onto the bolts, making sure the rim holes line up with all the bolts. A spare has a front and a back, so check that the air valve faces outwards. Screw the nuts on by hand first until they catch, then tighten them with the wrench in turns, without fully tightening them yet."
+      },
+      {
+        "title": "Lower the car and tighten the nuts firmly",
+        "text": "Lower the car slowly with the jack until the tire touches the ground and takes the car's weight, then remove the jack. Now tighten the nuts all the way with the wheel wrench, in a star pattern: one nut and then the one opposite it. Use your full body strength, but do not stand on the wrench with your foot, or you might break a bolt."
+      },
+      {
+        "title": "Check that everything is secure",
+        "text": "Look at the new tire and make sure it sits correctly, all the nuts are tight and none is missing. Go over every nut once more to be sure. If you have a pressure gauge, check the spare's pressure — a small temporary spare has its maximum speed printed on it, usually 80 km/h, so respect that limit."
+      },
+      {
+        "title": "Stow the flat tire and drive to a workshop",
+        "text": "Put the flat tire, the jack and the wrench back in the trunk, and do not leave any tool on the road. Drive slowly to the nearest tire workshop to repair or replace the flat tire, and ask the workshop to check the nut tightness with a torque wrench. If the spare is a small temporary one, do not drive long distances or at high speeds on it."
+      }
+    ],
+    "stepImages": ["steps/change-flat-tire-step1.jpg", "steps/change-flat-tire-step2.jpg", "steps/change-flat-tire-step3.jpg", "steps/change-flat-tire-step4.jpg", "steps/change-flat-tire-step5.jpg", "steps/change-flat-tire-step6.jpg", "steps/change-flat-tire-step7.jpg", "steps/change-flat-tire-step8.jpg", "steps/change-flat-tire-step9.jpg", "steps/change-flat-tire-step10.jpg"],
+    "mistakesAr": [
+      "تغيير الكاوتش على طريق سريع أو منحدر: العربية ممكن تتحرك أو الكوريك يميل، وده خطر جداً. دور على مكان مستوي وآمن، ولو مفيش اتصل بالمساعدة على الطريق.",
+      "رفع العربية من مكان غلط: لو حطيت الكوريك تحت صاج ضعيف، الصاج هيتني أو الكوريك هيتزحلق. استخدم المكان المخصص المكتوب في الكتالوج بس.",
+      "الدخول تحت العربية وهي على الكوريك: الكوريك ممكن يفشل في أي لحظة. متدخلش جسمك تحت العربية أبداً وهي مرفوعة بالكوريك بس.",
+      "شد الصواميل في اتجاه واحد مش بالتبادل: ده بيخلي الجنط يقعد مايل والكاوتش يتهز وانت سايق. شد دايماً على شكل نجمة، صامولة واللي قصادها."
+    ],
+    "mistakesEn": [
+      "Changing the tire on a highway or a slope: the car can roll or the jack can tilt, and that is very dangerous. Find a flat, safe place, and if there is none, call roadside assistance.",
+      "Lifting the car from the wrong point: if you place the jack under weak bodywork, the metal will bend or the jack will slip. Use only the marked jacking point shown in the manual.",
+      "Going under a car held up by a jack alone: a jack can fail at any moment. Never put your body under a car that is supported only by a jack.",
+      "Tightening the nuts in order instead of a star pattern: this makes the rim sit crooked and the wheel wobble while you drive. Always tighten in a star pattern, one nut and then the one opposite it."
+    ],
+    "faqAr": [
+      {
+        "q": "أمشي بالاستبن الصغير لحد إمتى؟",
+        "a": "الاستبن الصغير مؤقت، مكتوب عليه السرعة القصوى بتاعته وغالباً 80 كم/ساعة والمسافة المسموحة قصيرة. روح بيه لأقرب ورشة وصلّح الكاوتش الأصلي في أقرب وقت، ومتسافرش بيه."
+      },
+      {
+        "q": "الصواميل مش راضية تتفك خالص، أعمل إيه؟",
+        "a": "جرّب تدوس على المفتاح برجلك وانت واقف ثابت، أو حط أنبوبة معدن فوق دراع المفتاح عشان تطوّلها وتزود القوة. لو برضه مش بتتفك، اتصل بالمساعدة على الطريق ومتكسرش المسمار بالعافية."
+      },
+      {
+        "q": "لازم أراجع شد الصواميل بعد تغيير الكاوتش؟",
+        "a": "أيوه، بعد ما تمشي حوالي 50 كيلومتر، ارجع شد على الصواميل تاني. الصواميل ممكن تريّح شوية بعد أول مشوار، والمراجعة دي بتمنع الكاوتش من إنه يفك وانت سايق."
+      },
+      {
+        "q": "عربيتي مفيهاش استبن، أعمل إيه لو الكاوتش اتخرم؟",
+        "a": "عربيات كتير جديدة بييجي معاها عدة إصلاح مؤقت (سائل ولاصق) أو منفاخ صغير بدل الاستبن. استخدمها حسب الكتالوج، أو اتصل بالمساعدة على الطريق عشان ييجوا ينقلوا العربية للورشة."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long can I drive on the small spare?",
+        "a": "The small spare is temporary: its maximum speed is printed on it, usually 80 km/h, and it is meant for short distances only. Drive to the nearest workshop and repair the original tire as soon as possible, and do not travel on it."
+      },
+      {
+        "q": "The nuts will not budge at all — what do I do?",
+        "a": "Try pressing the wrench down with your foot while standing steady, or slide a metal pipe over the wrench handle to lengthen it and add force. If they still will not move, call roadside assistance and do not force the bolt until it breaks."
+      },
+      {
+        "q": "Do I need to re-check the nuts after changing the tire?",
+        "a": "Yes, after driving about 50 kilometres, tighten the nuts again. Nuts can settle slightly after the first drive, and this check stops the wheel from loosening while you drive."
+      },
+      {
+        "q": "My car has no spare tire — what do I do if a tire goes flat?",
+        "a": "Many new cars come with a temporary repair kit (sealant and a small pump) instead of a spare. Use it as the manual explains, or call roadside assistance to take the car to a workshop."
+      }
+    ],
+    "tipsAr": "تأكد كل شهر إن الاستبن منفوخ كويس وإن الكوريك والمفتاح موجودين في الشنطة، عشان متتفاجئش وقت الحاجة. جرّب مرة تغيّر الكاوتش في جراج بيتك وانت هادي، عشان لما يحصل في الطريق تبقى عارف الخطوات من غير توتر. خلي رقم المساعدة على الطريق متسجل في موبايلك، وخلي معاك كشاف صغير في العربية للطوارئ بالليل.",
+    "tipsEn": "Check every month that the spare is properly inflated and that the jack and wrench are in the trunk, so you are not caught by surprise when you need them. Try changing a tire once in your home garage while you are calm, so when it happens on the road you already know the steps without stress. Keep the roadside assistance number saved in your phone, and keep a small flashlight in the car for night emergencies.",
+    "warningAr": "متغيرش الكاوتش أبداً على طريق سريع أو منحدر، ومتدخلش جسمك تحت العربية وهي مرفوعة بالكوريك بس. لو المكان خطر أو مش عارف تتصرف، اتصل بالمساعدة على الطريق واستنى في مكان آمن بعيد عن العربيات. سلامتك أهم من الكاوتش.",
+    "warningEn": "Never change a tire on a highway or a slope, and never put your body under a car that is held up by a jack alone. If the place is dangerous or you are unsure what to do, call roadside assistance and wait in a safe place away from traffic. Your safety matters more than the tire.",
+    "image": "change-flat-tire.jpg"
+  }
+,
+  {
+    "slug": "car-breakdown-road",
+    "titleAr": "إزاي تتصرف لو عربيتك عطّلت في الطريق",
+    "titleEn": "What to Do If Your Car Breaks Down on the Road",
+    "introAr": "العربية بتعطل في أسوأ وقت ممكن: وانت رايح شغل مهم، أو بالليل على طريق فاضي، أو معاك عيلتك. في اللحظة دي أول حاجة بتيجي في دماغك هي الخوف والتوتر، بس التصرف الصح في أول دقيقة هو اللي بيفرق بين موقف عادي يتحل بسرعة وموقف خطر.\n\nأهم حاجة تفهمها إن العربية ممكن تتعوض وتتصلح، لكن سلامتك وسلامة اللي معاك ملهاش بديل. عشان كده كل خطوة في الدليل ده مرتبة حسب الأولوية: الأمان الأول، وبعدين فهم المشكلة، وبعدين طلب المساعدة. متجريش تصلّح العربية قبل ما تأمّن نفسك ومكانك.\n\nهتتعلم هنا إزاي توقف العربية بأمان على جنب الطريق، وإزاي تستخدم مثلث التحذير صح، وإزاي تشخّص أشهر الأعطال — حرارة عالية، بنزين خلص، بطارية فاضية — وإمتى تتصل بالمساعدة على الطريق وإيه المعلومات اللي تقولها عشان يوصلوا لك بسرعة.",
+    "introEn": "A car breaks down at the worst possible time: on your way to something important, at night on an empty road, or with your family on board. In that moment, fear and stress come first, but the right actions in the first minute are what separate an ordinary problem that gets fixed quickly from a dangerous situation.\n\nThe most important thing to understand is that a car can be repaired or replaced, but your safety and the safety of your passengers cannot. That is why every step in this guide is ordered by priority: safety first, then understanding the problem, then calling for help. Do not rush to fix the car before you secure yourself and your position.\n\nHere you will learn how to stop the car safely at the side of the road, how to use the warning triangle correctly, how to recognise the most common breakdowns — overheating, an empty fuel tank, a dead battery — and when to call roadside assistance and what information to give them so they reach you quickly.",
+    "needsAr": ["مثلث تحذير", "سترة عاكسة (فسفورية)", "كشاف", "رقم المساعدة على الطريق متسجل في الموبايل", "مية للرادياتير (احتياطي)", "كابلات توصيل بطارية (جامبر)", "موبايل مشحون"],
+    "needsEn": ["A warning triangle", "A reflective vest", "A flashlight", "The roadside assistance number saved in your phone", "Spare water for the radiator", "Battery jump leads", "A charged phone"],
+    "stepsAr": [
+      {
+        "title": "اهدى وشغّل الانتظار",
+        "text": "أول ما تحس إن العربية فيها مشكلة — صوت غريب، لمبة تحذير، العربية بتتهز أو بتفقد قوتها — خد نفس عميق واهدى. شغّل الانتظار (الفلاشر) على طول عشان العربيات اللي وراك تعرف إن عندك مشكلة. متدوسش فرامل فجأة، هدّي السرعة بالتدريج وانت ماسك الدركسيون كويس."
+      },
+      {
+        "title": "وصّل العربية لأقرب مكان آمن",
+        "text": "حاول توصل لأقرب مكان آمن على جنب الطريق: مكان واسع، جراج، مدخل شارع جانبي، أو بعد كوبري أو نفق. لو العربية لسه ماشية، كمّل بيها شوية لمكان أأمن بدل ما تقف في نص الطريق. لو العربية وقفت تماماً ومش بتتحرك، سيبها مكانها ومتحاولش تزقها وانت في طريق سريع."
+      },
+      {
+        "title": "بطّل العربية وشد فرامل اليد",
+        "text": "لما توقف في المكان الآمن، بطّل الموتور وشد فرامل اليد على الآخر. لو العربية أوتوماتيك حط الفتيس على الـ P، ولو مانيوال حطها على الأول. سيب الانتظار شغال طول الوقت وانت واقف. لو معاك ركاب، نزّلهم من الباب اللي بعيد عن الطريق وخلّيهم يقفوا ورا الحاجز أو بعيد عن الأسفلت."
+      },
+      {
+        "title": "البس السترة العاكسة وحط مثلث التحذير",
+        "text": "البس السترة العاكسة قبل ما تنزل من العربية، خصوصاً بالليل أو في طريق سريع. خد مثلث التحذير وحطه ورا العربية بمسافة كافية: حوالي 50 متر في الطرق العادية، و100 متر أو أكتر على الطرق السريعة. المثلث هو اللي بيحذّر العربيات الجاية إن فيه عربية واقفة قدامهم."
+      },
+      {
+        "title": "شوف المشكلة من غير ما تخاطر",
+        "text": "بص على التابلوه: لمبة الحرارة مولعة؟ لمبة البطارية؟ لمبة الزيت؟ افتح الكبوت وبص من بعيد: فيه دخان أو بخار؟ فيه ريحة بنزين أو ريحة شياط؟ فيه سير مقطوع أو خرطوم مفكوك باين؟ التشخيص السريع ده بيساعدك تعرف المشكلة، وبيساعد الميكانيكي لما تكلمه. متلمسش أي حاجة سخنة ومتفتحش غطا الرادياتير."
+      },
+      {
+        "title": "لو الحرارة عالية، استنى ومتفتحش الرادياتير",
+        "text": "لو مؤشر الحرارة في الأحمر أو فيه بخار طالع من الكبوت، يبقى الموتور سخن زيادة. بطّل العربية واستنى على الأقل نص ساعة لحد ما تبرد. متفتحش غطا الرادياتير وهي سخنة أبداً، لأن المية السخنة المضغوطة ممكن تنفجر في وشك وتعمل حروق خطيرة. بعد ما تبرد، ممكن تزود مية لو ناقصة، بس لو الحرارة رجعت تاني متكملش سواقة."
+      },
+      {
+        "title": "جرّب الحلول البسيطة الآمنة بس",
+        "text": "لو البنزين خلص وانت قريب من بنزينة، ممكن تتمشى تجيب بنزين في جركن لو الطريق آمن. لو البطارية فاضية والعربية مش بتدور، ممكن تطلب من عربية تانية توصّلك بكابلات الجامبر — بس اتأكد إنك عارف ترتيب التوصيل الصح أو خلي حد فاهم يعملها. لو المشكلة مش واضحة أو محتاجة فك وتركيب، متجربش تصلحها بنفسك في الطريق."
+      },
+      {
+        "title": "اتصل بالمساعدة على الطريق أو بميكانيكي",
+        "text": "اتصل برقم المساعدة على الطريق أو التأمين أو ميكانيكي تعرفه. قولهم مكانك بالظبط — اسم الطريق والاتجاه وأقرب علامة مميزة أو لوكيشن من الموبايل — ونوع العربية ولونها، وايه المشكلة اللي شفتها. اسألهم هيوصلوا إمتى، وهل العربية محتاجة ونش ولا ممكن تتصلح مكانها. خلي موبايلك مشحون ومفتوح عشان يقدروا يكلموك."
+      },
+      {
+        "title": "استنى في مكان آمن بعيد عن الطريق",
+        "text": "وانت مستني المساعدة، اقف بعيد عن الطريق وورا الحاجز لو موجود، ومتقفش بين عربيتك والعربيات الماشية. لو الجو حر، اقعد في ضل أو في عربية تانية آمنة. بالليل خلّي الانتظار شغال والكشاف معاك. متقبلش مساعدة من حد غريب يطلب منك تركب معاه، واستنى المساعدة الرسمية اللي اتصلت بيها."
+      },
+      {
+        "title": "بعد ما المشكلة تتحل، راجع العربية",
+        "text": "لما العربية تتصلح أو توصل للورشة، اطلب من الميكانيكي يراجع سبب العطل كويس مش بس يصلّح النتيجة. اسأله إيه اللي حصل بالظبط وإيه اللي محتاج يتغير عشان المشكلة متتكررش. لو العطل كان حرارة أو زيت أو كهربا، دي علامات إن العربية محتاجة صيانة دورية، فمتأجلهاش."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Stay calm and switch on the hazard lights",
+        "text": "As soon as you notice a problem — a strange noise, a warning light, the car shaking or losing power — take a deep breath and stay calm. Switch on the hazard lights right away so the cars behind you know something is wrong. Do not brake suddenly; slow down gradually while holding the steering wheel firmly."
+      },
+      {
+        "title": "Get the car to the nearest safe place",
+        "text": "Try to reach the nearest safe place at the side of the road: a wide shoulder, a parking area, the entrance of a side street, or just past a bridge or a tunnel. If the car is still moving, drive a little further to a safer spot instead of stopping in the middle of the road. If the car has stopped completely and will not move, leave it where it is and do not try to push it on a highway."
+      },
+      {
+        "title": "Switch the engine off and pull the handbrake",
+        "text": "Once you have stopped in a safe place, switch the engine off and pull the handbrake all the way up. If the car is automatic, put it in P; if it is manual, put it in first gear. Keep the hazard lights on the whole time you are stopped. If you have passengers, let them out through the door away from the road and have them stand behind the barrier or away from the asphalt."
+      },
+      {
+        "title": "Put on the reflective vest and set out the warning triangle",
+        "text": "Put on the reflective vest before you get out of the car, especially at night or on a highway. Take the warning triangle and place it behind the car at a good distance: about 50 metres on normal roads, and 100 metres or more on highways. The triangle is what warns approaching drivers that a car is stopped ahead of them."
+      },
+      {
+        "title": "Look for the problem without taking risks",
+        "text": "Check the dashboard: is the temperature light on? The battery light? The oil light? Open the bonnet and look from a distance: is there smoke or steam? A smell of fuel or burning? A broken belt or a loose hose you can see? This quick check helps you understand the problem and helps the mechanic when you call. Do not touch anything hot and never open the radiator cap."
+      },
+      {
+        "title": "If the engine is overheated, wait — never open the radiator",
+        "text": "If the temperature gauge is in the red or steam is coming from the bonnet, the engine is overheated. Switch the car off and wait at least half an hour until it cools down. Never open the radiator cap while it is hot — the pressurised hot water can burst out and cause serious burns. After it cools, you can top up the water if it is low, but if the temperature rises again, do not keep driving."
+      },
+      {
+        "title": "Try only the simple, safe fixes",
+        "text": "If you ran out of fuel and a petrol station is nearby, you can walk to get fuel in a can if the road is safe. If the battery is dead and the car will not start, you can ask another driver to jump-start you with jump leads — but make sure you know the correct connection order, or let someone who knows do it. If the problem is unclear or needs parts taken apart, do not try to fix it yourself on the road."
+      },
+      {
+        "title": "Call roadside assistance or a mechanic",
+        "text": "Call the roadside assistance number, your insurance, or a mechanic you know. Tell them exactly where you are — the road name and direction, the nearest landmark, or a location pin from your phone — plus the car's type and colour and the problem you found. Ask them when they will arrive, and whether the car needs a tow truck or can be fixed on the spot. Keep your phone charged and switched on so they can reach you."
+      },
+      {
+        "title": "Wait in a safe place away from the road",
+        "text": "While you wait for help, stand away from the road and behind the barrier if there is one, and never stand between your car and the moving traffic. If it is hot, sit in the shade or in another safe car. At night, keep the hazard lights on and keep the flashlight with you. Do not accept a lift from a stranger, and wait for the official help you called."
+      },
+      {
+        "title": "After the problem is fixed, have the car checked",
+        "text": "When the car is fixed or reaches the workshop, ask the mechanic to check the real cause of the breakdown, not just fix the result. Ask him exactly what happened and what needs to be replaced so the problem does not happen again. If the fault was overheating, oil or electrics, that is a sign the car needs regular maintenance, so do not put it off."
+      }
+    ],
+    "stepImages": ["steps/car-breakdown-road-step1.jpg", "steps/car-breakdown-road-step2.jpg", "steps/car-breakdown-road-step3.jpg", "steps/car-breakdown-road-step4.jpg", "steps/car-breakdown-road-step5.jpg", "steps/car-breakdown-road-step6.jpg", "steps/car-breakdown-road-step7.jpg", "steps/car-breakdown-road-step8.jpg", "steps/car-breakdown-road-step9.jpg", "steps/car-breakdown-road-step10.jpg"],
+    "mistakesAr": [
+      "الوقوف في نص الطريق أو على منحنى: العربيات الجاية مش هتشوفك بدري. كمّل لأقرب مكان آمن حتى لو العربية ماشية بالعافية.",
+      "فتح غطا الرادياتير والعربية سخنة: المية المضغوطة ممكن تنفجر وتعمل حروق خطيرة في الوش والإيد. استنى لحد ما الموتور يبرد تماماً.",
+      "الوقوف بين العربية والطريق: لو عربية تانية خبطت عربيتك، انت اللي هتتأذى. اقف دايماً ورا الحاجز أو في الناحية البعيدة عن المرور.",
+      "محاولة إصلاح عطل مش فاهمه في الطريق: ممكن تبوّظ حاجة أكبر أو تعرض نفسك للخطر. الحل الآمن هو الاتصال بالمساعدة وانتظارها."
+    ],
+    "mistakesEn": [
+      "Stopping in the middle of the road or on a bend: oncoming drivers will not see you in time. Keep going to the nearest safe place, even if the car is barely moving.",
+      "Opening the radiator cap while the car is hot: the pressurised water can burst out and cause serious burns to your face and hands. Wait until the engine is completely cool.",
+      "Standing between your car and the road: if another car hits yours, you are the one who gets hurt. Always stand behind the barrier or on the side away from traffic.",
+      "Trying to repair a fault you do not understand on the road: you can make things worse or put yourself in danger. The safe solution is to call for help and wait for it."
+    ],
+    "faqAr": [
+      {
+        "q": "العربية وقفت في نص طريق سريع ومش بتتحرك، أعمل إيه؟",
+        "a": "شغّل الانتظار على طول، ونزّل كل الركاب من الباب البعيد عن الطريق وخلّيهم يعدّوا ورا الحاجز. حط مثلث التحذير لو تقدر توصله بأمان، واتصل بالمساعدة على الطريق فوراً وانت بعيد عن العربية."
+      },
+      {
+        "q": "إزاي أعرف إن المشكلة حرارة زيادة؟",
+        "a": "مؤشر الحرارة في التابلوه هيبقى في الأحمر، ولمبة الحرارة هتولع، وممكن تشوف بخار طالع من الكبوت أو تشم ريحة غريبة. في الحالة دي بطّل العربية فوراً واستنى تبرد."
+      },
+      {
+        "q": "ممكن أمشي بالعربية بعد ما الحرارة نزلت؟",
+        "a": "لو زودت مية والحرارة نزلت ومفيش تسريب باين، ممكن تمشي بحذر لأقرب ورشة وانت مراقب المؤشر. لو الحرارة رجعت تعلى تاني، وقف فوراً واتصل بالمساعدة ومتكملش."
+      },
+      {
+        "q": "إيه اللي لازم يبقى في العربية للطوارئ؟",
+        "a": "مثلث تحذير، وسترة عاكسة، وكشاف، وكابلات جامبر، وجركن مية، ورقم المساعدة على الطريق متسجل في موبايلك. الحاجات دي رخيصة وبتفرق جداً وقت العطل."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "The car stopped in the middle of a highway and will not move — what do I do?",
+        "a": "Switch the hazard lights on right away, get all passengers out through the door away from the road and have them move behind the barrier. Place the warning triangle if you can reach it safely, and call roadside assistance immediately while standing away from the car."
+      },
+      {
+        "q": "How do I know the problem is overheating?",
+        "a": "The temperature gauge on the dashboard will be in the red, the temperature light will come on, and you may see steam from the bonnet or smell something strange. In that case, switch the engine off immediately and wait for it to cool."
+      },
+      {
+        "q": "Can I drive the car after the temperature goes down?",
+        "a": "If you topped up the water, the temperature dropped and there is no visible leak, you can drive carefully to the nearest workshop while watching the gauge. If the temperature rises again, stop immediately, call for help and do not continue."
+      },
+      {
+        "q": "What should I always keep in the car for emergencies?",
+        "a": "A warning triangle, a reflective vest, a flashlight, jump leads, a can of water, and the roadside assistance number saved in your phone. These things are cheap and make a huge difference when a breakdown happens."
+      }
+    ],
+    "tipsAr": "اعمل صيانة دورية للعربية: راجع المية والزيت والبطارية والسيور كل فترة قبل ما تطلع طريق طويل. قبل أي سفر، بص على مؤشر البنزين والحرارة والكاوتش، وخلي موبايلك مشحون. علّم أولادك أو اللي بيركبوا معاك مكان مثلث التحذير والسترة العاكسة، عشان لو حصل عطل وانت مش قادر تتحرك، حد تاني يعرف يتصرف.",
+    "tipsEn": "Keep up with regular maintenance: check the water, oil, battery and belts before any long trip. Before travelling, look at the fuel gauge, the temperature gauge and the tires, and keep your phone charged. Teach your children or regular passengers where the warning triangle and the reflective vest are, so if a breakdown happens and you cannot move, someone else knows what to do.",
+    "warningAr": "متقفش أبداً على طريق سريع، ومتفتحش غطا الرادياتير والعربية سخنة، ومتحاولش تصلح عطل مش فاهمه. لو المكان خطر أو الجو ضلمة وانت لوحدك، اتصل بالمساعدة على الطريق واستنى في مكان آمن. سلامتك أهم من العربية.",
+    "warningEn": "Never stand on a highway, never open the radiator cap while the car is hot, and never try to repair a fault you do not understand. If the place is dangerous, or it is dark and you are alone, call roadside assistance and wait in a safe place. Your safety matters more than the car.",
+    "image": "car-breakdown-road.jpg"
+  }
+,
+  {
+    "slug": "stop-small-cut-bleeding",
+    "titleAr": "إزاي توقف نزيف جرح بسيط",
+    "titleEn": "How to Stop Bleeding From a Small Cut",
+    "introAr": "جرح صغير في المطبخ وانت بتقطع، أو خدش وانت بتشتغل في البيت — موقف بيحصل كل يوم تقريباً. الدم اللي بيطلع ممكن يخوّف، خصوصاً لو الجرح في صباع أو في وش طفل، بس أغلب الجروح البسيطة النزيف بتاعها بيقف لوحده في دقايق لو اتصرفت صح.\n\nالغلطات الشائعة في التعامل مع الجروح البسيطة كتير: ناس بتشيل القماشة كل شوية عشان تشوف النزيف وقف ولا لأ، وناس بتحط قهوة أو شطة أو حاجات غريبة على الجرح، وكل ده بيأخّر وقف النزيف وبيزود خطر التلوث. الخطوات الصح بسيطة جداً: ضغط ثابت، ونضافة، وتغطية.\n\nفي الدليل ده هتتعلم إزاي توقف نزيف جرح بسيط خطوة بخطوة، وإزاي تنضف الجرح وتغطيه صح، وإزاي تعرف إنه بيخف كويس. والأهم من ده كله: هتعرف إمتى الجرح مش بسيط ولازم تروح للدكتور أو المستشفى فوراً، لأن الإسعافات الأولية بتساعد بس، ومش بديل عن الرعاية الطبية لما الجرح يبقى خطير.",
+    "introEn": "A small cut in the kitchen while chopping, or a scratch while working around the house — it happens almost every day. The blood can be frightening, especially when the cut is on a finger or on a child's face, but most small cuts stop bleeding on their own within minutes if you handle them correctly.\n\nCommon mistakes with small wounds are many: people lift the cloth every few seconds to check whether the bleeding stopped, and others put coffee, chilli or strange things on the wound — all of which delays the bleeding from stopping and increases the risk of infection. The correct steps are very simple: steady pressure, cleanliness, and covering.\n\nIn this guide you will learn how to stop bleeding from a small cut step by step, how to clean the wound and cover it properly, and how to tell that it is healing well. Most importantly, you will learn when a cut is not simple and you must see a doctor or go to hospital right away, because first aid only helps — it is not a substitute for medical care when a wound is serious.",
+    "needsAr": ["شاش معقم أو قماش نضيف", "لزقات جروح (بلاستر)", "مية وصابون", "مطهر (بيتادين أو كحول)", "جوانتي لو متوفر", "مقص صغير"],
+    "needsEn": ["Sterile gauze or a clean cloth", "Adhesive bandages (plasters)", "Water and soap", "Antiseptic (povidone-iodine or alcohol)", "Gloves if available", "Small scissors"],
+    "stepsAr": [
+      {
+        "title": "اهدى واغسل إيدك",
+        "text": "أول حاجة خد نفس واهدى، خصوصاً لو المصاب طفل خايف. اغسل إيدك بالمية والصابون قبل ما تلمس الجرح، عشان متنقلش جراثيم من إيدك للجرح. لو معاك جوانتي طبي، البسه. لو الجرح في إيد حد تاني، خليه هو يضغط عليه بنفسه لو يقدر، عشان يبقى الضغط في المكان الصح."
+      },
+      {
+        "title": "اضغط على الجرح بقماش نضيف",
+        "text": "حط قطعة شاش معقم أو قماش نضيف على الجرح واضغط عليها بثبات. الضغط هو أهم خطوة في وقف النزيف، لأنه بيساعد الدم يتجلط ويسد الجرح. لو مفيش شاش، استخدم فوطة نضيفة أو حتى منديل ورق نضيف. متستخدمش قطن عادي، لأن أليافه بتلزق في الجرح."
+      },
+      {
+        "title": "خلي الضغط ثابت ومتشيلش القماشة",
+        "text": "خليك ضاغط على الجرح من 10 لـ 15 دقيقة من غير ما ترفع القماشة كل شوية عشان تشوف النزيف وقف ولا لأ. كل مرة بتشيل القماشة، بتكسر الجلطة اللي بتتكون وبتخلي النزيف يرجع من الأول. لو القماشة اتبلت بالدم، حط واحدة تانية فوقها من غير ما تشيل الأولى."
+      },
+      {
+        "title": "ارفع المكان المصاب لفوق",
+        "text": "لو الجرح في إيد أو رجل، ارفعها لفوق مستوى القلب وانت ضاغط عليها. رفع المكان بيقلل تدفق الدم للجرح وبيساعد النزيف يقف أسرع. خلي المصاب قاعد أو نايم ومستريح، ولو الجرح في الإيد خليه يرفعها ويسندها على حاجة عالية."
+      },
+      {
+        "title": "اتأكد إن النزيف وقف",
+        "text": "بعد 10 لـ 15 دقيقة ضغط ثابت، ارفع القماشة بهدوء وشوف الجرح. لو النزيف وقف أو بقى نقط بسيطة، يبقى تمام وكمل الخطوات الجاية. لو لسه بينزف بقوة، ارجع اضغط تاني 10 دقايق كمان. لو النزيف موقفش بعد نص ساعة ضغط، دي علامة خطر ولازم تروح المستشفى فوراً."
+      },
+      {
+        "title": "اغسل الجرح بمية وصابون بلطف",
+        "text": "بعد ما النزيف يقف، اغسل الجرح بمية جارية نضيفة وصابون بلطف عشان تشيل أي تراب أو جراثيم. اغسل حوالين الجرح كويس، ومتدعكش جوه الجرح نفسه بقوة عشان ميتفتحش تاني. المية والصابون كفاية، ومش محتاج تحط كحول جوه الجرح لأنه بيوجع وبيأخّر الشفاء."
+      },
+      {
+        "title": "حط مطهر حوالين الجرح",
+        "text": "لو معاك مطهر زي البيتادين، حط نقطة منه حوالين الجرح بقطنة نضيفة. المطهر بيقلل خطر التلوث. متصبش كحول أو مطهر قوي جوه الجرح المفتوح نفسه، لأنه بيحرق الأنسجة وبيأخّر الالتئام. لو الجرح نضيف وصغير، المية والصابون لوحدهم كفاية."
+      },
+      {
+        "title": "غطي الجرح بلزقة أو شاش",
+        "text": "غطي الجرح بلزقة جروح نضيفة أو قطعة شاش صغيرة وثبتها بلاصق طبي. التغطية بتحمي الجرح من التراب والجراثيم وبتخليه يلتئم أسرع. غيّر اللزقة كل يوم، أو لو اتبلت أو اتوسخت. لو الجرح صغير أوي وسطحي، ممكن تسيبه مكشوف بعد ما ينضف، بس التغطية أحسن أول يوم."
+      },
+      {
+        "title": "شيل أي حاجة غريبة من حوالين الجرح",
+        "text": "لو فيه تراب أو رمل حوالين الجرح، شيله بلطف بالمية والصابون. لكن لو فيه حاجة غريبة مغروسة جوه الجرح — زي إزاز أو مسمار أو شوكة — متشيلهاش بنفسك أبداً، لأن شيلها ممكن يفتح النزيف أكتر. ثبّتها مكانها بشاش وروح المستشفى، والدكتور هو اللي يشيلها بأمان."
+      },
+      {
+        "title": "راقب الجرح الأيام اللي بعدها",
+        "text": "تابع الجرح كل يوم: لو الاحمرار بيزيد، أو فيه ورم أو وجع بيزيد بدل ما يقل، أو طلع صديد، أو المصاب سخن — دي علامات تلوث ولازم تروح للدكتور. الجرح البسيط بيبدأ يتحسن خلال يومين تلاتة. ولو الجرح عميق أو في الوش أو المفاصل، أو المصاب ماخدش تطعيم التيتانوس من زمان، اسأل الدكتور حتى لو النزيف وقف."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Stay calm and wash your hands",
+        "text": "First, take a breath and stay calm, especially if the injured person is a frightened child. Wash your hands with water and soap before you touch the wound, so you do not carry germs from your hands into it. If you have medical gloves, put them on. If the cut is on someone else's hand, let them press it themselves if they can, so the pressure is in the right place."
+      },
+      {
+        "title": "Press on the wound with a clean cloth",
+        "text": "Place a piece of sterile gauze or a clean cloth on the wound and press firmly. Pressure is the most important step in stopping bleeding, because it helps the blood clot and seal the cut. If you have no gauze, use a clean towel or even clean tissue paper. Do not use ordinary cotton wool, because its fibres stick to the wound."
+      },
+      {
+        "title": "Keep the pressure steady and do not lift the cloth",
+        "text": "Keep pressing the wound for 10 to 15 minutes without lifting the cloth every few seconds to check whether the bleeding stopped. Every time you lift the cloth, you break the clot that is forming and the bleeding starts again. If the cloth soaks through with blood, put another one on top of it without removing the first one."
+      },
+      {
+        "title": "Raise the injured part above heart level",
+        "text": "If the cut is on a hand or a leg, raise it above the level of the heart while you press on it. Raising the injured part reduces the blood flow to the wound and helps the bleeding stop faster. Let the injured person sit or lie down comfortably, and if the cut is on the hand, have them raise it and rest it on something high."
+      },
+      {
+        "title": "Check that the bleeding has stopped",
+        "text": "After 10 to 15 minutes of steady pressure, lift the cloth gently and look at the wound. If the bleeding has stopped or is down to a few drops, you are fine — continue with the next steps. If it is still bleeding strongly, press again for another 10 minutes. If the bleeding has not stopped after half an hour of pressure, that is a danger sign and you must go to hospital immediately."
+      },
+      {
+        "title": "Wash the wound gently with water and soap",
+        "text": "Once the bleeding stops, wash the wound gently under clean running water with soap to remove any dirt or germs. Wash well around the wound, and do not scrub hard inside the wound itself or it may open again. Water and soap are enough — you do not need to pour alcohol inside the wound, because it hurts and slows healing."
+      },
+      {
+        "title": "Apply antiseptic around the wound",
+        "text": "If you have an antiseptic such as povidone-iodine, dab a little around the wound with a clean cotton swab. Antiseptic lowers the risk of infection. Do not pour alcohol or a strong antiseptic directly into the open wound, because it burns the tissue and delays healing. If the wound is clean and small, water and soap alone are enough."
+      },
+      {
+        "title": "Cover the wound with a plaster or gauze",
+        "text": "Cover the wound with a clean adhesive plaster or a small piece of gauze fixed with medical tape. Covering protects the wound from dirt and germs and helps it heal faster. Change the plaster every day, or sooner if it gets wet or dirty. If the cut is very small and shallow, you can leave it uncovered after cleaning it, but covering it is better on the first day."
+      },
+      {
+        "title": "Deal with any foreign object around the wound",
+        "text": "If there is dirt or sand around the wound, remove it gently with water and soap. But if a foreign object is stuck inside the wound — like glass, a nail or a thorn — never pull it out yourself, because removing it can make the bleeding worse. Hold it in place with gauze and go to hospital, where the doctor will remove it safely."
+      },
+      {
+        "title": "Watch the wound over the next few days",
+        "text": "Check the wound every day: if the redness spreads, or there is swelling or pain that gets worse instead of better, or pus appears, or the injured person develops a fever — those are signs of infection and you must see a doctor. A simple cut starts to improve within two or three days. And if the cut is deep, on the face or over a joint, or the person has not had a tetanus shot for a long time, ask a doctor even if the bleeding stopped."
+      }
+    ],
+    "stepImages": ["steps/stop-small-cut-bleeding-step1.jpg", "steps/stop-small-cut-bleeding-step2.jpg", "steps/stop-small-cut-bleeding-step3.jpg", "steps/stop-small-cut-bleeding-step4.jpg", "steps/stop-small-cut-bleeding-step5.jpg", "steps/stop-small-cut-bleeding-step6.jpg", "steps/stop-small-cut-bleeding-step7.jpg", "steps/stop-small-cut-bleeding-step8.jpg", "steps/stop-small-cut-bleeding-step9.jpg", "steps/stop-small-cut-bleeding-step10.jpg"],
+    "mistakesAr": [
+      "رفع القماشة كل شوية عشان تشوف النزيف: كل مرة بتشيلها بتكسر الجلطة والنزيف بيرجع من الأول. اضغط 10 لـ 15 دقيقة متواصلة من غير ما ترفعها.",
+      "حط حاجات غريبة على الجرح زي القهوة أو الشطة أو معجون الأسنان: دي حاجات بتلوّث الجرح وبتأخّر الشفاء، وممكن تعمل التهاب. الضغط والقماشة النضيفة كفاية.",
+      "شيل حاجة مغروسة في الجرح بنفسك: زي الإزاز أو المسمار، شيلها ممكن يفتح وعاء دموي ويزود النزيف. ثبّتها وروح المستشفى.",
+      "استخدام قطن عادي على الجرح: ألياف القطن بتلزق في الجرح وبتوجع وانت بتشيلها. استخدم شاش معقم أو قماش نضيف."
+    ],
+    "mistakesEn": [
+      "Lifting the cloth every few seconds to check the bleeding: each time you lift it you break the clot and the bleeding starts again. Press for 10 to 15 minutes without lifting it.",
+      "Putting strange things on the wound like coffee, chilli or toothpaste: these contaminate the wound and delay healing, and can cause infection. Pressure and a clean cloth are enough.",
+      "Pulling out an object stuck in the wound yourself: removing glass or a nail can open a blood vessel and make the bleeding worse. Hold it in place and go to hospital.",
+      "Using ordinary cotton wool on the wound: cotton fibres stick to the wound and hurt when you remove them. Use sterile gauze or a clean cloth."
+    ],
+    "faqAr": [
+      {
+        "q": "النزيف موقفش بعد 15 دقيقة ضغط، أعمل إيه؟",
+        "a": "اضغط 10 دقايق كمان، ولو لسه بينزف ارفع الإيد لفوق وكمّل الضغط. لو النزيف موقفش بعد نص ساعة ضغط متواصل، أو الدم بيطلع بقوة وبكميات كبيرة، روح المستشفى فوراً."
+      },
+      {
+        "q": "أحط كحول جوه الجرح ولا لأ؟",
+        "a": "لأ، الكحول جوه الجرح المفتوح بيوجع جداً وبيحرق الأنسجة وبيأخّر الالتئام. اغسل الجرح بمية وصابون، وحط المطهر حوالين الجرح بس."
+      },
+      {
+        "q": "إمتى الجرح يحتاج غرز؟",
+        "a": "لو الجرح عميق، أو طويل، أو حوافه مفتوحة ومش بتتقفل على بعض، أو في الوش، أو النزيف مش بيقف — دي علامات إنه محتاج دكتور. الغرز لازم تتعمل خلال ساعات من الجرح عشان تلتئم صح."
+      },
+      {
+        "q": "الجرح من عضة حيوان، أعمل إيه؟",
+        "a": "اغسل الجرح فوراً بمية وصابون كتير لمدة 10 دقايق، وروح المستشفى أو أقرب وحدة صحية في نفس اليوم. عضات الحيوانات محتاجة تقييم طبي وممكن تحتاج تطعيمات، حتى لو الجرح صغير."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "The bleeding has not stopped after 15 minutes of pressure — what do I do?",
+        "a": "Press for another 10 minutes, and if it is still bleeding, raise the hand up and keep pressing. If the bleeding has not stopped after half an hour of continuous pressure, or blood is coming out forcefully in large amounts, go to hospital immediately."
+      },
+      {
+        "q": "Should I put alcohol inside the wound?",
+        "a": "No — alcohol inside an open wound hurts a lot, burns the tissue and delays healing. Wash the wound with water and soap, and put antiseptic around the wound only."
+      },
+      {
+        "q": "When does a cut need stitches?",
+        "a": "If the cut is deep or long, if its edges gape open and will not close together, if it is on the face, or if the bleeding will not stop — those are signs it needs a doctor. Stitches must be done within hours of the injury to heal properly."
+      },
+      {
+        "q": "The wound is from an animal bite — what do I do?",
+        "a": "Wash the wound immediately with plenty of water and soap for 10 minutes, and go to hospital or the nearest health unit the same day. Animal bites need a medical assessment and may need vaccinations, even if the wound is small."
+      }
+    ],
+    "tipsAr": "خلي علبة إسعافات أولية صغيرة في البيت وفي العربية فيها شاش ولزقات ومطهر ومقص، عشان متدورش عليها وقت الحاجة. علّم أولادك إن أي جرح يتغسل ويتغطى على طول، ومتخليهوش يلعبوا في الجرح بإيدهم. ولو بتشتغل بسكاكين أو أدوات حادة، البس جوانتي واشتغل وانت مركز، لأن الوقاية أسهل بكتير من علاج الجرح.",
+    "tipsEn": "Keep a small first-aid box at home and in the car with gauze, plasters, antiseptic and scissors, so you are not searching for them in an emergency. Teach your children that any cut should be washed and covered right away, and that they should not touch the wound with their hands. And if you work with knives or sharp tools, wear gloves and stay focused — preventing a cut is much easier than treating one.",
+    "warningAr": "الإسعافات الأولية دي للجروح البسيطة بس، ومش بديل عن الرعاية الطبية. روح المستشفى فوراً لو النزيف شديد أو موقفش بعد نص ساعة ضغط، أو الجرح عميق أو فيه حاجة مغروسة فيه، أو الجرح من عضة حيوان أو في الوش أو المفاصل، أو لو المصاب بياخد أدوية سيولة أو عنده مرض بيأثر على تجلط الدم.",
+    "warningEn": "This first aid is for small cuts only, and it is not a substitute for medical care. Go to hospital immediately if the bleeding is heavy or has not stopped after half an hour of pressure, if the cut is deep or has something stuck in it, if it is from an animal bite, on the face or over a joint, or if the injured person takes blood-thinning medicine or has a condition that affects blood clotting.",
+    "image": "stop-small-cut-bleeding.jpg"
+  }
+,
+  {
+    "slug": "treat-minor-burn",
+    "titleAr": "إزاي تتعامل مع حرق بسيط في البيت",
+    "titleEn": "How to Treat a Minor Burn at Home",
+    "introAr": "حرق بسيط من طاسة سخنة أو مية مغلية أو فرن — موقف شائع في كل بيت، وبيحصل في ثانية. أول دقيقة بعد الحرق هي أهم دقيقة، والتصرف الصح فيها بيفرق جداً في الوجع وسرعة الشفاء: مية جارية فاترة لمدة كافية هي العلاج الأول والأهم.\n\nالمشكلة إن الوصفات الشعبية للحروق كتير ومضرة: معجون أسنان وزبدة وتلج وزيت، وكل دي حاجات بتحبس الحرارة أو بتلوّث الحرق وبتأخّر الشفاء. الحقيقة أبسط بكتير: بَعِد عن مصدر الحرارة، برّد بمية جارية، وغطّي الحرق بنضافة.\n\nفي الدليل ده هتتعلم تتعامل مع الحرق البسيط خطوة بخطوة — إزاي تبرّده صح، وإزاي تغطيه، وإزاي تتعامل مع الفقاقيع والوجع، وإزاي تراقب شفاءه. والأهم: هتعرف إمتى الحرق مش بسيط ولازم تروح المستشفى فوراً، لأن الحروق الكبيرة أو العميقة أو اللي في الوش والإيدين محتاجة رعاية طبية، والإسعافات الأولية مش بديل عنها أبداً.",
+    "introEn": "A minor burn from a hot pan, boiling water or an oven is a common accident in every home, and it happens in a second. The first minute after a burn is the most important minute, and doing the right thing then makes a big difference to the pain and how fast it heals: cool running water for long enough is the first and most important treatment.\n\nThe problem is that folk remedies for burns are many and harmful: toothpaste, butter, ice and oil all trap heat or contaminate the burn and delay healing. The truth is much simpler: get away from the heat source, cool with running water, and cover the burn cleanly.\n\nIn this guide you will learn how to handle a minor burn step by step — how to cool it properly, how to cover it, how to deal with blisters and pain, and how to watch it heal. Most importantly, you will learn when a burn is not minor and you must go to hospital immediately, because large or deep burns, or burns on the face and hands, need medical care, and first aid is never a substitute for it.",
+    "needsAr": ["مية جارية فاترة من الحنفية", "شاش معقم أو قماش قطن نضيف", "لزق طبي", "مسكن ألم (باراسيتامول أو إيبوبروفين) لو محتاج", "مرهم حروق من الصيدلية (اختياري)", "مقص صغير"],
+    "needsEn": ["Cool running tap water", "Sterile gauze or clean cotton cloth", "Medical tape", "A painkiller (paracetamol or ibuprofen) if needed", "Burn ointment from the pharmacy (optional)", "Small scissors"],
+    "stepsAr": [
+      {
+        "title": "ابعد عن مصدر الحرارة فوراً",
+        "text": "أول حاجة ابعد إيدك أو الجزء المصاب عن مصدر الحرارة على طول: طفّي النار، أو ابعد الطاسة، أو اطلع من مكان البخار. لو الهدوم لازقة في الحرق أو مولعة، متشدهاش من على الجلد — بلّلها بالمية الأول. لو الحرق من مادة كيماوية، اغسل المكان بمية جارية كتير فوراً وروح المستشفى."
+      },
+      {
+        "title": "برّد الحرق تحت مية جارية فاترة",
+        "text": "حط الحرق تحت مية جارية فاترة من الحنفية — مش ساقعة تلج — لمدة 10 لـ 20 دقيقة على الأقل. المية الجارية بتسحب الحرارة من الجلد وبتقلل الوجع وبتحد من عمق الحرق. متستخدمش تلج أبداً، لأنه بيضر الجلد المحروق أكتر. لو الحرق في مكان مش سهل تحطه تحت الحنفية، صب عليه مية فاترة بكوباية أو حط عليه فوطة مبلولة بمية فاترة وغيّرها كل شوية."
+      },
+      {
+        "title": "شيل الخواتم والساعة والهدوم الضيقة",
+        "text": "قبل ما المكان يورم، شيل أي خواتم أو ساعة أو أساور من الجزء المصاب، وشيل الهدوم الضيقة حوالين الحرق بلطف. الحرق بيورم بسرعة، والحاجات دي ممكن تخنق الدورة الدموية وتبقى صعبة الشيل بعد كده. لو الهدوم لازقة في الحرق نفسه، سيبها مكانها ومتشدهاش."
+      },
+      {
+        "title": "متحطش معجون أسنان ولا زبدة ولا تلج",
+        "text": "متحطش أي حاجة على الحرق: لا معجون أسنان ولا زبدة ولا زيت ولا دقيق ولا تلج. الحاجات دي بتحبس الحرارة جوه الجلد وبتزود الضرر، وبتلوّث الحرق وبتخلي الدكتور يصعب عليه تقييمه بعد كده. المية الفاترة وبس هي اللي بتبرد الحرق صح. بعد التبريد، ممكن تحط طبقة خفيفة من مرهم حروق من الصيدلية لو متوفر."
+      },
+      {
+        "title": "غطي الحرق بشاش نضيف",
+        "text": "بعد ما تبرّد الحرق، غطيه بشاش معقم أو قماش قطن نضيف وثبّته بلاصق طبي من غير ما تشد. التغطية بتحمي الحرق من التراب والجراثيم وبتقلل الوجع لأنها بتمنع الهوا من إنه يلمس الجلد المكشوف. متستخدمش قطن عادي لأنه بيلزق، ومتحطش لزقة مباشرة على الحرق نفسه."
+      },
+      {
+        "title": "خد مسكن لو الوجع شديد",
+        "text": "لو الوجع مضايقك، خد مسكن ألم عادي زي الباراسيتامول أو الإيبوبروفين بالجرعة المكتوبة على العلبة. المسكن بيساعدك ترتاح وبيقلل الالتهاب. متاخدش أي دوا انت مش متأكد منه، ولو المصاب طفل أو حامل أو بياخد أدوية تانية، اسأل الصيدلي أو الدكتور الأول."
+      },
+      {
+        "title": "متفقعش الفقاقيع",
+        "text": "لو طلعت فقاقيع على الحرق، سيبها زي ما هي ومتفقعهاش أبداً. الفقاعة دي جلد طبيعي بيحمي الطبقة اللي تحتها وبيساعدها تلتئم. لو فقعتها، بتفتح باب للجراثيم وبتزود خطر التلوث وبتأخّر الشفاء. غطي الفقاقيع بشاش نضيف، ولو فقاعة كبيرة اتفقعت لوحدها، غطيها بشاش وروح للدكتور."
+      },
+      {
+        "title": "غيّر الغيار كل يوم",
+        "text": "غيّر الشاش كل يوم أو لو اتبل أو اتوسخ. وانت بتغيّر، اغسل إيدك الأول، وشيل الشاش بلطف — لو لازق، بلّله بمية فاترة عشان يطلع من غير ما يوجع. بص على الحرق: لونه بيتحسن والوجع بيقل مع الوقت. حط شاش نضيف جديد كل مرة، ومتحطش نفس الشاشة القديمة تاني."
+      },
+      {
+        "title": "راقب علامات التلوث",
+        "text": "تابع الحرق كل يوم: لو الاحمرار بيزيد وبيتمدد، أو فيه ورم أو صديد أو ريحة وحشة، أو الوجع بيزيد بدل ما يقل، أو المصاب سخن — دي علامات تلوث ولازم تروح للدكتور فوراً. الحرق البسيط بيبدأ يتحسن خلال يومين تلاتة، وبيخف خلال أسبوع أو أسبوعين حسب حجمه."
+      },
+      {
+        "title": "اعرف إمتى تروح المستشفى فوراً",
+        "text": "روح المستشفى فوراً لو الحرق كبير (أكبر من كف الإيد)، أو عميق (الجلد أبيض أو متفحم أو مفيهوش إحساس)، أو في الوش أو الإيدين أو المفاصل أو المناطق الحساسة، أو لو المصاب طفل صغير أو كبير في السن، أو لو الحرق من كهربا أو مادة كيماوية، أو لو الحرق حصل في حريق وفيه صعوبة في التنفس. في الحالات دي، المية الفاترة إسعاف أولي بس، والعلاج لازم يبقى في المستشفى."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Move away from the heat source immediately",
+        "text": "First, move your hand or the injured part away from the heat right away: turn the stove off, move the pan away, or step out of the steam. If clothing is stuck to the burn or on fire, do not pull it off the skin — wet it with water first. If the burn is from a chemical, wash the area with plenty of running water at once and go to hospital."
+      },
+      {
+        "title": "Cool the burn under cool running water",
+        "text": "Hold the burn under cool running tap water — not ice cold — for at least 10 to 20 minutes. Running water draws the heat out of the skin, reduces the pain and limits how deep the burn goes. Never use ice, because it damages burned skin even more. If the burn is somewhere hard to hold under the tap, pour cool water over it with a cup, or press a cloth soaked in cool water against it and change it often."
+      },
+      {
+        "title": "Remove rings, watches and tight clothing",
+        "text": "Before the area swells, remove any rings, watches or bracelets from the injured part, and gently take off tight clothing around the burn. A burn swells quickly, and these items can cut off the blood flow and become hard to remove later. If clothing is stuck to the burn itself, leave it in place and do not pull it off."
+      },
+      {
+        "title": "Do not put toothpaste, butter or ice on it",
+        "text": "Do not put anything on the burn: no toothpaste, no butter, no oil, no flour and no ice. These things trap heat inside the skin and increase the damage, they contaminate the burn and make it harder for a doctor to assess it later. Cool water alone is what cools a burn properly. After cooling, you can apply a thin layer of burn ointment from the pharmacy if you have it."
+      },
+      {
+        "title": "Cover the burn with clean gauze",
+        "text": "After cooling the burn, cover it with sterile gauze or a clean cotton cloth and fix it with medical tape without pulling it tight. Covering protects the burn from dirt and germs and reduces pain, because it stops the air from touching the exposed skin. Do not use ordinary cotton wool, because it sticks, and do not stick a plaster directly onto the burn itself."
+      },
+      {
+        "title": "Take a painkiller if the pain is strong",
+        "text": "If the pain bothers you, take an ordinary painkiller such as paracetamol or ibuprofen at the dose written on the box. A painkiller helps you rest and reduces inflammation. Do not take any medicine you are unsure about, and if the injured person is a child, pregnant, or taking other medicines, ask the pharmacist or doctor first."
+      },
+      {
+        "title": "Do not pop blisters",
+        "text": "If blisters appear on the burn, leave them exactly as they are and never pop them. A blister is natural skin that protects the layer underneath and helps it heal. If you pop it, you open the door to germs, increase the risk of infection and delay healing. Cover blisters with clean gauze, and if a large blister bursts on its own, cover it with gauze and see a doctor."
+      },
+      {
+        "title": "Change the dressing every day",
+        "text": "Change the gauze every day, or sooner if it gets wet or dirty. When you change it, wash your hands first and remove the gauze gently — if it sticks, wet it with cool water so it comes off without hurting. Look at the burn: its colour should improve and the pain should lessen over time. Put a fresh clean gauze on every time, and never reuse the old one."
+      },
+      {
+        "title": "Watch for signs of infection",
+        "text": "Check the burn every day: if the redness spreads, or there is swelling, pus or a bad smell, or the pain gets worse instead of better, or the injured person develops a fever — those are signs of infection and you must see a doctor right away. A minor burn starts to improve within two or three days and heals within one or two weeks, depending on its size."
+      },
+      {
+        "title": "Know when to go to hospital immediately",
+        "text": "Go to hospital immediately if the burn is large (bigger than the palm of the hand), or deep (the skin is white or charred or has no feeling), or on the face, hands, joints or sensitive areas, or if the injured person is a small child or an elderly person, or if the burn is from electricity or a chemical, or if the burn happened in a fire and there is difficulty breathing. In these cases, cool water is first aid only — treatment must happen in hospital."
+      }
+    ],
+    "stepImages": ["steps/treat-minor-burn-step1.jpg", "steps/treat-minor-burn-step2.jpg", "steps/treat-minor-burn-step3.jpg", "steps/treat-minor-burn-step4.jpg", "steps/treat-minor-burn-step5.jpg", "steps/treat-minor-burn-step6.jpg", "steps/treat-minor-burn-step7.jpg", "steps/treat-minor-burn-step8.jpg", "steps/treat-minor-burn-step9.jpg", "steps/treat-minor-burn-step10.jpg"],
+    "mistakesAr": [
+      "حط تلج على الحرق: التلج بيضر الجلد المحروق وبيزود الضرر بدل ما يبرده. استخدم مية جارية فاترة بس، لمدة 10 لـ 20 دقيقة.",
+      "حط معجون أسنان أو زبدة على الحرق: دي من أشهر الوصفات الغلط، بتحبس الحرارة وبتلوّث الحرق. المية الفاترة هي العلاج الصح.",
+      "فقع الفقاقيع: الفقاعة بتحمي الجلد اللي تحتها، وفقعها بيفتح باب للتلوث. سيبها زي ما هي وغطيها بشاش نضيف.",
+      "شد الهدوم اللازقة في الحرق: شدها بيقطع الجلد المحروق وبيزود الجرح. بلّلها بالمية وسيبها، والدكتور يتصرف فيها."
+    ],
+    "mistakesEn": [
+      "Putting ice on the burn: ice damages burned skin and increases the harm instead of cooling it. Use cool running water only, for 10 to 20 minutes.",
+      "Putting toothpaste or butter on the burn: these are among the most common wrong remedies — they trap heat and contaminate the burn. Cool water is the correct treatment.",
+      "Popping blisters: a blister protects the skin underneath, and popping it opens the door to infection. Leave it as it is and cover it with clean gauze.",
+      "Pulling off clothing stuck to the burn: pulling tears the burned skin and makes the wound worse. Wet it with water and leave it — the doctor will deal with it."
+    ],
+    "faqAr": [
+      {
+        "q": "أبرّد الحرق قد إيه؟",
+        "a": "على الأقل 10 لـ 20 دقيقة تحت مية جارية فاترة. التبريد الكافي هو أهم خطوة، وبيقلل الوجع وعمق الحرق. لو الوجع رجع بعد ما شلت المية، كمّل تبريد كمان شوية."
+      },
+      {
+        "q": "أحط مرهم حروق ولا أسيبه كده؟",
+        "a": "بعد التبريد بالمية، ممكن تحط طبقة خفيفة من مرهم حروق من الصيدلية وبعدين تغطي بشاش. لكن لو الحرق كبير أو عميق، متستناش وروح المستشفى على طول."
+      },
+      {
+        "q": "الحرق هيخلّي أثر؟",
+        "a": "الحرق البسيط السطحي غالباً بيخف من غير أثر لو اتعاملت معاه صح من الأول. الحروق الأعمق ممكن تسيب أثر، عشان كده التبريد السريع والرعاية الصح مهمين، وروح للدكتور لو الحرق عميق."
+      },
+      {
+        "q": "طفلي اتحرق، أعمل إيه؟",
+        "a": "برّد الحرق بمية جارية فاترة 10 لـ 20 دقيقة وغطيه بشاش نضيف. الأطفال جلدهم أرق وبيتأثروا أسرع، فلو الحرق أكبر من عملة معدنية أو في الوش أو الإيدين، روح المستشفى فوراً حتى لو شكله بسيط."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long should I cool the burn?",
+        "a": "At least 10 to 20 minutes under cool running water. Cooling long enough is the most important step — it reduces pain and the depth of the burn. If the pain returns after you stop the water, cool it for a little longer."
+      },
+      {
+        "q": "Should I apply burn ointment or leave it alone?",
+        "a": "After cooling with water, you can apply a thin layer of burn ointment from the pharmacy and then cover it with gauze. But if the burn is large or deep, do not wait — go to hospital right away."
+      },
+      {
+        "q": "Will the burn leave a scar?",
+        "a": "A minor surface burn usually heals without a scar if you treat it correctly from the start. Deeper burns can leave a mark, which is why fast cooling and proper care matter — and see a doctor if the burn is deep."
+      },
+      {
+        "q": "My child got burned — what do I do?",
+        "a": "Cool the burn under cool running water for 10 to 20 minutes and cover it with clean gauze. Children's skin is thinner and affected faster, so if the burn is bigger than a coin, or on the face or hands, go to hospital immediately even if it looks minor."
+      }
+    ],
+    "tipsAr": "خلي حوض المطبخ فاضي دايماً وانت بتطبخ، عشان لو حصل حرق توصل للحنفية فوراً. علّم أولادك إن الطاسات السخنة والفرن خطر، وإن أي حرق يتحط تحت المية على طول. خلي شاش معقم ولزق طبي في علبة الإسعافات في البيت، ولو بتستخدم الفرن كتير البس جوانتي فرن تقيل. والوقاية أهم حاجة: إيد الطاسة دايماً لجوه، ومتسيبش طفل لوحده في المطبخ وانت بتطبخ.",
+    "tipsEn": "Keep the kitchen sink clear while you cook, so if a burn happens you can reach the tap immediately. Teach your children that hot pans and ovens are dangerous, and that any burn goes under water right away. Keep sterile gauze and medical tape in the home first-aid box, and if you use the oven a lot, wear thick oven gloves. Prevention matters most: always turn pan handles inwards, and never leave a child alone in the kitchen while you cook.",
+    "warningAr": "الإسعافات الأولية دي للحروق البسيطة السطحية بس، ومش بديل عن الرعاية الطبية أبداً. روح المستشفى فوراً لو الحرق كبير أو عميق، أو في الوش أو الإيدين أو المفاصل، أو لو المصاب طفل أو كبير في السن، أو الحرق من كهربا أو مادة كيماوية، أو فيه صعوبة في التنفس. ومتحطش تلج أو معجون أسنان أو زبدة على أي حرق.",
+    "warningEn": "This first aid is for minor surface burns only, and it is never a substitute for medical care. Go to hospital immediately if the burn is large or deep, on the face, hands or joints, if the injured person is a child or an elderly person, if the burn is from electricity or a chemical, or if there is difficulty breathing. And never put ice, toothpaste or butter on any burn.",
+    "image": "treat-minor-burn.jpg"
+  }
+]

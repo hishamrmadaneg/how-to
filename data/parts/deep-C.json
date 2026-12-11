@@ -1,0 +1,733 @@
+[
+  {
+    "slug": "change-baby-diaper",
+    "titleAr": "إزاي تغيّر حفاضة طفل",
+    "titleEn": "How to Change a Baby's Diaper",
+    "introAr": "تغيير الحفاضة من أول المهارات اللي أي أب أو أم جديدة بيتعلمها، وبتتكرر كذا مرة في اليوم من أول يوم في حياة الطفل. في أول مرة ممكن تحس إن الموضوع صعب، أو إنك خايف تأذي الطفل وانت بتحركه، وده إحساس طبيعي جداً وبيمر بيه كل الأهل. الحقيقة إن تغيير الحفاضة مهارة بسيطة، وكل ما تتدرب عليها أكتر كل ما هتبقى أسرع وأهدى، والطفل نفسه هيتعود عليك وعلى روتين التغيير.\n\nتغيير الحفاضة في الوقت المناسب مهم مش بس عشان ريحة الطفل ونضافته، لكن عشان صحته. الحفاضة المبلولة أو المتوسخة لو فضلت وقت طويل على جلد الطفل ممكن تعمل طفح جلدي والتهابات بتوجعه وبتخليه يعيّط أكتر ويتضايق. تغيير الحفاضة بانتظام بيحمي جلد الطفل الرقيق وبيخليه مرتاح وينام أحسن، وبيقلل فرص العدوى والالتهابات.\n\nفي الدليل ده هتتعلم كل حاجة بالترتيب: إزاي تجهز أدواتك قبل ما تبدأ، وإزاي تشيل الحفاضة القديمة وتنضف الطفل صح، وإزاي تلبّس الحفاضة الجديدة بالمقاس المظبوط، وإزاي تتعامل مع الطفح الجلدي ومع الطفل اللي بيتحرك كتير أثناء التغيير. هتلاقي كمان أهم الأخطاء اللي لازم تتجنبها، وأسئلة شائعة بتتكرر عند كل الأهل الجداد.",
+    "introEn": "Changing a diaper is one of the first skills every new parent learns, and it repeats several times a day from the very first day of a baby's life. The first time, it can feel awkward, and you may worry about hurting the baby while you move them — that feeling is completely normal, and every parent goes through it. The truth is that changing a diaper is a simple skill, and the more you practise, the faster and calmer you become, while the baby gets used to you and to the changing routine.\n\nChanging a diaper on time matters for more than the baby's smell and cleanliness — it matters for their health. A wet or soiled diaper left on the baby's skin for too long can cause nappy rash and painful irritation that makes the baby cry more and feel miserable. Changing diapers regularly protects the baby's delicate skin, keeps them comfortable, helps them sleep better, and lowers the chance of infections.\n\nIn this guide you will learn everything in order: how to prepare your supplies before you start, how to remove the old diaper and clean the baby properly, how to put on the new diaper with the right fit, and how to deal with nappy rash and with a baby who wiggles a lot during changing. You will also find the most common mistakes to avoid and answers to the questions every new parent asks.",
+    "needsAr": [
+      "حفاضات نضيفة بالمقاس المناسب لوزن الطفل",
+      "مناديل مبللة للأطفال من غير كحول ولا عطر",
+      "كريم طفح جلدي (زي كريم أكسيد الزنك) لو الجلد محمر",
+      "فوطة نضيفة أو مفرش تغيير",
+      "كيس بلاستيك للحفاضة المستعملة",
+      "مية دافية وقطن لو بتفضل تنضف بالمية بدل المناديل",
+      "لعبة صغيرة أو حاجة تشغل الطفل أثناء التغيير",
+      "هدوم نضيفة للطفل بعد التغيير"
+    ],
+    "needsEn": [
+      "Clean diapers in the right size for the baby's weight",
+      "Baby wet wipes without alcohol or fragrance",
+      "Nappy rash cream (such as zinc oxide cream) if the skin is red",
+      "A clean towel or a changing mat",
+      "A plastic bag for the used diaper",
+      "Warm water and cotton wool if you prefer cleaning with water instead of wipes",
+      "A small toy or something to keep the baby busy during the change",
+      "Clean clothes for the baby after the change"
+    ],
+    "stepsAr": [
+      {
+        "title": "جهّز كل حاجة قبل ما تبدأ",
+        "text": "قبل ما تحط الطفل على طاولة التغيير، جهّز كل اللي هتحتاجه وحطه في متناول إيدك: حفاضة نضيفة مفتوحة وجاهزة، مناديل مبللة، كريم الطفح، وكيس للحفاضة المستعملة. التجهيز المسبق مهم جداً لأنك مش هتقدر تسيب الطفل لوحده ولو ثانية واحدة عشان تجيب حاجة ناقصة. لو نسيت حاجة، خد الطفل معاك وانت بتجيبها."
+      },
+      {
+        "title": "اغسل إيدك وحط الطفل في مكان آمن",
+        "text": "اغسل إيدك كويس بالمية والصابون قبل ما تبدأ، عشان مت نقلش أي جراثيم لجلد الطفل. بعدين حط الطفل على ظهره على طاولة تغيير أو على سرير أو على مفرش على الأرض، وخلي إيد من إيديك عليه طول الوقت. طاولة التغيير لازم يكون ليها حاجز أو حافة عالية، ومتسيبش الطفل عليها لوحده أبداً حتى لو كان لسه مبيتحركش."
+      },
+      {
+        "title": "فكّ الحفاضة القديمة وبص عليها",
+        "text": "فك اللزقات من الجنبين وافتح الحفاضة القديمة من قدام. بص على لون البراز وشكله بسرعة من غير قلق، لأن التغيير المفاجئ في اللون أو القوام ممكن يكون علامة محتاجة استشارة دكتور. لو الحفاضة فيها براز، استخدم الجزء النضيف من الحفاضة نفسها تمسح بيه أكبر كمية ممكنة قبل ما تستخدم المناديل."
+      },
+      {
+        "title": "نضّف من قدام لورا",
+        "text": "امسح جلد الطفل بالمناديل المبللة من قدام لورا، ودي أهم قاعدة في التنضيف، خصوصاً مع البنات، عشان البكتيريا من البراز متوصلش لمنطقة البول وتعمل التهاب. استخدم منديل جديد لكل مسحة لحد ما الجلد يبقى نضيف تماماً، ومتفركش الجلد جامد عشان ميتسلخش. لو الجلد متوسخ جامد، المية الدافية والقطن أنعم على الجلد من المناديل."
+      },
+      {
+        "title": "سيب الجلد يتهوى وحط كريم لو محتاج",
+        "text": "بعد التنضيف، سيب جلد الطفل يتهوى دقيقة أو دقيقتين من غير حفاضة، خصوصاً لو الجلد محمر أو فيه بداية طفح. الهوا بيساعد الجلد ينشف ويخف. لو فيه احمرار، حط طبقة خفيفة من كريم الطفح على المنطقة المحمرة بس، ومتحطش كريم على جلد سليم من غير داعي. لو الطفح شديد أو فيه بثور أو دم، استشر الدكتور."
+      },
+      {
+        "title": "حط الحفاضة الجديدة تحت الطفل",
+        "text": "افتح الحفاضة الجديدة وافردها، وخلي الجزء اللي فيه اللزقات هو اللي ورا تحت ضهر الطفل. ارفع رجلين الطفل بلطف بإيد واحدة من الكاحلين، ودخل الحفاضة تحت مؤخرته بالإيد التانية. بعدين نزّل الحفاضة من قدام على بطن الطفل، وخلي الطرف الأمامي يوصل لحد السرة تقريباً أو تحتها بشوية."
+      },
+      {
+        "title": "اقفل اللزقات بالمقاس المظبوط",
+        "text": "شد اللزقتين من الجنبين واقفلهم على الجزء الأمامي من الحفاضة، وحدة يمين ووحدة شمال، وخليهم على نفس المستوى. الحفاضة لازم تبقى ثابتة من غير ما تكون ضاغطة على بطن الطفل. الاختبار السهل: صباعين من إيدك لازم يدخلوا بسهولة بين الحفاضة وبطن الطفل. لو مش داخلين يبقى ضيقة، ولو بيدخلوا أكتر من كده بسهولة يبقى واسعة وهتسرّب."
+      },
+      {
+        "title": "تأكد من الأستك حوالين الرجلين",
+        "text": "بعد ما تقفل الحفاضة، بص على الأستك اللي حوالين فتحة كل رجل، وطلّع الحواف الخارجية لبرّه بإصبعك. الحواف دي هي اللي بتمنع التسريب، ولو فضلت مطوية لجوه الحفاضة هتسرّب. كمان تأكد إن الحفاضة مغطية المؤخرة كويس من ورا، وإن مفيش جلد باين من الجناب. الخطوة دي بتاخد ثواني وبتفرق كتير في منع التسريب."
+      },
+      {
+        "title": "لبّس الطفل وارمي الحفاضة القديمة صح",
+        "text": "لبّس الطفل هدومه النضيفة، ولو الحفاضة القديمة فيها براز، لفّها على نفسها كويس واقفلها باللزقات بتاعتها عشان الريحة متطلعش. حطها في كيس بلاستيك واربطه، وارميه في الزبالة على طول. متحطش الحفاضة المستعملة في سلة مفتوحة في أوضة الطفل، لأن الريحة والجراثيم هتنتشر في الأوضة."
+      },
+      {
+        "title": "اغسل إيدك ونضّف مكان التغيير",
+        "text": "بعد ما تخلص، اغسل إيدك كويس بالمية والصابون لمدة عشرين ثانية على الأقل، حتى لو كنت لابس جوانتي أو مستخدم مناديل. امسح طاولة التغيير أو المفرش بمناديل مطهرة أو مية وصابون، وجهّز الحفاضة والمناديل للمرة الجاية. غسيل الإيدين بعد كل تغيير هو أهم خطوة لحمايتك وحماية الطفل من الجراثيم."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Get everything ready before you start",
+        "text": "Before you put the baby on the changing table, prepare everything you will need and place it within arm's reach: a clean diaper opened and ready, wet wipes, rash cream, and a bag for the used diaper. Preparing in advance matters a lot, because you cannot leave the baby alone for even a second to fetch something you forgot. If you do forget something, take the baby with you while you get it."
+      },
+      {
+        "title": "Wash your hands and place the baby somewhere safe",
+        "text": "Wash your hands well with soap and water before you start, so you do not pass any germs to the baby's skin. Then lay the baby on their back on a changing table, a bed, or a mat on the floor, and keep one hand on them at all times. A changing table should have a raised edge or guard rail, and never leave the baby on it alone — not even for a moment, even if they cannot move yet."
+      },
+      {
+        "title": "Open the old diaper and take a quick look",
+        "text": "Undo the tabs on both sides and open the old diaper from the front. Take a quick look at the colour and texture of the stool without worrying — a sudden change in colour or consistency can be a sign worth asking a doctor about. If there is stool in the diaper, use the clean front part of the diaper itself to wipe away as much as you can before using wipes."
+      },
+      {
+        "title": "Wipe from front to back",
+        "text": "Wipe the baby's skin with wet wipes from front to back — this is the most important cleaning rule, especially for girls, so that bacteria from stool do not reach the urinary area and cause an infection. Use a fresh wipe for each pass until the skin is completely clean, and do not scrub hard, or the skin will get sore. If the skin is very dirty, warm water and cotton wool are gentler than wipes."
+      },
+      {
+        "title": "Let the skin air out and apply cream if needed",
+        "text": "After cleaning, let the baby's skin air out for a minute or two without a diaper, especially if the skin is red or a rash is starting. Fresh air helps the skin dry and calm down. If there is redness, apply a thin layer of rash cream to the red area only, and do not put cream on healthy skin for no reason. If the rash is severe, or there are blisters or blood, ask a doctor."
+      },
+      {
+        "title": "Slide the new diaper under the baby",
+        "text": "Open the new diaper and spread it out, with the side that has the tabs at the back, under the baby's lower back. Gently lift the baby's legs with one hand by holding both ankles, and slide the diaper under their bottom with the other hand. Then bring the front of the diaper up over the baby's belly, so the top edge reaches about the navel or just below it."
+      },
+      {
+        "title": "Fasten the tabs at the right fit",
+        "text": "Pull the two tabs from the sides and stick them onto the front of the diaper, one on the right and one on the left, keeping them level. The diaper should feel secure without pressing on the baby's belly. The easy test: two of your fingers should slide comfortably between the diaper and the baby's belly. If they do not fit, the diaper is too tight; if they slide in too loosely, it is too loose and will leak."
+      },
+      {
+        "title": "Check the elastic around the legs",
+        "text": "After fastening the diaper, look at the elastic around each leg opening and pull the outer ruffles outwards with your finger. These ruffles are what stop leaks, and if they stay tucked inside the diaper it will leak. Also make sure the diaper covers the baby's bottom well at the back and that no skin shows at the sides. This step takes seconds and makes a big difference in preventing leaks."
+      },
+      {
+        "title": "Dress the baby and throw the old diaper away properly",
+        "text": "Dress the baby in clean clothes. If the old diaper has stool in it, roll it up tightly and fasten it closed with its own tabs so the smell stays in. Put it in a plastic bag, tie the bag, and throw it in the bin straight away. Do not leave a used diaper in an open bin in the baby's room, because the smell and germs will spread through the room."
+      },
+      {
+        "title": "Wash your hands and clean the changing area",
+        "text": "When you finish, wash your hands well with soap and water for at least twenty seconds, even if you wore gloves or used wipes. Wipe the changing table or mat with disinfectant wipes or soap and water, and set out a fresh diaper and wipes for next time. Washing your hands after every change is the most important step for protecting yourself and the baby from germs."
+      }
+    ],
+    "stepImages": [
+      "steps/change-baby-diaper-step1.jpg",
+      "steps/change-baby-diaper-step2.jpg",
+      "steps/change-baby-diaper-step3.jpg",
+      "steps/change-baby-diaper-step4.jpg",
+      "steps/change-baby-diaper-step5.jpg",
+      "steps/change-baby-diaper-step6.jpg",
+      "steps/change-baby-diaper-step7.jpg",
+      "steps/change-baby-diaper-step8.jpg",
+      "steps/change-baby-diaper-step9.jpg",
+      "steps/change-baby-diaper-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تسيب الطفل لوحده على طاولة التغيير ولو لثانية: الطفل ممكن يقع في لحظة حتى لو كان لسه مبيتقلبش. الحل إنك تجهز كل حاجة قبل ما تبدأ، وتخلي إيدك عليه طول الوقت.",
+      "المسح من ورا لقدام: بينقل البكتيريا من البراز لمنطقة البول وبيعمل التهابات، خصوصاً عند البنات. امسح دايماً من قدام لورا، واستخدم منديل جديد لكل مسحة.",
+      "شد اللزقات جامد أوي أو تسيبها سايبة: الضيقة بتضايق الطفل وبتعمل علامات حمرا على جلده، والواسعة بتسرّب. اختبار الصباعين هو المقياس الصح كل مرة.",
+      "تأجيل تغيير الحفاضة المتوسخة: الحفاضة المتوسخة اللي بتقعد وقت طويل هي السبب الأول في الطفح الجلدي. غيّر الحفاضة على طول أول ما تلاحظ إنها متوسخة أو مبلولة جامد.",
+      "استخدام مناديل فيها كحول أو عطر: بتهيّج جلد الطفل الرقيق وبتزود الاحمرار. استخدم مناديل مخصصة للأطفال من غير كحول ولا عطر، أو مية دافية وقطن."
+    ],
+    "mistakesEn": [
+      "Leaving the baby alone on the changing table, even for a second: a baby can fall in a moment, even before they can roll over. Fix it by preparing everything before you start and keeping a hand on the baby the whole time.",
+      "Wiping from back to front: this moves bacteria from stool to the urinary area and causes infections, especially in girls. Always wipe from front to back, and use a fresh wipe for each pass.",
+      "Fastening the tabs too tight or too loose: too tight squeezes the baby and leaves red marks on the skin, too loose leaks. The two-finger test is the right check every time.",
+      "Delaying a soiled diaper change: a soiled diaper left on for a long time is the number one cause of nappy rash. Change the diaper as soon as you notice it is soiled or very wet.",
+      "Using wipes with alcohol or fragrance: they irritate the baby's delicate skin and make redness worse. Use baby wipes without alcohol or fragrance, or warm water and cotton wool."
+    ],
+    "faqAr": [
+      {
+        "q": "كل قد إيه لازم أغيّر الحفاضة؟",
+        "a": "حديثي الولادة بيحتاجوا تغيير من 8 لـ 12 مرة في اليوم. غيّر الحفاضة كل ما تتملي أو تتوسخ، وبعد كل رضعة تقريباً، وعلى الأقل كل ساعتين أو تلاتة أثناء النهار. بالليل ممكن تسيب الحفاضة فترة أطول لو الطفل نايم والحفاضة مش متوسخة، عشان متصحيهوش من غير داعي."
+      },
+      {
+        "q": "الطفل بيعيّط كل مرة أغيّر له الحفاضة، أعمل إيه؟",
+        "a": "العياط أثناء التغيير شائع، وسببه غالباً الإحساس بالبرد أو إن الطفل مش مرتاح من الحركة. جرّب تدفي إيدك والمناديل قبل ما تلمس جلده، وغنّي له أو اديله لعبة يمسكها، واشتغل بسرعة وهدوء. لو العياط بيزيد مع احمرار شديد أو وجع واضح لما تلمس جلده، استشر الدكتور."
+      },
+      {
+        "q": "إيه سبب الطفح الجلدي وإزاي أعالجه؟",
+        "a": "أشهر سبب هو بقاء الحفاضة المبلولة أو المتوسخة على الجلد وقت طويل، أو حساسية من نوع حفاضة أو مناديل معينة. العلاج: غيّر الحفاضة كتير، سيب الجلد يتهوى من غير حفاضة فترات قصيرة كل يوم، وحط كريم أكسيد الزنك على المنطقة المحمرة. لو الطفح مش بيتحسن خلال يومين أو تلاتة، أو ظهرت بثور أو دم، روح للدكتور."
+      },
+      {
+        "q": "إزاي أعرف إن مقاس الحفاضة بقى صغير على الطفل؟",
+        "a": "علامات المقاس الصغير: اللزقات مش بتوصل بسهولة للجزء الأمامي، الحفاضة بتسرّب كتير، فيه علامات حمرا على بطن الطفل أو حوالين رجليه، أو الحفاضة باينة قصيرة من ورا. الحفاضات مكتوب عليها الوزن المناسب على العبوة، فتابع وزن الطفل وغيّر المقاس لما يقرب من الحد الأقصى."
+      },
+      {
+        "q": "ممكن أستخدم مناديل عادية بدل مناديل الأطفال؟",
+        "a": "الأفضل لأ، لأن المناديل العادية ممكن يكون فيها كحول وعطور ومواد بتهيّج جلد الطفل. لو مفيش مناديل أطفال، المية الدافية والقطن أو فوطة قطن ناعمة هي البديل الآمن. في البيت، التنضيف بالمية والقطن أصلاً أنعم وأرخص من المناديل."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How often should I change the diaper?",
+        "a": "Newborns need changing 8 to 12 times a day. Change the diaper whenever it is full or soiled, roughly after every feed, and at least every two to three hours during the day. At night you can leave it longer if the baby is asleep and the diaper is not soiled, so you do not wake them for no reason."
+      },
+      {
+        "q": "My baby cries every time I change their diaper. What should I do?",
+        "a": "Crying during changing is common, and it is usually caused by feeling cold or uncomfortable with the movement. Try warming your hands and the wipes before touching their skin, sing to them or give them a toy to hold, and work quickly and calmly. If the crying gets worse together with severe redness or clear pain when you touch the skin, ask a doctor."
+      },
+      {
+        "q": "What causes nappy rash, and how do I treat it?",
+        "a": "The most common cause is a wet or soiled diaper staying on the skin too long, or sensitivity to a certain brand of diaper or wipes. Treatment: change the diaper often, let the skin air out without a diaper for short periods each day, and apply zinc oxide cream to the red area. If the rash does not improve within two or three days, or blisters or blood appear, see a doctor."
+      },
+      {
+        "q": "How do I know the diaper size is too small for my baby?",
+        "a": "Signs of a too-small size: the tabs barely reach the front of the diaper, the diaper leaks often, there are red marks on the baby's belly or around their legs, or the diaper looks short at the back. Diaper packs show the weight range on the box, so follow your baby's weight and move up a size as they approach the upper limit."
+      },
+      {
+        "q": "Can I use regular wipes instead of baby wipes?",
+        "a": "It is better not to, because regular wipes can contain alcohol, fragrance and chemicals that irritate a baby's skin. If you have no baby wipes, warm water with cotton wool or a soft cotton cloth is the safe alternative. At home, cleaning with water and cotton is actually gentler and cheaper than wipes."
+      }
+    ],
+    "tipsAr": "خلي روتين التغيير ممتع: غنّي للطفل أو كلّمه بصوت هادي وانت بتغيّر له، ده بيهديه وبيخليه يربط التغيير بحاجة حلوة. جهّز محطة تغيير ثابتة في البيت فيها كل الأدوات، وشنطة صغيرة جاهزة للخروج فيها حفاضتين ومناديل وكيس. لما الطفل يكبر ويبدأ يتحرك كتير، اديله لعبة يمسكها أو حاجة آمنة يلعب بيها وانت بتغيّر له. ولو عندك طفل أكبر في البيت، ممكن يشارك بجيب المناديل، ده بيخليه يحس إنه بيساعد. أخيراً، سجّل عدد مرات التبول والتبرز في أول أسابيع الطفل، الدكتور بيسأل عنها في المتابعة.",
+    "tipsEn": "Make changing time pleasant: sing to the baby or talk to them in a calm voice while you change them — it soothes them and helps them connect changing with something nice. Set up a fixed changing station at home with all the supplies, and keep a small bag ready for going out with two diapers, wipes and a bag. When the baby gets older and starts moving a lot, give them a toy to hold or something safe to play with while you change them. If you have an older child at home, they can help by handing you the wipes — it makes them feel useful. Finally, keep a note of how often the baby wees and poos in the first weeks, because the doctor will ask about it at check-ups.",
+    "warningAr": "متسيبش الطفل لوحده أبداً على طاولة التغيير أو أي سطح عالي، ولو لثانية واحدة، حتى لو كان لسه مبيتحركش — الطفل ممكن يقع ويتعور في لحظة. اغسل إيدك بالمية والصابون قبل التغيير وبعده كل مرة. لو لاحظت دم في البراز، أو طفح شديد مش بيتحسن، أو الطفل سخن أو بيعيّط بشكل مش طبيعي، استشر الدكتور فوراً.",
+    "warningEn": "Never leave the baby alone on a changing table or any high surface, not even for one second — even if they cannot move yet, a baby can fall and get hurt in a moment. Wash your hands with soap and water before and after every change. If you notice blood in the stool, a severe rash that does not improve, or the baby has a fever or cries in an unusual way, see a doctor right away.",
+    "image": "change-baby-diaper.jpg"
+  },
+  {
+    "slug": "soothe-crying-baby",
+    "titleAr": "إزاي تسكّت طفل بيعيّط",
+    "titleEn": "How to Soothe a Crying Baby",
+    "introAr": "عياط الطفل هو لغته الوحيدة في أول شهور حياته، وهو الطريقة اللي بيقول بيها إنه جعان أو تعبان أو موجوع أو محتاج حضن. صوت العياط المستمر بيوتّر أي أب أو أم، خصوصاً في نص الليل أو قدام الناس، وده إحساس طبيعي ومش معناه إنك أب أو أم وحشين. كل طفل بيعيّط، وكل الأهل بيمروا بليالي صعبة وهم بيحاولوا يفهموا طفلهم عايز إيه.\n\nالخبر الحلو إن تهدئة الطفل مهارة بتتعلم، وكل ما تفهم طفلك أكتر كل ما هتعرف تهديه أسرع. في أغلب الأوقات العياط ليه سبب واضح وبسيط: جوع، أو حفاضة متوسخة، أو تعب ونوم، أو مغص، أو إنه محتاج حد يشيله ويطمنه. لما تعرف السبب، الحل بيبقى واضح، والطفل بيهدى بسرعة.\n\nفي الدليل ده هتمشي مع خطوات بالترتيب: إزاي تتأكد من الأسباب الشائعة الأول، وإزاي تهدي الطفل بالشيل والهز واللف والصوت، وإيه الحاجات اللي ممكن تجربها لما الطرق العادية متفشلش، وإمتى العياط يبقى علامة محتاجة دكتور. هتتعلم كمان إزاي تتعامل مع تعبك انت نفسك، لأن الأب أو الأم الهادي هو اللي بيقدر يهدي طفله.",
+    "introEn": "A baby's crying is their only language in the first months of life — it is how they say they are hungry, tired, in pain, or in need of a cuddle. Constant crying stresses any parent, especially in the middle of the night or in front of other people, and that feeling is completely normal. It does not mean you are a bad parent. Every baby cries, and every parent goes through hard nights trying to work out what their baby wants.\n\nThe good news is that soothing a baby is a skill you can learn, and the better you understand your baby, the faster you will be able to calm them. Most of the time, crying has a clear and simple cause: hunger, a dirty diaper, tiredness, colic, or simply needing someone to hold them and reassure them. Once you know the cause, the solution becomes obvious, and the baby settles quickly.\n\nIn this guide you will follow steps in order: how to check the common causes first, how to soothe the baby with holding, rocking, swaddling and sound, what else to try when the usual methods do not work, and when crying is a sign that needs a doctor. You will also learn how to look after yourself, because a calm parent is the one who can calm their baby.",
+    "needsAr": [
+      "بطانية خفيفة للّف (السوادل)",
+      "لهاية (تتينة) لو الطفل بيقبلها",
+      "مصدر صوت أبيض هادي (مروحة أو جهاز صوت أبيض أو تطبيق على الموبايل)",
+      "حمالة أطفال (شيالة) لو بتحب تشيل الطفل وانت بتتحرك",
+      "هدوم مريحة للطفل مش ضيقة ولا سخنة",
+      "مكان هادي ومريح في البيت"
+    ],
+    "needsEn": [
+      "A light blanket for swaddling",
+      "A pacifier if the baby accepts one",
+      "A source of gentle white noise (a fan, a white-noise machine, or a phone app)",
+      "A baby carrier if you like holding the baby while you move around",
+      "Comfortable clothes for the baby — not tight and not too warm",
+      "A quiet, comfortable spot in the house"
+    ],
+    "stepsAr": [
+      {
+        "title": "اهدى انت الأول وخد نفس عميق",
+        "text": "قبل أي حاجة، خد نفس عميق واهدى. الطفل بيحس بتوترك من صوتك وحركتك وشدّة إيدك، ولو انت متوتر هيتوتر أكتر. لو حاسس إنك مش قادر تتحمل الصوت، حط الطفل في مكان آمن زي سريره واخرج من الأوضة دقيقة أو دقيقتين تهدى فيهم، ده مش إهمال، دي حماية ليك وليه. الأب أو الأم الهادي بيهدي الطفل أسرع بكتير من الأب المتوتر."
+      },
+      {
+        "title": "تأكد إن الطفل مش جعان",
+        "text": "الجوع هو أشهر سبب لعياط الطفل، خصوصاً في أول تلات شهور. جرّب ترضّعه، حتى لو كان أكل من ساعة، لأن معدة الطفل صغيرة وبيجوع بسرعة. لو بيرضع طبيعي خليه يرضع لحد ما يشبع ويوقف لوحده، ولو بيرضع صناعي حضّر رضعة جديدة حسب الكمية اللي الدكتور قال عليها. أحياناً الطفل بيعيّط مش عشان الجوع نفسه، لكن عشان عايز يمص حاجة تطمنه."
+      },
+      {
+        "title": "افحص الحفاضة وغيّرها لو محتاجة",
+        "text": "بص على الحفاضة: لو مبلولة أو متوسخة غيّرها على طول، لأن البلل والوسخ بيضايقوا جلد الطفل وبيخلوه يعيّط. كمان تأكد إن الحفاضة مش ضيقة أوي ولا الأستك ضاغط على رجليه، وإن الهدوم مش سخنة أوي عليه. أحياناً الطفل بيعيّط بس عشان حاجة بسيطة مضايقاه في هدومه، زي خيط أو تكت خشن على رقبته."
+      },
+      {
+        "title": "شيل الطفل وقرّبه من صدرك",
+        "text": "شيل الطفل وحطه على صدرك أو كتفك، بحيث يسمع دقات قلبك ويحس بدفاك. القرب الجسدي بيطمن الطفل وبيفكره بإحساسه جوه بطن أمه. خلي إيدك تسند ضهره ورقبته كويس، خصوصاً لو الطفل لسه صغير ورقبته مش ثابتة. كتير من الأطفال بيهدوا بمجرد ما يتحطوا على صدر أهلهم، من غير أي حاجة تانية."
+      },
+      {
+        "title": "هزّه بلطف وبإيقاع ثابت",
+        "text": "هز الطفل بلطف في حركات بطيئة وثابتة، زي إنك تتمشى بيه في الأوضة أو تتمايل بيه يمين وشمال وانت واقف. الحركة الثابتة بتهدي الجهاز العصبي للطفل وبتفكره بالحركة اللي كان بيحس بيها قبل الولادة. المهم إن الهز يبقى خفيف وناعم، وممنوع تماماً تهز الطفل بعنف أو بسرعة لأي سبب، لأن ده خطر جداً على مخه وحياته."
+      },
+      {
+        "title": "لفّه في بطانية خفيفة",
+        "text": "لف الطفل في بطانية خفيفة بطريقة السوادل: حط البطانية على شكل معيّن، وحط الطفل في النص، ولف الجنبين عليه بحيث إيديه تبقى ثابتة جنب جسمه من غير ما تضغط على صدره. اللف بيحسس الطفل بالأمان وبيمنع إيديه من الحركة المفاجئة اللي بتخضّه وتصحيه. اللف لازم يبقى محكم بس مريح، والطفل لازم يعرف يحرك رجليه، ومتستخدمش اللف بعد ما الطفل يبدأ يتقلب."
+      },
+      {
+        "title": "شغّل صوت هادي وثابت",
+        "text": "شغّل صوت ثابت وهادي زي صوت المروحة أو المكنسة أو صوت أبيض من تطبيق على الموبايل، بصوت واطي مش عالي. الصوت الثابت بيشبه الأصوات اللي الطفل كان بيسمعها جوه بطن أمه، وبيغطي على الأصوات المفاجئة اللي بتخضّه. ممكن كمان تغنّي له بصوت واطي وهادي، أو تقول كلام بصوت ثابت ومتكرر. ابعد عن الأصوات العالية أو الموسيقى الصاخبة لأنها بتزود التوتر."
+      },
+      {
+        "title": "جرّب اللهاية أو الرضاعة للتهدئة",
+        "text": "المص بيهدي الطفل حتى لو مش جعان، عشان كده اللهاية ممكن تكون حل سريع وفعّال. اديله اللهاية بعد ما تتأكد إنه مش جعان، ولو رفضها متغصبش عليه. لو الطفل بيرضع طبيعي، الرضاعة نفسها ممكن تهديه حتى لو أكل من قريب، لأن القرب من الأم والمص بيطمنوه. المهم متستخدمش اللهاية كبديل عن الأكل لما الطفل يكون جعان فعلاً."
+      },
+      {
+        "title": "غيّر المكان أو اخرج بيه شوية",
+        "text": "لو كل اللي فات منفعش، جرّب تغيّر المكان: اطلع بيه البلكونة يشوف الهوا، أو اتمشى بيه في الشقة، أو حطه في الشيالة واخرج تمشى في الشارع. تغيير المكان والهوا والحركة بيشتت انتباه الطفل وبيهديه. كتير من الأهل بيقولوا إن العربية بتهدي أطفالهم، فلو عندك عربية ممكن تلف بيه لفة قصيرة، بس متستخدمش العربية كحل كل مرة عشان الطفل ميتعودش عليها."
+      },
+      {
+        "title": "اعرف إمتى تروح للدكتور",
+        "text": "لو العياط مستمر ومش بيهدى بأي طريقة، أو الطفل بيعيّط بشكل مختلف عن عادته، أو معاه حرارة، أو بيرفض الأكل، أو نايم أكتر من الطبيعي، أو فيه إسهال أو ترجيع، روح للدكتور فوراً. العياط الشديد المستمر ممكن يكون علامة على وجع أو مرض محتاج علاج. ولو حاسس إنك مش قادر تتحمل وبدأت تفقد أعصابك، حط الطفل في مكان آمن واطلب مساعدة حد من أهلك أو اتصل بالدكتور، ومتخضّش الطفل أبداً."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Calm yourself first and take a deep breath",
+        "text": "Before anything else, take a deep breath and calm down. A baby senses your stress from your voice, your movements and how tense your hands are, and if you are tense, they will get more tense. If you feel you cannot bear the sound, put the baby in a safe place like their crib and step out of the room for a minute or two to calm down — that is not neglect, it is protection for both of you. A calm parent soothes a baby far faster than a stressed one."
+      },
+      {
+        "title": "Check whether the baby is hungry",
+        "text": "Hunger is the most common reason a baby cries, especially in the first three months. Try feeding them, even if they ate an hour ago, because a baby's stomach is small and they get hungry quickly. If you breastfeed, let them feed until they are full and stop on their own; if you use formula, prepare a fresh bottle in the amount the doctor recommended. Sometimes a baby cries not because of hunger itself, but because they want something to suck on for comfort."
+      },
+      {
+        "title": "Check the diaper and change it if needed",
+        "text": "Look at the diaper: if it is wet or soiled, change it straight away, because wetness and dirt irritate the baby's skin and make them cry. Also check that the diaper is not too tight, that the elastic is not pressing on their legs, and that their clothes are not too warm. Sometimes a baby cries just because something small is bothering them in their clothes, like a rough thread or a scratchy tag on their neck."
+      },
+      {
+        "title": "Pick the baby up and hold them against your chest",
+        "text": "Pick the baby up and hold them on your chest or shoulder, so they can hear your heartbeat and feel your warmth. Physical closeness reassures a baby and reminds them of how it felt inside their mother's womb. Support their back and neck well with your hand, especially if the baby is still small and cannot hold their head up. Many babies calm down the moment they are held against a parent's chest, without anything else."
+      },
+      {
+        "title": "Rock them gently with a steady rhythm",
+        "text": "Rock the baby gently in slow, steady movements, like walking around the room with them or swaying side to side while you stand. Steady movement calms a baby's nervous system and reminds them of the motion they felt before birth. The rocking must be soft and gentle, and you must never shake a baby hard or fast for any reason, because that is extremely dangerous for their brain and their life."
+      },
+      {
+        "title": "Swaddle them in a light blanket",
+        "text": "Wrap the baby in a light blanket using the swaddle method: lay the blanket out in a diamond shape, put the baby in the middle, and fold the sides over so their arms rest snugly beside their body without pressing on their chest. Swaddling makes a baby feel secure and stops their arms from jerking suddenly and startling them awake. The wrap should be snug but comfortable, the baby must be able to move their legs, and you should stop swaddling once the baby starts to roll over."
+      },
+      {
+        "title": "Play a soft, steady sound",
+        "text": "Play a steady, soft sound such as a fan, a vacuum cleaner, or white noise from a phone app, at a low volume, not loud. A steady sound resembles the sounds the baby heard inside their mother's womb, and it covers up sudden noises that startle them. You can also sing to them in a low, calm voice, or talk in a steady, repetitive tone. Avoid loud sounds or noisy music, because they add to the stress."
+      },
+      {
+        "title": "Try a pacifier or a feed for comfort",
+        "text": "Sucking soothes a baby even when they are not hungry, which is why a pacifier can be a quick and effective solution. Offer the pacifier after you are sure they are not hungry, and if they refuse it, do not force it. If the baby breastfeeds, nursing itself can calm them even if they ate recently, because being close to their mother and sucking reassures them. Just do not use a pacifier as a substitute for food when the baby is genuinely hungry."
+      },
+      {
+        "title": "Change the scene or take them out for a bit",
+        "text": "If everything above has failed, try changing the scene: take them to the balcony for some fresh air, walk around the apartment with them, or put them in a carrier and go for a walk outside. A change of place, fresh air and movement distracts the baby and calms them down. Many parents find that a car ride soothes their baby, so if you have a car you can take a short drive — but do not use the car as the solution every time, or the baby will get used to it."
+      },
+      {
+        "title": "Know when to see a doctor",
+        "text": "If the crying goes on and nothing calms it, or the baby cries in a way that is different from usual, or has a fever, refuses to eat, sleeps much more than normal, or has diarrhoea or vomiting, see a doctor right away. Persistent, intense crying can be a sign of pain or an illness that needs treatment. And if you feel you cannot cope and are starting to lose your temper, put the baby in a safe place and ask a family member for help or call the doctor — and never shake the baby."
+      }
+    ],
+    "stepImages": [
+      "steps/soothe-crying-baby-step1.jpg",
+      "steps/soothe-crying-baby-step2.jpg",
+      "steps/soothe-crying-baby-step3.jpg",
+      "steps/soothe-crying-baby-step4.jpg",
+      "steps/soothe-crying-baby-step5.jpg",
+      "steps/soothe-crying-baby-step6.jpg",
+      "steps/soothe-crying-baby-step7.jpg",
+      "steps/soothe-crying-baby-step8.jpg",
+      "steps/soothe-crying-baby-step9.jpg",
+      "steps/soothe-crying-baby-step10.jpg"
+    ],
+    "mistakesAr": [
+      "هز الطفل بعنف عشان يسكت: دي أخطر غلطة ممكن تحصل، والهز العنيف ممكن يعمل إصابة خطيرة في المخ أو حتى يهدد حياة الطفل. لو حسيت إنك هتفقد أعصابك، حط الطفل في مكان آمن واخرج من الأوضة واطلب مساعدة.",
+      "تجاهل العياط وسيب الطفل يعيّط لوحده: في أول شهور الطفل محتاج حد يرد عليه عشان يحس بالأمان ويتعلم إن العالم مكان آمن. الاستجابة للعياط مش بتدلّع الطفل، دي بتبني ثقته فيك.",
+      "تجربة كل الحلول في نفس الوقت بسرعة: لو غيّرت الطريقة كل عشر ثواني مش هتعرف إيه اللي نفع. جرّب كل طريقة دقيقة أو دقيقتين بهدوء قبل ما تنقل للي بعدها.",
+      "الإفراط في تدفئة الطفل: لبس تقيل أو بطانية تقيلة مع أوضة سخنة ممكن يخلي الطفل يعيّط من الحر، وده خطر كمان. الطفل محتاج طبقة واحدة زيادة عن اللي انت لابسها بس، ودرجة حرارة الأوضة تكون معتدلة.",
+      "إعطاء أعشاب أو أدوية من غير استشارة دكتور: وصفات الأعشاب وأدوية المغص المنتشرة ممكن تضر الطفل الصغير أو تخفي أعراض مرض محتاج علاج. أي دواء أو عشب لازم يكون بموافقة الدكتور."
+    ],
+    "mistakesEn": [
+      "Shaking the baby hard to make them stop: this is the most dangerous mistake possible — violent shaking can cause serious brain injury or even threaten the baby's life. If you feel you are about to lose your temper, put the baby in a safe place, leave the room and ask for help.",
+      "Ignoring the crying and leaving the baby to cry alone: in the first months, a baby needs someone to respond so they feel safe and learn that the world is a safe place. Responding to crying does not spoil the baby — it builds their trust in you.",
+      "Trying every solution at once, too fast: if you change methods every ten seconds, you will never learn what worked. Try each method calmly for a minute or two before moving on to the next one.",
+      "Overheating the baby: heavy clothes or a thick blanket in a warm room can make a baby cry from the heat, and it is also unsafe. A baby needs just one more layer than you are wearing, and the room temperature should be comfortable.",
+      "Giving herbs or medicine without asking a doctor: popular herbal remedies and colic medicines can harm a small baby or hide the symptoms of an illness that needs treatment. Any medicine or herb must be approved by the doctor."
+    ],
+    "faqAr": [
+      {
+        "q": "الطفل بيعيّط كتير كل يوم، ده طبيعي؟",
+        "a": "أيوه، طبيعي جداً. الطفل في أول تلات شهور ممكن يعيّط من ساعة لتلات ساعات في اليوم مجمعة، وده بيزيد في المساء. المهم تشوف النمط: لو العياط بيزيد فجأة أو بقى مختلف عن عادته، أو معاه حرارة أو رفض للأكل، استشر الدكتور."
+      },
+      {
+        "q": "إيه هو المغص وإزاي أعرف إن الطفل عنده مغص؟",
+        "a": "المغص هو عياط شديد ومتكرر من غير سبب واضح، غالباً في نفس الوقت كل يوم، خصوصاً بالليل، والطفل بيشد رجليه على بطنه ووشه بيحمر. المغص شائع في أول تلات أو أربع شهور وبيختفي لوحده مع الوقت. التكريع بعد الرضاعة، والتدليك الخفيف للبطن، والشيل على البطن ممكن يساعدوا."
+      },
+      {
+        "q": "هل الاستجابة للعياط كل مرة بتدلّع الطفل؟",
+        "a": "لأ، خالص. في أول ست شهور الطفل مبيقدرش يدلّع، هو بيعيّط لأنه محتاج حاجة فعلاً. الدراسات بتقول إن الأطفال اللي أهلهم بيستجيبوا لعياطهم بسرعة بيعيّطوا أقل مع الوقت، لأنهم بيحسوا بالأمان. التدليل مفهوم بييجي بعد كده بكتير."
+      },
+      {
+        "q": "اللهاية آمنة ولا ممكن تضر الطفل؟",
+        "a": "اللهاية آمنة لمعظم الأطفال وبتهديهم فعلاً، وخصوصاً بعد أول شهر. بس لازم تبقى نضيفة، ومقاسها مناسب، ومتتربطش بحبل حوالين رقبة الطفل أبداً. لو الطفل بيرضع طبيعي، الأفضل تستنى لحد ما الرضاعة تستقر قبل ما تقدم اللهاية."
+      },
+      {
+        "q": "أعمل إيه لو الطفل بيعيّط ومش قادر أهديه وأنا لوحدي؟",
+        "a": "حط الطفل في مكان آمن زي سريره، واخرج من الأوضة خمس دقايق تهدى وتشرب مية، وبعدين ارجع جرّب تاني. اتصل بحد من أهلك أو صاحبك ييجي يساعدك أو حتى يكلمك ويهديك. طلب المساعدة مش ضعف، وكل الأهل بيحتاجوا مساعدة في الأوقات الصعبة."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "My baby cries a lot every day. Is that normal?",
+        "a": "Yes, it is completely normal. In the first three months, a baby can cry for one to three hours a day in total, and it often increases in the evening. What matters is the pattern: if the crying suddenly increases or becomes different from usual, or comes with a fever or refusal to eat, ask a doctor."
+      },
+      {
+        "q": "What is colic, and how do I know my baby has it?",
+        "a": "Colic is intense, repeated crying without a clear cause, often at the same time every day, especially at night, and the baby pulls their legs up to their belly and their face turns red. Colic is common in the first three or four months and goes away on its own with time. Burping after feeds, a gentle belly massage, and holding the baby on their tummy can help."
+      },
+      {
+        "q": "Does responding to crying every time spoil the baby?",
+        "a": "No, not at all. In the first six months a baby cannot be spoiled — they cry because they genuinely need something. Research shows that babies whose parents respond to their crying quickly end up crying less over time, because they feel secure. Spoiling is a concept that comes much later."
+      },
+      {
+        "q": "Is a pacifier safe, or can it harm the baby?",
+        "a": "A pacifier is safe for most babies and really does soothe them, especially after the first month. It must be clean, the right size, and never tied with a cord around the baby's neck. If the baby breastfeeds, it is better to wait until breastfeeding is well established before offering a pacifier."
+      },
+      {
+        "q": "What do I do if the baby is crying, I cannot calm them, and I am alone?",
+        "a": "Put the baby in a safe place like their crib, leave the room for five minutes to calm down and drink some water, then come back and try again. Call a family member or a friend to come and help, or even just to talk to you and calm you down. Asking for help is not weakness — every parent needs help in hard moments."
+      }
+    ],
+    "tipsAr": "كل طفل مختلف: اللي بيهدي طفل ممكن مينفعش مع طفل تاني، فجرّب بهدوء لحد ما تعرف إيه اللي بيشتغل مع طفلك بالذات، واكتبه في موبايلك عشان متنساش. العياط بيزيد غالباً في المساء، فجهّز نفسك للفترة دي: كل كويس، نام لما الطفل ينام، واطلب من حد يساعدك في الساعات الصعبة. اتعلم إشارات طفلك قبل العياط: مص الإيد أو التململ أو التثاؤب علامات مبكرة للجوع أو التعب، ولو لحقتها قبل العياط هيهدى أسرع. وافتكر دايماً: الفترة دي صعبة بس مؤقتة، ومع الوقت العياط بيقل وانت بتفهم طفلك أكتر.",
+    "tipsEn": "Every baby is different: what soothes one baby may not work for another, so try things calmly until you find what works for your baby in particular, and write it down on your phone so you do not forget. Crying often increases in the evening, so prepare for that time: eat well, sleep when the baby sleeps, and ask someone to help you during the hard hours. Learn your baby's early signals before the crying starts — sucking their hand, fussing or yawning are early signs of hunger or tiredness, and if you catch them early, the baby settles faster. And always remember: this period is hard but temporary, and with time the crying decreases as you understand your baby better.",
+    "warningAr": "ممنوع تماماً تهز الطفل بعنف أو بسرعة لأي سبب، حتى لو كنت متعصب أو تعبان — الهز العنيف ممكن يعمل إصابة خطيرة في المخ أو يهدد حياة الطفل. لو حسيت إنك هتفقد أعصابك، حط الطفل في مكان آمن فوراً واخرج من الأوضة واطلب مساعدة. ولو العياط مستمر ومش بيهدى بأي طريقة، أو الطفل سخن، أو بيرفض الأكل، أو بيعيّط بشكل مختلف عن عادته، روح للدكتور فوراً.",
+    "warningEn": "Never shake a baby violently or quickly for any reason, even if you are angry or exhausted — violent shaking can cause serious brain injury or threaten the baby's life. If you feel you are about to lose your temper, put the baby in a safe place immediately, leave the room and ask for help. And if the crying goes on and nothing calms it, or the baby has a fever, refuses to eat, or cries in a way that is different from usual, see a doctor right away.",
+    "image": "soothe-crying-baby.jpg"
+  },
+  {
+    "slug": "solve-rubiks-cube",
+    "titleAr": "إزاي تحل مكعب روبيك",
+    "titleEn": "How to Solve a Rubik's Cube",
+    "introAr": "مكعب روبيك شكله معقد ومخيف في أول مرة تمسكه، وملايين الناس جربوه ورموه بعد دقايق وهم مقتنعين إنه مستحيل. الحقيقة إن حل المكعب مش موهبة ولا ذكاء خارق، هو طريقة ثابتة بتتكرر خطوة ورا خطوة. أي حد يقدر يتعلمها، والطريقة اللي في الدليل ده هي طريقة المبتدئين الشهيرة اللي بتحل المكعب طبقة ورا طبقة، وهي نفس الطريقة اللي بيتعلم بيها معظم الناس حول العالم.\n\nالطريقة دي بتعتمد على الحفظ والفهم مع بعض: هتفهم الأول إزاي المكعب بيتكون وإيه معنى حروف الحركات، وبعدين هتتعلم مجموعة حركات قصيرة ثابتة اسمها الخوارزميات، وكل خوارزمية بتعمل مهمة محددة. أول مرة هتحل فيها المكعب ممكن تاخد ساعة أو أكتر، وده طبيعي جداً. بعد كام مرة هتحفظ الحركات وهتحل المكعب في دقايق من غير ما تفكر.\n\nفي الدليل ده هتمشي خطوة خطوة: من معرفة قطع المكعب ورموز الحركات، لعمل الصليب الأبيض، لتكملة الطبقة الأولى، لتركيب الطبقة الوسطى، وبعدين حل الطبقة الأخيرة بالصليب الأصفر والوجه الأصفر وتبديل الزوايا والأطراف. خد وقتك في كل خطوة، ومتستعجلش، ومتنساش إن كل اللي حلوا المكعب قبل كده كانوا في مكانك بالظبط.",
+    "introEn": "A Rubik's Cube looks complicated and frightening the first time you hold it, and millions of people have tried it and put it down after a few minutes, convinced it is impossible. The truth is that solving the cube is not a talent or superhuman intelligence — it is a fixed method, repeated step by step. Anyone can learn it, and the method in this guide is the famous beginner's method that solves the cube layer by layer, the same method most people around the world learn first.\n\nThis method relies on understanding and memory together: first you will understand how the cube is built and what the move letters mean, then you will learn a set of short, fixed move sequences called algorithms, each of which does one specific job. The first time you solve the cube it may take an hour or more, and that is completely normal. After a few solves you will remember the moves and solve the cube in minutes without thinking.\n\nIn this guide you will go step by step: from knowing the cube's pieces and the move notation, to making the white cross, to finishing the first layer, to placing the middle layer, and then solving the last layer with the yellow cross, the yellow face, and swapping the corners and edges. Take your time with each step, do not rush, and remember that everyone who has ever solved the cube started exactly where you are now.",
+    "needsAr": [
+      "مكعب روبيك 3×3 عادي (الأفضل نوع بيلف بسهولة)",
+      "ورقة وقلم تكتب فيها الحركات في أول مرة",
+      "مكان هادي ووقت من غير استعجال",
+      "صبر — أول حل ممكن ياخد ساعة وده طبيعي"
+    ],
+    "needsEn": [
+      "A standard 3x3 Rubik's Cube (one that turns smoothly is best)",
+      "A pen and paper to write down the moves the first time",
+      "A quiet place and unhurried time",
+      "Patience — your first solve may take an hour, and that is normal"
+    ],
+    "stepsAr": [
+      {
+        "title": "اعرف قطع المكعب الأول",
+        "text": "المكعب فيه تلات أنواع قطع: المراكز، وهي القطع اللي في نص كل وجه ولونها ثابت ومبتتحركش من مكانها، وهي اللي بتحدد لون كل وجه. والأطراف، وهي القطع اللي فيها لونين وعددها 12. والزوايا، وهي القطع اللي فيها تلات ألوان وعددها 8. فهمك للقطع دي مهم لأن الحل كله عبارة عن إنك تحط كل قطعة في مكانها الصح باللون الصح، والمراكز هي مرجعك دايماً."
+      },
+      {
+        "title": "اتعلم رموز الحركات",
+        "text": "كل حركة ليها حرف: R يعني الوجه اليمين، L الشمال، U اللي فوق، D اللي تحت، F اللي قدام، B اللي ورا. الحرف لوحده معناه لف الوجه ده 90 درجة مع عقارب الساعة وانت باصص عليه من قدامه. لو الحرف معاه شرطة زي R' معناه لف عكس عقارب الساعة. ولو معاه رقم 2 زي R2 معناه لف 180 درجة، يعني مرتين. احفظ الرموز دي كويس قبل ما تبدأ، لأن كل الخطوات الجاية مكتوبة بيها."
+      },
+      {
+        "title": "اعمل الصليب الأبيض",
+        "text": "خلي الوجه الأبيض فوق، ودور على قطع الأطراف اللي فيها لون أبيض، وحطها حوالين المركز الأبيض عشان تعمل شكل صليب. المهم مش بس إن القطع البيضا تبقى فوق، لكن إن اللون التاني لكل قطعة يبقى مطابق للمركز اللي جنبه: مثلاً قطعة الطرف أبيض وأحمر لازم تبقى بين المركز الأبيض والمركز الأحمر. دي أول مهارة بتتعلمها بالمحاولة والتجربة، ولو غلطت رجّع القطعة وجرّب تاني من غير قلق."
+      },
+      {
+        "title": "كمّل الطبقة الأولى: الزوايا البيضا",
+        "text": "دلوقتي اقلب المكعب وخلي الوجه الأبيض تحت. دور على زاوية فيها لون أبيض في الطبقة اللي فوق، وحطها فوق المكان الصح بتاعها، يعني فوق المكان اللي المراكز اللي حواليه مطابقة لألوانها. بعدين استخدم الحركة دي: R' D' R D، وكررها لحد ما الزاوية البيضا تنزل مكانها واللون الأبيض يبقى تحت. كرر نفس الفكرة مع الأربع زوايا، ولما تخلص هيبقى عندك طبقة أولى كاملة والوجه الأبيض كله أبيض."
+      },
+      {
+        "title": "ركّب الطبقة الوسطى",
+        "text": "الطبقة الوسطى فيها أربع قطع أطراف من غير لون أصفر ولا أبيض. دور على قطعة طرف في الطبقة اللي فوق، وحرّك الوجه اللي فوق لحد ما اللون الأمامي للقطعة يطابق المركز اللي قدامه. لو القطعة محتاجة تروح يمين، اعمل: U R U' R' U' F' U F. ولو محتاجة تروح شمال، اعمل: U' L' U L U F U' F'. كرر مع الأربع قطع، ولما تخلص هيبقى أول طبقتين كاملين والوجه اللي فوق هو الأصفر."
+      },
+      {
+        "title": "اعمل الصليب الأصفر",
+        "text": "دلوقتي الوجه الأصفر فوق، وهدفك تعمل صليب أصفر من غير ما يهمك الزوايا لسه. بص على الوجه الأصفر: ممكن تلاقي نقطة لوحدها، أو حرف L، أو خط مستقيم، أو الصليب جاهز. لو مش جاهز، اعمل الحركة دي: F R U R' U' F'، وكررها لحد ما الصليب يظهر. لو لقيت حرف L خلّيه في الزاوية اللي فوق على الشمال قبل ما تعمل الحركة، ولو لقيت خط خلّيه أفقي. كرر الحركة مرة أو مرتين على الأكثر وهيظهر الصليب."
+      },
+      {
+        "title": "ظبط الوجه الأصفر كله",
+        "text": "بعد الصليب الأصفر، هدفك تخلي الوجه الأصفر كله أصفر، يعني الزوايا الأربع تبقى أصفر فوق. استخدم خوارزمية سون الشهيرة: R U R' U R U2 R'. شوف كام زاوية أصفر فوق دلوقتي: لو مفيش ولا زاوية، خلّي أي زاوية قدامك على اليمين واعمل الحركة. ولو فيه زاوية واحدة أصفر فوق، خلّيها على الشمال قدام واعمل الحركة. كرر الحركة مرة أو مرتين، وفي كل مرة بص على الوجه الأصفر، لحد ما الوجه كله يبقى أصفر."
+      },
+      {
+        "title": "بدّل الزوايا الصفرا لمكانها الصح",
+        "text": "دلوقتي الوجه الأصفر كله أصفر، بس الزوايا ممكن تكون في أماكن غلط. دور على زاوية موجودة في مكانها الصح، يعني ألوانها مطابقة للمراكز اللي حواليها، ولو لقيت واحدة خلّيها على اليمين قدام. لو مفيش ولا زاوية في مكانها، اعمل الحركة من أي وضع. الحركة هي: U R U' L' U R' U' L، وكررها مرة أو مرتين لحد ما كل زاوية تبقى في مكانها الصح. متقلقش لو الوجه الأصفر اتلخبط أثناء الحركة، هيرجع يتظبط لوحده."
+      },
+      {
+        "title": "بدّل الأطراف الأخيرة لمكانها الصح",
+        "text": "دي آخر خطوة. بص على الأطراف الصفرا: لو فيه طرف واحد بس في مكانه الصح، خلّيه ورا واعمل الحركة دي: F2 U R' L F2 R L' U F2، وبعدين بص تاني. لو مفيش ولا طرف في مكانه الصح، اعمل الحركة مرة من أي وضع، وبعدين هتلاقي طرف واحد صح، خلّيه ورا واعمل الحركة تاني. بعد الحركة التانية كل الأطراف هتبقى في مكانها الصح، والمكعب هيتحل."
+      },
+      {
+        "title": "راجع الحل واتدرب عليه",
+        "text": "مبروك، المكعب اتحل! دلوقتي لخبط المكعب تاني وحاول تحله من غير ما ترجع للدليل، وكل مرة هتبقى أسرع. لو اتلخبطت في النص، ارجع للخطوة اللي كنت فيها وابدأها من الأول، ومتفكش المكعب ولا تشيل الملصقات عشان ترتبه، لأن ده بيعلّمك الغش مش الحل. احفظ الخوارزميات بالتدريج: ابدأ بخوارزمية واحدة كل يوم، وبعد أسبوع هتلاقي إيدك بتحرك لوحدها."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Learn the cube's pieces first",
+        "text": "The cube has three kinds of pieces: centers, the pieces in the middle of each face whose colour never moves — they define the colour of each face. Edges, the pieces with two colours, of which there are 12. And corners, the pieces with three colours, of which there are 8. Understanding these pieces matters, because the whole solve is about putting each piece in its correct place with the correct colour, and the centers are always your reference."
+      },
+      {
+        "title": "Learn the move notation",
+        "text": "Every move has a letter: R means the right face, L the left, U the upper face, D the down face, F the front, and B the back. A letter on its own means turn that face 90 degrees clockwise as you look directly at it. If the letter has an apostrophe, like R', it means turn it counter-clockwise. If it has a 2, like R2, it means turn it 180 degrees — in other words, twice. Learn these symbols well before you start, because all the steps that follow are written in them."
+      },
+      {
+        "title": "Make the white cross",
+        "text": "Hold the white face on top, find the edge pieces that have white on them, and place them around the white center to form a cross shape. It is not enough for the white stickers to be on top — the second colour of each edge must also match the center beside it: for example, the white-and-red edge must sit between the white center and the red center. This is the first skill you learn by trial and error, and if you get it wrong, just move the piece back and try again without worrying."
+      },
+      {
+        "title": "Finish the first layer: the white corners",
+        "text": "Now flip the cube so the white face is on the bottom. Find a corner with white on it in the top layer, and move it above its correct spot — the spot where the centers around it match its colours. Then use this move: R' D' R D, and repeat it until the white corner drops into place with white facing down. Repeat the same idea for all four corners, and when you finish you will have a complete first layer with the whole white face white."
+      },
+      {
+        "title": "Place the middle layer",
+        "text": "The middle layer has four edge pieces with no white and no yellow. Find an edge piece in the top layer and turn the top face until the front colour of the piece matches the center in front of it. If the piece needs to go to the right, do: U R U' R' U' F' U F. If it needs to go to the left, do: U' L' U L U F U' F'. Repeat for all four pieces, and when you finish, the first two layers will be complete and the top face will be yellow."
+      },
+      {
+        "title": "Make the yellow cross",
+        "text": "Now the yellow face is on top, and your goal is to make a yellow cross — do not worry about the corners yet. Look at the yellow face: you may see a single dot, an L shape, a straight line, or the cross already done. If it is not done, do this move: F R U R' U' F', and repeat it until the cross appears. If you see an L shape, hold it in the top-left corner before doing the move, and if you see a line, hold it horizontally. Repeat the move once or twice at most and the cross will appear."
+      },
+      {
+        "title": "Solve the whole yellow face",
+        "text": "After the yellow cross, your goal is to make the whole yellow face yellow, meaning all four corners show yellow on top. Use the famous Sune algorithm: R U R' U R U2 R'. Count how many corners are already yellow on top: if there are none, hold any corner at the front-right and do the move. If there is exactly one yellow corner on top, hold it at the front-left and do the move. Repeat the move once or twice, checking the yellow face each time, until the whole face is yellow."
+      },
+      {
+        "title": "Swap the yellow corners into their correct places",
+        "text": "Now the whole yellow face is yellow, but the corners may be in the wrong places. Look for a corner that is already in its correct place, meaning its colours match the centers around it, and if you find one, hold it at the front-right. If no corner is in its correct place, do the move from any position. The move is: U R U' L' U R' U' L, and repeat it once or twice until every corner is in its correct place. Do not worry if the yellow face looks scrambled during the move — it will fix itself."
+      },
+      {
+        "title": "Swap the last edges into their correct places",
+        "text": "This is the final step. Look at the yellow edges: if exactly one edge is in its correct place, hold it at the back and do this move: F2 U R' L F2 R L' U F2, then look again. If no edge is in its correct place, do the move once from any position, and then you will find one correct edge — hold it at the back and do the move again. After the second move, all the edges will be in their correct places, and the cube will be solved."
+      },
+      {
+        "title": "Check the solve and practise",
+        "text": "Congratulations — the cube is solved! Now scramble the cube again and try to solve it without looking at the guide, and each time you will get faster. If you get mixed up halfway, go back to the step you were on and start it again, and do not take the cube apart or peel off the stickers to fix it, because that teaches cheating, not solving. Learn the algorithms gradually: start with one algorithm a day, and after a week you will find your hands moving on their own."
+      }
+    ],
+    "stepImages": [
+      "steps/solve-rubiks-cube-step1.jpg",
+      "steps/solve-rubiks-cube-step2.jpg",
+      "steps/solve-rubiks-cube-step3.jpg",
+      "steps/solve-rubiks-cube-step4.jpg",
+      "steps/solve-rubiks-cube-step5.jpg",
+      "steps/solve-rubiks-cube-step6.jpg",
+      "steps/solve-rubiks-cube-step7.jpg",
+      "steps/solve-rubiks-cube-step8.jpg",
+      "steps/solve-rubiks-cube-step9.jpg",
+      "steps/solve-rubiks-cube-step10.jpg"
+    ],
+    "mistakesAr": [
+      "محاولة حل المكعب بالتجربة العشوائية: اللف العشوائي مش هيحل المكعب أبداً، لأن عدد الأوضاع الممكنة ضخم جداً. الحل هو اتباع الطريقة خطوة خطوة، وكل خطوة ليها هدف محدد.",
+      "نسيان تطابق اللون التاني في الصليب الأبيض: كتير من المبتدئين بيعملوا الصليب الأبيض فوق وخلاص، وبعدين يكتشفوا إن الألوان الجانبية غلط. تأكد إن كل قطعة طرف مطابقة للمركز اللي جنبها من الأول.",
+      "فك المكعب أو شيل الملصقات عشان ترتبه: ده مش حل، وبيبوظ المكعب وبيعلمك عادة وحشة. لو اتلخبطت، ارجع خطوة ورا وابدأ من جديد، وكل محاولة هتعلمك حاجة.",
+      "الاستعجال في الحركات والخوارزميات: لو عملت الحركة بسرعة وغلطت في حرف واحد، المكعب كله هيتلخبط ومش هتعرف الغلطة فين. اعمل كل حركة ببطء وبتركيز، وبص على المكعب بعد كل خوارزمية.",
+      "مسك المكعب من الوضع الغلط أثناء الخوارزمية: معظم الخوارزميات بتعتمد على اتجاه معين للمكعب، ولو قلبته في النص هتطلع نتيجة غلط. ثبّت المكعب في إيدك ومتغيّرش اتجاهه إلا لما الدليل يقولك."
+    ],
+    "mistakesEn": [
+      "Trying to solve the cube by random trial: random turning will never solve the cube, because the number of possible positions is enormous. The solution is to follow the method step by step, with each step having one clear goal.",
+      "Forgetting to match the second colour in the white cross: many beginners make the white cross on top and stop there, then discover the side colours are wrong. Make sure every edge piece matches the center beside it from the start.",
+      "Taking the cube apart or peeling off the stickers to fix it: that is not solving, it damages the cube and teaches a bad habit. If you get mixed up, go one step back and start again — every attempt teaches you something.",
+      "Rushing the moves and algorithms: if you do a move quickly and get one letter wrong, the whole cube gets scrambled and you will not know where the mistake was. Do every move slowly and carefully, and look at the cube after each algorithm.",
+      "Holding the cube in the wrong orientation during an algorithm: most algorithms depend on the cube facing a certain way, and if you turn it halfway through, the result will be wrong. Hold the cube steady in your hand and only change its direction when the guide tells you to."
+    ],
+    "faqAr": [
+      {
+        "q": "أول مرة أحل المكعب هتاخد قد إيه؟",
+        "a": "من ساعة لساعتين في العادة، وده طبيعي جداً. أغلب الوقت بيضيع في فهم الحركات وفي خطوة الصليب الأبيض والزوايا. بعد أول حل ناجح، الحل التاني بيبقى أسرع بكتير، وبعد أسبوع من التدريب ممكن تحل المكعب في أقل من عشر دقايق."
+      },
+      {
+        "q": "لازم أحفظ الخوارزميات ولا ممكن أقراها من ورقة؟",
+        "a": "في أول مرة اقرأها من ورقة عادي جداً، واكتبها قدامك. مع التكرار هتحفظها لوحدها من غير مجهود، لأن إيدك هتتعود على الحركة. ابدأ بخوارزمية واحدة كل يوم، ومتحاولش تحفظ كل الخوارزميات في يوم واحد."
+      },
+      {
+        "q": "إيه الفرق بين طريقة المبتدئين وطريقة المحترفين؟",
+        "a": "طريقة المبتدئين بتحل المكعب طبقة ورا طبقة بخوارزميات قليلة وسهلة، وبتوصل لحل في دقايق. طريقة المحترفين المشهورة اسمها CFOP، بتحل الطبقتين الأوليين مع بعض وبتستخدم حوالي 78 خوارزمية، وبتوصل لحل في أقل من 20 ثانية عند المحترفين. اتعلم طريقة المبتدئين الأول كويس، وبعدين انتقل لـ CFOP لو حبيت السرعة."
+      },
+      {
+        "q": "المكعب بتاعي بيلف بصعوبة، أعمل إيه؟",
+        "a": "المكعبات الرخيصة أو القديمة بتلف بصعوبة فعلاً. ممكن تحط نقطة زيت سيليكون مخصص للمكعبات على القطع الداخلية، وتلف المكعب كذا مرة عشان الزيت يتوزع. ولو هتشتري مكعب جديد، اختار نوع مكتوب عليه إنه سريع أو مغناطيسي، الفرق في السهولة كبير جداً."
+      },
+      {
+        "q": "عملت كل الخطوات بس المكعب متحلش، إيه الغلطة؟",
+        "a": "أشهر سبب هو غلطة في حرف واحد من حروف الخوارزمية، أو إنك قلبت المكعب في النص من غير ما تاخد بالك. الحل: ارجع لآخر خطوة كنت متأكد إنها صح، واعملها تاني ببطء وانت بتقرأ كل حرف. ولو مش عارف الغلطة فين، لخبط المكعب وابدأ من الأول، والمحاولة التانية غالباً بتنجح."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long will my first solve take?",
+        "a": "Usually one to two hours, and that is completely normal. Most of the time goes into understanding the moves and into the white cross and white corners steps. After your first successful solve, the second one is much faster, and after a week of practice you may solve the cube in under ten minutes."
+      },
+      {
+        "q": "Do I have to memorise the algorithms, or can I read them from paper?",
+        "a": "In your first solve, reading them from paper is completely fine — write them down in front of you. With repetition you will memorise them without effort, because your hands will get used to the movements. Start with one algorithm a day, and do not try to learn all the algorithms in a single day."
+      },
+      {
+        "q": "What is the difference between the beginner's method and the experts' method?",
+        "a": "The beginner's method solves the cube layer by layer with a few easy algorithms, and gets you a solve in minutes. The famous experts' method is called CFOP: it solves the first two layers together and uses about 78 algorithms, and experts can solve in under 20 seconds. Learn the beginner's method well first, then move to CFOP if you want speed."
+      },
+      {
+        "q": "My cube turns stiffly. What can I do?",
+        "a": "Cheap or old cubes really do turn stiffly. You can put a drop of silicone lubricant made for cubes on the inner pieces and turn the cube several times to spread it. If you buy a new cube, choose one described as fast or magnetic — the difference in smoothness is huge."
+      },
+      {
+        "q": "I did all the steps but the cube is not solved. What went wrong?",
+        "a": "The most common cause is a mistake in a single letter of an algorithm, or turning the cube halfway through without noticing. The fix: go back to the last step you were sure was correct, and do it again slowly while reading every letter. If you cannot find the mistake, scramble the cube and start again — the second attempt usually works."
+      }
+    ],
+    "tipsAr": "اتدرب على كل خطوة لوحدها قبل ما تنقل للي بعدها: اعمل الصليب الأبيض عشر مرات لحد ما يبقى سهل، وبعدين اتدرب على الزوايا، وهكذا. استخدم مكعب بيلف بسهولة، لأن المكعب الصعب بيضيع وقتك وطاقتك في اللف بدل التفكير. علّم حد تاني الطريقة بعد ما تتعلمها، لأن الشرح بيثبّت المعلومة في دماغك أكتر من أي مذاكرة. ولو حسيت إنك زهقت، سيب المكعب وارجع له بعد شوية، ومتخليش الإحباط يوقفك، كل اللي حلوه قبلك عدّوا بنفس اللحظة دي.",
+    "tipsEn": "Practise each step on its own before moving to the next one: make the white cross ten times until it feels easy, then practise the corners, and so on. Use a cube that turns smoothly, because a stiff cube wastes your time and energy on turning instead of thinking. Teach the method to someone else once you have learned it, because explaining it fixes the knowledge in your mind better than any studying. And if you feel frustrated, put the cube down and come back to it later — do not let frustration stop you, because everyone who solved it before you went through exactly the same moment.",
+    "warningAr": null,
+    "warningEn": null,
+    "image": "solve-rubiks-cube.jpg"
+  },
+  {
+    "slug": "make-eggs",
+    "titleAr": "إزاي تعمل بيض",
+    "titleEn": "How to Cook Eggs",
+    "introAr": "البيض من أقدم وأسهل الأكلات في المطبخ، وهو فطار سريع وصحي ومتوفر في كل بيت. رغم بساطته، البيض ممكن يطلع وحش جداً لو اتعمل غلط: مسلوق زيادة عن اللزوم بيبقى صفاره أخضر وطعمه كبريتي، ومقلي على نار عالية بيتحرق من تحت ويفضل ني من فوق، وأومليت ناشف بيبقى زي الكاوتش. الفرق بين بيض حلو وبيض وحش هو شوية تفاصيل صغيرة: الوقت، وحرارة النار، وطريقة التقليب.\n\nالبيض كمان أكلة مرنة جداً: ممكن تسلقه وتاخده معاك الشغل، أو تقليه في خمس دقايق على الفطار، أو تعمله أومليت بالجبنة والخضار، أو سكرامبل كريمي زي المطاعم. كل طريقة ليها خطواتها وأسرارها، وكلها سهلة لو عرفتها مرة واحدة. البيض غني بالبروتين والفيتامينات، وسعره مناسب، وده اللي خلاه الأكلة الأولى في الفطار في بيوت كتير.\n\nفي الدليل ده هتتعلم الطرق الأساسية الأربع: البيض المسلوق بالوقت المظبوط لكل درجة سواء، والبيض المقلي بصفار سليم، والسكرامبل الكريمي، والأومليت الطري المحشي. هتعرف كمان إزاي تختار البيض الطازة، وإزاي تقشّر المسلوق بسهولة، وأشهر الأخطاء اللي بتبوظ البيض وإزاي تتجنبها.",
+    "introEn": "Eggs are one of the oldest and easiest foods in the kitchen — a quick, healthy breakfast that is available in every home. Despite their simplicity, eggs can turn out very badly if cooked wrong: over-boiled eggs get a green yolk and a sulphurous taste, eggs fried on high heat burn underneath and stay raw on top, and a dry omelette turns out like rubber. The difference between good eggs and bad eggs is a few small details: the timing, the heat, and the way you stir.\n\nEggs are also a very flexible food: you can boil them and take them to work, fry them in five minutes for breakfast, make an omelette with cheese and vegetables, or make creamy scrambled eggs like a restaurant. Each method has its own steps and secrets, and all of them are easy once you know them. Eggs are rich in protein and vitamins and affordable, which is why they are the first breakfast food in so many homes.\n\nIn this guide you will learn the four basic methods: boiled eggs with the exact timing for every level of doneness, fried eggs with an intact yolk, creamy scrambled eggs, and a soft filled omelette. You will also learn how to pick fresh eggs, how to peel boiled eggs easily, and the most common mistakes that ruin eggs and how to avoid them.",
+    "needsAr": [
+      "بيض طازة",
+      "حلة صغيرة للسلق",
+      "طاسة غير لاصقة للقلي والأومليت",
+      "زيت أو زبدة",
+      "ملح وفلفل أسود",
+      "ملعقة خشبية أو سيليكون للتقليب",
+      "جبنة وخضار للحشو (اختياري للأومليت)",
+      "طبق للتقديم"
+    ],
+    "needsEn": [
+      "Fresh eggs",
+      "A small pot for boiling",
+      "A non-stick pan for frying and omelettes",
+      "Oil or butter",
+      "Salt and black pepper",
+      "A wooden or silicone spoon for stirring",
+      "Cheese and vegetables for filling (optional, for the omelette)",
+      "A plate for serving"
+    ],
+    "stepsAr": [
+      {
+        "title": "اختار البيض الطازة واختبره",
+        "text": "قبل ما تطبخ، تأكد إن البيض طازة: حط البيضة في كوباية مية، لو نزلت لتحت على طول تبقى طازة، ولو وقفت في النص تبقى قديمة شوية بس لسه صالحة، ولو طفت على الوش ارميها لأنها بايظة. كمان بص على القشرة: لازم تبقى سليمة من غير كسر أو شقوق، ومتستخدمش بيض مكسور أبداً. البيض الطازة بيبقى صفاره عالي ومتماسك لما تكسره، والقديم بيبقى صفاره مفروش وسايب."
+      },
+      {
+        "title": "اسلق البيض: حطه في مية باردة",
+        "text": "للمسلوق، حط البيض في حلة في طبقة واحدة من غير ما يبقى فوق بعضه، وغطيه بمية باردة لحد ما المية تغطيه بحوالي سنتيمترين. المية الباردة من الأول مهمة عشان البيض يستوي بالتدريج ومتكسرش القشرة من الصدمة الحرارية. حط الحلة على نار متوسطة لحد ما المية تغلي، ومتغطيش الحلة وانت مستني الغليان عشان تشوف اللحظة اللي المية تغلي فيها."
+      },
+      {
+        "title": "ظبط الوقت حسب درجة السواء",
+        "text": "أول ما المية تغلي، طفّي النار وغطي الحلة وسيب البيض في المية السخنة: 4 دقايق للبيض الطري جداً بصفار سايل، 6 دقايق للصفار الطري اللي بيتاكل بالمعلقة، 9 دقايق للمسلوق الصلب بصفار متماسك، و12 دقيقة للمسلوق الصلب جداً. الوقت ده هو السر كله، فاستخدم تايمر أو ساعة الموبايل ومتعتمدش على التخمين. كل دقيقة زيادة بتغيّر قوام الصفار."
+      },
+      {
+        "title": "برّد البيض المسلوق وقشّره بسهولة",
+        "text": "أول ما الوقت يخلص، طلّع البيض وحطه في مية ساقعة أو مية بتلج على طول لمدة خمس دقايق. التبريد السريع بيوقف السواء وبيمنع الصفار من إنه يخضر حوالين الحواف، وبيخلي التقشير أسهل بكتير. عشان تقشّر، خبّط البيضة على سطح صلب عشان القشرة تتكسر، ولفّها بين إيديك، وبعدين قشّرها تحت مية جارية خفيفة، المية بتدخل تحت القشرة وبتطلعها بسهولة."
+      },
+      {
+        "title": "اقلي البيض: سخن الطاسة صح",
+        "text": "للمقلي، حط الطاسة على نار متوسطة وحط فيها معلقة زيت أو مكعب زبدة صغير، واستنى لحد ما الزبدة تسيح أو الزيت يسخن بس من غير ما يدخّن. النار المتوسطة هي السر: نار عالية هتحرق البيض من تحت قبل ما يستوي من فوق، ونار واطية هتخلي البيض يلزق وينشف. اكسر البيضة في طبق صغير الأول، وبعدين صبها في الطاسة بهدوء عشان الصفار ميتكسرش."
+      },
+      {
+        "title": "سوّي البيض المقلي على مزاجك",
+        "text": "سيب البيض في الطاسة من غير ما تحركه، ولما البياض يبدأ يبيض ويتماسك من تحت، غطي الطاسة دقيقة أو دقيقتين عشان البخار يسوّي الوش من فوق من غير ما تقلب البيضة. لو بتحب الصفار سايل، ارفع البيض لما البياض يستوي تماماً والصفار لسه بيلمع. ولو بتحبه مستوي أكتر، سيبه دقيقة زيادة أو اقلبه على الوش التاني لثواني. حط ملح وفلفل وقدمه على طول وهو سخن."
+      },
+      {
+        "title": "اعمل سكرامبل كريمي زي المطاعم",
+        "text": "اكسر بيضتين أو تلاتة في طبق وحط عليهم رشة ملح، واضربهم بالشوكة لحد ما الصفار والبياض يمتزجوا تماماً. سخن معلقة زبدة في طاسة على نار هادية، وصب البيض، وقلّب ببطء بملعقة خشبية، واسحب البيض من الأطراف للنص كل شوية. السر في السكرامبل الكريمي هو النار الهادية والتقليب المستمر: ارفع الطاسة من على النار كل شوية عشان البيض ميستويش بسرعة، وارفع البيض من على النار وهو لسه طري شوية لأنه بيكمل سواء من سخونته."
+      },
+      {
+        "title": "اعمل أومليت طري ومحشي",
+        "text": "اضرب بيضتين أو تلاتة مع رشة ملح وفلفل ومعلقة لبن صغيرة، وصبهم في طاسة سخنة فيها زبدة سايحة على نار متوسطة. لما البيض يبدأ يتماسك من تحت، حرّك الطاسة وحط الحشو على نص واحد: جبنة مبشورة، أو طماطم مقطعة، أو فلفل، أو مشروم. بعد دقيقة، اطوي النص الفاضي على النص المحشي بملعقة، وسيب الأومليت دقيقة كمان على نار هادية، وبعدين اقلبه على الطبق بحركة واحدة سريعة."
+      },
+      {
+        "title": "قدّم البيض على طول وهو سخن",
+        "text": "البيض بيتاكل سخن على طول، ولو فضل في الطاسة أو على الطبق كتير بيبرد وبيفقد طعمه وقوامه. جهّز العيش والجبنة والشاي قبل ما تبدأ تطبخ البيض، مش بعد ما يخلص، عشان تقدمه فوراً. زيّن الطبق برشة فلفل أسود أو بقدونس مفروم أو شطة حسب مزاجك، وقدّم معاه عيش بلدي أو توست وطماطم وخيار. البيض المقلي بالذات مينفعش يتسخن تاني، طعمه بيبوظ."
+      },
+      {
+        "title": "نضّف الطاسة والحلة بعد الأكل",
+        "text": "بعد الأكل، انقع الطاسة والحلة في مية سخنة وصابون عشر دقايق قبل ما تغسلهم، لأن البيض بيلزق وبيبقى صعب لو نشف. اغسل بإسفنجة ناعمة مش سلك، عشان تحافظ على الطبقة غير اللاصقة في الطاسة. ونشّف الطاسة كويس قبل ما تخزنها، ولو الطاسة حديد حط عليها نقطة زيت خفيفة عشان متصديش. التنضيف السريع بعد الأكل بيحافظ على أدواتك وبيخلي الطبخة الجاية أسهل."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Pick fresh eggs and test them",
+        "text": "Before you cook, make sure the eggs are fresh: put an egg in a glass of water — if it sinks straight to the bottom it is fresh, if it stands in the middle it is a little old but still usable, and if it floats on the surface, throw it away because it is bad. Also check the shell: it must be whole, with no cracks, and never use a cracked egg. A fresh egg has a tall, firm yolk when you crack it, while an older egg has a flat, runny yolk."
+      },
+      {
+        "title": "Boil eggs: start them in cold water",
+        "text": "For boiled eggs, place the eggs in a pot in a single layer without stacking them, and cover them with cold water until the water is about two centimetres above them. Starting with cold water matters, so the eggs cook gradually and the shells do not crack from the sudden heat. Put the pot on medium heat until the water boils, and leave the pot uncovered while you wait, so you can see the moment the water starts to boil."
+      },
+      {
+        "title": "Time it for the doneness you want",
+        "text": "As soon as the water boils, turn off the heat, cover the pot, and leave the eggs in the hot water: 4 minutes for very soft eggs with a runny yolk, 6 minutes for a soft yolk you eat with a spoon, 9 minutes for hard-boiled eggs with a firm yolk, and 12 minutes for very hard-boiled eggs. The timing is the whole secret, so use a timer or your phone clock and do not guess. Every extra minute changes the yolk's texture."
+      },
+      {
+        "title": "Cool the boiled eggs and peel them easily",
+        "text": "As soon as the time is up, take the eggs out and put them straight into cold water or ice water for five minutes. Cooling them quickly stops the cooking, prevents the yolk from turning green around the edges, and makes peeling much easier. To peel, tap the egg on a hard surface to crack the shell, roll it between your hands, then peel it under a light stream of running water — the water gets under the shell and lifts it off easily."
+      },
+      {
+        "title": "Fry eggs: heat the pan properly",
+        "text": "For fried eggs, put the pan on medium heat with a spoon of oil or a small knob of butter, and wait until the butter melts or the oil heats up without smoking. Medium heat is the secret: high heat burns the egg underneath before the top cooks, and low heat makes the egg stick and dry out. Crack the egg into a small bowl first, then slide it gently into the pan so the yolk does not break."
+      },
+      {
+        "title": "Cook fried eggs the way you like them",
+        "text": "Leave the egg in the pan without moving it, and when the white starts to turn white and set underneath, cover the pan for a minute or two so the steam cooks the top without flipping the egg. If you like a runny yolk, take the egg out when the white is fully set and the yolk is still shiny. If you like it more cooked, leave it one more minute or flip it onto the other side for a few seconds. Add salt and pepper and serve it straight away while it is hot."
+      },
+      {
+        "title": "Make creamy scrambled eggs like a restaurant",
+        "text": "Crack two or three eggs into a bowl with a pinch of salt, and beat them with a fork until the yolk and white are fully mixed. Melt a spoon of butter in a pan on low heat, pour in the eggs, and stir slowly with a wooden spoon, pulling the egg from the edges to the middle every few seconds. The secret of creamy scrambled eggs is low heat and constant stirring: lift the pan off the heat every so often so the eggs do not cook too fast, and take the eggs off the heat while they are still a little soft, because they keep cooking from their own heat."
+      },
+      {
+        "title": "Make a soft filled omelette",
+        "text": "Beat two or three eggs with a pinch of salt and pepper and a small spoon of milk, and pour them into a hot pan with melted butter on medium heat. When the eggs start to set underneath, move the pan and put the filling on one half: grated cheese, chopped tomato, pepper, or mushrooms. After a minute, fold the empty half over the filled half with a spoon, leave the omelette one more minute on low heat, then slide it onto the plate in one quick movement."
+      },
+      {
+        "title": "Serve the eggs straight away while hot",
+        "text": "Eggs are eaten hot, straight away — if they sit in the pan or on the plate for long, they cool down and lose their taste and texture. Prepare the bread, cheese and tea before you start cooking the eggs, not after they are done, so you can serve them immediately. Garnish the plate with a sprinkle of black pepper, chopped parsley, or chilli to your taste, and serve with baladi bread or toast, tomato and cucumber. Fried eggs in particular should never be reheated — the taste goes bad."
+      },
+      {
+        "title": "Clean the pan and pot after eating",
+        "text": "After eating, soak the pan and pot in hot soapy water for ten minutes before washing them, because egg sticks and becomes hard to remove once it dries. Wash with a soft sponge, not steel wool, to protect the non-stick coating on the pan. Dry the pan well before storing it, and if it is a cast-iron pan, rub it with a drop of oil so it does not rust. Cleaning quickly after eating keeps your tools in good shape and makes the next cooking easier."
+      }
+    ],
+    "stepImages": [
+      "steps/make-eggs-step1.jpg",
+      "steps/make-eggs-step2.jpg",
+      "steps/make-eggs-step3.jpg",
+      "steps/make-eggs-step4.jpg",
+      "steps/make-eggs-step5.jpg",
+      "steps/make-eggs-step6.jpg",
+      "steps/make-eggs-step7.jpg",
+      "steps/make-eggs-step8.jpg",
+      "steps/make-eggs-step9.jpg",
+      "steps/make-eggs-step10.jpg"
+    ],
+    "mistakesAr": [
+      "سلق البيض وقت طويل أوي: السلق الزيادة بيعمل حلقة خضرا حوالين الصفار وطعم كبريتي وحش، والبياض بيبقى مطاطي. استخدم تايمر والتزم بالوقت: 9 دقايق للمسلوق الصلب كفاية.",
+      "القلي على نار عالية: النار العالية بتحرق البيض من تحت وبتخلي البياض مقرمش ومحروق والصفار لسه ني. النار المتوسطة مع تغطية الطاسة هي الصح.",
+      "تقليب السكرامبل على نار عالية: السكرامبل على نار عالية بيطلع ناشف ومفتت زي الكاوتش. النار الهادية والتقليب البطيء ورفع البيض قبل ما يستوي تماماً هو اللي بيعمل القوام الكريمي.",
+      "كسر البيض على حرف الطاسة أو الحلة: الكسر على الحرف الحاد ممكن يدخّل قشر صغير في البيض، ولو القشرة مكسورة ممكن يتلوث البيض. اكسر البيض على سطح مستوي أو في طبق منفصل الأول.",
+      "تخزين البيض المسلوق مقشّر في التلاجة من غير غطا: البيض المقشر بيمتص الروايح من التلاجة وبينشف بسرعة. خزّنه في علبة مقفولة، وكله خلال يومين، والبيض بقشره يعيش أسبوع في التلاجة."
+    ],
+    "mistakesEn": [
+      "Boiling eggs for too long: over-boiling makes a green ring around the yolk, a bad sulphurous taste, and rubbery whites. Use a timer and stick to the time — 9 minutes is enough for hard-boiled eggs.",
+      "Frying on high heat: high heat burns the egg underneath, makes the white crispy and burnt while the yolk is still raw. Medium heat with the pan covered is the right way.",
+      "Stirring scrambled eggs on high heat: scrambled eggs on high heat turn out dry and crumbly like rubber. Low heat, slow stirring, and taking the eggs off before they are fully set is what makes the creamy texture.",
+      "Cracking eggs on the edge of the pan or pot: cracking on a sharp edge can drop tiny bits of shell into the egg, and a cracked shell can contaminate it. Crack eggs on a flat surface or into a separate bowl first.",
+      "Storing peeled boiled eggs uncovered in the fridge: peeled eggs absorb smells from the fridge and dry out quickly. Keep them in a sealed container, eat them within two days, and eggs in their shells keep for a week in the fridge."
+    ],
+    "faqAr": [
+      {
+        "q": "إزاي أعرف إن البيض لسه صالح للأكل؟",
+        "a": "اختبار المية هو الأسهل: البيضة اللي بتغرق لتحت طازة، واللي بتقف في النص قديمة بس صالحة، واللي بتطفو على الوش بايظة وارميها. كمان شم البيضة بعد ما تكسرها: لو ريحتها وحشة ارميها فوراً، حتى لو شكلها طبيعي. والتزم بتاريخ الصلاحية المكتوب على العلبة."
+      },
+      {
+        "q": "ليه الصفار بيخضر حوالين الحواف بعد السلق؟",
+        "a": "الحلقة الخضرا بتحصل لما البيض يتسلق وقت طويل أو يفضل سخن بعد السلق، وده تفاعل بين الحديد والكبريت في البيضة. هي مش مضرة صحياً بس طعمها وشكلها وحشين. الحل: التزم بالوقت المظبوط، وبرّد البيض في مية ساقعة على طول بعد السلق."
+      },
+      {
+        "q": "البيض المسلوق بيتقشر بصعوبة، إيه الحل؟",
+        "a": "البيض الطازة جداً بيتقشر أصعب من البيض اللي بقاله كام يوم، لأن الغشاء الداخلي بيبقى لازق في القشرة. استخدم بيض بقاله 5 لـ 7 أيام للسلق، وبرّد البيض في مية بتلج بعد السلق، وقشّره تحت مية جارية. إضافة معلقة خل للمية أثناء السلق ممكن تساعد كمان."
+      },
+      {
+        "q": "ممكن أكل البيض ني أو نص سواء؟",
+        "a": "البيض الني أو اللي مش مستوي كويس ممكن يكون فيه بكتيريا السالمونيلا اللي بتعمل تسمم غذائي، خصوصاً للأطفال وكبار السن والحوامل. الأأمن إن البياض والصفار يستووا تماماً. لو بتحب الصفار سايل، استخدم بيض طازة جداً من مصدر موثوق، واغسل القشرة قبل الكسر."
+      },
+      {
+        "q": "البيض بيتخزن في التلاجة ولا برّه؟",
+        "a": "في الجو الحار الأفضل يتخزن في التلاجة، في علبته الأصلية على رف مش في باب التلاجة، عشان درجة الحرارة تبقى ثابتة. البيض الني بيعيش 3 لـ 5 أسابيع في التلاجة، والمسلوق بقشره أسبوع، والمقشر يومين بس في علبة مقفولة."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How do I know if eggs are still good to eat?",
+        "a": "The water test is the easiest: an egg that sinks to the bottom is fresh, one that stands in the middle is older but still usable, and one that floats on the surface is bad — throw it away. Also smell the egg after you crack it: if it smells bad, throw it away immediately, even if it looks normal. And follow the expiry date on the box."
+      },
+      {
+        "q": "Why does the yolk turn green around the edges after boiling?",
+        "a": "The green ring happens when eggs are boiled too long or left hot after boiling — it is a reaction between iron and sulphur in the egg. It is not harmful to health, but it tastes and looks bad. The fix: stick to the right time, and cool the eggs in cold water straight after boiling."
+      },
+      {
+        "q": "Boiled eggs are hard to peel. What is the fix?",
+        "a": "Very fresh eggs are harder to peel than eggs that are a few days old, because the inner membrane sticks to the shell. Use eggs that are 5 to 7 days old for boiling, cool them in ice water after boiling, and peel them under running water. Adding a spoon of vinegar to the water while boiling can help too."
+      },
+      {
+        "q": "Can I eat raw or half-cooked eggs?",
+        "a": "Raw or undercooked eggs can carry salmonella bacteria, which causes food poisoning, especially for children, older people and pregnant women. The safest choice is for the white and yolk to be fully cooked. If you like a runny yolk, use very fresh eggs from a trusted source, and wash the shell before cracking."
+      },
+      {
+        "q": "Should eggs be stored in the fridge or outside it?",
+        "a": "In hot weather it is better to store them in the fridge, in their original box on a shelf — not in the fridge door — so the temperature stays steady. Raw eggs keep for 3 to 5 weeks in the fridge, boiled eggs in their shells for a week, and peeled ones for only two days in a sealed container."
+      }
+    ],
+    "tipsAr": "عشان سكرامبل كريمي أكتر، ضيف معلقة قشطة أو جبنة كريمي في آخر دقيقة قبل ما ترفع البيض من على النار. لو عايز البيض المقلي يطلع شكله حلو ومدوّر، استخدم حلقة معدنية أو قطّاعة دائرية في الطاسة وصب البيض جواها. جرّب تضيف للبيض أعشاب زي الزعتر أو البقدونس أو الشبت، بتغيّر الطعم تماماً. ولو عندك بيض كتير قرب يخلص تاريخه، اسلقه كله وخزّنه في التلاجة للأسبوع، أو اعمله أومليت كبير وقطّعه سندوتشات.",
+    "tipsEn": "For even creamier scrambled eggs, add a spoon of cream or cream cheese in the last minute before taking the eggs off the heat. If you want fried eggs to come out neat and round, use a metal ring or a round cutter in the pan and pour the egg inside it. Try adding herbs like thyme, parsley or dill to your eggs — they change the flavour completely. And if you have a lot of eggs nearing their expiry date, boil them all and keep them in the fridge for the week, or make one big omelette and cut it into sandwiches.",
+    "warningAr": "البيض الني أو اللي مش مستوي كويس ممكن يكون فيه بكتيريا السالمونيلا، فمتاكلش بيض ني، ومتستخدمش بيض مكسور القشرة، واغسل إيدك بعد ما تمسك البيض الني. لو البيضة ريحتها وحشة بعد الكسر ارميها فوراً ومتجربش تطبخها.",
+    "warningEn": "Raw or undercooked eggs can carry salmonella bacteria, so do not eat raw eggs, do not use eggs with cracked shells, and wash your hands after handling raw eggs. If an egg smells bad after you crack it, throw it away immediately and do not try to cook it.",
+    "image": "make-eggs.jpg"
+  },
