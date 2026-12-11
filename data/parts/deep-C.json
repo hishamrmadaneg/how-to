@@ -70,7 +70,7 @@
     "stepsEn": [
       {
         "title": "Get everything ready before you start",
-        "text": "Before you put the baby on the changing table, prepare everything you will need and place it within arm's reach: a clean diaper opened and ready, wet wipes, rash cream, and a bag for the used diaper. Preparing in advance matters a lot, because you cannot leave the baby alone for even a second to fetch something you forgot. If you do forget something, take the baby with you while you get it."
+        "text": "Before you put the baby on the changing table, prepare everything you will need and place it within arm's reach: a clean diaper opened and ready, wet wipes, rash cream, and a bag for the used diaper. Preparing in advance matters a lot, because you cannot leave the baby alone for even a second to fetch something you forgot."
       },
       {
         "title": "Wash your hands and place the baby somewhere safe",
@@ -78,35 +78,35 @@
       },
       {
         "title": "Open the old diaper and take a quick look",
-        "text": "Undo the tabs on both sides and open the old diaper from the front. Take a quick look at the colour and texture of the stool without worrying — a sudden change in colour or consistency can be a sign worth asking a doctor about. If there is stool in the diaper, use the clean front part of the diaper itself to wipe away as much as you can before using wipes."
+        "text": "Undo the tabs on both sides and open the old diaper from the front. Take a quick look at the colour and texture of the stool without worrying — a sudden change in colour or consistency can be a sign worth asking a doctor about."
       },
       {
         "title": "Wipe from front to back",
-        "text": "Wipe the baby's skin with wet wipes from front to back — this is the most important cleaning rule, especially for girls, so that bacteria from stool do not reach the urinary area and cause an infection. Use a fresh wipe for each pass until the skin is completely clean, and do not scrub hard, or the skin will get sore. If the skin is very dirty, warm water and cotton wool are gentler than wipes."
+        "text": "Wipe the baby's skin with wet wipes from front to back — this is the most important cleaning rule, especially for girls, so that bacteria from stool do not reach the urinary area and cause an infection. Use a fresh wipe for each pass until the skin is completely clean, and do not scrub hard, or the skin will get sore."
       },
       {
         "title": "Let the skin air out and apply cream if needed",
-        "text": "After cleaning, let the baby's skin air out for a minute or two without a diaper, especially if the skin is red or a rash is starting. Fresh air helps the skin dry and calm down. If there is redness, apply a thin layer of rash cream to the red area only, and do not put cream on healthy skin for no reason. If the rash is severe, or there are blisters or blood, ask a doctor."
+        "text": "After cleaning, let the baby's skin air out for a minute or two without a diaper, especially if the skin is red or a rash is starting. Fresh air helps the skin dry and calm down."
       },
       {
         "title": "Slide the new diaper under the baby",
-        "text": "Open the new diaper and spread it out, with the side that has the tabs at the back, under the baby's lower back. Gently lift the baby's legs with one hand by holding both ankles, and slide the diaper under their bottom with the other hand. Then bring the front of the diaper up over the baby's belly, so the top edge reaches about the navel or just below it."
+        "text": "Open the new diaper and spread it out, with the side that has the tabs at the back, under the baby's lower back. Gently lift the baby's legs with one hand by holding both ankles, and slide the diaper under their bottom with the other hand."
       },
       {
         "title": "Fasten the tabs at the right fit",
-        "text": "Pull the two tabs from the sides and stick them onto the front of the diaper, one on the right and one on the left, keeping them level. The diaper should feel secure without pressing on the baby's belly. The easy test: two of your fingers should slide comfortably between the diaper and the baby's belly. If they do not fit, the diaper is too tight; if they slide in too loosely, it is too loose and will leak."
+        "text": "Pull the two tabs from the sides and stick them onto the front of the diaper, one on the right and one on the left, keeping them level. The diaper should feel secure without pressing on the baby's belly."
       },
       {
         "title": "Check the elastic around the legs",
-        "text": "After fastening the diaper, look at the elastic around each leg opening and pull the outer ruffles outwards with your finger. These ruffles are what stop leaks, and if they stay tucked inside the diaper it will leak. Also make sure the diaper covers the baby's bottom well at the back and that no skin shows at the sides. This step takes seconds and makes a big difference in preventing leaks."
+        "text": "After fastening the diaper, look at the elastic around each leg opening and pull the outer ruffles outwards with your finger. These ruffles are what stop leaks, and if they stay tucked inside the diaper it will leak."
       },
       {
         "title": "Dress the baby and throw the old diaper away properly",
-        "text": "Dress the baby in clean clothes. If the old diaper has stool in it, roll it up tightly and fasten it closed with its own tabs so the smell stays in. Put it in a plastic bag, tie the bag, and throw it in the bin straight away. Do not leave a used diaper in an open bin in the baby's room, because the smell and germs will spread through the room."
+        "text": "Dress the baby in clean clothes. If the old diaper has stool in it, roll it up tightly and fasten it closed with its own tabs so the smell stays in."
       },
       {
         "title": "Wash your hands and clean the changing area",
-        "text": "When you finish, wash your hands well with soap and water for at least twenty seconds, even if you wore gloves or used wipes. Wipe the changing table or mat with disinfectant wipes or soap and water, and set out a fresh diaper and wipes for next time. Washing your hands after every change is the most important step for protecting yourself and the baby from germs."
+        "text": "When you finish, wash your hands well with soap and water for at least twenty seconds, even if you wore gloves or used wipes. Wipe the changing table or mat with disinfectant wipes or soap and water, and set out a fresh diaper and wipes for next time."
       }
     ],
     "stepImages": [
@@ -119,7 +119,7 @@
       "steps/change-baby-diaper-step7.jpg",
       "steps/change-baby-diaper-step8.jpg",
       "steps/change-baby-diaper-step9.jpg",
-      "steps/change-baby-diaper-step10.jpg"
+      "change-baby-diaper.jpg"
     ],
     "mistakesAr": [
       "تسيب الطفل لوحده على طاولة التغيير ولو لثانية: الطفل ممكن يقع في لحظة حتى لو كان لسه مبيتقلبش. الحل إنك تجهز كل حاجة قبل ما تبدأ، وتخلي إيدك عليه طول الوقت.",
@@ -160,11 +160,11 @@
     "faqEn": [
       {
         "q": "How often should I change the diaper?",
-        "a": "Newborns need changing 8 to 12 times a day. Change the diaper whenever it is full or soiled, roughly after every feed, and at least every two to three hours during the day. At night you can leave it longer if the baby is asleep and the diaper is not soiled, so you do not wake them for no reason."
+        "a": "Newborns need changing 8 to 12 times a day. Change the diaper whenever it is full or soiled, roughly after every feed, and at least every two to three hours during the day."
       },
       {
         "q": "My baby cries every time I change their diaper. What should I do?",
-        "a": "Crying during changing is common, and it is usually caused by feeling cold or uncomfortable with the movement. Try warming your hands and the wipes before touching their skin, sing to them or give them a toy to hold, and work quickly and calmly. If the crying gets worse together with severe redness or clear pain when you touch the skin, ask a doctor."
+        "a": "Crying during changing is common, and it is usually caused by feeling cold or uncomfortable with the movement. Try warming your hands and the wipes before touching their skin, sing to them or give them a toy to hold, and work quickly and calmly."
       },
       {
         "q": "What causes nappy rash, and how do I treat it?",
@@ -176,11 +176,11 @@
       },
       {
         "q": "Can I use regular wipes instead of baby wipes?",
-        "a": "It is better not to, because regular wipes can contain alcohol, fragrance and chemicals that irritate a baby's skin. If you have no baby wipes, warm water with cotton wool or a soft cotton cloth is the safe alternative. At home, cleaning with water and cotton is actually gentler and cheaper than wipes."
+        "a": "It is better not to, because regular wipes can contain alcohol, fragrance and chemicals that irritate a baby's skin. If you have no baby wipes, warm water with cotton wool or a soft cotton cloth is the safe alternative."
       }
     ],
     "tipsAr": "خلي روتين التغيير ممتع: غنّي للطفل أو كلّمه بصوت هادي وانت بتغيّر له، ده بيهديه وبيخليه يربط التغيير بحاجة حلوة. جهّز محطة تغيير ثابتة في البيت فيها كل الأدوات، وشنطة صغيرة جاهزة للخروج فيها حفاضتين ومناديل وكيس. لما الطفل يكبر ويبدأ يتحرك كتير، اديله لعبة يمسكها أو حاجة آمنة يلعب بيها وانت بتغيّر له. ولو عندك طفل أكبر في البيت، ممكن يشارك بجيب المناديل، ده بيخليه يحس إنه بيساعد. أخيراً، سجّل عدد مرات التبول والتبرز في أول أسابيع الطفل، الدكتور بيسأل عنها في المتابعة.",
-    "tipsEn": "Make changing time pleasant: sing to the baby or talk to them in a calm voice while you change them — it soothes them and helps them connect changing with something nice. Set up a fixed changing station at home with all the supplies, and keep a small bag ready for going out with two diapers, wipes and a bag. When the baby gets older and starts moving a lot, give them a toy to hold or something safe to play with while you change them. If you have an older child at home, they can help by handing you the wipes — it makes them feel useful. Finally, keep a note of how often the baby wees and poos in the first weeks, because the doctor will ask about it at check-ups.",
+    "tipsEn": "Make changing time pleasant: sing to the baby or talk to them in a calm voice while you change them — it soothes them and helps them connect changing with something nice. Set up a fixed changing station at home with all the supplies, and keep a small bag ready for going out with two diapers, wipes and a bag.",
     "warningAr": "متسيبش الطفل لوحده أبداً على طاولة التغيير أو أي سطح عالي، ولو لثانية واحدة، حتى لو كان لسه مبيتحركش — الطفل ممكن يقع ويتعور في لحظة. اغسل إيدك بالمية والصابون قبل التغيير وبعده كل مرة. لو لاحظت دم في البراز، أو طفح شديد مش بيتحسن، أو الطفل سخن أو بيعيّط بشكل مش طبيعي، استشر الدكتور فوراً.",
     "warningEn": "Never leave the baby alone on a changing table or any high surface, not even for one second — even if they cannot move yet, a baby can fall and get hurt in a moment. Wash your hands with soap and water before and after every change. If you notice blood in the stool, a severe rash that does not improve, or the baby has a fever or cries in an unusual way, see a doctor right away.",
     "image": "change-baby-diaper.jpg"
@@ -190,7 +190,7 @@
     "titleAr": "إزاي تسكّت طفل بيعيّط",
     "titleEn": "How to Soothe a Crying Baby",
     "introAr": "عياط الطفل هو لغته الوحيدة في أول شهور حياته، وهو الطريقة اللي بيقول بيها إنه جعان أو تعبان أو موجوع أو محتاج حضن. صوت العياط المستمر بيوتّر أي أب أو أم، خصوصاً في نص الليل أو قدام الناس، وده إحساس طبيعي ومش معناه إنك أب أو أم وحشين. كل طفل بيعيّط، وكل الأهل بيمروا بليالي صعبة وهم بيحاولوا يفهموا طفلهم عايز إيه.\n\nالخبر الحلو إن تهدئة الطفل مهارة بتتعلم، وكل ما تفهم طفلك أكتر كل ما هتعرف تهديه أسرع. في أغلب الأوقات العياط ليه سبب واضح وبسيط: جوع، أو حفاضة متوسخة، أو تعب ونوم، أو مغص، أو إنه محتاج حد يشيله ويطمنه. لما تعرف السبب، الحل بيبقى واضح، والطفل بيهدى بسرعة.\n\nفي الدليل ده هتمشي مع خطوات بالترتيب: إزاي تتأكد من الأسباب الشائعة الأول، وإزاي تهدي الطفل بالشيل والهز واللف والصوت، وإيه الحاجات اللي ممكن تجربها لما الطرق العادية متفشلش، وإمتى العياط يبقى علامة محتاجة دكتور. هتتعلم كمان إزاي تتعامل مع تعبك انت نفسك، لأن الأب أو الأم الهادي هو اللي بيقدر يهدي طفله.",
-    "introEn": "A baby's crying is their only language in the first months of life — it is how they say they are hungry, tired, in pain, or in need of a cuddle. Constant crying stresses any parent, especially in the middle of the night or in front of other people, and that feeling is completely normal. It does not mean you are a bad parent. Every baby cries, and every parent goes through hard nights trying to work out what their baby wants.\n\nThe good news is that soothing a baby is a skill you can learn, and the better you understand your baby, the faster you will be able to calm them. Most of the time, crying has a clear and simple cause: hunger, a dirty diaper, tiredness, colic, or simply needing someone to hold them and reassure them. Once you know the cause, the solution becomes obvious, and the baby settles quickly.\n\nIn this guide you will follow steps in order: how to check the common causes first, how to soothe the baby with holding, rocking, swaddling and sound, what else to try when the usual methods do not work, and when crying is a sign that needs a doctor. You will also learn how to look after yourself, because a calm parent is the one who can calm their baby.",
+    "introEn": "A baby's crying is their only language in the first months of life — it is how they say they are hungry, tired, in pain, or in need of a cuddle. Constant crying stresses any parent, especially in the middle of the night or in front of other people, and that feeling is completely normal. It does not mean you are a bad parent.\n\nThe good news is that soothing a baby is a skill you can learn, and the better you understand your baby, the faster you will be able to calm them. Most of the time, crying has a clear and simple cause: hunger, a dirty diaper, tiredness, colic, or simply needing someone to hold them and reassure them. Once you know the cause, the solution becomes obvious, and the baby settles quickly.\n\nIn this guide you will follow steps in order: how to check the common causes first, how to soothe the baby with holding, rocking, swaddling and sound, what else to try when the usual methods do not work, and when crying is a sign that needs a doctor. You will also learn how to look after yourself, because a calm parent is the one who can calm their baby.",
     "needsAr": [
       "بطانية خفيفة للّف (السوادل)",
       "لهاية (تتينة) لو الطفل بيقبلها",
@@ -252,19 +252,19 @@
     "stepsEn": [
       {
         "title": "Calm yourself first and take a deep breath",
-        "text": "Before anything else, take a deep breath and calm down. A baby senses your stress from your voice, your movements and how tense your hands are, and if you are tense, they will get more tense. If you feel you cannot bear the sound, put the baby in a safe place like their crib and step out of the room for a minute or two to calm down — that is not neglect, it is protection for both of you. A calm parent soothes a baby far faster than a stressed one."
+        "text": "Before anything else, take a deep breath and calm down. A baby senses your stress from your voice, your movements and how tense your hands are, and if you are tense, they will get more tense."
       },
       {
         "title": "Check whether the baby is hungry",
-        "text": "Hunger is the most common reason a baby cries, especially in the first three months. Try feeding them, even if they ate an hour ago, because a baby's stomach is small and they get hungry quickly. If you breastfeed, let them feed until they are full and stop on their own; if you use formula, prepare a fresh bottle in the amount the doctor recommended. Sometimes a baby cries not because of hunger itself, but because they want something to suck on for comfort."
+        "text": "Hunger is the most common reason a baby cries, especially in the first three months. Try feeding them, even if they ate an hour ago, because a baby's stomach is small and they get hungry quickly."
       },
       {
         "title": "Check the diaper and change it if needed",
-        "text": "Look at the diaper: if it is wet or soiled, change it straight away, because wetness and dirt irritate the baby's skin and make them cry. Also check that the diaper is not too tight, that the elastic is not pressing on their legs, and that their clothes are not too warm. Sometimes a baby cries just because something small is bothering them in their clothes, like a rough thread or a scratchy tag on their neck."
+        "text": "Look at the diaper: if it is wet or soiled, change it straight away, because wetness and dirt irritate the baby's skin and make them cry. Also check that the diaper is not too tight, that the elastic is not pressing on their legs, and that their clothes are not too warm."
       },
       {
         "title": "Pick the baby up and hold them against your chest",
-        "text": "Pick the baby up and hold them on your chest or shoulder, so they can hear your heartbeat and feel your warmth. Physical closeness reassures a baby and reminds them of how it felt inside their mother's womb. Support their back and neck well with your hand, especially if the baby is still small and cannot hold their head up. Many babies calm down the moment they are held against a parent's chest, without anything else."
+        "text": "Pick the baby up and hold them on your chest or shoulder, so they can hear your heartbeat and feel your warmth. Physical closeness reassures a baby and reminds them of how it felt inside their mother's womb."
       },
       {
         "title": "Rock them gently with a steady rhythm",
@@ -272,19 +272,19 @@
       },
       {
         "title": "Swaddle them in a light blanket",
-        "text": "Wrap the baby in a light blanket using the swaddle method: lay the blanket out in a diamond shape, put the baby in the middle, and fold the sides over so their arms rest snugly beside their body without pressing on their chest. Swaddling makes a baby feel secure and stops their arms from jerking suddenly and startling them awake. The wrap should be snug but comfortable, the baby must be able to move their legs, and you should stop swaddling once the baby starts to roll over."
+        "text": "Wrap the baby in a light blanket using the swaddle method: lay the blanket out in a diamond shape, put the baby in the middle, and fold the sides over so their arms rest snugly beside their body without pressing on their chest. Swaddling makes a baby feel secure and stops their arms from jerking suddenly and startling them awake."
       },
       {
         "title": "Play a soft, steady sound",
-        "text": "Play a steady, soft sound such as a fan, a vacuum cleaner, or white noise from a phone app, at a low volume, not loud. A steady sound resembles the sounds the baby heard inside their mother's womb, and it covers up sudden noises that startle them. You can also sing to them in a low, calm voice, or talk in a steady, repetitive tone. Avoid loud sounds or noisy music, because they add to the stress."
+        "text": "Play a steady, soft sound such as a fan, a vacuum cleaner, or white noise from a phone app, at a low volume, not loud. A steady sound resembles the sounds the baby heard inside their mother's womb, and it covers up sudden noises that startle them."
       },
       {
         "title": "Try a pacifier or a feed for comfort",
-        "text": "Sucking soothes a baby even when they are not hungry, which is why a pacifier can be a quick and effective solution. Offer the pacifier after you are sure they are not hungry, and if they refuse it, do not force it. If the baby breastfeeds, nursing itself can calm them even if they ate recently, because being close to their mother and sucking reassures them. Just do not use a pacifier as a substitute for food when the baby is genuinely hungry."
+        "text": "Sucking soothes a baby even when they are not hungry, which is why a pacifier can be a quick and effective solution. Offer the pacifier after you are sure they are not hungry, and if they refuse it, do not force it."
       },
       {
         "title": "Change the scene or take them out for a bit",
-        "text": "If everything above has failed, try changing the scene: take them to the balcony for some fresh air, walk around the apartment with them, or put them in a carrier and go for a walk outside. A change of place, fresh air and movement distracts the baby and calms them down. Many parents find that a car ride soothes their baby, so if you have a car you can take a short drive — but do not use the car as the solution every time, or the baby will get used to it."
+        "text": "If everything above has failed, try changing the scene: take them to the balcony for some fresh air, walk around the apartment with them, or put them in a carrier and go for a walk outside. A change of place, fresh air and movement distracts the baby and calms them down."
       },
       {
         "title": "Know when to see a doctor",
@@ -342,27 +342,27 @@
     "faqEn": [
       {
         "q": "My baby cries a lot every day. Is that normal?",
-        "a": "Yes, it is completely normal. In the first three months, a baby can cry for one to three hours a day in total, and it often increases in the evening. What matters is the pattern: if the crying suddenly increases or becomes different from usual, or comes with a fever or refusal to eat, ask a doctor."
+        "a": "Yes, it is completely normal. In the first three months, a baby can cry for one to three hours a day in total, and it often increases in the evening."
       },
       {
         "q": "What is colic, and how do I know my baby has it?",
-        "a": "Colic is intense, repeated crying without a clear cause, often at the same time every day, especially at night, and the baby pulls their legs up to their belly and their face turns red. Colic is common in the first three or four months and goes away on its own with time. Burping after feeds, a gentle belly massage, and holding the baby on their tummy can help."
+        "a": "Colic is intense, repeated crying without a clear cause, often at the same time every day, especially at night, and the baby pulls their legs up to their belly and their face turns red. Colic is common in the first three or four months and goes away on its own with time."
       },
       {
         "q": "Does responding to crying every time spoil the baby?",
-        "a": "No, not at all. In the first six months a baby cannot be spoiled — they cry because they genuinely need something. Research shows that babies whose parents respond to their crying quickly end up crying less over time, because they feel secure. Spoiling is a concept that comes much later."
+        "a": "No, not at all. In the first six months a baby cannot be spoiled — they cry because they genuinely need something."
       },
       {
         "q": "Is a pacifier safe, or can it harm the baby?",
-        "a": "A pacifier is safe for most babies and really does soothe them, especially after the first month. It must be clean, the right size, and never tied with a cord around the baby's neck. If the baby breastfeeds, it is better to wait until breastfeeding is well established before offering a pacifier."
+        "a": "A pacifier is safe for most babies and really does soothe them, especially after the first month. It must be clean, the right size, and never tied with a cord around the baby's neck."
       },
       {
         "q": "What do I do if the baby is crying, I cannot calm them, and I am alone?",
-        "a": "Put the baby in a safe place like their crib, leave the room for five minutes to calm down and drink some water, then come back and try again. Call a family member or a friend to come and help, or even just to talk to you and calm you down. Asking for help is not weakness — every parent needs help in hard moments."
+        "a": "Put the baby in a safe place like their crib, leave the room for five minutes to calm down and drink some water, then come back and try again. Call a family member or a friend to come and help, or even just to talk to you and calm you down."
       }
     ],
     "tipsAr": "كل طفل مختلف: اللي بيهدي طفل ممكن مينفعش مع طفل تاني، فجرّب بهدوء لحد ما تعرف إيه اللي بيشتغل مع طفلك بالذات، واكتبه في موبايلك عشان متنساش. العياط بيزيد غالباً في المساء، فجهّز نفسك للفترة دي: كل كويس، نام لما الطفل ينام، واطلب من حد يساعدك في الساعات الصعبة. اتعلم إشارات طفلك قبل العياط: مص الإيد أو التململ أو التثاؤب علامات مبكرة للجوع أو التعب، ولو لحقتها قبل العياط هيهدى أسرع. وافتكر دايماً: الفترة دي صعبة بس مؤقتة، ومع الوقت العياط بيقل وانت بتفهم طفلك أكتر.",
-    "tipsEn": "Every baby is different: what soothes one baby may not work for another, so try things calmly until you find what works for your baby in particular, and write it down on your phone so you do not forget. Crying often increases in the evening, so prepare for that time: eat well, sleep when the baby sleeps, and ask someone to help you during the hard hours. Learn your baby's early signals before the crying starts — sucking their hand, fussing or yawning are early signs of hunger or tiredness, and if you catch them early, the baby settles faster. And always remember: this period is hard but temporary, and with time the crying decreases as you understand your baby better.",
+    "tipsEn": "Every baby is different: what soothes one baby may not work for another, so try things calmly until you find what works for your baby in particular, and write it down on your phone so you do not forget. Crying often increases in the evening, so prepare for that time: eat well, sleep when the baby sleeps, and ask someone to help you during the hard hours.",
     "warningAr": "ممنوع تماماً تهز الطفل بعنف أو بسرعة لأي سبب، حتى لو كنت متعصب أو تعبان — الهز العنيف ممكن يعمل إصابة خطيرة في المخ أو يهدد حياة الطفل. لو حسيت إنك هتفقد أعصابك، حط الطفل في مكان آمن فوراً واخرج من الأوضة واطلب مساعدة. ولو العياط مستمر ومش بيهدى بأي طريقة، أو الطفل سخن، أو بيرفض الأكل، أو بيعيّط بشكل مختلف عن عادته، روح للدكتور فوراً.",
     "warningEn": "Never shake a baby violently or quickly for any reason, even if you are angry or exhausted — violent shaking can cause serious brain injury or threaten the baby's life. If you feel you are about to lose your temper, put the baby in a safe place immediately, leave the room and ask for help. And if the crying goes on and nothing calms it, or the baby has a fever, refuses to eat, or cries in a way that is different from usual, see a doctor right away.",
     "image": "soothe-crying-baby.jpg"
@@ -430,43 +430,43 @@
     "stepsEn": [
       {
         "title": "Learn the cube's pieces first",
-        "text": "The cube has three kinds of pieces: centers, the pieces in the middle of each face whose colour never moves — they define the colour of each face. Edges, the pieces with two colours, of which there are 12. And corners, the pieces with three colours, of which there are 8. Understanding these pieces matters, because the whole solve is about putting each piece in its correct place with the correct colour, and the centers are always your reference."
+        "text": "The cube has three kinds of pieces: centers, the pieces in the middle of each face whose colour never moves — they define the colour of each face. Edges, the pieces with two colours, of which there are 12."
       },
       {
         "title": "Learn the move notation",
-        "text": "Every move has a letter: R means the right face, L the left, U the upper face, D the down face, F the front, and B the back. A letter on its own means turn that face 90 degrees clockwise as you look directly at it. If the letter has an apostrophe, like R', it means turn it counter-clockwise. If it has a 2, like R2, it means turn it 180 degrees — in other words, twice. Learn these symbols well before you start, because all the steps that follow are written in them."
+        "text": "Every move has a letter: R means the right face, L the left, U the upper face, D the down face, F the front, and B the back. A letter on its own means turn that face 90 degrees clockwise as you look directly at it."
       },
       {
         "title": "Make the white cross",
-        "text": "Hold the white face on top, find the edge pieces that have white on them, and place them around the white center to form a cross shape. It is not enough for the white stickers to be on top — the second colour of each edge must also match the center beside it: for example, the white-and-red edge must sit between the white center and the red center. This is the first skill you learn by trial and error, and if you get it wrong, just move the piece back and try again without worrying."
+        "text": "Hold the white face on top, find the edge pieces that have white on them, and place them around the white center to form a cross shape. It is not enough for the white stickers to be on top — the second colour of each edge must also match the center beside it: for example, the white-and-red edge must sit between the white center and the red center."
       },
       {
         "title": "Finish the first layer: the white corners",
-        "text": "Now flip the cube so the white face is on the bottom. Find a corner with white on it in the top layer, and move it above its correct spot — the spot where the centers around it match its colours. Then use this move: R' D' R D, and repeat it until the white corner drops into place with white facing down. Repeat the same idea for all four corners, and when you finish you will have a complete first layer with the whole white face white."
+        "text": "Now flip the cube so the white face is on the bottom. Find a corner with white on it in the top layer, and move it above its correct spot — the spot where the centers around it match its colours."
       },
       {
         "title": "Place the middle layer",
-        "text": "The middle layer has four edge pieces with no white and no yellow. Find an edge piece in the top layer and turn the top face until the front colour of the piece matches the center in front of it. If the piece needs to go to the right, do: U R U' R' U' F' U F. If it needs to go to the left, do: U' L' U L U F U' F'. Repeat for all four pieces, and when you finish, the first two layers will be complete and the top face will be yellow."
+        "text": "The middle layer has four edge pieces with no white and no yellow. Find an edge piece in the top layer and turn the top face until the front colour of the piece matches the center in front of it."
       },
       {
         "title": "Make the yellow cross",
-        "text": "Now the yellow face is on top, and your goal is to make a yellow cross — do not worry about the corners yet. Look at the yellow face: you may see a single dot, an L shape, a straight line, or the cross already done. If it is not done, do this move: F R U R' U' F', and repeat it until the cross appears. If you see an L shape, hold it in the top-left corner before doing the move, and if you see a line, hold it horizontally. Repeat the move once or twice at most and the cross will appear."
+        "text": "Now the yellow face is on top, and your goal is to make a yellow cross — do not worry about the corners yet. Look at the yellow face: you may see a single dot, an L shape, a straight line, or the cross already done."
       },
       {
         "title": "Solve the whole yellow face",
-        "text": "After the yellow cross, your goal is to make the whole yellow face yellow, meaning all four corners show yellow on top. Use the famous Sune algorithm: R U R' U R U2 R'. Count how many corners are already yellow on top: if there are none, hold any corner at the front-right and do the move. If there is exactly one yellow corner on top, hold it at the front-left and do the move. Repeat the move once or twice, checking the yellow face each time, until the whole face is yellow."
+        "text": "After the yellow cross, your goal is to make the whole yellow face yellow, meaning all four corners show yellow on top. Use the famous Sune algorithm: R U R' U R U2 R'."
       },
       {
         "title": "Swap the yellow corners into their correct places",
-        "text": "Now the whole yellow face is yellow, but the corners may be in the wrong places. Look for a corner that is already in its correct place, meaning its colours match the centers around it, and if you find one, hold it at the front-right. If no corner is in its correct place, do the move from any position. The move is: U R U' L' U R' U' L, and repeat it once or twice until every corner is in its correct place. Do not worry if the yellow face looks scrambled during the move — it will fix itself."
+        "text": "Now the whole yellow face is yellow, but the corners may be in the wrong places. Look for a corner that is already in its correct place, meaning its colours match the centers around it, and if you find one, hold it at the front-right."
       },
       {
         "title": "Swap the last edges into their correct places",
-        "text": "This is the final step. Look at the yellow edges: if exactly one edge is in its correct place, hold it at the back and do this move: F2 U R' L F2 R L' U F2, then look again. If no edge is in its correct place, do the move once from any position, and then you will find one correct edge — hold it at the back and do the move again. After the second move, all the edges will be in their correct places, and the cube will be solved."
+        "text": "This is the final step. Look at the yellow edges: if exactly one edge is in its correct place, hold it at the back and do this move: F2 U R' L F2 R L' U F2, then look again."
       },
       {
         "title": "Check the solve and practise",
-        "text": "Congratulations — the cube is solved! Now scramble the cube again and try to solve it without looking at the guide, and each time you will get faster. If you get mixed up halfway, go back to the step you were on and start it again, and do not take the cube apart or peel off the stickers to fix it, because that teaches cheating, not solving. Learn the algorithms gradually: start with one algorithm a day, and after a week you will find your hands moving on their own."
+        "text": "Congratulations — the cube is solved! Now scramble the cube again and try to solve it without looking at the guide, and each time you will get faster."
       }
     ],
     "stepImages": [
@@ -520,27 +520,27 @@
     "faqEn": [
       {
         "q": "How long will my first solve take?",
-        "a": "Usually one to two hours, and that is completely normal. Most of the time goes into understanding the moves and into the white cross and white corners steps. After your first successful solve, the second one is much faster, and after a week of practice you may solve the cube in under ten minutes."
+        "a": "Usually one to two hours, and that is completely normal. Most of the time goes into understanding the moves and into the white cross and white corners steps."
       },
       {
         "q": "Do I have to memorise the algorithms, or can I read them from paper?",
-        "a": "In your first solve, reading them from paper is completely fine — write them down in front of you. With repetition you will memorise them without effort, because your hands will get used to the movements. Start with one algorithm a day, and do not try to learn all the algorithms in a single day."
+        "a": "In your first solve, reading them from paper is completely fine — write them down in front of you. With repetition you will memorise them without effort, because your hands will get used to the movements."
       },
       {
         "q": "What is the difference between the beginner's method and the experts' method?",
-        "a": "The beginner's method solves the cube layer by layer with a few easy algorithms, and gets you a solve in minutes. The famous experts' method is called CFOP: it solves the first two layers together and uses about 78 algorithms, and experts can solve in under 20 seconds. Learn the beginner's method well first, then move to CFOP if you want speed."
+        "a": "The beginner's method solves the cube layer by layer with a few easy algorithms, and gets you a solve in minutes. The famous experts' method is called CFOP: it solves the first two layers together and uses about 78 algorithms, and experts can solve in under 20 seconds."
       },
       {
         "q": "My cube turns stiffly. What can I do?",
-        "a": "Cheap or old cubes really do turn stiffly. You can put a drop of silicone lubricant made for cubes on the inner pieces and turn the cube several times to spread it. If you buy a new cube, choose one described as fast or magnetic — the difference in smoothness is huge."
+        "a": "Cheap or old cubes really do turn stiffly. You can put a drop of silicone lubricant made for cubes on the inner pieces and turn the cube several times to spread it."
       },
       {
         "q": "I did all the steps but the cube is not solved. What went wrong?",
-        "a": "The most common cause is a mistake in a single letter of an algorithm, or turning the cube halfway through without noticing. The fix: go back to the last step you were sure was correct, and do it again slowly while reading every letter. If you cannot find the mistake, scramble the cube and start again — the second attempt usually works."
+        "a": "The most common cause is a mistake in a single letter of an algorithm, or turning the cube halfway through without noticing. The fix: go back to the last step you were sure was correct, and do it again slowly while reading every letter."
       }
     ],
     "tipsAr": "اتدرب على كل خطوة لوحدها قبل ما تنقل للي بعدها: اعمل الصليب الأبيض عشر مرات لحد ما يبقى سهل، وبعدين اتدرب على الزوايا، وهكذا. استخدم مكعب بيلف بسهولة، لأن المكعب الصعب بيضيع وقتك وطاقتك في اللف بدل التفكير. علّم حد تاني الطريقة بعد ما تتعلمها، لأن الشرح بيثبّت المعلومة في دماغك أكتر من أي مذاكرة. ولو حسيت إنك زهقت، سيب المكعب وارجع له بعد شوية، ومتخليش الإحباط يوقفك، كل اللي حلوه قبلك عدّوا بنفس اللحظة دي.",
-    "tipsEn": "Practise each step on its own before moving to the next one: make the white cross ten times until it feels easy, then practise the corners, and so on. Use a cube that turns smoothly, because a stiff cube wastes your time and energy on turning instead of thinking. Teach the method to someone else once you have learned it, because explaining it fixes the knowledge in your mind better than any studying. And if you feel frustrated, put the cube down and come back to it later — do not let frustration stop you, because everyone who solved it before you went through exactly the same moment.",
+    "tipsEn": "Practise each step on its own before moving to the next one: make the white cross ten times until it feels easy, then practise the corners, and so on. Use a cube that turns smoothly, because a stiff cube wastes your time and energy on turning instead of thinking. Teach the method to someone else once you have learned it, because explaining it fixes the knowledge in your mind better than any studying.",
     "warningAr": null,
     "warningEn": null,
     "image": "solve-rubiks-cube.jpg"
@@ -616,43 +616,43 @@
     "stepsEn": [
       {
         "title": "Pick fresh eggs and test them",
-        "text": "Before you cook, make sure the eggs are fresh: put an egg in a glass of water — if it sinks straight to the bottom it is fresh, if it stands in the middle it is a little old but still usable, and if it floats on the surface, throw it away because it is bad. Also check the shell: it must be whole, with no cracks, and never use a cracked egg. A fresh egg has a tall, firm yolk when you crack it, while an older egg has a flat, runny yolk."
+        "text": "Before you cook, make sure the eggs are fresh: put an egg in a glass of water — if it sinks straight to the bottom it is fresh, if it stands in the middle it is a little old but still usable, and if it floats on the surface, throw it away because it is bad. Also check the shell: it must be whole, with no cracks, and never use a cracked egg."
       },
       {
         "title": "Boil eggs: start them in cold water",
-        "text": "For boiled eggs, place the eggs in a pot in a single layer without stacking them, and cover them with cold water until the water is about two centimetres above them. Starting with cold water matters, so the eggs cook gradually and the shells do not crack from the sudden heat. Put the pot on medium heat until the water boils, and leave the pot uncovered while you wait, so you can see the moment the water starts to boil."
+        "text": "For boiled eggs, place the eggs in a pot in a single layer without stacking them, and cover them with cold water until the water is about two centimetres above them. Starting with cold water matters, so the eggs cook gradually and the shells do not crack from the sudden heat."
       },
       {
         "title": "Time it for the doneness you want",
-        "text": "As soon as the water boils, turn off the heat, cover the pot, and leave the eggs in the hot water: 4 minutes for very soft eggs with a runny yolk, 6 minutes for a soft yolk you eat with a spoon, 9 minutes for hard-boiled eggs with a firm yolk, and 12 minutes for very hard-boiled eggs. The timing is the whole secret, so use a timer or your phone clock and do not guess. Every extra minute changes the yolk's texture."
+        "text": "As soon as the water boils, turn off the heat, cover the pot, and leave the eggs in the hot water: 4 minutes for very soft eggs with a runny yolk, 6 minutes for a soft yolk you eat with a spoon, 9 minutes for hard-boiled eggs with a firm yolk, and 12 minutes for very hard-boiled eggs. The timing is the whole secret, so use a timer or your phone clock and do not guess."
       },
       {
         "title": "Cool the boiled eggs and peel them easily",
-        "text": "As soon as the time is up, take the eggs out and put them straight into cold water or ice water for five minutes. Cooling them quickly stops the cooking, prevents the yolk from turning green around the edges, and makes peeling much easier. To peel, tap the egg on a hard surface to crack the shell, roll it between your hands, then peel it under a light stream of running water — the water gets under the shell and lifts it off easily."
+        "text": "As soon as the time is up, take the eggs out and put them straight into cold water or ice water for five minutes. Cooling them quickly stops the cooking, prevents the yolk from turning green around the edges, and makes peeling much easier."
       },
       {
         "title": "Fry eggs: heat the pan properly",
-        "text": "For fried eggs, put the pan on medium heat with a spoon of oil or a small knob of butter, and wait until the butter melts or the oil heats up without smoking. Medium heat is the secret: high heat burns the egg underneath before the top cooks, and low heat makes the egg stick and dry out. Crack the egg into a small bowl first, then slide it gently into the pan so the yolk does not break."
+        "text": "For fried eggs, put the pan on medium heat with a spoon of oil or a small knob of butter, and wait until the butter melts or the oil heats up without smoking. Medium heat is the secret: high heat burns the egg underneath before the top cooks, and low heat makes the egg stick and dry out."
       },
       {
         "title": "Cook fried eggs the way you like them",
-        "text": "Leave the egg in the pan without moving it, and when the white starts to turn white and set underneath, cover the pan for a minute or two so the steam cooks the top without flipping the egg. If you like a runny yolk, take the egg out when the white is fully set and the yolk is still shiny. If you like it more cooked, leave it one more minute or flip it onto the other side for a few seconds. Add salt and pepper and serve it straight away while it is hot."
+        "text": "Leave the egg in the pan without moving it, and when the white starts to turn white and set underneath, cover the pan for a minute or two so the steam cooks the top without flipping the egg. If you like a runny yolk, take the egg out when the white is fully set and the yolk is still shiny."
       },
       {
         "title": "Make creamy scrambled eggs like a restaurant",
-        "text": "Crack two or three eggs into a bowl with a pinch of salt, and beat them with a fork until the yolk and white are fully mixed. Melt a spoon of butter in a pan on low heat, pour in the eggs, and stir slowly with a wooden spoon, pulling the egg from the edges to the middle every few seconds. The secret of creamy scrambled eggs is low heat and constant stirring: lift the pan off the heat every so often so the eggs do not cook too fast, and take the eggs off the heat while they are still a little soft, because they keep cooking from their own heat."
+        "text": "Crack two or three eggs into a bowl with a pinch of salt, and beat them with a fork until the yolk and white are fully mixed. Melt a spoon of butter in a pan on low heat, pour in the eggs, and stir slowly with a wooden spoon, pulling the egg from the edges to the middle every few seconds."
       },
       {
         "title": "Make a soft filled omelette",
-        "text": "Beat two or three eggs with a pinch of salt and pepper and a small spoon of milk, and pour them into a hot pan with melted butter on medium heat. When the eggs start to set underneath, move the pan and put the filling on one half: grated cheese, chopped tomato, pepper, or mushrooms. After a minute, fold the empty half over the filled half with a spoon, leave the omelette one more minute on low heat, then slide it onto the plate in one quick movement."
+        "text": "Beat two or three eggs with a pinch of salt and pepper and a small spoon of milk, and pour them into a hot pan with melted butter on medium heat. When the eggs start to set underneath, move the pan and put the filling on one half: grated cheese, chopped tomato, pepper, or mushrooms."
       },
       {
         "title": "Serve the eggs straight away while hot",
-        "text": "Eggs are eaten hot, straight away — if they sit in the pan or on the plate for long, they cool down and lose their taste and texture. Prepare the bread, cheese and tea before you start cooking the eggs, not after they are done, so you can serve them immediately. Garnish the plate with a sprinkle of black pepper, chopped parsley, or chilli to your taste, and serve with baladi bread or toast, tomato and cucumber. Fried eggs in particular should never be reheated — the taste goes bad."
+        "text": "Eggs are eaten hot, straight away — if they sit in the pan or on the plate for long, they cool down and lose their taste and texture. Prepare the bread, cheese and tea before you start cooking the eggs, not after they are done, so you can serve them immediately."
       },
       {
         "title": "Clean the pan and pot after eating",
-        "text": "After eating, soak the pan and pot in hot soapy water for ten minutes before washing them, because egg sticks and becomes hard to remove once it dries. Wash with a soft sponge, not steel wool, to protect the non-stick coating on the pan. Dry the pan well before storing it, and if it is a cast-iron pan, rub it with a drop of oil so it does not rust. Cleaning quickly after eating keeps your tools in good shape and makes the next cooking easier."
+        "text": "After eating, soak the pan and pot in hot soapy water for ten minutes before washing them, because egg sticks and becomes hard to remove once it dries. Wash with a soft sponge, not steel wool, to protect the non-stick coating on the pan."
       }
     ],
     "stepImages": [
@@ -706,19 +706,19 @@
     "faqEn": [
       {
         "q": "How do I know if eggs are still good to eat?",
-        "a": "The water test is the easiest: an egg that sinks to the bottom is fresh, one that stands in the middle is older but still usable, and one that floats on the surface is bad — throw it away. Also smell the egg after you crack it: if it smells bad, throw it away immediately, even if it looks normal. And follow the expiry date on the box."
+        "a": "The water test is the easiest: an egg that sinks to the bottom is fresh, one that stands in the middle is older but still usable, and one that floats on the surface is bad — throw it away. Also smell the egg after you crack it: if it smells bad, throw it away immediately, even if it looks normal."
       },
       {
         "q": "Why does the yolk turn green around the edges after boiling?",
-        "a": "The green ring happens when eggs are boiled too long or left hot after boiling — it is a reaction between iron and sulphur in the egg. It is not harmful to health, but it tastes and looks bad. The fix: stick to the right time, and cool the eggs in cold water straight after boiling."
+        "a": "The green ring happens when eggs are boiled too long or left hot after boiling — it is a reaction between iron and sulphur in the egg. It is not harmful to health, but it tastes and looks bad."
       },
       {
         "q": "Boiled eggs are hard to peel. What is the fix?",
-        "a": "Very fresh eggs are harder to peel than eggs that are a few days old, because the inner membrane sticks to the shell. Use eggs that are 5 to 7 days old for boiling, cool them in ice water after boiling, and peel them under running water. Adding a spoon of vinegar to the water while boiling can help too."
+        "a": "Very fresh eggs are harder to peel than eggs that are a few days old, because the inner membrane sticks to the shell. Use eggs that are 5 to 7 days old for boiling, cool them in ice water after boiling, and peel them under running water."
       },
       {
         "q": "Can I eat raw or half-cooked eggs?",
-        "a": "Raw or undercooked eggs can carry salmonella bacteria, which causes food poisoning, especially for children, older people and pregnant women. The safest choice is for the white and yolk to be fully cooked. If you like a runny yolk, use very fresh eggs from a trusted source, and wash the shell before cracking."
+        "a": "Raw or undercooked eggs can carry salmonella bacteria, which causes food poisoning, especially for children, older people and pregnant women. The safest choice is for the white and yolk to be fully cooked."
       },
       {
         "q": "Should eggs be stored in the fridge or outside it?",
@@ -726,8 +726,193 @@
       }
     ],
     "tipsAr": "عشان سكرامبل كريمي أكتر، ضيف معلقة قشطة أو جبنة كريمي في آخر دقيقة قبل ما ترفع البيض من على النار. لو عايز البيض المقلي يطلع شكله حلو ومدوّر، استخدم حلقة معدنية أو قطّاعة دائرية في الطاسة وصب البيض جواها. جرّب تضيف للبيض أعشاب زي الزعتر أو البقدونس أو الشبت، بتغيّر الطعم تماماً. ولو عندك بيض كتير قرب يخلص تاريخه، اسلقه كله وخزّنه في التلاجة للأسبوع، أو اعمله أومليت كبير وقطّعه سندوتشات.",
-    "tipsEn": "For even creamier scrambled eggs, add a spoon of cream or cream cheese in the last minute before taking the eggs off the heat. If you want fried eggs to come out neat and round, use a metal ring or a round cutter in the pan and pour the egg inside it. Try adding herbs like thyme, parsley or dill to your eggs — they change the flavour completely. And if you have a lot of eggs nearing their expiry date, boil them all and keep them in the fridge for the week, or make one big omelette and cut it into sandwiches.",
+    "tipsEn": "For even creamier scrambled eggs, add a spoon of cream or cream cheese in the last minute before taking the eggs off the heat. If you want fried eggs to come out neat and round, use a metal ring or a round cutter in the pan and pour the egg inside it.",
     "warningAr": "البيض الني أو اللي مش مستوي كويس ممكن يكون فيه بكتيريا السالمونيلا، فمتاكلش بيض ني، ومتستخدمش بيض مكسور القشرة، واغسل إيدك بعد ما تمسك البيض الني. لو البيضة ريحتها وحشة بعد الكسر ارميها فوراً ومتجربش تطبخها.",
     "warningEn": "Raw or undercooked eggs can carry salmonella bacteria, so do not eat raw eggs, do not use eggs with cracked shells, and wash your hands after handling raw eggs. If an egg smells bad after you crack it, throw it away immediately and do not try to cook it.",
     "image": "make-eggs.jpg"
   },
+  {
+    "slug": "make-coffee",
+    "titleAr": "إزاي تعمل قهوة",
+    "titleEn": "How to Make Turkish Coffee",
+    "introAr": "القهوة التركي مش مجرد مشروب، هي عادة ومزاج وجزء من يوم ملايين الناس في مصر والوطن العربي. فنجان القهوة الصبح أو بعد الأكل أو في قعدة مع صحابك ليه طقوسه: الوش الذهبي اللي على الوش، والريحة اللي بتملا البيت، والطعم التقيل اللي بيصحصح. ورغم إن مكوناتها بسيطة جداً، مية وقهوة وسكر، الفرق بين قهوة مظبوطة وقهوة وحشة هو التفاصيل الصغيرة اللي كتير من الناس ميعرفوهاش.\n\nالقهوة التركي ليها تاريخ طويل، واتسمت تركي لأن الأتراك هم اللي نشروها في العالم بعد ما وصلتهم من اليمن. طريقتها مختلفة عن أي قهوة تانية: البن بيبقى مطحون ناعم جداً زي البودرة، وبيتغلي مع المية على نار هادية في كنكة صغيرة، وبيتقدم من غير ما يتصفى، فالبن بيرسّب في قعر الفنجان. الوش اللي على القهوة هو علامة الجودة، والقهوة من غير وش زي العروسة من غير طرحة، زي ما بيقولوا.\n\nفي الدليل ده هتتعلم القهوة التركي على أصولها: المقادير المظبوطة لكل فنجان، وإزاي تختار البن والكنكة، وخطوات التحضير على النار الهادية، وإزاي تصب الوش صح، وإزاي تظبط السكر على مزاجك. هتعرف كمان أشهر الأخطاء اللي بتبوظ القهوة، وإزاي تعمل قهوة لضيوفك زي المحترفين.",
+    "introEn": "Turkish coffee is not just a drink — it is a habit, a mood, and part of the day for millions of people in Egypt and the Arab world. A cup of coffee in the morning, after a meal, or while sitting with friends has its own rituals: the golden foam on top, the smell that fills the house, and the rich taste that wakes you up. Even though its ingredients are very simple — water, coffee and sugar — the difference between a perfect cup and a bad one is in the small details that many people do not know.\n\nTurkish coffee has a long history, and it is called Turkish because the Turks spread it around the world after it reached them from Yemen. Its method is different from any other coffee: the beans are ground extremely fine, like powder, boiled with water on low heat in a small pot called a cezve, and served without filtering, so the grounds settle at the bottom of the cup. The foam on top is the mark of quality — coffee without foam is like a bride without a veil, as the saying goes.\n\nIn this guide you will learn Turkish coffee the proper way: the exact amounts for each cup, how to choose the coffee and the pot, the steps of brewing on low heat, how to pour the foam correctly, and how to adjust the sugar to your taste. You will also learn the most common mistakes that ruin coffee, and how to make coffee for your guests like a professional.",
+    "needsAr": [
+      "قهوة تركي مطحونة ناعم جداً (طازة أفضل)",
+      "كنكة نحاس أو ستانلس صغيرة",
+      "مية باردة نضيفة",
+      "سكر حسب المزاج",
+      "فناجين قهوة صغيرة",
+      "معلقة صغيرة للتقليب",
+      "نار هادية (أصغر عين في البوتاجاز)"
+    ],
+    "needsEn": [
+      "Turkish coffee ground very finely (fresh is best)",
+      "A small copper or stainless steel cezve (coffee pot)",
+      "Clean cold water",
+      "Sugar to taste",
+      "Small coffee cups",
+      "A small spoon for stirring",
+      "Low heat (the smallest burner on the stove)"
+    ],
+    "stepsAr": [
+      {
+        "title": "اعرف المقادير المظبوطة لكل فنجان",
+        "text": "القاعدة الذهبية: لكل فنجان قهوة، معلقة صغيرة مليانة قهوة تركي + فنجان مية باردة. قيس المية بالفنجان اللي هتشرب فيه، مش بكوباية، عشان الكمية تبقى مظبوطة. لو هتعمل فنجانين، حط معلقتين قهوة وفنجانين مية، وهكذا. السكر: سادة يعني من غير سكر خالص، ومظبوط يعني معلقة صغيرة سكر، وزيادة يعني معلقتين، وسكر برّه يعني السكر بيتقدم لوحده جنب القهوة. المقادير المظبوطة هي نص النجاح."
+      },
+      {
+        "title": "اختار البن والكنكة الصح",
+        "text": "البن لازم يبقى مطحون ناعم جداً، أنعم من أي قهوة تانية، زي البودرة بالظبط. لو البن خشن القهوة هتطلع خفيفة ومفيهاش وش. اشتري البن طازة واطحنه عند العطار أو المحمصة لو تقدر، لأن البن المطحون من زمان بيفقد ريحته وطعمه. الكنكة النحاس هي الأفضل لأنها بتوزع الحرارة بالتساوي، بس الستانلس شغالة كويس برضه. المهم إن الكنكة تبقى على قد الكمية، مينفعش تعمل فنجان واحد في كنكة كبيرة."
+      },
+      {
+        "title": "حط المكونات وقلّب قبل النار",
+        "text": "حط المية الباردة في الكنكة الأول، وبعدين حط القهوة والسكر، وقلّب كويس بمعلقة صغيرة لحد ما القهوة والسكر يدوبوا تماماً في المية. التقليب ده مهم جداً ولازم يتعمل قبل ما الكنكة تتحط على النار، لأنك بعد كده مش هتقلّب تاني خالص. تأكد إن مفيش قهوة لازقة على حرف الكنكة من جوه، وامسحها بالمعلقة لو فيه."
+      },
+      {
+        "title": "حط الكنكة على نار هادية جداً",
+        "text": "حط الكنكة على أصغر عين في البوتاجاز وعلى نار هادية جداً، ومتقلبش القهوة تاني من اللحظة دي. النار الهادية هي سر القهوة المظبوطة: القهوة لازم تستوي ببطء عشان البن يطلع طعمه وريحته، والنار العالية بتغلي القهوة بسرعة وبتحرقها وبتضيّع الوش. استنى بصبر من غير ما تستعجل، القهوة المظبوطة بتاخد من 3 لـ 5 دقايق على النار الهادية."
+      },
+      {
+        "title": "راقب الوش وارفعها قبل ما تفور",
+        "text": "بعد دقيقتين أو تلاتة هتلاحظ إن الوش بدأ يطلع على السطح وحواف القهوة بدأت تغلي من الجناب. دي اللحظة الحاسمة: ارفع الكنكة من على النار قبل ما القهوة تفور، لأن الفوران بيضيّع الوش وبيخلي طعم القهوة مر ومحروق. القهوة الصح متغليش غليان كامل أبداً، هي بتترفع أول ما الوش يكتمل وتبدأ الفقاقيع تطلع من الجناب. لو فارت منك، اعملها من الأول، مفيش حل تاني."
+      },
+      {
+        "title": "وزّع الوش على الفناجين الأول",
+        "text": "قبل ما تصب القهوة، خد معلقة صغيرة ووزّع الوش اللي على سطح الكنكة على الفناجين بالتساوي، معلقة وش في كل فنجان. الخطوة دي هي اللي بتخلي كل فنجان يطلع بوش حلو، خصوصاً لما تعمل أكتر من فنجان، لأن الوش لو اتصب مع القهوة هيروح معظمه في أول فنجان وباقي الفناجين هتطلع من غير وش. الوش بيتاخد بالمعلقة برفق من على السطح من غير ما تقلّب القهوة."
+      },
+      {
+        "title": "صب القهوة ببطء على جنب الفنجان",
+        "text": "بعد ما توزع الوش، صب القهوة ببطء على جنب الفنجان، مش في النص، عشان الوش اللي حطيته يفضل على السطح وميتقلبش. صب بهدوء وبكمية متساوية في كل فنجان لو بتعمل أكتر من واحد، وصب شوية في كل فنجان وارجع تاني، عشان الكمية والتقل يبقوا متساويين. متصبش لآخر نقطة في الكنكة، سيب آخر شوية في القعر لأن فيها رواسب البن التقيلة."
+      },
+      {
+        "title": "سيب القهوة ترتاح دقيقة قبل الشرب",
+        "text": "بعد الصب، سيب الفنجان دقيقة أو دقيقتين على الترابيزة من غير ما تحركه. الفترة دي مهمة عشان البن المطحون يرسّب في قعر الفنجان، وعشان القهوة تبرد شوية لدرجة شرب مريحة. لو شربت على طول هتحس بطعم البن في بقك والقهوة هتبقى سخنة زيادة عن اللزوم. الدقيقة دي كمان بتخلي الوش يثبت على السطح ويبقى شكله أحلى."
+      },
+      {
+        "title": "قدّم القهوة مع مية وكوباية صغيرة",
+        "text": "القهوة التركي بتتقدم مع كوباية مية ساقعة صغيرة، تشربها قبل القهوة عشان تنضف بقك وتحس بطعم القهوة صح، وبعد القهوة عشان تغسل الطعم. ممكن تقدم معاها قطعة شوكولاتة صغيرة أو تمر أو ملبّس، زي ما بيعملوا في القهاوي. قدّم القهوة وهي سخنة، ولو الضيوف كتير اعملها على دفعات صغيرة بدل ما تعمل كمية كبيرة مرة واحدة، لأن القهوة الكتير في كنكة كبيرة مش بتطلع مظبوطة."
+      },
+      {
+        "title": "نضّف الكنكة والفناجين بعد الشرب",
+        "text": "بعد ما تخلص، اغسل الكنكة والفناجين على طول بميه سخنة وصابون، لأن رواسب البن بتنشف وبتلزق وبتبقى صعبة في التنضيف. لو الكنكة نحاس، نشّفها كويس بعد الغسيل عشان متصديش وتفقد لمعانها. ومتسيبش بواقي قهوة في الكنكة وتسخنها تاني، القهوة المتسخنة طعمها وحش ومفيهاش وش، اعمل قهوة جديدة كل مرة."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Know the exact amounts for each cup",
+        "text": "The golden rule: for each cup of coffee, one heaped small spoon of Turkish coffee plus one cup of cold water. Measure the water with the cup you will drink from, not with a glass, so the amount is exact."
+      },
+      {
+        "title": "Choose the right coffee and the right pot",
+        "text": "The coffee must be ground very finely, finer than any other coffee — exactly like powder. If the coffee is coarse, the drink will come out weak and without foam."
+      },
+      {
+        "title": "Put the ingredients in and stir before the heat",
+        "text": "Put the cold water in the pot first, then add the coffee and sugar, and stir well with a small spoon until the coffee and sugar dissolve completely in the water. This stirring is very important and must be done before the pot goes on the heat, because after that you will not stir again at all."
+      },
+      {
+        "title": "Put the pot on very low heat",
+        "text": "Put the pot on the smallest burner on the stove on very low heat, and do not stir the coffee again from this moment on. Low heat is the secret of proper coffee: the coffee must brew slowly so the beans release their flavour and smell, while high heat boils the coffee fast, burns it, and destroys the foam."
+      },
+      {
+        "title": "Watch the foam and take it off before it boils over",
+        "text": "After two or three minutes you will notice the foam starting to rise on the surface and the edges of the coffee starting to bubble at the sides. This is the decisive moment: take the pot off the heat before the coffee boils over, because boiling over destroys the foam and makes the coffee taste bitter and burnt. If it boils over, make it again from scratch — there is no other fix."
+      },
+      {
+        "title": "Share the foam between the cups first",
+        "text": "Before you pour the coffee, take a small spoon and share the foam from the surface of the pot equally between the cups, one spoon of foam in each cup. This step is what makes every cup come out with nice foam, especially when you make more than one cup, because if the foam is poured with the coffee, most of it will go into the first cup and the rest will have no foam."
+      },
+      {
+        "title": "Pour the coffee slowly down the side of the cup",
+        "text": "After sharing the foam, pour the coffee slowly down the side of the cup, not into the middle, so the foam you placed stays on the surface and does not mix in. Pour calmly and in equal amounts in each cup if you are making more than one — pour a little in each cup and go back again, so the amount and the strength are equal."
+      },
+      {
+        "title": "Let the coffee rest for a minute before drinking",
+        "text": "After pouring, leave the cup on the table for a minute or two without moving it. This time matters, so the ground coffee settles at the bottom of the cup, and so the coffee cools a little to a comfortable drinking temperature."
+      },
+      {
+        "title": "Serve the coffee with water and a small glass",
+        "text": "Turkish coffee is served with a small glass of cold water, which you drink before the coffee to clean your mouth and taste the coffee properly, and after it to wash the taste away. You can serve it with a small piece of chocolate, a date, or a sweet, as they do in coffee houses."
+      },
+      {
+        "title": "Clean the pot and cups after drinking",
+        "text": "When you finish, wash the pot and cups straight away with hot water and soap, because coffee residue dries and sticks and becomes hard to clean. If the pot is copper, dry it well after washing so it does not tarnish and lose its shine."
+      }
+    ],
+    "stepImages": [
+      "steps/make-coffee-step1.jpg",
+      "make-coffee.jpg",
+      "steps/make-coffee-step3.jpg",
+      "steps/make-coffee-step4.jpg",
+      "steps/make-coffee-step5.jpg",
+      "steps/make-coffee-step6.jpg",
+      "steps/make-coffee-step7.jpg",
+      "steps/make-coffee-step8.jpg",
+      "steps/make-coffee-step9.jpg",
+      "steps/make-coffee-step10.jpg"
+    ],
+    "mistakesAr": [
+      "التقليب بعد ما الكنكة تتحط على النار: التقليب بعد بدء التسخين بيضيّع الوش وبيخلي القهوة تطلع من غير وش خالص. قلّب مرة واحدة بس قبل النار، وبعدين سيبها في حالها.",
+      "النار العالية والاستعجال: النار العالية بتغلي القهوة بسرعة وبتحرق البن وبتضيّع الطعم والريحة. النار الهادية والصبر هما السر، حتى لو القهوة خدت خمس دقايق.",
+      "سيب القهوة تفور: الفوران بيضيّع الوش وبيبهدل البوتاجاز وطعم القهوة بيبقى مر. راقب الكنكة من أول ما الوش يبدأ يطلع، وارفعها قبل الفوران بلحظة.",
+      "مقادير غلط: قهوة كتير بتخليها تقيلة ومرة، وقهوة قليلة بتخليها خفيفة زي المية. التزم بالقاعدة: معلقة مليانة لكل فنجان، وقيس المية بالفنجان نفسه.",
+      "صب القهوة كلها مرة واحدة في أول فنجان: لما تعمل أكتر من فنجان، صب شوية في كل فنجان وارجع تاني، عشان التقل يبقى متساوي. أول فنجان هيطلع تقيل وآخر فنجان خفيف لو صبيت كل فنجان مرة واحدة."
+    ],
+    "mistakesEn": [
+      "Stirring after the pot is on the heat: stirring once heating has started destroys the foam and leaves the coffee with no foam at all.",
+      "High heat and rushing: high heat boils the coffee fast, burns the beans, and ruins the taste and the smell. Low heat and patience are the secret, even if the coffee takes five minutes.",
+      "Letting the coffee boil over: boiling over destroys the foam, makes a mess of the stove, and makes the coffee taste bitter.",
+      "Wrong amounts: too much coffee makes it heavy and bitter, too little makes it weak like water. Stick to the rule: one heaped spoon per cup, and measure the water with the cup itself.",
+      "Pouring all the coffee at once into the first cup: when you make more than one cup, pour a little into each cup and go back again, so the strength is equal."
+    ],
+    "faqAr": [
+      {
+        "q": "إيه الفرق بين القهوة السادة والمظبوط والزيادة؟",
+        "a": "السادة يعني من غير سكر خالص، والمظبوط يعني معلقة صغيرة سكر لكل فنجان، والزيادة يعني معلقتين سكر لكل فنجان. وفي كمان سكر برّه، يعني القهوة بتتعمل سادة والسكر بيتقدم لوحده جنب الفنجان. كل واحد ليه مزاجه، والمظبوط هو الأشهر في مصر."
+      },
+      {
+        "q": "ليه القهوة بتطلع من غير وش؟",
+        "a": "أشهر الأسباب: البن مش مطحون ناعم كفاية، أو النار عالية، أو القهوة فارت، أو إنك قلّبت بعد ما حطيت الكنكة على النار، أو البن قديم. عشان وش حلو: بن طازة مطحون ناعم جداً، نار هادية، متقلبش بعد النار، وارفع الكنكة قبل ما تفور."
+      },
+      {
+        "q": "ممكن أعمل قهوة تركي في كنكة كهربا؟",
+        "a": "أيوه، فيه كنك كهربا مخصصة للقهوة التركي وبتشتغل كويس، وبتفصل لوحدها قبل الفوران. بس النتيجة مش زي الكنكة النحاس على النار الهادية بالظبط، لأن التحكم في الحرارة أقل. لو هتستخدم كنكة كهربا، حط نفس المقادير ومتسيبهاش تغلي."
+      },
+      {
+        "q": "القهوة التركي فيها كافيين قد إيه؟",
+        "a": "فنجان القهوة التركي الصغير فيه كافيين أقل من فنجان القهوة الأمريكية الكبير، لأن الكمية أصغر، بس تركيزه أعلى لأن البن مطحون ناعم والقهوة مش متصفية. لو بتشرب قهوة كتير في اليوم، خد بالك من الكمية، ومتشربش قهوة قبل النوم بساعات."
+      },
+      {
+        "q": "ليه لازم أشرب مية مع القهوة؟",
+        "a": "المية بتتنضف بقك قبل القهوة عشان تحس بطعمها صح، وبعد القهوة عشان تغسل بقايا البن من بقك. دي عادة قديمة من أيام القهاوي، والمية كمان بتعوّض جسمك عن المية اللي القهوة بتخليه يفقدها، لأن القهوة مدرّة للبول."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "What is the difference between plain, medium and sweet coffee?",
+        "a": "Plain means no sugar at all, medium means one small spoon of sugar per cup, and sweet means two spoons of sugar per cup. There is also sugar on the side, which means the coffee is made plain and the sugar is served separately next to the cup."
+      },
+      {
+        "q": "Why does my coffee come out without foam?",
+        "a": "The most common reasons: the coffee is not ground finely enough, the heat is too high, the coffee boiled over, you stirred after putting the pot on the heat, or the coffee is old. For good foam: use fresh, very finely ground coffee, low heat, do not stir after the heat, and take the pot off before it boils over."
+      },
+      {
+        "q": "Can I make Turkish coffee in an electric pot?",
+        "a": "Yes, there are electric pots made for Turkish coffee and they work well, and they switch themselves off before boiling over. But the result is not exactly the same as a copper pot on low heat, because you have less control over the temperature."
+      },
+      {
+        "q": "How much caffeine is in Turkish coffee?",
+        "a": "A small cup of Turkish coffee has less caffeine than a large cup of American coffee, because the amount is smaller, but its concentration is higher because the beans are ground very fine and the coffee is not filtered. If you drink a lot of coffee during the day, watch the amount, and do not drink coffee in the hours before bed."
+      },
+      {
+        "q": "Why should I drink water with the coffee?",
+        "a": "The water cleans your mouth before the coffee so you taste it properly, and after the coffee to wash the coffee grounds out of your mouth. It is an old habit from the coffee-house days, and the water also replaces the water that coffee makes your body lose, because coffee is a diuretic."
+      }
+    ],
+    "tipsAr": "جرّب تحط حبة هيل (حبهان) مطحونة مع البن، بتدي ريحة وطعم مميز، وهي عادة مشهورة في القهوة العربي والتركي. لو بتحب القهوة تقيلة، زوّد نص معلقة قهوة لكل فنجان بدل معلقة كاملة، عشان متبقاش مرة. اشتري البن حبوب واطحنه طازة كل مرة لو تقدر، الفرق في الريحة والطعم كبير جداً. ولو عندك ضيوف ومش عارف مزاج كل واحد، اعمل القهوة سادة وقدّم السكر لوحده، كل واحد يحط على مزاجه.",
+    "tipsEn": "Try adding a little ground cardamom to the coffee — it gives a special smell and taste, and it is a famous habit in Arabic and Turkish coffee.",
+    "warningAr": "القهوة فيها كافيين، فمتشربش كميات كبيرة في اليوم، ومتشربش قهوة قبل النوم بست ساعات على الأقل. الحوامل ومرضى الضغط والقلب لازم يستشيروا الدكتور عن كمية القهوة المناسبة ليهم. ومتسيبش الكنكة على النار من غير مراقبة أبداً، القهوة ممكن تفور في ثواني وتبهدل البوتاجاز.",
+    "warningEn": "Coffee contains caffeine, so do not drink large amounts during the day, and do not drink coffee for at least six hours before bed. Pregnant women and people with blood pressure or heart conditions should ask a doctor about the right amount of coffee for them. And never leave the pot on the heat unwatched — coffee can boil over in seconds and make a mess of the stove.",
+    "image": "make-coffee.jpg"
+  }
+]

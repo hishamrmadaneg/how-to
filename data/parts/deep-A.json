@@ -1,0 +1,842 @@
+[
+  {
+    "slug": "replace-broken-faucet",
+    "titleAr": "إزاي تغيّر حنفية بايظة",
+    "titleEn": "How to Replace a Broken Faucet",
+    "introAr": "الحنفية اللي بتنقّط طول اليوم مش بس مزعجة، دي بتضيع مية كتير على الفاضي وبتزود فاتورة المية وبتعمل بقع وصدأ حوالين الحوض. كتير من الناس بيفتكروا إن تغيير الحنفية شغل سباك وبس، لكن الحقيقة إنها من أسهل شغلانات البيت لو عندك العدة الصح وعرفت الخطوات بالترتيب. معظم الحنفيات بتتركب بنفس الطريقة، سواء حنفية مطبخ أو حمام، والفرق بس في الشكل والمقاس.\n\nفي الدليل ده هتتعلم إزاي تغير حنفية بايظة خطوة بخطوة، من قفل المية لحد اختبار الحنفية الجديدة والتأكد إن مفيش أي تسريب. هتعرف كمان إزاي تختار الحنفية الصح من المحل، وإيه الأخطاء اللي بتخلي الحنفية الجديدة تنقّط من أول يوم. كل اللي محتاجه ساعة من وقتك وشوية عدة بسيطة موجودة في أغلب البيوت.\n\nقبل ما تبدأ، افتكر القاعدة الذهبية: اقفل المية الأول، ومتستعجلش. لو في أي خطوة حسيت إن حاجة مش راضية تتفك أو المحبس نفسه بايظ، وقف واستدعي سباك بدل ما تكسر ماسورة وتحوّل شغلانة بسيطة لمشكلة كبيرة.",
+    "introEn": "A faucet that drips all day is not just annoying. It wastes a surprising amount of water, raises your water bill, and leaves stains and rust around the sink. Many people think replacing a faucet is a plumber-only job, but it is actually one of the easiest home repairs once you have the right tools and know the steps in order.\n\nIn this guide you will learn how to replace a broken faucet step by step, from shutting off the water to testing the new faucet and making sure there are no leaks. You will also learn how to choose the right replacement at the shop, and which mistakes make a brand-new faucet start dripping on its very first day. All you need is about an hour of your time and a few basic tools.\n\nBefore you start, remember the golden rule: turn the water off first, and do not rush. If at any step something will not come loose, or the shut-off valve itself is broken, stop and call a plumber instead of forcing a pipe and turning a simple job into a big problem.",
+    "needsAr": [
+      "حنفية جديدة بنفس مقاس القديمة",
+      "مفتاح إنجليزي",
+      "مفتاح حوض (باسين رينش) لو المكان ضيق",
+      "شريط تيفلون",
+      "دلو صغير أو طشت",
+      "فوط قديمة أو إسفنج",
+      "مفك",
+      "جوانتي شغل",
+      "كشاف أو لمبة موبايل",
+      "منظف ومية لتنضيف مكان الحنفية"
+    ],
+    "needsEn": [
+      "A new faucet the same size as the old one",
+      "An adjustable wrench",
+      "A basin wrench if the space is tight",
+      "Teflon tape",
+      "A small bucket or basin",
+      "Old towels or a sponge",
+      "A screwdriver",
+      "Work gloves",
+      "A flashlight or your phone light",
+      "Cleaner and water to clean the faucet area"
+    ],
+    "stepsAr": [
+      {
+        "title": "اقفل المية الأول",
+        "text": "قبل أي حاجة، اقفل محبس المية اللي تحت الحوض. المحبس ده بيبقى على شكل مقبض صغير في الماسورة اللي داخلة للحنفية، ولفّه مع عقارب الساعة لحد ما يقفل تماماً. لو مفيش محبس تحت الحوض، أو لو المحبس بايظ ومش بيقفل، اقفل المحبس العمومي بتاع الشقة كلها. بعد ما تقفل، افتح الحنفية عشان تتأكد إن المية وقفت فعلاً، ولو لسه بتنزل يبقى المحبس مش قافل كويس ولازم تتصرف قبل ما تكمل."
+      },
+      {
+        "title": "جهّز المكان والعدة",
+        "text": "فضّي اللي تحت الحوض وحط دلو صغير وفوط قديمة على الأرض عشان المية اللي هتنزل من الخراطيم. جهّز كل العدة جنبك قبل ما تبدأ، لأنك مش هتعرف تطلع تجيب حاجة وإيدك مبلولة. خد صورة بالموبايل لتوصيلات الخراطيم من تحت الحوض قبل ما تفك أي حاجة، الصورة دي هتسهل عليك التركيب بعدين وتعرفك خرطوم السخن من خرطوم البارد. البس الجوانتي لو هتشتغل في مكان ضيق أو فيه حواف معدنية حادة."
+      },
+      {
+        "title": "فرّغ المية اللي في المواسير",
+        "text": "افتح الحنفية القديمة على الآخر، السخن والبارد، عشان المية اللي محبوسة في المواسير تنزل. سيبها مفتوحة دقيقة لحد ما المية تقف خالص، وبعدين اقفلها تاني. الخطوة دي مهمة عشان لما تفك الخراطيم متتفاجئش بمية كتير نازلة عليك وعلى الأرض. لو الحنفية بتنقط بس ومش بتفتح كويس، جرّب تفتحها على قد ما تقدر، وأي مية تفضل في الخراطيم الدلو اللي تحت الحوض هيستقبلها."
+      },
+      {
+        "title": "فكّ الخراطيم من تحت الحوض",
+        "text": "من تحت الحوض هتلاقي خرطومين متوصلين بالحنفية، واحد للسخن وواحد للبارد. فكّ كل خرطوم بالمفتاح الإنجليزي، ولف عكس عقارب الساعة، وحط الدلو تحتهم عشان المية اللي جواهم تنزل فيه. خلّي بالك وانت بتفك إن الخراطيم دي ممكن تكون قديمة وناشفة، فمتشدش عليها بعنف عشان متتكسرش. لو الخرطوم شكله بايظ أو متشقق، اشتري خراطيم جديدة مع الحنفية الجديدة، لأن خرطوم قديم بايظ هيعمل تسريب حتى لو الحنفية نفسها سليمة."
+      },
+      {
+        "title": "فكّ صواميل تثبيت الحنفية",
+        "text": "الحنفية متثبتة من تحت الحوض بصواميل كبيرة على جسمها. المكان ده ضيق ومش مريح، وهنا بييجي دور مفتاح الحوض اللي دراعه طويل وبيوصل للمكان الضيق. فكّ الصواميل عكس عقارب الساعة لحد ما تتحرر، ولو الصامولة مصدية ومش راضية تتحرك، رش عليها شوية زيت مزيل صدأ وسيبها عشر دقايق. متستخدمش قوة زيادة عن اللزوم، لأنك ممكن تكسر الحوض نفسه، خصوصاً لو حوض سيراميك أو رخام."
+      },
+      {
+        "title": "شيل الحنفية القديمة ونضّف مكانها",
+        "text": "بعد ما تفك الصواميل والخراطيم، ارفع الحنفية القديمة من فوق الحوض وشيلها. هتلاقي تحتها ترسبات جير وصدأ وبقايا جوان قديم، نضّف المكان كويس بإسفنجة ومنظف لحد ما السطح يبقى نضيف وجاف. التنضيف ده مش رفاهية، لأن أي رواسب تحت الحنفية الجديدة هتمنع الجوان يقفل كويس وهتعمل تسريب. قيس فتحة الحوض وتأكد إن الحنفية الجديدة مقاسها مظبوط عليها قبل ما تركبها، وقارنها بالقديمة."
+      },
+      {
+        "title": "ركّب الحنفية الجديدة وثبّتها",
+        "text": "حط الجوان المطاطي اللي جاي مع الحنفية الجديدة في مكانه، ودخل جسم الحنفية في فتحة الحوض من فوق. من تحت الحوض، ركّب الصواميل وشدّها بالتبادل، يعني شد شوية من اليمين وشوية من الشمال، عشان الحنفية تقعد مستوية مش مايلة. شد بإيدك الأول لحد ما تحس إنها مسكت، وبعدين كمّل بالمفتاح لحد ما تثبت من غير ما تبالغ في الشد. الشد الزيادة ممكن يكسر الجوان أو يشقق الحوض، والشد القليل هيخلي الحنفية تتحرك وتسرب."
+      },
+      {
+        "title": "لفّ التيفلون واربط الخراطيم",
+        "text": "قبل ما تربط الخراطيم، لف شريط التيفلون على سن الوصلات المعدنية، من خمس لسبع لفات في اتجاه عقارب الساعة، يعني في نفس اتجاه الربط. التيفلون ده بيملا الفراغات الصغيرة بين السن والسن وبيمنع التسريب، وهو رخيص وموجود في أي محل أدوات صحية. اربط خرطوم السخن في مكانه وخرطوم البارد في مكانه حسب الصورة اللي خدتها في الأول، وشد بالمفتاح باعتدال. لو خرطوم السخن والبارد اتبدلوا، الحنفية هتشتغل عادي بس السخن هيبقى مكان البارد، فخد بالك من الترتيب."
+      },
+      {
+        "title": "افتح المية بالتدريج واختبر",
+        "text": "افتح المحبس اللي تحت الحوض بالتدريج، مش مرة واحدة، وراقب كل الوصلات من تحت الحوض بعينك وإيدك. لو لقيت نقطة مية بتنزل، اقفل المحبس تاني وشد الوصلة دي شوية، أو زود لفة تيفلون لو لسه بتسرب. بعد ما تتأكد إن مفيش تسريب من تحت، افتح الحنفية من فوق وسيب المية تنزل دقيقة عشان تخرج أي هوا أو رواسب من المواسير. المية ممكن تنزل معكرة في الأول، وده طبيعي وبيروح بعد شوية."
+      },
+      {
+        "title": "الاختبار الأخير ونضافة الفلتر",
+        "text": "فكّ المصفاة الصغيرة اللي في آخر الحنفية، اللي اسمها الإيريتور، ونضّفها من أي رواسب أو رمل دخل من المواسير أثناء الشغل، وبعدين ركّبها تاني. جرّب الحنفية سخن وبارد، وافتحها واقفلها كذا مرة وتأكد إنها بتقفل تماماً من غير تنقيط. بص تحت الحوض مرة أخيرة بعد خمس دقايق، لأن التسريب البطيء ممكن ميبانش في أول لحظة. لو كل حاجة تمام، شيل العدة ونضف المكان، ومبروك الحنفية الجديدة."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Shut the water off first",
+        "text": "Before anything else, close the water valve under the sink. It is a small handle on the pipe that feeds the faucet, and you turn it clockwise until it stops completely. If there is no valve under the sink, or if the valve is broken, shut off the main valve for the whole home. Then open the faucet to make sure the water has really stopped."
+      },
+      {
+        "title": "Prepare the area and the tools",
+        "text": "Clear everything out from under the sink and put a small bucket and old towels on the floor to catch the water that will come out of the hoses. Lay out all your tools beside you before you start, because you will not want to go looking for something with wet hands. Take a photo of the hose connections before you disconnect anything, so you know which hose is hot and which is cold."
+      },
+      {
+        "title": "Drain the water from the pipes",
+        "text": "Open the old faucet fully, both hot and cold, so the water trapped in the pipes can run out. Leave it open for a minute until the water stops completely, then close it again. This step matters because when you disconnect the hoses you will not be surprised by water pouring onto you and the floor."
+      },
+      {
+        "title": "Disconnect the supply hoses",
+        "text": "Under the sink you will find two hoses connected to the faucet, one for hot water and one for cold. Undo each hose with the adjustable wrench, turning counter-clockwise, and hold the bucket underneath so the water inside drains into it. Be careful, because old hoses can be stiff and brittle. If a hose looks damaged or cracked, buy new hoses along with the new faucet."
+      },
+      {
+        "title": "Undo the mounting nuts",
+        "text": "The faucet is held in place from under the sink by large nuts on its body. That space is cramped and awkward, and this is where a basin wrench earns its keep, because its long handle reaches into the tight spot. Turn the nuts counter-clockwise until they come free. If a nut is rusted and will not move, spray it with penetrating oil and leave it for ten minutes."
+      },
+      {
+        "title": "Remove the old faucet and clean the area",
+        "text": "Once the nuts and hoses are off, lift the old faucet out of the sink from above. Underneath it you will find limescale, rust, and the remains of the old gasket, so clean the area well with a sponge and cleaner until the surface is clean and dry. This cleaning is not optional, because any residue under the new faucet will stop the gasket from sealing properly and will cause a leak."
+      },
+      {
+        "title": "Fit the new faucet and secure it",
+        "text": "Place the rubber gasket that came with the new faucet in position, and push the faucet body down through the hole in the sink from above. From underneath, fit the nuts and tighten them alternately, a little on the right and a little on the left, so the faucet sits level and does not tilt. Tighten by hand first, then finish with the wrench until it is firm without overdoing it."
+      },
+      {
+        "title": "Wrap Teflon tape and connect the hoses",
+        "text": "Before connecting the hoses, wrap Teflon tape around the metal threads, five to seven turns clockwise, which is the same direction as tightening. The tape fills the tiny gaps between the threads and prevents leaks. Connect the hot hose to its place and the cold hose to its place, following the photo you took at the start, and tighten them with the wrench in moderation."
+      },
+      {
+        "title": "Turn the water on slowly and test",
+        "text": "Open the valve under the sink gradually, not all at once, and watch every connection under the sink with your eyes and your hand. If you see a drip, close the valve again and tighten that connection a little more, or add another turn of Teflon tape. Once you are sure there is no leak underneath, open the faucet and let the water run for a minute to flush out air and debris."
+      },
+      {
+        "title": "Final test and cleaning the filter",
+        "text": "Unscrew the small strainer at the tip of the faucet, called the aerator, and clean out any sediment or sand that entered the pipes during the work, then screw it back on. Test the faucet on hot and cold, open and close it several times, and make sure it shuts off completely without dripping. Look under the sink one last time after five minutes, because a slow leak may not show up at first."
+      }
+    ],
+    "stepImages": [
+      "steps/replace-broken-faucet-step1.jpg",
+      "steps/replace-broken-faucet-step2.jpg",
+      "steps/replace-broken-faucet-step3.jpg",
+      "steps/replace-broken-faucet-step4.jpg",
+      "steps/replace-broken-faucet-step5.jpg",
+      "replace-broken-faucet.jpg",
+      "steps/replace-broken-faucet-step7.jpg",
+      "steps/replace-broken-faucet-step8.jpg",
+      "steps/replace-broken-faucet-step9.jpg",
+      "steps/replace-broken-faucet-step10.jpg"
+    ],
+    "mistakesAr": [
+      "نسيان قفل المية قبل الفك: دي أشهر غلطة وبتغرق المطبخ في ثواني. دايماً اقفل المحبس وجرب افتح الحنفية تتأكد إن المية وقفت قبل ما تفك أي وصلة.",
+      "شراء حنفية بمقاس غلط: الحنفية اللي فتحتها أوسع أو أضيق من فتحة الحوض مش هتركب صح. خد القديمة معاك للمحل أو قيس الفتحة والمسافة بين الخراطيم قبل ما تشتري.",
+      "الشد الزيادة على الصواميل: الشد بعنف بيكسر الجوان المطاطي وبيشقق الحوض. شد باعتدال لحد ما الحنفية تثبت، ولو سربت شد ربع لفة زيادة بس.",
+      "نسيان التيفلون أو لفه في الاتجاه الغلط: من غير تيفلون الوصلات هتسرب حتى لو شديتها كويس. لفه في اتجاه عقارب الساعة، نفس اتجاه الربط، عشان ميتفكش وانت بتربط."
+    ],
+    "mistakesEn": [
+      "Forgetting to shut off the water before disconnecting: this is the most common mistake and it can flood a kitchen in seconds. Always close the valve and open the faucet to confirm the water has stopped before you undo any connection.",
+      "Buying a faucet of the wrong size: a faucet whose base is wider or narrower than the sink hole will not fit properly. Take the old one with you to the shop, or measure the hole before you buy.",
+      "Over-tightening the nuts: forcing them crushes the rubber gasket and can crack the sink. Tighten moderately until the faucet is firm, and if it leaks, add just a quarter turn more.",
+      "Skipping the Teflon tape or wrapping it the wrong way: without tape the joints will leak even if you tighten them well. Wrap it clockwise, the same direction as tightening, so it does not unwind as you screw the fitting on."
+    ],
+    "faqAr": [
+      {
+        "q": "تغيير الحنفية بياخد وقت قد إيه؟",
+        "a": "لأول مرة، من ساعة لساعة ونص بالراحة، ومعظم الوقت بيروح في فك الصواميل المصّدية والتنضيف. لو الحنفية قديمة جداً والصواميل قافشة، ممكن تاخد وقت أطول، وده طبيعي. متستعجلش، لأن الاستعجال هو اللي بيعمل الكسور والتسريب."
+      },
+      {
+        "q": "لازم أغير الخراطيم مع الحنفية؟",
+        "a": "مش لازم لو الخراطيم سليمة ومرنة ومفيهاش تشققات أو صدأ على الوصلات. بس لو عمرها أكتر من خمس سنين أو شكلها ناشف ومتشقق، غيرها مع الحنفية. الخرطوم الجديد رخيص، وتغييره دلوقتي أرخص بكتير من تسريب يغرق المطبخ بعد شهرين."
+      },
+      {
+        "q": "الحنفية الجديدة بتنقط بعد التركيب، أعمل إيه؟",
+        "a": "الأول حدد مكان التنقيط: لو من تحت الحوض يبقى وصلة محتاجة شد أو تيفلون زيادة. لو من بوز الحنفية نفسها، ممكن يكون فيه رواسب في الإيريتور أو الجوان الداخلي مش قاعد صح. فك الإيريتور ونضفه، ولو المشكلة فضلت والحنفية جديدة، رجعها للمحل لأن ممكن يكون فيها عيب تصنيع."
+      },
+      {
+        "q": "إمتى أستدعي سباك بدل ما أعملها بنفسي؟",
+        "a": "استدعي سباك لو المحبس العمومي أو محبس الحوض بايظ ومش بيقفل المية، أو لو الصواميل مصدية ومش راضية تتفك خالص، أو لو المواسير نفسها قديمة ومتآكلة. كمان لو الحوض سيراميك وانت خايف يتكسر، السباك عنده العدة والخبرة اللي تخليه يشتغل بأمان."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long does replacing a faucet take?",
+        "a": "For a first timer, about one to one and a half hours at a relaxed pace. Most of the time goes to undoing rusted nuts and cleaning. If the faucet is very old and the nuts are seized, it can take longer, and that is normal."
+      },
+      {
+        "q": "Do I have to replace the hoses with the faucet?",
+        "a": "Not if the hoses are sound, flexible, and free of cracks or rust on the fittings. But if they are more than five years old, or they look stiff and cracked, replace them with the faucet."
+      },
+      {
+        "q": "The new faucet drips after installation. What do I do?",
+        "a": "First find where the drip comes from. If it is under the sink, a joint needs tightening or more Teflon tape. If it drips from the spout itself, there may be debris in the aerator."
+      },
+      {
+        "q": "When should I call a plumber instead of doing it myself?",
+        "a": "Call a plumber if the main valve or the under-sink valve is broken and will not shut the water off, if the nuts are rusted solid and will not move at all, or if the pipes themselves are old and corroded. If the sink is ceramic and you are afraid of cracking it, a plumber has the tools and experience to work safely."
+      }
+    ],
+    "tipsAr": "خد الحنفية القديمة معاك وانت بتشتري الجديدة عشان المقاس يبقى مظبوط، وقيس المسافة بين فتحات الخراطيم. اختار حنفية من خامة تقيلة ومعدن حقيقي مش بلاستيك مطلي، لأنها بتعيش أطول بكتير. قبل التركيب، اقرأ الكتالوج اللي جاي مع الحنفية، لأن كل موديل ليه تفصيلة صغيرة مختلفة. وحط فوطة تحت الحوض طول ما انت شغال، ونضف مكانك أول بأول عشان متزحلقش في المية. لو الحنفية الجديدة فيها فلتر إيريتور، نضفه كل شهرين عشان ضغط المية يفضل قوي.",
+    "tipsEn": "Take the old faucet with you when buying the new one so the size matches. Choose a faucet made of heavy, real metal rather than coated plastic, because it lasts much longer. Read the leaflet that comes with the faucet before installing, because every model has its own small detail. Clean the aerator filter every two months so the water pressure stays strong.",
+    "warningAr": "اقفل المية قبل ما تفك أي حاجة، ومتشتغلش أبداً والمحبس مفتوح. لو المحبس بايظ ومش بيقفل المية، اقفل المحبس العمومي واستدعي سباك، ومتحاولش تفك وصلة والمية ضاغطة فيها. لو شفت صدأ كتير أو مواسير متآكلة، وقف الشغل واستدعي متخصص، لأن ماسورة مكسورة ممكن تغرق الشقة في دقايق.",
+    "warningEn": "Shut the water off before you undo anything, and never work with the valve open. If the valve is broken and will not shut the water off, close the main valve and call a plumber, and never undo a connection while the water is still pressurised in it. If you see a lot of rust or corroded pipes, stop the work and call a professional, because a broken pipe can flood a home in minutes.",
+    "image": "replace-broken-faucet.jpg"
+  },
+  {
+    "slug": "change-light-bulb",
+    "titleAr": "إزاي تغيّر لمبة محروقة بأمان",
+    "titleEn": "How to Change a Burnt-Out Light Bulb Safely",
+    "introAr": "تغيير لمبة محروقة من أبسط شغلانات البيت، ومع ذلك هي من أكتر الشغلانات اللي بتحصل فيها إصابات بسيطة زي الحروق أو الصدمة الكهربائية، وكلها بتحصل بسبب الاستعجال أو نسيان خطوة أمان واحدة. اللمبة نفسها رخيصة والتبديل بياخد دقايق، بس الفرق بين تبديل آمن وتبديل خطر هو شوية ترتيب وانتباه. اللمبة السخنة ممكن تحرق إيدك، والدواية اللي فيها كهربا ممكن تكهربك لو لمستها غلط.\n\nفي الدليل ده هتتعلم الطريقة الصح لتغيير أي لمبة في البيت، من لمبات السقف العالية لحد لمبات الأباجورات ولمبات الحمام. هتعرف إزاي تختار اللمبة الصح قبل ما تشتري، وإزاي تفك المحروقة وتركب الجديدة من غير ما تكسرها، وإمتى المشكلة تبقى أكبر من لمبة وتحتاج كهربائي. الدليل ده للمبتدئين تماماً، ومش محتاج أي خبرة سابقة.\n\nالقاعدة اللي تمشي عليها دايماً: اطفي النور الأول، واستنى اللمبة تبرد، ومتلمسش أي حاجة بإيد مبلولة. ولو اللمبة اتكسرت في الدواية أو شفت سلك مكشوف، متكملش بنفسك واستدعي كهربائي.",
+    "introEn": "Changing a burnt-out light bulb is one of the simplest jobs in the home, yet it is also one of the jobs where small injuries happen most often, like burns or an electric shock, and they almost always come from rushing or skipping one safety step. The bulb itself is cheap and the swap takes minutes, but the difference between a safe change and a dangerous one is a little order and attention. A hot bulb can burn your hand, and a live socket can give you a shock if you touch it the wrong way.\n\nIn this guide you will learn the right way to change any bulb in the home, from high ceiling lights to table lamps and bathroom lights. You will learn how to pick the right bulb before you buy it, how to remove the burnt one and fit the new one without breaking it, and when the problem is bigger than a bulb and needs an electrician. This guide is for complete beginners and needs no previous experience.\n\nThe rule to follow every time is simple: switch the light off first, wait for the bulb to cool down, and never touch anything with wet hands. If a bulb breaks off in the socket, or you see exposed wiring, do not continue on your own. Call an electrician.",
+    "needsAr": [
+      "لمبة جديدة بنفس القاعدة والوات",
+      "كرسي ثابت أو سلم صغير",
+      "فوطة قماش جافة",
+      "جوانتي قماش لو اللمبة سخنة",
+      "كشاف أو لمبة موبايل لو المكان ضلمة"
+    ],
+    "needsEn": [
+      "A new bulb with the same base and wattage",
+      "A stable chair or a small step ladder",
+      "A dry cloth",
+      "Cloth gloves if the bulb is hot",
+      "A flashlight or your phone light if the room is dark"
+    ],
+    "stepsAr": [
+      {
+        "title": "اطفي النور وافصل الكهربا",
+        "text": "اطفي النور من مفتاح الحيطة الأول، ولو اللمبة في مكان تقدر تفصل كهربته من اللوحة، اعمل كده عشان أمان زيادة. فصل الكهربا من اللوحة معناه إنك تنزل المفتاح الخاص بالدايرة دي، وتتأكد إن النور مطفي فعلاً. الخطوة دي أهم خطوة في الدليل كله، لأن الدواية بيبقى فيها كهربا حتى لو اللمبة محروقة. متعتمدش على المفتاح بس لو شاكك إن المفتاح نفسه بايظ أو بيعلق."
+      },
+      {
+        "title": "استنى اللمبة تبرد",
+        "text": "لو اللمبة كانت شغالة قبل ما تتحرق، استنى خمس لعشر دقايق لحد ما تبرد تماماً. لمبات الهالوجين واللمبات العادية بتسخن جداً، ولمسها وهي سخنة ممكن يعمل حرق في إيدك وكمان يخلي الزجاج يتكسر من الصدمة. جرّب تقرب إيدك من اللمبة من غير ما تلمسها، لو حسيت بسخونة استنى كمان شوية. لو مستعجل، لف اللمبة بفوطة قماش سميكة، بس الأفضل تستنى وتبقى في الأمان."
+      },
+      {
+        "title": "جهّز سلم ثابت واقف صح",
+        "text": "لو اللمبة في السقف، استخدم سلم صغير أو كرسي ثابت مش بيتمايل، وحطه على أرض مستوية. متقفش على كرسي بعجل أو على طرابيزة خفيفة أو على كرسي بلاستيك ضعيف، لأن الوقوع من السلم أخطر من اللمبة نفسها. خلي حد من البيت يمسك السلم لو متوفر، ومتتمددش بجسمك بعيد عن السلم عشان توصل للّمبة. لو اللمبة عالية ومش واصل لها بأمان، استخدم سلم أطول أو استدعي حد يساعدك."
+      },
+      {
+        "title": "اعرف نوع اللمبة قبل ما تشتري",
+        "text": "قبل ما تركب الجديدة، بص على اللمبة المحروقة واقرأ اللي مكتوب عليها: الوات والقاعدة والنوع. القاعدة هي الجزء المعدني اللي بيدخل في الدواية، وأشهرها القاعدة اللولبية الكبيرة والصغيرة. لو اشتريت لمبة بقاعدة غلط مش هتدخل في الدواية أصلاً، ولو الوات أعلى من المسموح ممكن يسخن الدواية ويبوظها. خد اللمبة المحروقة معاك للمحل أو صور الكتابة اللي عليها، عشان تشتري زيها بالظبط."
+      },
+      {
+        "title": "فكّ اللمبة المحروقة",
+        "text": "امسك اللمبة من الجزء الزجاجي بلطف، ولفها عكس عقارب الساعة لحد ما تطلع من الدواية. متشدش عليها جامد ومتضغطش على الزجاج، لأن الضغط الزيادة بيكسرها في إيدك. لو اللمبة قافشة ومش راضية تتلف، لفها بفوطة قماش جافة عشان إيدك تمسكها أحسن وتحميك لو اتكسرت. بعد ما تطلع، حطها في مكان آمن بعيد عن الأطفال لحد ما ترميها، لأن الزجاج المكسور خطر."
+      },
+      {
+        "title": "افحص الدواية ونضّفها",
+        "text": "قبل ما تركب الجديدة، بص جوه الدواية بعينك: لو شفت سواد أو صدأ أو ريحة حرق، يبقى فيه مشكلة في الدواية نفسها مش في اللمبة. نضف الدواية بفوطة جافة من أي تراب، ومتستخدمش مية أبداً جوه الدواية. لو الدواية سايبة أو مكسورة أو السلك باين منها، متركبش لمبة جديدة واستدعي كهربائي، لأن تركيب لمبة في دواية بايظة ممكن يعمل شرز أو حريق."
+      },
+      {
+        "title": "ركّب اللمبة الجديدة",
+        "text": "امسك اللمبة الجديدة من القاعدة المعدنية مش من الزجاج، عشان الدهون اللي في إيدك متأثرش على عمر اللمبة، خصوصاً في لمبات الهالوجين. دخل القاعدة في الدواية ولفها مع عقارب الساعة لحد ما تحس إنها مسكت وثبتت. متشدش عليها زيادة عن اللزوم، لأن الشد الزيادة بيكسر القاعدة أو بيلزق اللمبة في الدواية. لو اللمبة من النوع اللي بيدخل ويتلف ربع لفة، دخل السنون في مكانها ولفها لحد ما تسمع تكة التثبيت."
+      },
+      {
+        "title": "شغّل النور وجرّبها",
+        "text": "انزل من السلم الأول، وبعدين شغل النور من المفتاح أو رجّع مفتاح اللوحة. لو اللمبة نورت على طول يبقى كل حاجة تمام. لو منورتش، اطفي تاني واتأكد إن اللمبة مربوطة كويس وإن القاعدة داخلة صح. لو جربت لمبتين ومفيش حاجة بتنور، المشكلة غالباً في الدواية أو المفتاح أو السلك، ودي شغل كهربائي مش شغل لمبة. متجربش تفك الدواية بنفسك لو مش فاهم في الكهربا."
+      },
+      {
+        "title": "اتخلص من اللمبة القديمة صح",
+        "text": "اللمبة المحروقة العادية ممكن تترمي في الزبالة بعد ما تلفها في ورق أو كيس عشان الزجاج ميجرحش حد. لكن لمبات الفلورسنت واللمبات الموفرة فيها مادة زئبق، فمترميهاش في الزبالة العادية ولا تكسرها. حطها في كيس مقفول ووديها لأقرب نقطة تجميع مخلفات إلكترونية لو متوفرة في منطقتك. لو اللمبة اتكسرت وانت بتفكها، لم الزجاج بفوطة مبلولة وارميه في كيس، ومتستخدمش المكنسة الكهربائية مع لمبة فلورسنت مكسورة."
+      },
+      {
+        "title": "لو اللمبة بتتحرق بسرعة",
+        "text": "لو نفس اللمبة بتتحرق كل أسبوعين، يبقى فيه سبب ورا كده: ممكن الوات أعلى من المسموح، أو الدواية سايبة، أو الكهربا في البيت بتتذبذب. جرّب لمبة ليد بنفس الوات المناسب، لأن الليد بيستحمل التذبذب أكتر وبيعيش أطول. ولو المشكلة فضلت، خلي كهربائي يقيس الكهربا ويشوف الدواية والمفتاح. تغيير اللمبة كل شوية مش حل، ده إنذار إن فيه حاجة محتاجة تصليح."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Switch the light off and cut the power",
+        "text": "Switch the light off at the wall switch first, and if you can isolate that circuit at the breaker panel, do that too for extra safety. This is the most important step in the whole guide, because the socket stays live even when the bulb is burnt out. Do not rely on the wall switch alone if you suspect the switch itself is faulty or sticking."
+      },
+      {
+        "title": "Wait for the bulb to cool down",
+        "text": "If the bulb was on before it burnt out, wait five to ten minutes until it is completely cool. Halogen and old-style bulbs get extremely hot, and touching one while it is hot can burn your hand and can also make the glass crack. Hold your hand near the bulb without touching it. If you still feel heat, wait a little longer."
+      },
+      {
+        "title": "Set up a stable ladder and stand properly",
+        "text": "If the bulb is in the ceiling, use a small step ladder or a sturdy chair that does not wobble, placed on level ground. Never stand on a chair with wheels, a flimsy table, or a weak plastic chair, because falling from a ladder is more dangerous than the bulb itself. Ask someone in the house to hold the ladder if you can, and do not lean your body far away from it to reach the bulb."
+      },
+      {
+        "title": "Know the bulb type before you buy",
+        "text": "Before fitting the new bulb, look at the burnt one and read what is written on it: the wattage, the base, and the type. The base is the metal part that goes into the socket, and the most common ones are the large and small screw bases. If you buy a bulb with the wrong base, it will not fit, and if the wattage is higher than allowed, it can overheat the socket. Take the burnt bulb with you to the shop."
+      },
+      {
+        "title": "Remove the burnt-out bulb",
+        "text": "Hold the bulb gently by its glass part and turn it counter-clockwise until it comes out of the socket. Do not pull hard or squeeze the glass, because too much pressure will break it in your hand. If the bulb is stuck, wrap it in a dry cloth so your hand grips it better and is protected if it breaks. Once it is out, put it somewhere safe away from children."
+      },
+      {
+        "title": "Inspect and clean the socket",
+        "text": "Before fitting the new bulb, look inside the socket. If you see blackening, rust, or smell burning, the problem is in the socket itself, not the bulb. Clean the socket with a dry cloth to remove dust, and never use water inside a socket. If the socket is loose or cracked, or you can see bare wire, do not fit a new bulb. Call an electrician."
+      },
+      {
+        "title": "Fit the new bulb",
+        "text": "Hold the new bulb by its metal base rather than the glass, so the oil from your hands does not affect the life of the bulb, especially with halogen bulbs. Push the base into the socket and turn it clockwise until you feel it catch and sit firm. Do not over-tighten it, because forcing it can break the base or jam the bulb in the socket."
+      },
+      {
+        "title": "Switch the light on and test it",
+        "text": "Climb down from the ladder first, then switch the light on at the wall or restore the breaker. If the bulb lights up straight away, everything is fine. If it does not light, switch it off again and check that the bulb is screwed in properly. If you have tried two bulbs and nothing lights up, the problem is probably in the socket, the switch, or the wiring, and that is an electrician's job."
+      },
+      {
+        "title": "Dispose of the old bulb properly",
+        "text": "An ordinary burnt-out bulb can go in the rubbish once you wrap it in paper or a bag so the glass does not cut anyone. Fluorescent bulbs and energy-saving bulbs, however, contain mercury, so do not throw them in the normal bin and do not break them. Put them in a sealed bag and take them to the nearest electronic waste collection point if there is one in your area."
+      },
+      {
+        "title": "If bulbs keep burning out quickly",
+        "text": "If the same bulb burns out every couple of weeks, there is a reason behind it. The wattage may be higher than allowed, the socket may be loose, or the electricity in the house may fluctuate. Try an LED bulb of the correct wattage, because LEDs handle fluctuation better and last much longer. If the problem continues, ask an electrician to check the power supply and the socket."
+      }
+    ],
+    "stepImages": [
+      "steps/change-light-bulb-step1.jpg",
+      "steps/change-light-bulb-step2.jpg",
+      "steps/change-light-bulb-step3.jpg",
+      "steps/change-light-bulb-step4.jpg",
+      "steps/change-light-bulb-step5.jpg",
+      "steps/change-light-bulb-step6.jpg",
+      "steps/change-light-bulb-step7.jpg",
+      "steps/change-light-bulb-step8.jpg",
+      "steps/change-light-bulb-step9.jpg",
+      "steps/change-light-bulb-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تغيير اللمبة والنور شغال: ناس كتير بتفك اللمبة والمفتاح مفتوح وبتتكهرب. دايماً اطفي النور وافصل الكهربا من اللوحة لو تقدر، قبل ما تلمس الدواية.",
+      "لمس اللمبة وهي سخنة: لمبة الهالوجين ممكن تحرق إيدك في ثانية. استنى لحد ما تبرد، أو استخدم فوطة سميكة لو مستعجل.",
+      "شراء لمبة بقاعدة أو وات غلط: القاعدة الغلط مش هتركب، والوات الأعلى من المسموح بيسخن الدواية. خد المحروقة معاك للمحل وقارن قبل ما تدفع.",
+      "الشد الزيادة على اللمبة الجديدة: الشد بعنف بيكسر القاعدة وبيلزق اللمبة في الدواية. اربط لحد ما تثبت بس، ومتكملش لف بعد ما تحس بالمقاومة."
+    ],
+    "mistakesEn": [
+      "Changing the bulb with the light still on: many people unscrew a bulb while the switch is on and get a shock. Always switch the light off, and cut the power at the panel if you can, before you touch the socket.",
+      "Touching the bulb while it is hot: a halogen bulb can burn your hand in a second. Wait until it cools down, or use a thick cloth if you are in a hurry.",
+      "Buying a bulb with the wrong base or wattage: the wrong base will not fit, and a wattage higher than allowed overheats the socket. Take the burnt bulb with you to the shop and compare before you pay.",
+      "Over-tightening the new bulb: forcing it breaks the base and jams the bulb in the socket. Screw it in until it is firm, and stop turning once you feel resistance."
+    ],
+    "faqAr": [
+      {
+        "q": "إيه الفرق بين اللمبة العادية والليد؟",
+        "a": "اللمبة العادية بتحول معظم الكهربا لحرارة وقليل منها لنور، فبتسخن وبتتحرق بسرعة. لمبة الليد بتحول معظم الكهربا لنور مباشرة، فبتعيش أطول بكتير وبتوفر في فاتورة الكهربا. الليد أغلى في الشراء، بس أوفر على المدى الطويل لأنها ممكن تعيش سنين."
+      },
+      {
+        "q": "أقدر أركب لمبة ليد مكان اللمبة العادية؟",
+        "a": "أيوه، لو نفس القاعدة ونفس المقاس. لمبات الليد متوفرة بنفس قواعد اللمبات العادية، وبتيجي بدرجات إضاءة مختلفة. اختار درجة اللون اللي تريحك: الأبيض الدافي شبه نور اللمبة العادية، والأبيض البارد أنسب للمطبخ والمذاكرة."
+      },
+      {
+        "q": "اللمبة اتكسرت والجزء المعدني لسه في الدواية، أعمل إيه؟",
+        "a": "افصل الكهربا من اللوحة الأول، ومتلمسش الدواية أبداً والكهربا واصلة. لو الجزء المكسور باين، ممكن تفكه ببنسة معزولة بعد ما تتأكد إن الكهربا مفصولة. لو مش واثق أو الجزء غارس جوه، استدعي كهربائي فوراً. دي من الحالات اللي مينفعش فيها المجازفة."
+      },
+      {
+        "q": "ليه اللمبة الجديدة بتنور وتطفي لوحدها؟",
+        "a": "غالباً اللمبة مش مربوطة كويس أو الدواية سايبة، فالاتصال بيقطع ويوصل. اطفي النور واربط اللمبة كويس. لو المشكلة فضلت، ممكن يكون المفتاح بايظ أو السلك سايب، وساعتها لازم كهربائي يشوف الدايرة كلها."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "What is the difference between an ordinary bulb and an LED?",
+        "a": "An ordinary bulb turns most of its electricity into heat and only a little into light, so it gets hot and burns out quickly. An LED bulb turns most of its electricity directly into light, so it lasts much longer and saves on the electricity bill."
+      },
+      {
+        "q": "Can I fit an LED bulb where an ordinary bulb was?",
+        "a": "Yes, as long as it has the same base and the same size. LED bulbs are made with the same bases as ordinary bulbs, and they come in different shades of light."
+      },
+      {
+        "q": "The bulb broke and the metal part is still in the socket. What do I do?",
+        "a": "Cut the power at the breaker panel first, and never touch the socket while the power is on. If the broken part is visible, you can remove it with insulated pliers once you are sure the power is off."
+      },
+      {
+        "q": "Why does the new bulb flicker on and off by itself?",
+        "a": "Usually the bulb is not screwed in properly, or the socket is loose, so the connection keeps breaking and reconnecting. Switch the light off and tighten the bulb properly."
+      }
+    ],
+    "tipsAr": "اشتري لمبة ليد بنفس الوات المناسب ونفس القاعدة، هتعيش أطول وتوفر كهربا. خلي لمبة احتياطية في البيت عشان متضطرش تشتري في الضلمة. لما تركب لمبة جديدة، امسحها بفوطة جافة قبل التشغيل عشان التراب والدهون ميقللوش عمرها. ولو عندك لمبات في السقف العالي، استخدم أداة تغيير اللمبات بعصاية طويلة بدل السلم لو متوفرة. وأخيراً، سجل تاريخ تركيب اللمبة لو بتجرب نوع جديد، عشان تعرف بيعيش قد إيه فعلاً.",
+    "tipsEn": "Buy an LED bulb with the right wattage and the same base. It will last longer and save electricity. Keep a spare bulb at home so you never have to go shopping in the dark. When you fit a new bulb, wipe it with a dry cloth before switching it on, so dust and grease do not shorten its life.",
+    "warningAr": "افصل الكهربا قبل ما تلمس الدواية، ومتلمسش اللمبة بإيد مبلولة أبداً. لو اللمبة اتكسرت في الدواية، افصل الكهربا من اللوحة واستدعي كهربائي، ومتحاولش تطلع الجزء المكسور والكهربا واصلة. لو شفت سلك مكشوف أو ريحة حرق أو شرز، وقف فوراً واستدعي كهربائي. الكهربا مش مجال للتجربة.",
+    "warningEn": "Cut the power before you touch the socket, and never touch a bulb with wet hands. If a bulb breaks off in the socket, switch the power off at the panel and call an electrician, and never try to remove the broken part while the power is on. If you see exposed wire, smell burning, or see sparks, stop immediately and call an electrician. Electricity is not something to experiment with.",
+    "image": "change-light-bulb.jpg"
+  },
+  {
+    "slug": "how-light-bulb-works",
+    "titleAr": "إزاي اللمبة بتشتغل؟",
+    "titleEn": "How Does a Light Bulb Work?",
+    "introAr": "اللمبة من أكتر الاختراعات اللي بنستخدمها كل يوم من غير ما نفكر فيها. بتدوس على المفتاح فالنور يطلع في لحظة، لكن ورا اللحظة دي فيزياء جميلة وبسيطة. اللمبة مش بتصنع النور من العدم، هي بتحول الكهربا اللي ماشية في السلك لنور وحرارة، والتحويل ده بيحصل جوه زجاجة صغيرة فيها سلك رفيع جداً اسمه الفتيل. فهم الفكرة دي بيخليك تعرف ليه اللمبة بتتحرق، وليه بتسخن، وليه لمبات الليد أوفر منها بكتير.\n\nفي الدليل ده هنمشي جوه اللمبة خطوة بخطوة: من لحظة ما تدوس المفتاح، لحد ما الفتيل يسخن ويتوهج ويطلع نور، وهنفهم ليه اللمبة مفيهاش هوا، وليه الفتيل معمول من مادة معينة، وإزاي لمبات الليد والفلورسنت بتشتغل بطريقة مختلفة تماماً عن اللمبة العادية. مش محتاج أي خلفية علمية، كل حاجة مشروحة بكلام بسيط وأمثلة من البيت.\n\nبعد ما تقرأ الدليل ده، هتعرف تختار اللمبة الصح لبيتك، وهتفهم ليه لمبة بتتحرق بسرعة والتانية بتعيش سنين، وهتقدر تشرح لولادك إزاي النور بيطلع من الزجاجة الصغيرة دي.",
+    "introEn": "The light bulb is one of the inventions we use every day without thinking about it. You press a switch and light appears in an instant, but behind that instant there is beautiful, simple physics. A bulb does not create light from nothing. It converts the electricity flowing through the wire into light and heat, and that conversion happens inside a small glass bulb that holds a very thin wire called the filament.\n\nIn this guide we will travel inside the bulb step by step: from the moment you press the switch, until the filament heats up, glows, and gives off light. We will learn why there is no air inside a bulb, why the filament is made of a particular material, and how LED and fluorescent bulbs work in a completely different way from an ordinary bulb. You need no scientific background.\n\nAfter reading this guide, you will know how to choose the right bulb for your home, you will understand why one bulb burns out quickly while another lasts for years, and you will be able to explain to your children how light comes out of that little glass bulb.",
+    "needsAr": null,
+    "needsEn": null,
+    "stepsAr": [
+      {
+        "title": "الفكرة الأساسية: تحويل الكهربا لنور",
+        "text": "اللمبة جهاز تحويل طاقة: بتدخلها كهربا وبيطلع منها نور وحرارة. الكهربا نفسها مش نور، هي حركة إلكترونات ماشية في سلك، واللمبة بتستغل الحركة دي عشان تعمل حاجة مفيدة. اللمبة العادية بتحول جزء صغير من الكهربا لنور، والباقي بيتحول لحرارة، وده سبب إنها بتسخن. لمبات الليد أذكى، لأنها بتحول معظم الكهربا لنور مباشرة، فبتسخن أقل وبتوفر كهربا أكتر."
+      },
+      {
+        "title": "الدايرة الكهربائية: الطريق اللي بيمشي فيه التيار",
+        "text": "لما بتدوس على مفتاح النور، انت بتقفل دايرة كهربائية: التيار بيطلع من مصدر الكهربا، يمشي في سلك لحد اللمبة، يعدي جواها، ويرجع في سلك تاني. لو الدايرة مفتوحة في أي نقطة، التيار مش بيمشي واللمبة مش بتنور. المفتاح نفسه مجرد بوابة بتفتح وتقفل الطريق ده. عشان كده لو المفتاح بايظ أو سلك مقطوع، اللمبة مش هتنور حتى لو هي سليمة تماماً."
+      },
+      {
+        "title": "الفتيل: السلك الرفيع اللي بيعمل كل حاجة",
+        "text": "جوه اللمبة العادية فيه سلك رفيع جداً وملفوف زي النابض، اسمه الفتيل. الفتيل معمول من التنجستن، وهو معدن بيستحمل حرارة عالية جداً من غير ما يسيح. السلك ده رفيع عن قصد، لأن الرفيع بيقاوم مرور الكهربا أكتر من السلك السميك. والمقاومة دي هي سر اللمبة كله، لأنها اللي بتخلي الكهربا تتحول لحرارة ونور بدل ما تعدي على طول من غير ما تعمل حاجة."
+      },
+      {
+        "title": "المقاومة: ليه السلك بيسخن",
+        "text": "لما التيار الكهربائي يمشي في سلك بيقاومه، الإلكترونات بتخبط في ذرات المعدن وبتسخنها، زي ما إيدك بتسخن لما تفركها ببعض بسرعة. كل ما السلك أرفع وأطول، المقاومة أعلى والسخونة أعلى. الفتيل رفيع وطويل وملفوف، فمقاومته عالية جداً، وبيسخن لدرجة حرارة بتوصل لأكتر من ألفين درجة. السخونة دي مش عيب في اللمبة، دي هي اللي بتشغلها أصلاً."
+      },
+      {
+        "title": "التوهج: لما السخونة تبقى نور",
+        "text": "أي حاجة بتسخن جداً بتبدأ تتوهج وتطلع نور، زي الفحم المولع أو الحديد اللي بيتسخن في الفرن. الفتيل لما بيوصل لحرارة عالية جداً، بيبدأ يتوهج بلون أصفر مائل للبياض، والتوهج ده هو النور اللي بيوصل لعينك. كل ما الحرارة أعلى، النور أبيض وأقوى، وكل ما الحرارة أقل، النور أصفر وأهدى. عشان كده لمبة الوات العالي بتنور أكتر، لأن فتيلها بيسخن أكتر."
+      },
+      {
+        "title": "ليه مفيش هوا جوه اللمبة",
+        "text": "لو الفتيل سخن في الهوا العادي، كان هيتحرق ويتأكسد في ثواني زي ما بيحصل لما تولع عود كبريت. عشان كده اللمبة بتتفرغ من الهوا وبتتملا بغاز خامل زي الأرجون، وهو غاز مش بيتفاعل مع المعدن السخن. الغاز الخامل بيحمي الفتيل وبيخليه يعيش أسابيع وشهور بدل ثواني. الزجاجة اللي حوالين الفتيل مش للزينة، هي اللي حابسة الغاز ده ومحافظة على الفراغ جوه اللمبة."
+      },
+      {
+        "title": "القاعدة والدواية: إزاي الكهربا بتوصل للفتيل",
+        "text": "الكهربا بتوصل للفتيل عن طريق القاعدة المعدنية اللي تحت اللمبة. القاعدة فيها نقطتين اتصال: واحدة في الجنب وواحدة في آخر القاعدة من تحت، وكل نقطة متوصلة بطرف من طرفي الفتيل بسلكين صغيرين جوه اللمبة. لما بتلف اللمبة في الدواية، النقطتين دول بيلمسوا نقطتين زيهم في الدواية، فالدايرة بتتقفل والتيار يمشي. عشان كده اللمبة لازم تكون مربوطة كويس، لأن أي اتصال ضعيف بيخلي اللمبة ترعش أو متنورش."
+      },
+      {
+        "title": "ليه اللمبة بتتحرق في الآخر",
+        "text": "الفتيل مع الوقت بيتبخر شوية بشوية من الحرارة العالية، فبيبقى أرفع وأرفع في حتة معينة لحد ما يتقطع. أول ما يتقطع، الدايرة بتتفتح والتيار مش بيمشي، فاللمبة بتطفي على طول. عشان كده اللمبة غالباً بتتحرق لحظة التشغيل، لأن لحظة التشغيل هي اللي الفتيل فيها بيبرد ويسخن فجأة، فالحتة الضعيفة بتتقطع. السواد اللي بتشوفه جوه اللمبة القديمة هو بخار التنجستن اللي اترسب على الزجاج مع الوقت."
+      },
+      {
+        "title": "لمبات الليد: نور من غير سخونة",
+        "text": "لمبة الليد بتشتغل بطريقة مختلفة تماماً: مفيهاش فتيل أصلاً. جواها شريحة صغيرة من مادة شبه موصلة، ولما الكهربا تعدي فيها، الإلكترونات بتتحرك وتطلع طاقة على شكل نور مباشرة، من غير ما تسخن المعدن لدرجة التوهج. عشان كده الليد بيحول معظم الكهربا لنور، وبيسخن قليل جداً، وبيعيش عشرات الآلاف من الساعات. الليد كمان مش بيتأثر بكتر التشغيل والطفي زي اللمبة العادية، فمناسب للأماكن اللي النور فيها بيتفتح ويتقفل كتير."
+      },
+      {
+        "title": "لمبات الفلورسنت والكفاءة",
+        "text": "لمبة الفلورسنت، اللي هي الأنبوب الطويل أو اللمبة الموفرة الحلزونية، بتشتغل بطريقة تالتة: الكهربا بتمر في غاز جوه الأنبوب وبتعمل أشعة فوق بنفسجية مش شايفينها، والأشعة دي بتخبط في طبقة بيضا على جدار الأنبوب فتتحول لنور أبيض. الطريقة دي أوفر من اللمبة العادية بكتير، بس أقل من الليد، واللمبة الفلورسنت فيها زئبق فلازم تترمي صح. الخلاصة: اللمبة العادية بتحول الكهربا لحرارة الأول وبعدين نور، والليد والفلورسنت بيحولوا الكهربا لنور على طول، وعشان كده هما أوفر وأطول عمراً."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "The basic idea: turning electricity into light",
+        "text": "A light bulb is an energy converter: electricity goes in, and light and heat come out. Electricity itself is not light. It is electrons moving through a wire, and the bulb uses that movement to do something useful. An ordinary bulb turns only a small part of the electricity into light, and the rest becomes heat, which is why it gets hot. LED bulbs turn most of the electricity directly into light, so they heat up less and save more power."
+      },
+      {
+        "title": "The electric circuit: the path the current follows",
+        "text": "When you press the light switch, you close an electric circuit: current leaves the power source, travels along a wire to the bulb, passes through it, and returns along another wire. If the circuit is open at any point, the current cannot flow and the bulb will not light. The switch itself is just a gate that opens and closes that path."
+      },
+      {
+        "title": "The filament: the thin wire that does everything",
+        "text": "Inside an ordinary bulb there is a very thin wire coiled like a spring, called the filament. The filament is made of tungsten, a metal that withstands extremely high temperatures without melting. The wire is deliberately thin, because a thin wire resists the flow of electricity more than a thick one. That resistance is the whole secret of the bulb."
+      },
+      {
+        "title": "Resistance: why the wire gets hot",
+        "text": "When electric current flows through a wire that resists it, the electrons collide with the atoms of the metal and heat them up, just as your hands get warm when you rub them together quickly. The thinner and longer the wire, the higher the resistance and the hotter it gets. The filament is thin, long, and coiled, so its resistance is very high, and it heats up to more than two thousand degrees."
+      },
+      {
+        "title": "Glowing: when heat becomes light",
+        "text": "Anything that gets hot enough starts to glow and give off light, like burning charcoal or iron heated in a furnace. When the filament reaches a very high temperature, it begins to glow with a yellowish-white colour, and that glow is the light that reaches your eyes. The hotter it is, the whiter and stronger the light, and the cooler it is, the yellower and softer the light."
+      },
+      {
+        "title": "Why there is no air inside the bulb",
+        "text": "If the filament got hot in ordinary air, it would burn and oxidise in seconds, just like a matchstick. That is why the bulb is emptied of air and filled with an inert gas such as argon, a gas that does not react with hot metal. The inert gas protects the filament and lets it live for weeks and months instead of seconds. The glass around the filament is what traps that gas and keeps the space inside sealed."
+      },
+      {
+        "title": "The base and the socket: how electricity reaches the filament",
+        "text": "Electricity reaches the filament through the metal base at the bottom of the bulb. The base has two contact points, one on the side and one at the very bottom, and each point is connected to one end of the filament by a small wire inside the bulb. When you screw the bulb into the socket, those two points touch two matching points in the socket, the circuit closes, and the current flows."
+      },
+      {
+        "title": "Why the bulb eventually burns out",
+        "text": "Over time, the filament slowly evaporates a little at a time because of the extreme heat, so it becomes thinner and thinner at one spot until it finally breaks. The moment it breaks, the circuit opens, the current stops flowing, and the bulb goes out at once. That is why a bulb usually burns out at the moment you switch it on, when the filament goes from cold to hot suddenly and the weakest spot snaps."
+      },
+      {
+        "title": "LED bulbs: light without heat",
+        "text": "An LED bulb works in a completely different way: it has no filament at all. Inside it there is a tiny chip made of a semiconductor material, and when electricity passes through it, electrons move and release energy directly as light, without heating metal until it glows. That is why an LED turns most of its electricity into light, heats up very little, and lasts for tens of thousands of hours."
+      },
+      {
+        "title": "Fluorescent bulbs and efficiency",
+        "text": "A fluorescent bulb, the long tube or the spiral energy-saving bulb, works in a third way: electricity passes through a gas inside the tube and creates ultraviolet light that we cannot see, and that light strikes a white coating on the inside of the tube and turns into white light. This method uses far less electricity than an ordinary bulb, but a little more than an LED, and a fluorescent bulb contains mercury, so it must be disposed of properly."
+      }
+    ],
+    "stepImages": [
+      "steps/how-light-bulb-works-step1.jpg",
+      "steps/how-light-bulb-works-step2.jpg",
+      "steps/how-light-bulb-works-step3.jpg",
+      "steps/how-light-bulb-works-step4.jpg",
+      "steps/how-light-bulb-works-step5.jpg",
+      "steps/how-light-bulb-works-step6.jpg",
+      "steps/how-light-bulb-works-step7.jpg",
+      "steps/how-light-bulb-works-step8.jpg",
+      "how-light-bulb-works.jpg",
+      "steps/how-light-bulb-works-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الاعتقاد إن اللمبة بتصنع النور من العدم: اللمبة مش مصدر طاقة، هي محول طاقة. الكهربا بتيجي من برّه، واللمبة بتحولها لنور وحرارة. لو الكهربا مقطوعة، مفيش لمبة في الدنيا هتنور لوحدها.",
+      "الخلط بين الوات والسطوع: الوات بيقيس الكهربا اللي بتستهلكها اللمبة، مش كمية النور. لمبة ليد 10 وات ممكن تنور زي لمبة عادية 60 وات، فبص على اللومن مش الوات لما تقارن السطوع.",
+      "الظن إن سخونة اللمبة معناها إنها بايظة: اللمبة العادية لازم تسخن عشان تشتغل، السخونة جزء من شغلها. بس لو الدواية نفسها سخنة زيادة عن اللزوم أو فيه ريحة حرق، دي مشكلة تانية ولازم كهربائي.",
+      "توقع إن كل اللمبات بتعيش نفس العمر: عمر اللمبة بيعتمد على نوعها وعدد مرات التشغيل والحرارة حواليها. لمبة في مكان مقفول وسخن هتعيش أقل من لمبة في مكان متهوي، حتى لو نفس النوع."
+    ],
+    "mistakesEn": [
+      "Thinking the bulb creates light from nothing: a bulb is not a source of energy, it is an energy converter. The electricity comes from outside, and the bulb turns it into light and heat. If the power is cut, no bulb in the world will light up on its own.",
+      "Confusing watts with brightness: watts measure the electricity a bulb uses, not how much light it gives. A 10-watt LED can shine as brightly as a 60-watt ordinary bulb, so look at lumens, not watts, when you compare brightness.",
+      "Thinking a hot bulb means it is faulty: an ordinary bulb has to get hot to work, and the heat is part of how it works. But if the socket itself is overheating, or you smell burning, that is a different problem and needs an electrician.",
+      "Expecting every bulb to last the same time: a bulb's life depends on its type, how often it is switched on, and the heat around it. A bulb in a closed, hot fitting will live a shorter life than the same bulb in a ventilated one."
+    ],
+    "faqAr": [
+      {
+        "q": "ليه اللمبة العادية بتسخن كده؟",
+        "a": "لأنها بتشتغل بالسخونة أصلاً: الفتيل لازم يسخن لدرجة عالية جداً عشان يتوهج ويطلع نور. معظم الكهربا اللي بتستهلكها اللمبة العادية بتتحول لحرارة، وجزء صغير بس بيتحول لنور. ده مش عيب في لمبتك، دي طبيعة الفكرة نفسها، وعشان كده الليد أوفر منها."
+      },
+      {
+        "q": "ليه اللمبة بتتحرق لحظة ما أشغلها؟",
+        "a": "لأن لحظة التشغيل هي أصعب لحظة على الفتيل: بيبقى بارد وفجأة بيسخن لآلاف الدرجات في جزء من الثانية، فالحتة الضعيفة فيه بتتقطع. الفتيل بيضعف مع الوقت بسبب التبخر، فلما ييجي عليه صدمة الحرارة دي، بينقطع. عشان كده اللمبة اللي شغالة بقالها شهور بتتحرق غالباً أول ما تدوس المفتاح."
+      },
+      {
+        "q": "إيه اللومن؟",
+        "a": "اللومن هو وحدة قياس كمية النور اللي بتطلع من اللمبة. كل ما الرقم أعلى، النور أقوى. لمبة 800 لومن تقريباً تعادل لمبة عادية 60 وات. لما تشتري لمبة ليد، قارن باللومن مش بالوات، لأن الوات في الليد بيقيس استهلاك الكهربا بس."
+      },
+      {
+        "q": "لمبة الليد ليه مش بتسخن زي العادية؟",
+        "a": "لأنها مش بتشتغل بالسخونة أصلاً. الليد بيحول الكهربا لنور مباشرة عن طريق شريحة شبه موصلة، من غير ما يسخن معدن لدرجة التوهج. الليد بيسخن شوية من الدايرة الإلكترونية اللي جواه، بس سخونته أقل بكتير من اللمبة العادية، وده سر توفيره للكهربا وعمره الطويل."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Why does an ordinary bulb get so hot?",
+        "a": "Because it works by heat in the first place: the filament has to get extremely hot before it glows and gives off light. Most of the electricity an ordinary bulb uses turns into heat, and only a small part turns into light. That is not a fault in your bulb."
+      },
+      {
+        "q": "Why does a bulb burn out the moment I switch it on?",
+        "a": "Because switching on is the hardest moment for the filament: it is cold, and suddenly it heats up to thousands of degrees in a fraction of a second, so its weakest spot snaps. The filament weakens over time through evaporation, and when that sudden heat shock hits it, it breaks."
+      },
+      {
+        "q": "What is a lumen?",
+        "a": "A lumen is the unit that measures how much light comes out of a bulb. The higher the number, the brighter the light. A bulb of about 800 lumens is roughly equal to an ordinary 60-watt bulb."
+      },
+      {
+        "q": "Why does an LED bulb not get hot like an ordinary one?",
+        "a": "Because it does not work by heat at all. An LED turns electricity directly into light through a semiconductor chip, without heating metal until it glows."
+      }
+    ],
+    "tipsAr": "لما تشتري لمبة، بص على اللومن عشان تعرف سطوعها، وعلى درجة اللون عشان تعرف النور دافي ولا بارد. الأبيض الدافي مريح لغرف النوم والمعيشة، والأبيض البارد أنسب للمطبخ والمذاكرة والشغل. جرّب لمبة ليد في أكتر مكان بتستخدمه في البيت، وهتلاحظ الفرق في الفاتورة وفي إنك مش هتغيرها كل شوية. ولو عندك أطفال بيسألوا إزاي اللمبة بتشتغل، ورّيهم لمبة عادية محروقة وخلّيهم يشوفوا الفتيل المقطوع جواها.",
+    "tipsEn": "When you buy a bulb, look at the lumens to know how bright it is, and at the colour temperature to know whether the light is warm or cool. Warm white is comfortable for bedrooms and living rooms, while cool white suits kitchens, study areas, and workspaces. Try an LED bulb in the room you use most in the house, and you will notice the difference in the bill and in how rarely you need to replace it.",
+    "warningAr": null,
+    "warningEn": null,
+    "image": "how-light-bulb-works.jpg"
+  },
+  {
+    "slug": "how-fridge-works",
+    "titleAr": "إزاي التلاجة بتبرد الأكل؟",
+    "titleEn": "How Does a Fridge Keep Food Cold?",
+    "introAr": "التلاجة شغالة في بيتك ليل نهار من غير ما تاخد بالك منها، وبتحافظ على أكلك طازة أيام وأسابيع. بس السؤال اللي ناس كتير مبتفكرش فيه: التلاجة بتعمل البرودة منين؟ الإجابة مفاجئة: التلاجة مش بتعمل برودة أصلاً. مفيش جهاز في الدنيا بيصنع البرد، لأن البرد مش حاجة بتتصنع، البرد هو غياب الحرارة. اللي التلاجة بتعمله إنها بتاخد الحرارة من جوه وتنقلها لبرّه، زي ما المروحة مش بتعمل هوا ساقع لكن بتحرك الهوا. الفكرة دي هي أساس كل التبريد في العالم، من تلاجة البيت لحد تكييف العربية.\n\nفي الدليل ده هنفهم الدورة اللي بتحصل جوه التلاجة خطوة بخطوة: غاز التبريد اللي بيمشي في المواسير، والموتور اللي بيضغطه، والمواسير اللي ورا التلاجة اللي بتطلع الحرارة. هنعرف كمان ليه ضهر التلاجة دافي، وليه التلاجة بتفصل وتشتغل لوحدها، وليه الأكل السخن مينفعش يدخل التلاجة على طول. كل حاجة مشروحة بكلام بسيط من غير معادلات ولا مصطلحات صعبة.\n\nبعد ما تقرأ الدليل ده، هتعرف تتعامل مع تلاجتك صح: إزاي ترتب الأكل جواها، وإمتى تقلق من صوت غريب أو حرارة زيادة، وإزاي تحافظ عليها تعيش أطول وتستهلك كهربا أقل.",
+    "introEn": "Your fridge runs in your home day and night without you noticing it, keeping your food fresh for days and weeks. But there is a question many people never think about: where does the fridge get the cold from? The answer is surprising. A fridge does not make cold at all. No machine in the world manufactures cold, because cold is simply the absence of heat. What a fridge does is take heat from inside and move it outside.\n\nIn this guide we will understand the cycle that happens inside the fridge step by step: the refrigerant gas that flows through the pipes, the motor that compresses it, and the pipes at the back of the fridge that release the heat. We will also learn why the back of a fridge is warm, why the fridge switches itself on and off, and why hot food should not go straight into the fridge. Everything is explained in simple words, without equations or difficult terms.\n\nAfter reading this guide, you will know how to use your fridge properly: how to arrange the food inside it, when to worry about a strange noise or extra heat, and how to keep it running longer while using less electricity.",
+    "needsAr": null,
+    "needsEn": null,
+    "stepsAr": [
+      {
+        "title": "الفكرة الأساسية: التلاجة بتنقل الحرارة مش بتصنع البرد",
+        "text": "أول حاجة لازم تفهمها إن البرودة مش حاجة بتتخلق، هي نتيجة إزالة الحرارة. لما بتحط إيدك على تلج، إيدك بتبرد لأن الحرارة بتتنقل من إيدك للتلج، مش لأن التلج بيطلع برودة. التلاجة بتعمل نفس الفكرة على نطاق كبير: بتسحب الحرارة من الأكل والهوا اللي جواها، وبترميها برّه التلاجة في المطبخ. عشان كده المطبخ اللي فيه تلاجة شغالة بيبقى أدفى شوية من غيرها، لأن الحرارة اللي طلعت من جوه التلاجة راحت فين؟ راحت في المطبخ."
+      },
+      {
+        "title": "غاز التبريد: البطل اللي بيمشي في المواسير",
+        "text": "جوه التلاجة فيه مادة اسمها غاز التبريد، أو الفريون زي ما الناس بتسميه، بيمشي في مواسير مقفولة حوالين التلاجة. الغاز ده عنده خاصية مهمة جداً: بيتبخر بسهولة في درجة حرارة منخفضة، ولما بيتبخر بيمتص حرارة كتير من اللي حواليه. دي نفس فكرة الكحول على إيدك: لما بيتبخر بتحس ببرودة، لأن التبخر بيسحب الحرارة من جلدك. غاز التبريد بيعمل نفس الحاجة جوه التلاجة، بس بشكل مستمر ومنظم."
+      },
+      {
+        "title": "المبخر: المكان اللي الأكل بيبرد فيه",
+        "text": "أول محطة في الدورة هي المبخر، وهي مواسير رفيعة جوه التلاجة والفريزر. غاز التبريد بيوصل للمبخر وهو سائل بارد وضغطه قليل، فبيتبخر على طول ويمتص الحرارة من الأكل والهوا اللي حواليه. الحرارة دي هي اللي بتخلي الأكل يبرد، لأن الحرارة بتتسحب منه وتروح للغاز. الهوا البارد اللي بيتكون حوالين المبخر بيتوزع جوه التلاجة بمروحة صغيرة، عشان كل الرفوف تبرد مش بس الرف اللي جنب المبخر."
+      },
+      {
+        "title": "الكمبروسر: موتور التلاجة اللي بيضغط الغاز",
+        "text": "بعد ما الغاز يتبخر ويمتص الحرارة، بيبقى غاز دافي وضغطه قليل، ولازم يرجع سائل تاني عشان الدورة تكمل. هنا بييجي دور الكمبروسر، وهو الموتور اللي بتسمع صوته لما التلاجة تشتغل. الكمبروسر بيضغط الغاز بقوة، والضغط ده بيسخنه جداً، زي ما مضخة العجلة بتسخن لما تنفخ بيها. الغاز المضغوط السخن بيطلع من الكمبروسر رايح للمحطة اللي بعدها، وهو شايل معاه كل الحرارة اللي سحبها من جوه التلاجة."
+      },
+      {
+        "title": "المكثف: المواسير اللي ورا التلاجة",
+        "text": "المكثف هو المواسير السودا اللي ورا التلاجة أو تحتها، واللي دايماً بتلاقيها دافية لما تلمسها. الغاز السخن المضغوط بيمشي في المواسير دي، والحرارة اللي فيه بتطلع للهوا اللي في المطبخ، فالغاز بيبرد ويتكثف ويرجع سائل تاني. دي اللحظة اللي الحرارة بتسيب التلاجة فعلاً وتطلع برّه. عشان كده لازم تسيب مسافة بين التلاجة والحيطة، عشان الهوا يتحرك حوالين المكثف وياخد الحرارة. لو التلاجة لازقة في الحيطة، الحرارة مش هتطلع كويس والتلاجة هتشتغل أكتر وتستهلك كهربا أكتر."
+      },
+      {
+        "title": "صمام التمدد: البوابة اللي بتبرد الغاز تاني",
+        "text": "بعد ما الغاز يرجع سائل، لسه دافي وضغطه عالي، ومينفعش يدخل المبخر كده. بيعدي في صمام صغير اسمه صمام التمدد، وهو فتحة ضيقة جداً بتخلي السائل يعدي منها فيتغير ضغطه فجأة من عالي لقليل، فبيبرد على طول. التبريد المفاجئ ده بيجهز السائل عشان يتبخر تاني في المبخر ويمتص حرارة جديدة. الصمام ده صغير جداً ومفيهوش أي أجزاء متحركة كبيرة، بس هو اللي بيخلي الدورة كلها تمشي صح."
+      },
+      {
+        "title": "الدورة بتتكرر من غير ما تقف",
+        "text": "بعد صمام التمدد، السائل البارد بيرجع للمبخر، يتبخر ويمتص حرارة، يتضغط في الكمبروسر، يتكثف في المكثف، ويبرد في الصمام، وهكذا على طول. الدورة دي بتتكرر مئات المرات في اليوم، وكل لفة بتسحب شوية حرارة من جوه التلاجة وترميها برّه. الغاز نفسه مش بيخلص ولا بيتغير، هو بس بيتحول من سائل لغاز ومن غاز لسائل طول الوقت في مواسير مقفولة. عشان كده التلاجة مش محتاجة تعبئة غاز إلا لو فيه تسريب في المواسير، وده شغل فني متخصص."
+      },
+      {
+        "title": "الترموستات: العقل اللي بيقرر إمتى تشتغل وتفصل",
+        "text": "التلاجة مش شغالة على طول، هي بتشتغل وتفصل حسب درجة الحرارة اللي انت ظابطها. الترموستات هو الحساس اللي بيقيس حرارة التلاجة من جوه، ولما الحرارة تعلى عن الدرجة المطلوبة، بيشغل الكمبروسر، ولما الحرارة توصل للدرجة المطلوبة، بيفصله. عشان كده بتسمع التلاجة بتشتغل شوية وتسكت شوية، وده طبيعي تماماً. لو فتحت باب التلاجة كتير أو حطيت أكل سخن، الحرارة هتعلى والكمبروسر هيشتغل وقت أطول عشان يرجع البرودة تاني."
+      },
+      {
+        "title": "الفريزر والتلاجة: دايرة واحدة بدرجتين",
+        "text": "الفريزر والتلاجة مش جهازين منفصلين، هما دايرة تبريد واحدة. المبخر بيبرد الفريزر الأول لدرجة تحت الصفر، وبعدين جزء من الهوا البارد ده بينزل للتلاجة عن طريق فتحة ومروحة، فالتلاجة بتبقى باردة بس مش متجمدة. عشان كده لو الفريزر فيه تلج كتير متراكم، الهوا البارد مش بيوصل للتلاجة كويس والتلاجة بتبقى دافية. ولو فتحة الهوا بين الفريزر والتلاجة اتسدت بالأكل، التلاجة هتبرد أقل حتى لو الفريزر شغال تمام."
+      },
+      {
+        "title": "ليه ضهر التلاجة سخن وليه لازم تهوية",
+        "text": "دلوقتي تقدر تفهم ليه ضهر التلاجة دافي: دي الحرارة اللي اتسحبت من أكلك وطلعت برّه عن طريق المكثف. السخونة دي علامة إن التلاجة شغالة صح، مش علامة عطل. بس لازم تساعدها: سيب مسافة عشرة سنتي على الأقل بين التلاجة والحيطة، ونضف المواسير اللي ورا التلاجة من التراب كل كام شهر، لأن التراب بيعزل الحرارة وبيخلي التلاجة تشتغل أكتر. ومتحطش التلاجة جنب البوتاجاز أو في مكان شمسه قوية، لأن الحرارة اللي حواليها هتخليها تتعب أكتر عشان تبرد."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "The basic idea: a fridge moves heat, it does not make cold",
+        "text": "The first thing to understand is that cold is not something that is created. It is the result of removing heat. When you put your hand on ice, your hand gets cold because heat moves from your hand into the ice, not because the ice gives off cold. A fridge does the same thing on a large scale: it pulls heat out of the food and the air inside it, and throws that heat outside the fridge into the kitchen."
+      },
+      {
+        "title": "The refrigerant: the hero that flows through the pipes",
+        "text": "Inside the fridge there is a substance called refrigerant, often called freon, flowing through sealed pipes around the fridge. This gas has a very important property: it evaporates easily at a low temperature, and when it evaporates it absorbs a lot of heat from its surroundings. It is the same idea as alcohol on your hand: when it evaporates you feel cold, because evaporation pulls heat from your skin."
+      },
+      {
+        "title": "The evaporator: where the food gets cold",
+        "text": "The first stop in the cycle is the evaporator, which is a set of thin pipes inside the fridge and the freezer. The refrigerant reaches the evaporator as a cold liquid at low pressure, so it evaporates at once and absorbs heat from the food and the air around it. That heat is what makes the food get cold, because the heat is pulled out of it and into the gas. A small fan spreads the cold air through the fridge, so every shelf cools down."
+      },
+      {
+        "title": "The compressor: the fridge motor that squeezes the gas",
+        "text": "After the gas evaporates and absorbs heat, it becomes a warm gas at low pressure, and it has to become a liquid again so the cycle can continue. This is the job of the compressor, the motor you hear when the fridge starts running. The compressor squeezes the gas hard, and that pressure heats it up a lot, just as a bicycle pump gets warm when you use it."
+      },
+      {
+        "title": "The condenser: the pipes at the back of the fridge",
+        "text": "The condenser is the set of black pipes at the back of the fridge or underneath it, which always feel warm when you touch them. The hot, compressed gas flows through these pipes, and the heat in it escapes into the air in the kitchen, so the gas cools down, condenses, and turns back into a liquid. This is the moment when the heat really leaves the fridge and goes outside."
+      },
+      {
+        "title": "The expansion valve: the gate that cools the gas again",
+        "text": "After the gas turns back into a liquid, it is still warm and at high pressure, and it cannot enter the evaporator like that. It passes through a small part called the expansion valve, a very narrow opening that lets the liquid through, so its pressure suddenly drops from high to low, and it cools down at once. That sudden cooling prepares the liquid to evaporate again in the evaporator and absorb new heat."
+      },
+      {
+        "title": "The cycle repeats without stopping",
+        "text": "After the expansion valve, the cold liquid returns to the evaporator, evaporates and absorbs heat, gets compressed in the compressor, condenses in the condenser, and cools in the valve, over and over again. This cycle repeats hundreds of times a day, and each round pulls a little heat out of the fridge and throws it outside. The gas itself never runs out. It only changes from liquid to gas and back again inside sealed pipes."
+      },
+      {
+        "title": "The thermostat: the brain that decides when to run and stop",
+        "text": "The fridge does not run all the time. It runs and stops according to the temperature you have set. The thermostat is the sensor that measures the temperature inside the fridge, and when the temperature rises above the set level, it starts the compressor, and when the temperature reaches the set level, it stops it. That is why you hear the fridge run for a while and then go quiet for a while, and that is completely normal."
+      },
+      {
+        "title": "The freezer and the fridge: one cycle, two temperatures",
+        "text": "The freezer and the fridge are not two separate machines. They are one cooling cycle. The evaporator cools the freezer first to below freezing, and then part of that cold air flows down into the fridge through an opening and a fan, so the fridge is cold but not frozen. That is why, if a lot of ice builds up in the freezer, the cold air cannot reach the fridge properly and the fridge feels warm."
+      },
+      {
+        "title": "Why the back of the fridge is warm, and why it needs air",
+        "text": "Now you can understand why the back of the fridge is warm: that is the heat pulled out of your food and released outside through the condenser. That warmth is a sign that the fridge is working properly, not a sign of a fault. But you need to help it: leave at least ten centimetres between the fridge and the wall, and clean the dust off the pipes at the back every few months, because dust makes the fridge work harder."
+      }
+    ],
+    "stepImages": [
+      "steps/how-fridge-works-step1.jpg",
+      "steps/how-fridge-works-step2.jpg",
+      "steps/how-fridge-works-step3.jpg",
+      "steps/how-fridge-works-step4.jpg",
+      "steps/how-fridge-works-step5.jpg",
+      "steps/how-fridge-works-step6.jpg",
+      "steps/how-fridge-works-step7.jpg",
+      "steps/how-fridge-works-step8.jpg",
+      "steps/how-fridge-works-step9.jpg",
+      "steps/how-fridge-works-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الاعتقاد إن التلاجة بتصنع البرد: التلاجة مش مصنع برودة، هي ناقل حرارة. بتسحب الحرارة من جوه وترميها برّه، وعشان كده ضهرها سخن والمطبخ أدفى. فهم الفكرة دي بيخليك تفهم كل حاجة عن التلاجة بعد كده.",
+      "حط أكل سخن في التلاجة على طول: الأكل السخن بيرفع حرارة التلاجة كلها، فالكمبروسر بيشتغل وقت أطول وبيستهلك كهربا أكتر، والأكل اللي حواليه بيدفى شوية. سيب الأكل يبرد برّه الأول لحد ما يبقى فاتر، وبعدين دخله التلاجة.",
+      "لزق التلاجة في الحيطة: من غير مسافة ورا التلاجة، الحرارة مش بتطلع من المكثف، فالتلاجة بتتعب وبتستهلك كهربا أكتر وتبريدها بيقل. سيب عشرة سنتي على الأقل ورا التلاجة وجنبها.",
+      "فتح الباب كتير والوقوف قدامه: كل مرة بتفتح الباب، الهوا البارد بيطلع والهوا الدافي بيدخل، والتلاجة بتشتغل زيادة عشان ترجع البرودة. قرر انت عايز إيه قبل ما تفتح، وخد حاجتك بسرعة واقفل الباب."
+    ],
+    "mistakesEn": [
+      "Thinking the fridge makes cold: a fridge is not a cold factory, it is a heat mover. It pulls heat from inside and throws it outside, which is why its back is warm and the kitchen is warmer. Understanding this idea makes everything else about the fridge make sense.",
+      "Putting hot food straight into the fridge: hot food raises the temperature of the whole fridge, so the compressor runs longer and uses more electricity, and the food around it warms up a little. Let food cool outside first until it is lukewarm, then put it in the fridge.",
+      "Pushing the fridge against the wall: without space behind the fridge, heat cannot escape from the condenser, so the fridge works harder, uses more electricity, and cools less well. Leave at least ten centimetres behind it and at its sides.",
+      "Opening the door often and standing in front of it: every time you open the door, cold air escapes and warm air comes in, and the fridge has to work extra to bring the cold back. Decide what you want before you open it, take it quickly, and close the door."
+    ],
+    "faqAr": [
+      {
+        "q": "ليه التلاجة بتفصل وتشتغل لوحدها؟",
+        "a": "ده شغل الترموستات: لما حرارة التلاجة تعلى عن الدرجة اللي ظابطها، الكمبروسر بيشتغل، ولما توصل للدرجة المطلوبة بيفصل. الفصل والتشغيل ده طبيعي وبيوفر كهربا. لو التلاجة شغالة على طول من غير ما تفصل، يبقى فيه مشكلة: ممكن الباب مش بيقفل كويس، أو الجوان بايظ، أو التلاجة في مكان سخن."
+      },
+      {
+        "q": "ليه ضهر التلاجة سخن؟ ده طبيعي؟",
+        "a": "أيوه طبيعي تماماً، ودي علامة إن التلاجة شغالة صح. السخونة دي هي الحرارة اللي اتسحبت من جوه التلاجة وطلعت برّه عن طريق المكثف. لو ضهر التلاجة بارد خالص والتلاجة مش بتبرد، يبقى الدورة مش شغالة ولازم فني يشوفها."
+      },
+      {
+        "q": "التلاجة بتستهلك كهربا كتير، أعمل إيه؟",
+        "a": "أول حاجة اتأكد إن الباب بيقفل كويس والجوان سليم، وسيب مسافة ورا التلاجة للتهوية، ونضف المواسير من التراب. متحطش أكل سخن جواها، ومتفتحش الباب كتير. ولو التلاجة قديمة جداً، ممكن تكون بتستهلك أكتر من التلاجات الجديدة، وساعتها تغييرها ممكن يوفر في الفاتورة على المدى الطويل."
+      },
+      {
+        "q": "إيه اللي يحصل لو غاز التبريد خلص؟",
+        "a": "غاز التبريد مش بيخلص لوحده، لأنه بيمشي في مواسير مقفولة وبيتكرر في الدورة. لو التلاجة بطلت تبرد فجأة، ممكن يكون فيه تسريب في المواسير، وده لازم فني متخصص يكشفه ويصلحه ويعيد تعبئة الغاز. متجربش تصلح مواسير الغاز بنفسك أبداً."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Why does the fridge switch itself on and off?",
+        "a": "That is the thermostat at work: when the fridge temperature rises above the level you set, the compressor starts, and when it reaches the set level, it stops. This on-and-off pattern is normal and saves electricity."
+      },
+      {
+        "q": "Why is the back of the fridge warm? Is that normal?",
+        "a": "Yes, it is completely normal, and it is a sign that the fridge is working properly. That warmth is the heat pulled out of the fridge and released outside through the condenser."
+      },
+      {
+        "q": "My fridge uses a lot of electricity. What can I do?",
+        "a": "First make sure the door closes properly and the seal is sound, leave space behind the fridge for ventilation, and clean the dust off the pipes. Do not put hot food inside it, and do not open the door often."
+      },
+      {
+        "q": "What happens if the refrigerant gas runs out?",
+        "a": "Refrigerant gas does not run out on its own, because it flows in sealed pipes and repeats the same cycle. If the fridge suddenly stops cooling, there may be a leak in the pipes, and a specialist technician must find it, fix it, and refill the gas."
+      }
+    ],
+    "tipsAr": "ظبط حرارة التلاجة على الدرجة الوسط، مش على أبرد حاجة، لأن التبريد الزيادة بيستهلك كهربا من غير فايدة. رتب الأكل بحيث الهوا البارد يتحرك بينه، ومتحشرش الرفوف على الآخر. حط ترمومتر صغير جوه التلاجة لو شاكك إن تبريدها ضعيف، عشان تعرف الحرارة الحقيقية بدل التخمين. ونضف المواسير اللي ورا التلاجة كل كام شهر من التراب، الفرق في استهلاك الكهربا بيبان. ولو مسافر فترة طويلة، فضّي التلاجة وافصلها وسيب بابها موارب عشان متعملش ريحة.",
+    "tipsEn": "Set the fridge temperature to the middle setting, not the coldest, because extra cooling uses electricity without any benefit. Arrange food so cold air can move between the items, and do not pack the shelves completely full. Put a small thermometer inside the fridge if you suspect the cooling is weak.",
+    "warningAr": null,
+    "warningEn": null,
+    "image": "how-fridge-works.jpg"
+  },
+  {
+    "slug": "keep-vegetables-fresh",
+    "titleAr": "إزاي تحفظ الخضار طازة أطول وقت",
+    "titleEn": "How to Keep Vegetables Fresh Longer",
+    "introAr": "كلنا بنشتري خضار طازة من السوق، وبعد كام يوم بنلاقي الخس دبلان والخيار طري والطماطم بايظة، وبنرمي جزء كبير منه في الزبالة. المشكلة مش في الخضار ولا في السوق، المشكلة في التخزين. كل نوع خضار ليه طريقة حفظ مختلفة، واللي ينفع للخيار مينفعش للطماطم، واللي ينفع للبطاطس يبوظ الخس. الخضار بعد ما يتقطف لسه حي وبيتنفس وبيطلع غازات، وطريقة تخزينك هي اللي بتحدد هيعيش قد إيه.\n\nفي الدليل ده هتتعلم إزاي تحفظ كل نوع خضار بالطريقة الصح: إيه اللي يدخل التلاجة وإيه اللي يفضل برّه، وإزاي تحفظ الخضار الورقي من غير ما يدبل، وإزاي تمنع خضار بايظ واحد يبوظ كل اللي حواليه. هتعرف كمان غلطة شائعة جداً بيعملها أغلب الناس، وهي غسل الخضار قبل التخزين، وليه الغلطة دي بتقصّر عمر الخضار بدل ما تطوله.\n\nالخطوات دي بسيطة ومش محتاجة أي أدوات غالية: كيس ورق، منديل مطبخ، علبة بلاستيك، ومكان بارد وجاف. لو طبقتها، هتلاحظ إن الخضار بيعيش ضعف المدة، وهتوفر فلوس ووقت، ومش هترمي أكل تاني.",
+    "introEn": "We all buy fresh vegetables from the market, and a few days later we find the lettuce wilted, the cucumber soft, and the tomatoes spoiled, and we throw a large part of it away. The problem is not the vegetables or the market. The problem is the storage. Every type of vegetable has a different way of being stored, and what works for cucumber does not work for tomato, and what works for potato will ruin lettuce. After vegetables are picked, they are still alive, still breathing, and still giving off gases, and the way you store them decides how long they will live.\n\nIn this guide you will learn how to store every type of vegetable the right way: what goes into the fridge and what stays outside, how to keep leafy greens from wilting, and how to stop one spoiled vegetable from ruining everything around it. You will also learn about a very common mistake most people make, which is washing vegetables before storing them, and why that mistake shortens the life of vegetables instead of extending it.\n\nThese steps are simple and need no expensive tools: a paper bag, a kitchen towel, a plastic container, and a cool, dry place. If you follow them, your vegetables will last much longer, and you will save money and stop throwing food away.",
+    "needsAr": [
+      "أكياس ورق",
+      "مناديل مطبخ ورق",
+      "علب بلاستيك بغطا",
+      "أكياس بلاستيك بفتحات تهوية",
+      "كوباية أو برطمان للأعشاب",
+      "مكان بارد وجاف برّه التلاجة",
+      "سكينة ومقص للتقليم"
+    ],
+    "needsEn": [
+      "Paper bags",
+      "Paper kitchen towels",
+      "Plastic containers with lids",
+      "Plastic bags with ventilation holes",
+      "A glass or jar for herbs",
+      "A cool, dry place outside the fridge",
+      "A knife and scissors for trimming"
+    ],
+    "stepsAr": [
+      {
+        "title": "القاعدة الذهبية: متغسلش الخضار قبل التخزين",
+        "text": "أهم قاعدة في حفظ الخضار هي إنك متغسلهوش قبل ما تخزنه. المية اللي بتفضل على سطح الخضار بتساعد البكتيريا والعفن يكبروا بسرعة، فالخضار بيبوظ قبل أوانه. اغسل الخضار وقت الاستخدام بس، مش وقت التخزين. لو الخضار جاي من السوق وفيه طين، نفض الطين الجاف بإيدك أو بفرشة ناشفة، وسيب الغسيل لليوم اللي هتطبخ فيه. القاعدة دي لوحدها ممكن تطول عمر الخضار أيام زيادة."
+      },
+      {
+        "title": "افصل الخضار اللي بيطلع غاز الإيثيلين",
+        "text": "بعض الخضار والفاكهة بيطلع غاز اسمه الإيثيلين، والغاز ده بيسرّع نضج وبوظان اللي حواليه. الطماطم والبصل والموز من أكتر الحاجات اللي بتطلع إيثيلين، فمتحطهمش جنب الخضار الحساس زي الخس والخيار والجزر. التخزين الصح إنك تحط كل نوع لوحده، أو على الأقل تبعد الطماطم والبصل عن الخضار الورقي. لو عايز فاكهة تستوي بسرعة، حطها جنب موزة، ولو عايزها تستنى، بعدها عن الموز خالص."
+      },
+      {
+        "title": "الخضار الورقي: كيس ورق ومنديل",
+        "text": "الخس والجرجير والبقدونس والسبانخ من أسرع الخضار اللي بيدبل، لأن ورقهم رفيع وبيفقد المية بسرعة. أحسن طريقة تحفظهم: نضف الورق البايظ الأول، وبعدين حط الخضار في علبة أو كيس ورق، وحط معاه منديل مطبخ ورق يمتص الرطوبة الزيادة. المنديل بيمتص المية اللي بتطلع من الورق، فالورق يفضل ناشف ومقرمش بدل ما يبقى مبلول ويدبل. غير المنديل كل يومين لو اتبل، وهتلاقي الخضار الورقي عايش أسبوع وأكتر بدل يومين."
+      },
+      {
+        "title": "الجزر والخيار والفلفل: درج التلاجة",
+        "text": "الجزر والخيار والفلفل والكوسة بيحبوا البرودة والرطوبة المعتدلة، فمكانهم درج الخضار في التلاجة. حطهم في كيس بلاستيك فيه فتحات تهوية صغيرة، أو في علبة مش مقفولة تماماً، عشان الهوا يتحرك وميتكونش بخار مية جواها. الجزر بالذات بيعيش أطول لو شلت الورق الأخضر من فوقه، لأن الورق بيسحب المية من الجزر نفسه. والخيار مينفعش يتحط جنب الطماطم، لأنه حساس جداً لغاز الإيثيلين وبيدبل بسرعة لو اتحط جنبها."
+      },
+      {
+        "title": "الطماطم: برّه التلاجة أحسن",
+        "text": "الطماطم من الخضار اللي التلاجة بتبوظ طعمها وقوامها. البرودة بتوقف النضج وبتخلي الطماطم طرية ومليانة مية وطعمها باهت. أحسن مكان للطماطم هو برّه التلاجة، في مكان بارد وجاف وبعيد عن الشمس، وحطها والجزء اللي كان متوصل بالساق لتحت. لو الطماطم لسه خضرا وعايزها تستوي، سيبها برّه كام يوم وهتستوي لوحدها. ولو الطماطم استوت زيادة وعايز توقفها، ساعتها بس حطها في التلاجة يوم أو اتنين قبل الاستخدام."
+      },
+      {
+        "title": "البطاطس والبصل والثوم: مكان بارد وجاف ومظلم",
+        "text": "البطاطس والبصل والثوم بيتحفظوا برّه التلاجة في مكان بارد وجاف ومظلم، زي درج مطبخ أو كرتونة في مكان متهوي. الضوء بيخلي البطاطس تخضر وتطلع براعم، والرطوبة بتخليها تعفن، فالمكان المظلم الجاف هو المثالي. مهم جداً متحطش البطاطس جنب البصل، لأن البصل بيطلع رطوبة وغاز بيسرّع تبرعم البطاطس، والبطاطس كمان بتأثر على البصل. خزن كل واحد لوحده في كيس ورق أو سلة مفتوحة فيها تهوية."
+      },
+      {
+        "title": "الأعشاب: في كوباية مية زي الورد",
+        "text": "البقدونس والنعناع والكزبرة والشبت بيعيشوا أطول بكتير لو عاملتهم زي الورد. قص آخر السيقان شوية، وحط الأعشاب في كوباية فيها شوية مية، وغطي الورق بكيس بلاستيك خفيف، وحط الكوباية في التلاجة. المية بتفضل تغذي السيقان، والكيس بيحافظ على الرطوبة حوالين الورق من غير ما يبلله. غيّر المية كل يومين، وهتلاقي الأعشاب عايشة أسبوعين بدل ما تدبل في يومين. الطريقة دي تنفع أكتر مع الأعشاب اللي سيقانها طرية زي البقدونس والنعناع."
+      },
+      {
+        "title": "شيل البايظ أول بأول",
+        "text": "خضاراية واحدة بايظة ممكن تبوظ كل اللي حواليها، لأن العفن والبكتيريا بتنتشر من قطعة لقطعة. كل يومين افتح درج الخضار وبص على الخضار، وأي قطعة بايظة أو طرية أو فيها عفن شيلها فوراً وارميها. متستناش لحد ما العفن ينتشر، ومتحاولش تقطع الجزء البايظ وتستخدم الباقي لو العفن وصل لجوه. الفحص الدوري ده بياخد دقيقة، بس بيوفر عليك إنك ترمي كمية كبيرة بعد كام يوم."
+      },
+      {
+        "title": "ظبط حرارة التلاجة ورطوبة الدرج",
+        "text": "الخضار بيحب حرارة بين درجة وأربع درجات، وهي الحرارة الطبيعية لدرج الخضار في التلاجة. لو التلاجة أبرد من كده، الخضار الحساس زي الخيار والطماطم ممكن يتضرر من البرد. ولو أدفى من كده، الخضار هيبوظ أسرع. معظم التلاجات الحديثة فيها زرار أو فتحة في درج الخضار بتتحكم في الرطوبة: خلي الرطوبة عالية للخضار الورقي، وقليلة للخضار اللي بيحب الجفاف. ومتحشرش الدرج على الآخر، لأن الهوا البارد لازم يتحرك بين الخضار عشان يبرده كله."
+      },
+      {
+        "title": "التجميد: حل للتخزين الطويل",
+        "text": "لو اشتريت خضار كتير وعارف إنك مش هتستخدمه قبل ما يبوظ، التجميد هو الحل. بس مش كل الخضار بيتجمد زي ما هو: الخضار اللي هيتطبخ زي البسلة والفاصوليا والجزر والبروكلي، اسلقها دقيقة أو اتنين في مية بتغلي وبعدين حطها في مية ساقعة، ونشفها وحطها في أكياس تجميد. السلق السريع ده بيوقف الإنزيمات اللي بتخلي الخضار يبوظ حتى في الفريزر. الخس والخيار والطماطم مينفعش يتجمدوا، لأنهم بيبقوا طريين ومليانين مية بعد الفك. اكتب التاريخ على الكيس، واستخدم الخضار المجمد خلال تلات شهور."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "The golden rule: do not wash vegetables before storing them",
+        "text": "The most important rule for keeping vegetables fresh is not to wash them before you store them. Water left on the surface of vegetables helps bacteria and mould grow quickly, so the vegetables spoil before their time. Wash vegetables when you are about to use them, not when you store them. Brush dry soil off by hand, and leave the washing for the day you cook them."
+      },
+      {
+        "title": "Separate the vegetables that give off ethylene gas",
+        "text": "Some vegetables and fruits give off a gas called ethylene, and that gas speeds up the ripening and spoiling of everything around it. Tomatoes, onions, and bananas are among the biggest producers of ethylene, so do not put them next to sensitive vegetables such as lettuce, cucumber, and carrots. Keep each type on its own, or at least keep tomatoes and onions away from leafy greens."
+      },
+      {
+        "title": "Leafy greens: a paper bag and a towel",
+        "text": "Lettuce, arugula, parsley, and spinach are among the fastest vegetables to wilt, because their leaves are thin and lose water quickly. The best way to keep them is to remove any spoiled leaves first, then put the greens in a container or a paper bag, with a paper kitchen towel inside to absorb the extra moisture. The towel soaks up the water that comes out of the leaves, so the leaves stay dry and crisp instead of wet and wilted."
+      },
+      {
+        "title": "Carrots, cucumbers, and peppers: the vegetable drawer",
+        "text": "Carrots, cucumbers, peppers, and courgettes like cool temperatures and moderate humidity, so their place is the vegetable drawer in the fridge. Put them in a plastic bag with small ventilation holes, or in a container that is not fully closed, so air can move and water vapour does not build up inside. Cut the green tops off carrots, because the tops draw water out of the carrot itself."
+      },
+      {
+        "title": "Tomatoes: outside the fridge is better",
+        "text": "Tomatoes are one of the vegetables that the fridge ruins in taste and texture. The cold stops them ripening and makes them soft, watery, and bland. The best place for tomatoes is outside the fridge, in a cool, dry place away from sunlight, placed with the stem end facing down. If the tomatoes are still green, leave them outside for a few days and they will ripen on their own."
+      },
+      {
+        "title": "Potatoes, onions, and garlic: a cool, dry, dark place",
+        "text": "Potatoes, onions, and garlic keep outside the fridge in a cool, dry, dark place, such as a kitchen drawer or a cardboard box in a ventilated spot. Light makes potatoes turn green and sprout, and moisture makes them rot, so a dark, dry place is ideal. It is very important not to put potatoes next to onions, because onions give off moisture and gas that speeds up potato sprouting. Store each one separately."
+      },
+      {
+        "title": "Herbs: in a glass of water like flowers",
+        "text": "Parsley, mint, coriander, and dill last much longer if you treat them like flowers. Trim the ends of the stems a little, stand the herbs in a glass with a little water, cover the leaves loosely with a plastic bag, and put the glass in the fridge. The water keeps feeding the stems, and the bag keeps the humidity around the leaves without wetting them. Change the water every two days."
+      },
+      {
+        "title": "Remove spoiled pieces right away",
+        "text": "One spoiled vegetable can ruin everything around it, because mould and bacteria spread from piece to piece. Every two days, open the vegetable drawer, look at the vegetables, and immediately remove and throw away any piece that is spoiled, soft, or mouldy. Do not wait until the mould spreads, and do not try to cut off the spoiled part and use the rest if the mould has gone deep inside."
+      },
+      {
+        "title": "Set the fridge temperature and the drawer humidity",
+        "text": "Vegetables like a temperature between one and four degrees, which is the normal temperature of the vegetable drawer in a fridge. If the fridge is colder than that, sensitive vegetables such as cucumber and tomato can suffer cold damage. If it is warmer, vegetables will spoil faster. Most modern fridges have a vent in the drawer that controls humidity: keep it high for leafy greens and low for vegetables that like dryness."
+      },
+      {
+        "title": "Freezing: the solution for long storage",
+        "text": "If you bought a lot of vegetables and you know you will not use them before they spoil, freezing is the solution. But not every vegetable freezes as it is. Vegetables that will be cooked, such as peas, green beans, carrots, and broccoli, should be blanched for a minute or two in boiling water, then cooled, dried, and packed in freezer bags. Lettuce, cucumber, and tomato should not be frozen, because they become soft and watery after thawing."
+      }
+    ],
+    "stepImages": [
+      "steps/keep-vegetables-fresh-step1.jpg",
+      "steps/keep-vegetables-fresh-step2.jpg",
+      "steps/keep-vegetables-fresh-step3.jpg",
+      "steps/keep-vegetables-fresh-step4.jpg",
+      "steps/keep-vegetables-fresh-step5.jpg",
+      "steps/keep-vegetables-fresh-step6.jpg",
+      "steps/keep-vegetables-fresh-step7.jpg",
+      "steps/keep-vegetables-fresh-step8.jpg",
+      "keep-vegetables-fresh.jpg",
+      "steps/keep-vegetables-fresh-step10.jpg"
+    ],
+    "mistakesAr": [
+      "غسل الخضار قبل التخزين: المية اللي بتفضل على الخضار بتساعد العفن يكبر، فالخضار بيبوظ أسرع. اغسل وقت الاستخدام بس، ولو الخضار مبلول نشفه كويس قبل ما تخزنه.",
+      "حط البطاطس جنب البصل: الاتنين بيأثروا على بعض، البصل بيطلع رطوبة بتخلي البطاطس تبرعم، والبطاطس بتخلي البصل يعفن أسرع. خزن كل واحد لوحده في مكان متهوي.",
+      "حط الطماطم في التلاجة على طول: البرودة بتوقف نضج الطماطم وبتبوظ طعمها وقوامها. خليها برّه التلاجة في مكان بارد وجاف، وحطها في التلاجة بس لو استوت زيادة وعايز توقفها يوم أو اتنين.",
+      "تخزين الخضار في أكياس مقفولة تماماً: من غير تهوية، بخار المية بيتجمع جوه الكيس والخضار بيعفن. استخدم أكياس فيها فتحات تهوية، أو سيب الكيس مفتوح شوية، أو استخدم علب فيها فتحات."
+    ],
+    "mistakesEn": [
+      "Washing vegetables before storing them: water left on vegetables helps mould grow, so they spoil faster. Wash them when you use them, and if vegetables are wet, dry them well before storing them.",
+      "Storing potatoes next to onions: the two affect each other. Onions give off moisture that makes potatoes sprout, and potatoes make onions rot faster. Store each one separately in a ventilated place.",
+      "Putting tomatoes straight into the fridge: the cold stops tomatoes ripening and ruins their taste and texture. Keep them outside the fridge in a cool, dry place, and put them in the fridge only if they are overripe and you want to slow them down for a day or two.",
+      "Storing vegetables in completely sealed bags: without ventilation, water vapour collects inside the bag and the vegetables go mouldy. Use bags with ventilation holes, leave the bag slightly open, or use containers with vents."
+    ],
+    "faqAr": [
+      {
+        "q": "الخضار بيعيش قد إيه في التلاجة؟",
+        "a": "بيختلف حسب النوع: الخضار الورقي بيعيش من خمس لسبع أيام بالطريقة الصح، والجزر والفلفل ممكن يعيشوا أسبوعين، والخيار حوالي أسبوع. البطاطس والبصل برّه التلاجة ممكن يعيشوا أسابيع لشهور لو المكان بارد وجاف. دي مدد تقريبية، والأهم إنك تبص على الخضار نفسه: لو طري أو فيه ريحة أو عفن، ارميه حتى لو لسه في المدة."
+      },
+      {
+        "q": "ليه الخس بيدبل بسرعة حتى في التلاجة؟",
+        "a": "لأن ورق الخس رفيع وبيفقد المية بسرعة، ولو اتحط في كيس بلاستيك مقفول من غير منديل، المية بتتجمع عليه وبيدبل ويعفن. الحل: حط الخس في علبة أو كيس ورق مع منديل مطبخ يمتص الرطوبة، وغير المنديل كل يومين. ومتغسلش الخس قبل التخزين أبداً."
+      },
+      {
+        "q": "أقدر أحفظ الخضار المقطع؟",
+        "a": "أيوه، بس عمره بيبقى أقصر من الخضار السليم، لأن القطع بيكشف سطح أكبر للهوا والبكتيريا. حط الخضار المقطع في علبة مقفولة في التلاجة واستخدمه خلال يومين أو تلاتة. الجزر والفلفل المقطعين بيعيشوا أطول من الخيار والطماطم المقطعين، لأنهم أقل مية."
+      },
+      {
+        "q": "إيه الفرق بين التخزين في كيس ورق وكيس بلاستيك؟",
+        "a": "الكيس الورق بيمتص الرطوبة الزيادة وبيخلي الخضار يتنفس، فمناسب للخضار الورقي والبطاطس والبصل. الكيس البلاستيك بيحافظ على الرطوبة، فمناسب للخضار اللي بيحب الرطوبة زي الجزر والخيار، بس لازم يكون فيه فتحات تهوية عشان المية متتجمعش جواه وتعفن الخضار."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long do vegetables last in the fridge?",
+        "a": "It depends on the type: leafy greens last five to seven days when stored properly, carrots and peppers can last two weeks, and cucumbers about a week. Potatoes and onions outside the fridge can last weeks to months if the place is cool and dry."
+      },
+      {
+        "q": "Why does lettuce wilt so quickly even in the fridge?",
+        "a": "Because lettuce leaves are thin and lose water quickly, and if they are put in a sealed plastic bag without a towel, water collects on them and they wilt and go mouldy. Put the lettuce in a container or a paper bag with a kitchen towel to absorb the moisture, and change the towel every two days."
+      },
+      {
+        "q": "Can I store cut vegetables?",
+        "a": "Yes, but they last a shorter time than whole vegetables, because cutting exposes a larger surface to air and bacteria. Put cut vegetables in a closed container in the fridge and use them within two or three days."
+      },
+      {
+        "q": "What is the difference between storing in a paper bag and a plastic bag?",
+        "a": "A paper bag absorbs extra moisture and lets vegetables breathe, so it suits leafy greens, potatoes, and onions. A plastic bag keeps moisture in, so it suits vegetables that like humidity, such as carrots and cucumbers, but it must have ventilation holes so water does not collect inside and make the vegetables go mouldy."
+      }
+    ],
+    "tipsAr": "اشتري الخضار على قد استخدامك كام يوم بدل ما تشتري كمية كبيرة وتبوظ. لما ترجع من السوق، خصص عشر دقايق ترتب الخضار وتخزنه صح، العشر دقايق دي بتوفر عليك فلوس كتير. خلي الخضار اللي هيبوظ الأول قدام في الدرج عشان تستخدمه الأول. ولو عندك خضار قرب يبوظ، اطبخه على طول أو اعمله شوربة بدل ما ترميه. وأخيراً، جرب طريقة كوباية المية للأعشاب مرة واحدة، وهتتفاجئ إن البقدونس بيعيش أسبوعين.",
+    "tipsEn": "Buy vegetables for a few days of use instead of buying a large amount that will spoil. When you come back from the market, spend ten minutes storing the vegetables properly. Keep the vegetables that will spoil first at the front of the drawer so you use them first. If you have vegetables that are about to spoil, cook them straight away or make them into soup instead of throwing them away.",
+    "warningAr": null,
+    "warningEn": null,
+    "image": "keep-vegetables-fresh.jpg"
+  }
+]
