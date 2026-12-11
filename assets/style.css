@@ -1,0 +1,66 @@
+/* How To | إزاي تعمل — light, clean, practical */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #FAF7F2;
+  color: #1F2937;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.8;
+}
+.container { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+a { color: #0F766E; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* header */
+.site-header { background: #0F766E; color: #fff; }
+.site-header .container { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; padding-bottom: 12px; }
+.brand { color: #fff; font-weight: 800; font-size: 1.25rem; }
+.brand:hover { text-decoration: none; }
+.lang-switch { color: #fff; border: 1px solid #fff; border-radius: 999px; padding: 2px 14px; font-size: 0.9rem; }
+.lang-switch:hover { background: rgba(255,255,255,.15); text-decoration: none; }
+
+/* hero / intro */
+.hero { padding: 26px 0 8px; }
+.hero h1 { color: #0F766E; margin: 0 0 10px; font-size: 2rem; line-height: 1.3; }
+.lead { font-size: 1.12rem; color: #374151; }
+h2 { color: #0F766E; margin-top: 34px; }
+.about-owner { background: #fff; border: 1px solid #E5E7EB; border-radius: 14px; padding: 6px 20px; margin: 22px 0; }
+.about-owner h2 { margin-top: 12px; }
+
+/* guide list */
+.guide-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin: 18px 0 40px; }
+.guide-card { background: #fff; border: 1px solid #E5E7EB; border-radius: 14px; overflow: hidden; }
+.guide-card a { display: block; color: inherit; }
+.guide-card a:hover { text-decoration: none; }
+.guide-card img { width: 100%; height: 150px; object-fit: cover; display: block; }
+.guide-card h3 { font-size: 1.02rem; margin: 0; padding: 12px 14px 14px; line-height: 1.5; }
+
+/* guide page */
+.guide-page h1 { color: #0F766E; line-height: 1.35; margin-top: 26px; }
+img.hero { width: 100%; max-height: 420px; object-fit: cover; border-radius: 14px; display: block; margin: 8px 0 18px; }
+.steps { list-style: none; padding: 0; margin: 0; }
+.steps li { display: flex; gap: 12px; background: #fff; border: 1px solid #E5E7EB; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; align-items: flex-start; }
+.step-num { flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%; background: #F59E0B; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.steps li.ad-slot { display: block; padding: 0; border: 0; background: transparent; }
+.tips { background: #E6F4F2; border: 1px solid #99D5CF; border-radius: 12px; padding: 4px 16px; margin: 20px 0; }
+.warning { background: #FEF3C7; border: 1px solid #F59E0B; border-radius: 12px; padding: 4px 16px; margin: 20px 0; }
+.ad-box { background: #fff; border: 2px dashed #F59E0B; border-radius: 12px; padding: 6px 16px; margin: 6px 0; text-align: center; }
+.ad-box .ad-label { font-size: 0.8rem; color: #6B7280; margin: 6px 0 0; }
+.ad-box .ad-cta { display: inline-block; background: #0F766E; color: #fff; border-radius: 999px; padding: 6px 18px; margin: 4px 0 10px; font-weight: 700; }
+.ad-box .ad-cta:hover { text-decoration: none; background: #0B5E57; }
+.conclusion { background: #fff; border-right: 4px solid #0F766E; border-radius: 8px; padding: 10px 16px; }
+[dir="ltr"] .conclusion { border-right: 0; border-left: 4px solid #0F766E; }
+.back { font-weight: 700; }
+
+/* footer */
+.site-footer { background: #1F2937; color: #D1D5DB; margin-top: 44px; padding: 22px 0 26px; text-align: center; }
+.site-footer a { color: #FDE68A; }
+.site-footer p { margin: 6px 0; }
+.site-footer .credit { font-size: 0.82rem; color: #94A3B8; }
+.site-footer .copy { font-size: 0.8rem; color: #6B7280; }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.6rem; }
+  .guide-list { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .guide-card img { height: 110px; }
+}
