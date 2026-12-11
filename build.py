@@ -54,12 +54,14 @@ def footer(lang):
     if lang == "ar":
         return ('<footer class="site-footer"><div class="container">'
                 '<p><a href="{books}">كتب مجانية</a> · <a href="{brand}">موقعي</a></p>'
-                '<p class="credit">تصميم: <a href="{blog}">هشام رمضان</a></p>'
+                '<p class="credit">تصميم: <a href="{blog}">hishamrmadan</a></p>'
+                '<p class="credit">Designed by <a href="{blog}">hishamrmadan</a></p>'
                 '<p class="copy">© 2026 How To</p>'
                 '</div></footer>').format(books=BOOKS_URL, brand=BRAND_URL, blog=BLOG_URL)
     return ('<footer class="site-footer"><div class="container">'
             '<p><a href="{books}">Free books</a> · <a href="{brand}">My website</a></p>'
-            '<p class="credit">Designed by <a href="{blog}">Hisham Ramadan</a></p>'
+            '<p class="credit">تصميم: <a href="{blog}">hishamrmadan</a></p>'
+            '<p class="credit">Designed by <a href="{blog}">hishamrmadan</a></p>'
             '<p class="copy">© 2026 How To</p>'
             '</div></footer>').format(books=BOOKS_URL, brand=BRAND_URL, blog=BLOG_URL)
 
@@ -79,10 +81,6 @@ def home_page(lang, guides):
         desc = DESC_AR
         css = "assets/style.css"
         intro = '<p class="lead">{}</p>'.format(esc(DESC_AR))
-        about = ('<section class="about-owner"><h2>عن صاحب الموقع</h2>'
-                 '<p>هشام رمضان — خبير تسويق رقمي وصناعة محتوى بخبرة أكثر من 19 سنة، '
-                 'ومؤلف 11 كتاباً مجانياً. تقدر تحمّل كتبه المجانية من '
-                 '<a href="{books}">المكتبة المجانية</a>.</p></section>').format(books=BOOKS_URL)
         list_title = "كل الأدلة"
         card_link = "guides/ar/{}.html"
         img_path = "assets/images/{}"
@@ -92,10 +90,6 @@ def home_page(lang, guides):
         desc = DESC_EN
         css = "../assets/style.css"
         intro = '<p class="lead">{}</p>'.format(esc(DESC_EN))
-        about = ('<section class="about-owner"><h2>About the owner</h2>'
-                 '<p>Hisham Ramadan — digital marketing and content expert with 19+ years of experience, '
-                 'and author of 11 free books. You can download his free books from '
-                 '<a href="{books}">the free library</a>.</p></section>').format(books=BOOKS_URL)
         list_title = "All guides"
         card_link = "../guides/en/{}.html"
         img_path = "../assets/images/{}"
@@ -113,7 +107,7 @@ def home_page(lang, guides):
                 alt=esc(t), title=esc(t)))
     body = (header(lang)
             + '<main class="container"><section class="hero"><h1>How To | إزاي تعمل</h1>'
-            + intro + '</section>' + about
+            + intro + '</section>'
             + '<section><h2>{}</h2><div class="guide-list">{}</div></section></main>'.format(
                 list_title, "".join(cards))
             + footer(lang))
