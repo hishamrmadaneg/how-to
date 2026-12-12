@@ -9368,5 +9368,731 @@
   "warningAr": "الذكاء الاصطناعي مش بيفهم زي الإنسان؛ هو بيلاقي أنماط في البيانات، وممكن يغلط، فتأكد دايمًا من المعلومات المهمة.",
   "warningEn": "AI does not understand like a person; it finds patterns in data and can make mistakes, so always double-check important information.",
   "image": "how-ai-works.jpg"
+ },
+ {
+  "slug": "make-mango-juice",
+  "titleAr": "إزاي تعمل عصير مانجو",
+  "titleEn": "How to Make Mango Juice",
+  "introAr": "عصير المانجو في البيت حاجة تانية خالص غير الجاهز. الجاهز غالباً بيبقى نكتار خفيف ومسكّر زيادة، إنما اللي تعمله بإيدك من مانجو مستوية بيبقى تقيل وريحته مالية المطبخ وطعمه مانجو بجد. والموضوع أبسط مما تتخيل: مانجو كويسة، خلاط، وشوية صبر وانت بتقطع، وخلاص بقى عندك كوباية عصير تنافس أي محل عصير.\n\nسر العصير الحلو مش في السكر، السر في المانجو نفسها. لو اخترت مانجو مستوية وحلوة، ممكن ما تحتاجش سكر أصلاً، ولو اخترتها ناشفة أو حامضة هتفضل تزود سكر ومش هتوصل للطعم اللي انت عاوزه. عشان كده الدليل ده هيعلمك تختار المانجو الصح، وتقشرها وتقطعها من غير ما تضيع نصها، وتظبط قوام العصير تقيل ولا خفيف زي ما بتحبه.\n\nهنمشي خطوة خطوة من السوق لحد الكوباية: الاختيار، الغسيل، التقطيع، الخلط، وتظبيط الحلاوة والقوام، وبعدين التقديم ساقع. وفي الآخر هتلاقي أخطاء شائعة بتبوظ العصير، وأسئلة بتتكرر كتير زي الفرق بين العصير بالمية والعصير باللبن، وإزاي تحفظه في التلاجة من غير ما لونه يغمق.",
+  "introEn": "Homemade mango juice is a completely different thing from the boxed kind. The ready-made version is usually a thin, over-sweetened nectar, while the one you blend yourself from ripe mangoes is thick, fragrant, and tastes like real mango. And it is simpler than you think: good mangoes, a blender, and a little patience while cutting, and you have a glass that rivals any juice shop.\n\nThe secret of great mango juice is not sugar, it is the mango itself. Pick ripe, sweet fruit and you may not need sugar at all; pick hard or sour fruit and you will keep adding sugar without ever reaching the taste you want. That is why this guide teaches you how to choose the right mangoes, peel and cut them without wasting half the fruit, and adjust the thickness exactly the way you like it.\n\nWe will walk step by step from the market to the glass: choosing, washing, cutting, blending, and balancing sweetness and texture, then serving it cold. At the end you will find the common mistakes that ruin the juice, and answers to frequent questions like the difference between juice made with water and juice made with milk, and how to store it in the fridge without it darkening.",
+  "needsAr": [
+   "2–3 حبات مانجو مستوية وحلوة (تكفي حوالي 3–4 كوبايات)",
+   "كوباية مية ساقعة أو لبن ساقع، حسب ما تحب",
+   "سكر أو عسل حسب الذوق (اختياري)",
+   "عصرة ليمون صغيرة (اختياري، بتبرز الطعم)",
+   "مكعبات تلج للتقديم",
+   "خلاط",
+   "سكينة حامية ولوح تقطيع",
+   "مصفاة ناعمة لو بتحب العصير صافي من غير ألياف",
+   "ورق نعناع للتزيين (اختياري)"
+  ],
+  "needsEn": [
+   "2–3 ripe, sweet mangoes (enough for about 3–4 glasses)",
+   "1 cup cold water or cold milk, as you prefer",
+   "Sugar or honey to taste (optional)",
+   "A small squeeze of lemon (optional, it brightens the flavour)",
+   "Ice cubes for serving",
+   "A blender",
+   "A sharp knife and a cutting board",
+   "A fine sieve if you like the juice smooth with no fibres",
+   "Mint leaves for garnish (optional)"
+  ],
+  "stepsAr": [
+   {
+    "title": "اختار مانجو مستوية وحلوة",
+    "text": "دي أهم خطوة في الدليل كله. المانجو المستوية ريحتها حلوة وواضحة من عند العنق، وبتدي سنة بسيطة لما تضغط عليها بصابعك، من غير ما تكون طرية زيادة أو فيها بقع سودا. اللون لوحده مش دليل، لأن فيه أنواع بتستوي وهي لسه خضرا. لو المانجو ناشفة، سيبها بره التلاجة يوم أو اتنين لحد ما تستوي، ومتعملش منها عصير وهي ناشفة لأن طعمها هيبقى حامض وباهت."
+   },
+   {
+    "title": "اغسل المانجو كويس",
+    "text": "اغسل حبات المانجو تحت مية جارية وافرك القشرة بإيدك، لأن القشرة ممكن يكون عليها تراب أو بقايا من السوق، وانت هتمسكها وانت بتقشر فالوساخة ممكن تنقل للحم. نشفها بفوطة نضيفة عشان ما تتزحلقش من إيدك وانت بتقطع. الخطوة دي بسيطة بس مهمة، خصوصاً لو هتقدم العصير لأطفال."
+   },
+   {
+    "title": "اقطع الخدين بعيد عن البذرة",
+    "text": "بذرة المانجو مسطحة وموجودة في النص بالطول. حط المانجو على لوح التقطيع، واقطع بسكينة حامية على بعد حوالي سنتيمتر من النص من كل ناحية، كده هتطلع خدين تخان مليانين لحم. لو السكينة خبطت في البذرة، زحزحها سنة لبره وكمل. كده انت خدت أغلب لحم المانجو من غير ما تهدّر."
+   },
+   {
+    "title": "طلّع اللحم وقطّعه مكعبات",
+    "text": "خد كل خد واعمل فيه شقوق بالسكينة على شكل مربعات من غير ما تقطع القشرة، وبعدين اقلب القشرة لبره هتلاقي المكعبات نطت لفوق، اقطعها بسكينة أو معلقة. وبالنسبة للجزء اللي حوالين البذرة، قشره وقطع اللحم اللي عليه على قد ما تقدر. حط كل المكعبات في طبق، ودوق حتة صغيرة عشان تعرف المانجو حلوة قد إيه قبل ما تقرر السكر."
+   },
+   {
+    "title": "حط المانجو في الخلاط",
+    "text": "حط مكعبات المانجو في شفشق الخلاط. لو الخلاط ضعيف أو صغير، ما تملاهوش على الآخر، اعمل العصير على دفعتين أحسن ما الموتور يتعب والعصير يطلع فيه كتل. المانجو لوحدها تقيلة، فهي محتاجة سائل يساعد الخلاط يتحرك، ودي الخطوة الجاية."
+   },
+   {
+    "title": "زود المية أو اللبن بالتدريج",
+    "text": "ابدأ بنص كوباية مية ساقعة أو لبن ساقع، مش الكوباية كلها مرة واحدة. العصير بالمية طعمه مانجو صافي ومنعش، والعصير باللبن بيبقى كريمي وتقيل زي السموذي. اخلط ثواني وبص على القوام، وبعدين زود سائل شوية شوية لحد ما توصل للقوام اللي بتحبه. لو زودت مية زيادة من الأول، العصير هيبقى خفيف ومش هتعرف تتقّله تاني."
+   },
+   {
+    "title": "ظبط الحلاوة وعصرة الليمون",
+    "text": "دوق العصير قبل ما تحط أي سكر. لو المانجو حلوة، ممكن معلقة عسل صغيرة أو من غير حاجة خالص. لو محتاج تحلية، زود معلقة سكر أو عسل في المرة واخلط ودوق، لأن الزيادة صعب تتصلح. عصرة ليمون صغيرة بتفرق جداً: بتبرز طعم المانجو وبتمنع العصير يبقى تقيل على النفس، من غير ما تخليه حامض."
+   },
+   {
+    "title": "اخلط لحد ما يبقى ناعم تماماً",
+    "text": "اخلط على سرعة عالية من 30 ل60 ثانية لحد ما العصير يبقى ناعم ولونه موحد ومفيهوش أي كتل. لو سمعت الخلاط بيشتغل بصعوبة، وقف وزق المانجو لتحت بمعلقة أو زود رشة مية صغيرة. العصير الناعم تماماً هو اللي بيخلي الكوباية شكلها وطعمها زي بتاعة المحلات."
+   },
+   {
+    "title": "صفّي العصير لو فيه ألياف",
+    "text": "بعض أنواع المانجو فيها ألياف كتير بتبان في العصير وبتضايق ناس كتير. لو حصل كده، صب العصير في مصفاة ناعمة واضغط بمعلقة عشان ينزل صافي. لو المانجو ناعمة أصلاً، تخطى الخطوة دي، لأن الألياف فيها فايدة وبتدي قوام حلو. ولو العصير تقيل زيادة، خففه برشة مية ساقعة وقلب."
+   },
+   {
+    "title": "قدّمه ساقع على طول",
+    "text": "عصير المانجو أحلى حاجة وهو ساقع وطازة. صبه في كوبايات فيها مكعبات تلج، أو دخله التلاجة نص ساعة قبل التقديم. زين بورقة نعناع أو حتة مانجو على حرف الكوباية لو عندك ضيوف. واشربه في نفس اليوم على قد ما تقدر، لأن طعمه ولونه بيبقوا في أحسن حالاتهم أول كام ساعة."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Choose ripe, sweet mangoes",
+    "text": "This is the most important step in the whole guide. A ripe mango smells sweet and clear near the stem, and gives slightly when you press it with your finger, without being mushy or having black spots. Colour alone is not proof, because some varieties ripen while still green. If the mangoes are hard, leave them out of the fridge for a day or two until they ripen; do not juice them hard, because the taste will be sour and dull."
+   },
+   {
+    "title": "Wash the mangoes well",
+    "text": "Wash the mangoes under running water and rub the skin with your hand, because the skin can carry dust or residue from the market, and you will handle it while peeling, so dirt can transfer to the flesh. Dry them with a clean towel so they do not slip in your hand while cutting. It is a simple step, but an important one, especially if you are serving children."
+   },
+   {
+    "title": "Cut the cheeks away from the pit",
+    "text": "The mango pit is flat and sits lengthwise in the middle. Put the mango on the board and cut with a sharp knife about a centimetre from the centre on each side, so you get two thick cheeks full of flesh. If the knife hits the pit, shift it slightly outward and continue. This way you take most of the flesh without wasting it."
+   },
+   {
+    "title": "Scoop out the flesh and cube it",
+    "text": "Take each cheek and score it with the knife in a grid without cutting through the skin, then push the skin inside out so the cubes pop up, and slice them off with a knife or spoon. For the part around the pit, peel it and cut off as much flesh as you can. Put all the cubes in a bowl, and taste a small piece so you know how sweet the mango is before deciding on sugar."
+   },
+   {
+    "title": "Put the mango in the blender",
+    "text": "Put the mango cubes in the blender jar. If your blender is weak or small, do not fill it to the top; make the juice in two batches rather than straining the motor and ending up with lumps. Mango alone is thick, so it needs liquid to help the blender move, and that is the next step."
+   },
+   {
+    "title": "Add water or milk gradually",
+    "text": "Start with half a cup of cold water or cold milk, not the whole cup at once. Juice made with water tastes like pure, refreshing mango; juice made with milk is creamy and thick like a smoothie. Blend for a few seconds, look at the texture, then add liquid little by little until you reach the thickness you like. If you add too much water at the start, the juice will be thin and you cannot thicken it again."
+   },
+   {
+    "title": "Balance sweetness and add lemon",
+    "text": "Taste the juice before adding any sugar. If the mango is sweet, a small spoon of honey may be enough, or nothing at all. If it needs sweetening, add one spoon of sugar or honey at a time, blend and taste, because too much is hard to fix. A small squeeze of lemon makes a real difference: it lifts the mango flavour and keeps the juice from feeling heavy, without making it sour."
+   },
+   {
+    "title": "Blend until completely smooth",
+    "text": "Blend on high speed for 30 to 60 seconds until the juice is smooth, the colour is even, and there are no lumps. If the blender sounds like it is struggling, stop and push the mango down with a spoon or add a splash of water. A completely smooth juice is what makes the glass look and taste like the ones from juice shops."
+   },
+   {
+    "title": "Strain if there are fibres",
+    "text": "Some mango varieties have a lot of fibre that shows in the juice and bothers many people. If that happens, pour the juice through a fine sieve and press with a spoon so it comes through clear. If the mango is smooth to begin with, skip this step, because the fibre is nutritious and gives a nice body. If the juice is too thick, thin it with a splash of cold water and stir."
+   },
+   {
+    "title": "Serve it cold right away",
+    "text": "Mango juice is at its best cold and fresh. Pour it into glasses with ice cubes, or put it in the fridge for half an hour before serving. Garnish with a mint leaf or a piece of mango on the rim if you have guests. Drink it the same day as much as you can, because its taste and colour are at their best in the first few hours."
+   }
+  ],
+  "mistakesAr": [
+   "استعمال مانجو ناشفة أو مش مستوية: العصير هيطلع حامض وباهت مهما زودت سكر. استنى المانجو تستوي الأول، دي نص الوصفة.",
+   "تزود مية كتير من الأول: العصير بيبقى خفيف زي النكتار الجاهز. ابدأ بقليل وزود بالتدريج، لأن التخفيف سهل والتتقييل مستحيل.",
+   "سكر كتير بيغطي طعم المانجو: دوق الأول، وحلّي معلقة معلقة. العصير الحلو هو اللي طعمه مانجو، مش طعمه سكر.",
+   "تسيب العصير بره التلاجة أو لتاني يوم: لونه بيغمق وطعمه بيقل. احفظه في التلاجة في إزازة مقفولة واشربه في نفس اليوم.",
+   "خلط التلج مع العصير في الخلاط بكمية كبيرة: بيخفف الطعم لما يسيح. حط التلج في الكوباية وقت التقديم أحسن."
+  ],
+  "mistakesEn": [
+   "Using hard or unripe mangoes: the juice will be sour and dull no matter how much sugar you add. Wait for the mangoes to ripen first; that is half the recipe.",
+   "Adding lots of water at the start: the juice becomes thin like boxed nectar. Start with a little and add gradually, because thinning is easy and thickening is impossible.",
+   "Too much sugar covering the mango taste: taste first, and sweeten spoon by spoon. Good juice tastes like mango, not like sugar.",
+   "Leaving the juice out of the fridge or until the next day: its colour darkens and flavour fades. Keep it in a closed bottle in the fridge and drink it the same day.",
+   "Blending a lot of ice into the juice: it dilutes the flavour as it melts. Put the ice in the glass at serving time instead."
+  ],
+  "faqAr": [
+   {
+    "q": "العصير بالمية ولا باللبن أحلى؟",
+    "a": "على حسب ذوقك. بالمية الطعم مانجو صافي ومنعش وخفيف، وده اللي المحلات بتقدمه غالباً. باللبن بيبقى كريمي وتقيل ومشبع أكتر، وقريب من السموذي. جرب الاتنين وقرر، وممكن تعمل نص مية ونص لبن كحل وسط."
+   },
+   {
+    "q": "أقدر أعمل العصير من مانجو مجمدة؟",
+    "a": "أيوه، وبيطلع حلو جداً، خصوصاً بره موسم المانجو. حط المكعبات المجمدة في الخلاط على طول مع مية أو لبن أقل من المعتاد، لأن المانجو المجمدة نفسها بتدي برودة وقوام. لو الخلاط ضعيف، سيبها تفك خمس دقايق الأول."
+   },
+   {
+    "q": "العصير بيقعد قد إيه في التلاجة؟",
+    "a": "الأحسن يتشرب في نفس اليوم. لو لازم تحفظه، حطه في إزازة إزاز مقفولة كويس في التلاجة واشربه خلال 24 ساعة. عصرة الليمون بتساعد لونه ما يغمقش بسرعة، وقلّبه قبل ما تصب لأنه ممكن يفصل شوية."
+   },
+   {
+    "q": "ليه العصير طلع فيه ألياف وشعر؟",
+    "a": "ده من نوع المانجو نفسه، فيه أنواع ليفية بطبيعتها. الحل تصفي العصير بمصفاة ناعمة بعد الخلط، أو تختار المرة الجاية نوع معروف إنه ناعم. الخلط أطول شوية بيقلل الألياف بس مش بيشيلها كلها."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Is mango juice better with water or with milk?",
+    "a": "It depends on your taste. With water, the flavour is pure mango, refreshing and light, which is what juice shops usually serve. With milk, it is creamy, thick and more filling, close to a smoothie. Try both and decide; you can also use half water and half milk as a middle ground."
+   },
+   {
+    "q": "Can I make it from frozen mango?",
+    "a": "Yes, and it turns out very well, especially out of mango season. Put the frozen cubes straight in the blender with less water or milk than usual, because the frozen mango itself gives coldness and body. If your blender is weak, let it thaw for five minutes first."
+   },
+   {
+    "q": "How long does the juice keep in the fridge?",
+    "a": "It is best drunk the same day. If you must store it, put it in a well-closed glass bottle in the fridge and drink it within 24 hours. The squeeze of lemon helps the colour stay bright, and stir it before pouring because it may separate a little."
+   },
+   {
+    "q": "Why did my juice come out fibrous and stringy?",
+    "a": "That comes from the mango variety itself; some are naturally fibrous. The fix is to strain the juice through a fine sieve after blending, or choose a variety known for smooth flesh next time. Blending a bit longer reduces the fibres but does not remove them all."
+   }
+  ],
+  "tipsAr": "لو عندك مانجو كتير في الموسم، قطّعها مكعبات وجمّدها في أكياس على قد كل مرة، وهتعمل عصير طازة طول السنة. رشة فانيليا صغيرة أو حتة زنجبيل طازة بتدي العصير طعم مختلف وحلو. ولو بتحبه تقيل زي بتاع المحلات، قلل المية واستعمل مانجو ساقعة من التلاجة. وافتكر: دوق المانجو قبل الخلط، لأن حلاوتها هي اللي بتحدد كل حاجة بعد كده.",
+  "tipsEn": "If you have lots of mangoes in season, cut them into cubes and freeze them in bags portioned for each batch, and you can make fresh juice all year. A tiny pinch of vanilla or a piece of fresh ginger gives the juice a different, lovely flavour. If you like it thick like the shops make it, use less water and mangoes chilled from the fridge. And remember: taste the mango before blending, because its sweetness decides everything after that.",
+  "warningAr": "اغسل المانجو وإيدك والسكينة قبل ما تبدأ، وخلي بالك وانت بتقطع حوالين البذرة لأن المانجو بتتزحلق. لو عندك حساسية من المانجو أو قشرتها بتسبب لك حكة، البس جوانتي وانت بتقشر أو خلي حد غيرك يجهزها. ولو العصير ريحته اتغيرت أو طعمه بقى حامض بعد الحفظ، ارميه ومتشربوش.",
+  "warningEn": "Wash the mangoes, your hands and the knife before you start, and take care cutting around the pit because mango is slippery. If you are allergic to mango or its skin makes you itch, wear gloves while peeling or let someone else prepare it. If stored juice smells off or tastes sour, throw it away and do not drink it.",
+  "conclusionAr": "عصير المانجو في البيت مش محتاج مهارة، محتاج مانجو مستوية وخلاط ودقايق قليلة. اختار صح، وزود السائل بالتدريج، ودوق قبل ما تحلّي، وهتطلع كوباية تقيلة وريحتها حلوة وطعمها مانجو بجد. جرّبها مرة بالمية ومرة باللبن، وهتعرف ذوقك، وبعدها مش هتشتري الجاهز تاني.",
+  "conclusionEn": "Homemade mango juice needs no skill, just ripe mangoes, a blender and a few minutes. Choose well, add the liquid gradually, and taste before sweetening, and you will get a thick glass that smells wonderful and tastes like real mango. Try it once with water and once with milk to find your taste, and after that you will not buy the boxed kind again.",
+  "image": "make-mango-juice.jpg",
+  "stepImages": [
+   "steps/make-mango-juice-step1.jpg",
+   "steps/make-mango-juice-step2.jpg",
+   "steps/make-mango-juice-step3.jpg",
+   "steps/make-mango-juice-step4.jpg",
+   "steps/make-mango-juice-step5.jpg",
+   "steps/make-mango-juice-step6.jpg",
+   "steps/make-mango-juice-step7.jpg",
+   "steps/make-mango-juice-step8.jpg",
+   "steps/make-mango-juice-step9.jpg",
+   "steps/make-mango-juice-step10.jpg"
+  ]
+ },
+ {
+  "slug": "make-french-coffee",
+  "titleAr": "إزاي تعمل قهوة فرنساوي",
+  "titleEn": "How to Make French Coffee",
+  "introAr": "القهوة الفرنساوي من ألطف أنواع القهوة اللي ممكن تشربها: قهوة بتستوي في اللبن بدل المية، فبتطلع كريمية وناعمة ووشها تقيل، ومرارتها أهدى من القهوة التركي العادية. هي اختيار ممتاز للي بيحب طعم القهوة بس مش بيتحمل قوتها، أو للي عاوز فنجان دافي ومشبع في الصباح أو بعد الأكل.\n\nناس كتير بتفتكر إنها محتاجة ماكينة أو قهوة مخصوصة، لكن الحقيقة إنها بتتعمل في كنكة عادية على البوتاجاز، بنفس البن اللي عندك في البيت. السر كله في النسب وفي النار الهادية وفي إنك ما تسيبهاش تغلي. لو اللبن غلى، الوش بيضيع والطعم بيبوظ، ولو النار عالية، اللبن ممكن يلزق في الكنكة ويتحرق من تحت.\n\nفي الدليل ده هتمشي خطوة خطوة: تختار البن، تظبط المقادير لفنجان واحد، تسوّي القهوة في اللبن على نار هادية، وتطلع وش مظبوط، وتصب من غير ما الوش يتكسر. وكمان هتلاقي أخطاء شائعة، وإجابات عن أسئلة زي الفرق بينها وبين القهوة التركي، وينفع تتعمل بلبن خالي الدسم ولا لأ.",
+  "introEn": "French coffee, as it is made in Egyptian homes, is one of the gentlest coffees you can drink: coffee brewed in milk instead of water, so it comes out creamy and smooth with a thick foam, and its bitterness is calmer than regular Turkish coffee. It is an excellent choice if you love the taste of coffee but cannot handle its strength, or if you want a warm, satisfying cup in the morning or after a meal.\n\nMany people think it needs a machine or special coffee, but the truth is it is made in an ordinary cezve on the stove, with the same ground coffee you already have at home. The whole secret is in the proportions, the low heat, and not letting it boil. If the milk boils, the foam disappears and the taste is ruined, and if the heat is high, the milk can stick to the cezve and burn underneath.\n\nIn this guide you will walk step by step: choosing the coffee, setting the amounts for one cup, brewing the coffee in milk over low heat, getting a proper foam, and pouring without breaking it. You will also find common mistakes, and answers to questions like the difference between it and Turkish coffee, and whether it works with skimmed milk.",
+  "needsAr": [
+   "معلقة صغيرة مليانة بن مطحون ناعم (بن تركي) لكل فنجان",
+   "فنجان لبن كامل الدسم (نفس مقاس فنجان التقديم)",
+   "سكر حسب الذوق (من غير سكر لحد معلقتين صغيرين)",
+   "كنكة قهوة صغيرة",
+   "معلقة صغيرة للتقليب",
+   "بوتاجاز بنار هادية",
+   "فنجان تقديم، ويفضل يكون دافي شوية"
+  ],
+  "needsEn": [
+   "1 heaped teaspoon finely ground coffee (Turkish grind) per cup",
+   "1 cup of whole milk (measure with the serving cup itself)",
+   "Sugar to taste (from none up to 2 teaspoons)",
+   "A small coffee cezve (ibrik)",
+   "A teaspoon for stirring",
+   "A stove with a low flame",
+   "A serving cup, preferably slightly warmed"
+  ],
+  "stepsAr": [
+   {
+    "title": "اختار بن مطحون ناعم وطازة",
+    "text": "القهوة الفرنساوي بتتعمل بنفس البن الناعم بتاع القهوة التركي، مش بن الإسبريسو الخشن ولا النسكافيه. البن الطازة ريحته قوية وواضحة، وده بيفرق جداً في الطعم لأن اللبن بيهدي المرارة وبيبرز نكهة البن. لو البن قديم وريحته راحت، القهوة هتطلع باهتة مهما عملت. احفظ البن في برطمان مقفول كويس بعيد عن الرطوبة."
+   },
+   {
+    "title": "ظبط المقادير لفنجان واحد",
+    "text": "القاعدة البسيطة: فنجان لبن، ومعلقة صغيرة مليانة بن، وسكر حسب ذوقك. لو بتحبها تقيلة وطعم القهوة واضح، زود نص معلقة بن كمان. ولو أول مرة تعملها، ابدأ بالمقادير دي بالظبط وبعدين عدّل في المرة اللي بعدها. قياس اللبن بنفس فنجان التقديم بيضمن إن الكمية مظبوطة ومش هتفيض من الكنكة."
+   },
+   {
+    "title": "حط اللبن الساقع في الكنكة",
+    "text": "صب اللبن في الكنكة وهو ساقع من التلاجة، وسيب مسافة فاضية فوق عشان الوش يطلع من غير ما يفيض. ما تملاش الكنكة على آخرها أبداً، لأن اللبن لما يسخن بيزيد حجمه وبيفور بسرعة. الكنكة الصغيرة المناسبة لعدد الفناجين بتساعد الوش يتكون صح، فمتعملش فنجان واحد في كنكة كبيرة."
+   },
+   {
+    "title": "زود البن والسكر وقلّب على البارد",
+    "text": "حط البن والسكر على اللبن الساقع وقلّب كويس بالمعلقة لحد ما البن يتشرب اللبن ومفيش كتل ناشفة. التقليب على البارد مهم، لأنك لو حطيت البن على لبن سخن هيكلكع ويعمل كتل صعب تدوب. السكر كمان بيدوب أسهل وانت بتقلب من الأول، وبيتوزع في الفنجان كله."
+   },
+   {
+    "title": "حط الكنكة على نار هادية جداً",
+    "text": "ولّع أصغر عين على أقل درجة، وحط الكنكة عليها. القهوة الفرنساوي بتستوي على مهلها، والنار العالية عدوها الأول: بتحرق اللبن من تحت وبتخليه يلزق ويطلع ريحة شياط. الصبر هنا دقيقتين تلاتة زيادة، بس هو الفرق بين فنجان كريمي وفنجان طعمه لبن محروق."
+   },
+   {
+    "title": "قلّب مرة أو اتنين في الأول بس",
+    "text": "في أول التسوية، قلّب مرة أو اتنين عشان البن ما يلزقش في قاع الكنكة والسكر يدوب تماماً. بعد كده سيبها في حالها وما تقلبش تاني، لأن التقليب المستمر بيكسر الوش اللي بيبدأ يتكون على السطح. راقبها بعينك وما تسيبهاش وتمشي، لأن اللبن بيفور في لحظة."
+   },
+   {
+    "title": "راقب الوش وهو بيطلع",
+    "text": "بعد كام دقيقة هتلاحظ اللبن بدأ يسخن ووش كريمي بيتكون على السطح وبيزيد على الأطراف. دي علامة إن القهوة قربت تستوي. الوش الحلو لونه بيج فاتح وتقيل، وريحته قهوة ولبن مع بعض. ما تستناش لحد ما تغلي، لأن الغليان بيضيع الوش وبيغير الطعم."
+   },
+   {
+    "title": "شيلها من على النار قبل ما تغلي",
+    "text": "أول ما الوش يطلع ويقرب يفيض من حرف الكنكة، شيلها من على النار فوراً. دي اللحظة الصح: القهوة استوت، والوش كامل، واللبن ما غلاش. لو فارت وغلت، مش نهاية العالم، بس الوش هيقل والطعم هيبقى أخف. المرة الجاية شيلها بدري ثواني."
+   },
+   {
+    "title": "سيبها تهدى ثواني",
+    "text": "حط الكنكة على سطح ثابت وسيبها من 20 ل30 ثانية. الخطوة الصغيرة دي بتخلي البن يرقد تحت شوية والوش يثبت، فالصب يبقى أنضف والفنجان ما يبقاش مليان رواسب. في نفس الوقت، دفّي فنجان التقديم بشوية مية سخنة وفضيه، عشان القهوة ما تبردش أول ما تتصب."
+   },
+   {
+    "title": "صب على مهلك وقدّمها",
+    "text": "صب القهوة في الفنجان ببطء وبتيار رفيع، وابدأ بصب شوية من الوش بالمعلقة لو عاوز توزعه، أو صب كله مرة واحدة على مهلك عشان الوش يفضل سليم على السطح. قدمها على طول وهي سخنة، لأن وشها وطعمها أحلى حاجة في أول دقايق. واشربها على مهلك، دي قهوة معمولة للاستمتاع مش للاستعجال."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Choose fine, fresh ground coffee",
+    "text": "French coffee is made with the same fine grind as Turkish coffee, not coarse espresso grind and not instant coffee. Fresh coffee smells strong and clear, and that makes a real difference here because the milk softens the bitterness and brings out the coffee flavour. If the coffee is old and its aroma is gone, the cup will taste flat whatever you do. Keep your coffee in a well-closed jar away from moisture."
+   },
+   {
+    "title": "Set the amounts for one cup",
+    "text": "The simple rule: one cup of milk, one heaped teaspoon of coffee, and sugar to your taste. If you like it strong with a clear coffee taste, add another half teaspoon. If this is your first time, start with exactly these amounts and adjust next time. Measuring the milk with the serving cup itself guarantees the right quantity, so it will not overflow the cezve."
+   },
+   {
+    "title": "Put the cold milk in the cezve",
+    "text": "Pour the milk into the cezve while it is cold from the fridge, and leave empty space at the top so the foam can rise without spilling. Never fill the cezve to the brim, because milk expands as it heats and foams up quickly. A small cezve matched to the number of cups helps the foam form properly, so do not make one cup in a big cezve."
+   },
+   {
+    "title": "Add coffee and sugar, stir while cold",
+    "text": "Add the coffee and sugar to the cold milk and stir well with the spoon until the coffee has absorbed the milk and there are no dry clumps. Stirring while cold matters, because coffee added to hot milk clumps into lumps that are hard to dissolve. The sugar also dissolves more easily when you stir from the start, and it spreads through the whole cup."
+   },
+   {
+    "title": "Put the cezve on very low heat",
+    "text": "Light the smallest burner at its lowest setting and put the cezve on it. French coffee brews slowly, and high heat is its first enemy: it burns the milk underneath, makes it stick, and gives a scorched smell. Patience here costs two or three extra minutes, but it is the difference between a creamy cup and one that tastes of burnt milk."
+   },
+   {
+    "title": "Stir once or twice at the start only",
+    "text": "At the beginning of brewing, stir once or twice so the coffee does not stick to the bottom and the sugar dissolves completely. After that, leave it alone and do not stir again, because constant stirring breaks the foam that starts forming on the surface. Watch it with your eyes and do not walk away, because milk foams over in a moment."
+   },
+   {
+    "title": "Watch the foam as it rises",
+    "text": "After a few minutes you will notice the milk heating up and a creamy foam forming on the surface and growing at the edges. That is the sign the coffee is nearly done. Good foam is light beige and thick, and smells of coffee and milk together. Do not wait until it boils, because boiling destroys the foam and changes the taste."
+   },
+   {
+    "title": "Take it off the heat before it boils",
+    "text": "As soon as the foam rises and nearly spills over the rim of the cezve, take it off the heat immediately. That is the right moment: the coffee is brewed, the foam is complete, and the milk has not boiled. If it does foam over and boil, it is not the end of the world, but the foam will shrink and the taste will be lighter. Next time, take it off a few seconds earlier."
+   },
+   {
+    "title": "Let it settle for a few seconds",
+    "text": "Put the cezve on a steady surface and leave it for 20 to 30 seconds. This small step lets the grounds settle a little and the foam set, so the pour is cleaner and the cup is not full of sediment. Meanwhile, warm the serving cup with a little hot water and empty it, so the coffee does not cool the moment it is poured."
+   },
+   {
+    "title": "Pour slowly and serve",
+    "text": "Pour the coffee into the cup slowly in a thin stream. You can spoon some of the foam in first if you want to share it out, or pour it all at once, slowly, so the foam stays intact on the surface. Serve it right away while hot, because its foam and taste are at their best in the first minutes. Drink it slowly; this is coffee made for enjoying, not rushing."
+   }
+  ],
+  "mistakesAr": [
+   "النار العالية: بتحرق اللبن من تحت وبتخليه يفور ويبهدل البوتاجاز. نار هادية وصبر، دي كل الحكاية.",
+   "تسيبها تغلي: الغليان بيضيع الوش وبيخلي الطعم خفيف. شيلها أول ما الوش يقرب يفيض.",
+   "تقليب مستمر طول التسوية: بيكسر الوش. قلّب في الأول بس وبعدين سيبها.",
+   "لبن قليل الدسم أو خالي الدسم: الوش بيبقى ضعيف والطعم مائي. اللبن كامل الدسم هو اللي بيدي القوام الكريمي.",
+   "بن خشن أو قديم: البن الخشن ما بيستويش صح في اللبن، والقديم طعمه باهت. استعمل بن تركي ناعم وطازة."
+  ],
+  "mistakesEn": [
+   "High heat: it burns the milk underneath and makes it foam over and mess up the stove. Low heat and patience, that is the whole story.",
+   "Letting it boil: boiling destroys the foam and makes the taste thin. Take it off as soon as the foam nearly spills over.",
+   "Stirring constantly throughout brewing: it breaks the foam. Stir at the start only, then leave it.",
+   "Low-fat or skimmed milk: the foam is weak and the taste watery. Whole milk is what gives the creamy body.",
+   "Coarse or old coffee: coarse grounds do not brew properly in milk, and old coffee tastes flat. Use fine, fresh Turkish-grind coffee."
+  ],
+  "faqAr": [
+   {
+    "q": "إيه الفرق بين القهوة الفرنساوي والقهوة التركي؟",
+    "a": "القهوة التركي بتستوي في مية، فطعمها أقوى ومرارتها أوضح. الفرنساوي بتستوي في لبن بدل المية، فبتطلع كريمية وناعمة ووشها أتقل ومرارتها أهدى. البن نفسه في الاتنين، الفرق في السائل اللي بتستوي فيه."
+   },
+   {
+    "q": "ينفع أعملها بلبن خالي الدسم؟",
+    "a": "ينفع، بس النتيجة أضعف: الوش هيبقى خفيف والقوام مائي والطعم أقل غنى. لو لازم تقلل الدسم، جرب لبن نص دسم كحل وسط. اللبن كامل الدسم هو الاختيار الأصلي للوصفة دي."
+   },
+   {
+    "q": "أقدر أزود نكهات زي الهيل أو القرفة؟",
+    "a": "أيوه، رشة هيل مطحون أو قرفة مع البن بتدي طعم جميل، وفيه ناس بتحب نقطة فانيليا. ابدأ برشة صغيرة عشان النكهة ما تغطيش طعم القهوة، وزود حسب ذوقك في المرات اللي بعدها."
+   },
+   {
+    "q": "ليه الوش ما طلعش معايا؟",
+    "a": "غالباً لسبب من تلاتة: النار كانت عالية فاللبن غلى بسرعة، أو قلبت كتير فكسرت الوش، أو اللبن قليل الدسم. جرّب نار هادية، تقليب في الأول بس، ولبن كامل الدسم، وهتلاحظ الفرق من أول مرة."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "What is the difference between French coffee and Turkish coffee?",
+    "a": "Turkish coffee is brewed in water, so its taste is stronger and its bitterness clearer. French coffee is brewed in milk instead of water, so it comes out creamy and smooth with thicker foam and calmer bitterness. The coffee itself is the same in both; the difference is the liquid it brews in."
+   },
+   {
+    "q": "Can I make it with skimmed milk?",
+    "a": "You can, but the result is weaker: the foam will be thin, the body watery, and the flavour less rich. If you must reduce the fat, try semi-skimmed milk as a middle ground. Whole milk is the original choice for this recipe."
+   },
+   {
+    "q": "Can I add flavours like cardamom or cinnamon?",
+    "a": "Yes, a pinch of ground cardamom or cinnamon with the coffee gives a lovely taste, and some people like a drop of vanilla. Start with a small pinch so the flavour does not cover the coffee, and add more to your taste in later cups."
+   },
+   {
+    "q": "Why did no foam form for me?",
+    "a": "Usually for one of three reasons: the heat was high so the milk boiled quickly, you stirred a lot and broke the foam, or the milk was low-fat. Try low heat, stirring only at the start, and whole milk, and you will notice the difference from the first cup."
+   }
+  ],
+  "tipsAr": "دفّي الفنجان قبل الصب عشان القهوة تفضل سخنة ووشها ثابت. لو بتعمل أكتر من فنجان، زود المقادير بنفس النسبة واستعمل كنكة أكبر، ووزع الوش بالمعلقة على الفناجين قبل ما تصب الباقي. حتة شوكولاتة صغيرة أو تمرة جنب الفنجان بتكمل التجربة. ولو بتحبها أخف، قلل البن نص معلقة بدل ما تزود لبن، عشان القوام ما يبقاش مائي.",
+  "tipsEn": "Warm the cup before pouring so the coffee stays hot and its foam holds. If you are making more than one cup, increase the amounts in the same ratio, use a bigger cezve, and spoon the foam over the cups before pouring the rest. A small piece of chocolate or a date beside the cup completes the experience. If you like it lighter, reduce the coffee by half a spoon instead of adding more milk, so the body does not turn watery.",
+  "warningAr": "اللبن بيفور فجأة وبيبهدل البوتاجاز وممكن يلسع إيدك، فما تسيبش الكنكة من غير مراقبة أبداً وانت بتسويها. امسك الكنكة من إيدها العازلة أو بفوطة، لأن جسمها بيبقى سخن جداً. ولو اللبن فار على النار، اقفل العين الأول وبعدين نضف، ومتحاولش تمسح وهو بيغلي.",
+  "warningEn": "Milk foams over suddenly, messes up the stove, and can scald your hand, so never leave the cezve unwatched while it brews. Hold the cezve by its insulated handle or with a towel, because its body gets very hot. If milk spills onto the burner, turn the flame off first and then clean, and do not try to wipe while it is boiling.",
+  "conclusionAr": "القهوة الفرنساوي وصفة بسيطة بمكونين تلاتة، بس نتيجتها فنجان كريمي بوش تقيل وطعم هادي يستاهل التجربة. بن ناعم طازة، لبن كامل الدسم، نار هادية، وشيلها قبل ما تغلي، وخلاص. اعملها مرة بالمقادير المظبوطة، وبعدين ظبطها على ذوقك، وهتبقى فنجانك المفضل في الصباح.",
+  "conclusionEn": "French coffee is a simple recipe of two or three ingredients, but the result is a creamy cup with thick foam and a calm taste that is worth trying. Fine fresh coffee, whole milk, low heat, and taking it off before it boils, and that is all. Make it once with the exact amounts, then adjust it to your taste, and it will become your favourite morning cup.",
+  "image": "make-french-coffee.jpg",
+  "stepImages": [
+   "steps/make-french-coffee-step1.jpg",
+   "steps/make-french-coffee-step2.jpg",
+   "steps/make-french-coffee-step3.jpg",
+   "steps/make-french-coffee-step4.jpg",
+   "steps/make-french-coffee-step5.jpg",
+   "steps/make-french-coffee-step6.jpg",
+   "steps/make-french-coffee-step7.jpg",
+   "steps/make-french-coffee-step8.jpg",
+   "steps/make-french-coffee-step9.jpg",
+   "steps/make-french-coffee-step10.jpg"
+  ]
+ },
+ {
+  "slug": "make-chicken-soup",
+  "titleAr": "إزاي تعمل شوربة فراخ",
+  "titleEn": "How to Make Chicken Soup",
+  "introAr": "شوربة الفراخ هي الأكلة اللي بتيجي في بال أي حد تعبان أو بردان أو عاوز حاجة دافية وخفيفة على المعدة. وهي كمان أساس أكلات كتير: منها بتتعمل الفتة، وبتتسقى بيها المحاشي، وبتدخل في الرز والخضار. الشوربة الحلوة صافية ولونها دهبي خفيف وريحتها نضيفة، والفراخ فيها مستوية وطرية من غير ما تتفتت.\n\nناس كتير شوربتها بتطلع معكرة أو زفرة أو ملهاش طعم، والسبب غالباً خطوات صغيرة بتتخطى: ما شالوش الريم، أو حطوا الفراخ في مية سخنة على طول، أو كتروا البهارات فغطت على الطعم. الشوربة المظبوطة مش محتاجة مكونات غريبة، محتاجة فراخ كويسة وخضار بسيط ونار هادية وشوية اهتمام بأول عشر دقايق.\n\nفي الدليل ده هتمشي من اختيار الفراخ لحد تقديم الشوربة: التنضيف الصح من غير ما تنشر جراثيم في المطبخ، التشويح، شيل الريم، البهارات الصح، وقت التسوية، وإزاي تعرف إن الفراخ استوت. وفي الآخر أخطاء شائعة وأسئلة زي: ينفع أعمل الشوربة بصدور بس؟ وأحفظها قد إيه في التلاجة والفريزر؟",
+  "introEn": "Chicken soup is the dish that comes to mind whenever someone is ill, cold, or wants something warm and light on the stomach. It is also the base of many other dishes: it makes fatta, it is poured over stuffed vegetables, and it goes into rice and vegetable dishes. Good soup is clear, lightly golden, and clean-smelling, with chicken that is cooked through and tender without falling apart.\n\nMany people's soup comes out cloudy, gamey, or tasteless, and the reason is usually small skipped steps: they did not skim the foam, they put the chicken straight into hot water, or they overdid the spices so they covered the flavour. Proper soup needs no strange ingredients, just good chicken, simple vegetables, low heat, and a little attention in the first ten minutes.\n\nIn this guide you will walk from choosing the chicken to serving the soup: cleaning safely without spreading germs around the kitchen, searing, skimming, the right spices, cooking time, and how to tell the chicken is done. At the end there are common mistakes and questions like: can I make it with breasts only, and how long does it keep in the fridge and freezer?",
+  "needsAr": [
+   "فرخة كاملة حوالي كيلو ونص، أو نص فرخة حسب عدد الأفراد",
+   "بصلة كبيرة مقطعة أرباع",
+   "جزرة مقطعة حلقات سميكة",
+   "عود كرفس أو حزمة بقدونس (اختياري)",
+   "2 ورقة لورا، و3 حبات حبهان، و5 حبات فلفل أسود سليم",
+   "معلقة صغيرة ملح، وتتزود حسب الذوق في الآخر",
+   "معلقة سمنة أو زيت للتشويح (اختياري)",
+   "حوالي 2 لتر مية",
+   "عصرة ليمون للتقديم",
+   "حلة كبيرة غويطة ومصفاة وكبشة"
+  ],
+  "needsEn": [
+   "1 whole chicken about 1.5 kg, or half a chicken depending on servings",
+   "1 large onion cut into quarters",
+   "1 carrot cut into thick rounds",
+   "A celery stalk or a bunch of parsley (optional)",
+   "2 bay leaves, 3 cardamom pods, and 5 whole black peppercorns",
+   "1 teaspoon salt, plus more to taste at the end",
+   "1 tablespoon ghee or oil for searing (optional)",
+   "About 2 litres of water",
+   "A squeeze of lemon for serving",
+   "A large deep pot, a sieve and a ladle"
+  ],
+  "stepsAr": [
+   {
+    "title": "اختار فراخ طازة وجهّزها",
+    "text": "الفراخ الطازة لحمها متماسك وريحتها نضيفة مش زفرة، وجلدها لونه طبيعي من غير بقع. الشوربة بتتعمل أحلى بفرخة كاملة أو قطع بالعظم والجلد، لأن العظم والجلد هما اللي بيدوا الشوربة طعمها وقوامها. الصدور لوحدها بتعمل شوربة خفيفة الطعم. لو الفراخ مجمدة، سيبها تفك في التلاجة من بالليل، ومتفكهاش بره على الرخامة."
+   },
+   {
+    "title": "نضّف الفراخ من غير ما تبهدل المطبخ",
+    "text": "شيل أي دهون زيادة أو بقايا ريش، وادعك الفراخ بشوية ملح ودقيق أو عصرة ليمون وبعدين اشطفها بسرعة بمية هادية من غير طرطشة. خلي بالك: غسيل الفراخ النية بطرطشة بينشر جراثيم على الحوض والرخامة، فاشتغل على مهلك ونضّف الحوض ولوح التقطيع والسكينة بمية سخنة وصابون بعد ما تخلص، واغسل إيدك كويس. نشّف الفراخ بمناديل مطبخ عشان تتشوح صح."
+   },
+   {
+    "title": "قطّع الخضار وجهّز البهارات",
+    "text": "قطّع البصلة أرباع والجزرة حلقات سميكة، وجهّز ورق اللورا والحبهان والفلفل الأسود السليم. الخضار هنا مش للأكل أساساً، هو بيدي الشوربة طعم وريحة، فمش لازم تقطيع ناعم. البهارات السليمة أحسن من المطحونة في الشوربة، لأنها بتدي نكهة من غير ما تعكّر اللون. جهّز كل حاجة جنبك قبل ما تولّع النار."
+   },
+   {
+    "title": "شوّح الفراخ والبصل الأول",
+    "text": "سخّن معلقة سمنة أو زيت في الحلة، وحط الفراخ على ناحية الجلد وسيبها دقيقتين تلاتة لحد ما تاخد لون دهبي خفيف، وبعدين اقلبها على الناحية التانية. زود البصل وقلّب دقيقة. التشويح ده بيبني طعم عميق للشوربة وبيقلل الزفارة. لو مستعجل ممكن تتخطى الخطوة دي وتحط كله في مية باردة على طول، بس الطعم هيبقى أخف."
+   },
+   {
+    "title": "زود المية الباردة وسيبها تغلي على مهلها",
+    "text": "صب المية الباردة فوق الفراخ لحد ما تغطيها بحوالي 3 أو 4 سنتيمتر، وحط الحلة على نار متوسطة. المية الباردة اللي بتسخن بالتدريج بتطلع طعم أحلى وبتخلي الريم يتجمع على الوش فيتشال بسهولة. ما تزودش مية زيادة عن اللزوم، لأن الشوربة هتبقى خفيفة ومائية. ولو نقصت المية أثناء التسوية، زود مية سخنة مش باردة."
+   },
+   {
+    "title": "شيل الريم أول ما يطلع",
+    "text": "أول ما المية تقرب تغلي، هيطلع ريم أبيض أو رمادي على الوش. شيله بالكبشة أو معلقة على مهلك وارميه، وكرر لحد ما الوش ينضف. دي أهم خطوة لشوربة صافية ونضيفة الريحة، لأن الريم لو فضل وغلى مع الشوربة هيعكّرها ويديها طعم مش حلو. ما تقلّبش الشوربة وانت بتشيل الريم عشان ما يرجعش يدوب فيها."
+   },
+   {
+    "title": "زود البهارات ووطّي النار",
+    "text": "بعد ما تشيل الريم، زود ورق اللورا والحبهان والفلفل الأسود والجزر والكرفس أو البقدونس، ووطّي النار على أقل درجة بحيث الشوربة تغلي غليان هادي جداً، فقاعات صغيرة على الأطراف بس. الغليان الشديد بيفتت الفراخ وبيعكّر الشوربة وبيخلي الدهن يدوب فيها. سيب الحلة مكشوفة نص كشف أو غطيها غطا موارب."
+   },
+   {
+    "title": "سيبها تستوي على مهلها",
+    "text": "الفرخة الكاملة بتاخد من 45 ل60 دقيقة على النار الهادية، والقطع الصغيرة أقل من كده. في الوقت ده الشوربة بتاخد طعمها وريحتها الحلوة. ما تزودش بهارات مطحونة كتير في النص، لأن طعم الشوربة الأصلي هو نجم الطبق. لو هتزود خضار للأكل زي بطاطس أو كوسة، حطها في آخر ربع ساعة عشان ما تتهريش."
+   },
+   {
+    "title": "اتأكد إن الفراخ استوت وظبط الملح",
+    "text": "الفراخ استوت لما اللحم يبقى طري وبيتفصل عن العظم بسهولة، والعصارة اللي بتطلع منها صافية مش وردي. لو عندك ترمومتر مطبخ، حرارة أتخن حتة في الفراخ لازم توصل 74 درجة مئوية على الأقل. دلوقتي بس زود الملح وذوق، لأن الملح من الأول بيخلي الفراخ تنشف شوية، وكمان الشوربة بتقل أثناء التسوية فملحها بيتركز."
+   },
+   {
+    "title": "صفّي الشوربة وقدّمها",
+    "text": "طلّع الفراخ والخضار من الحلة، وصفّي الشوربة بمصفاة ناعمة لو عاوزها صافية تماماً. قدمها سخنة مع عصرة ليمون ورشة بقدونس، وجنبها الفراخ محمرة أو مسلوقة زي ما تحب. ولو هتستعمل الشوربة في أكلة تانية، سيبها تبرد وبعدين احفظها في التلاجة، وشيل طبقة الدهن اللي هتجمد على الوش لو عاوزها أخف."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Choose fresh chicken and prepare it",
+    "text": "Fresh chicken has firm flesh, a clean smell that is not gamey, and skin of a natural colour with no spots. Soup is best made with a whole chicken or bone-in, skin-on pieces, because the bones and skin are what give the soup its flavour and body. Breasts alone make a thin-tasting soup. If the chicken is frozen, let it thaw in the fridge overnight, and do not thaw it out on the counter."
+   },
+   {
+    "title": "Clean the chicken without messing up the kitchen",
+    "text": "Remove any excess fat or feather remains, rub the chicken with a little salt and flour or a squeeze of lemon, then rinse it quickly under gentle water without splashing. Take care: splashing raw chicken around spreads germs over the sink and counter, so work slowly and clean the sink, board and knife with hot soapy water afterwards, and wash your hands well. Dry the chicken with kitchen paper so it sears properly."
+   },
+   {
+    "title": "Cut the vegetables and prepare the spices",
+    "text": "Cut the onion into quarters and the carrot into thick rounds, and get the bay leaves, cardamom and whole black peppercorns ready. The vegetables here are mainly for flavour and aroma, not for eating, so fine cutting is not needed. Whole spices are better than ground in soup, because they give flavour without clouding the colour. Have everything beside you before you light the stove."
+   },
+   {
+    "title": "Sear the chicken and onion first",
+    "text": "Heat a tablespoon of ghee or oil in the pot, put the chicken skin-side down and leave it two or three minutes until it takes a light golden colour, then turn it over. Add the onion and stir for a minute. This searing builds deep flavour in the soup and reduces gaminess. If you are in a hurry you can skip this step and put everything in cold water, but the taste will be lighter."
+   },
+   {
+    "title": "Add cold water and let it come up slowly",
+    "text": "Pour cold water over the chicken until it covers it by about 3 or 4 centimetres, and put the pot on medium heat. Cold water heating gradually draws out better flavour and lets the foam gather on top so it can be removed easily. Do not add more water than needed, or the soup will be thin and watery. If the water level drops during cooking, top up with hot water, not cold."
+   },
+   {
+    "title": "Skim the foam as soon as it rises",
+    "text": "As soon as the water nearly boils, white or grey foam will rise to the surface. Skim it off slowly with a ladle or spoon and throw it away, and repeat until the surface is clean. This is the most important step for clear soup with a clean smell, because foam left to boil into the soup clouds it and gives it an unpleasant taste. Do not stir the soup while skimming, so the foam does not dissolve back in."
+   },
+   {
+    "title": "Add the spices and lower the heat",
+    "text": "After skimming, add the bay leaves, cardamom, black peppercorns, carrot and celery or parsley, and lower the heat to the minimum so the soup simmers very gently, with small bubbles at the edges only. Hard boiling breaks the chicken apart, clouds the soup, and melts the fat into it. Leave the pot half uncovered, or cover it with the lid ajar."
+   },
+   {
+    "title": "Let it cook slowly",
+    "text": "A whole chicken takes 45 to 60 minutes on low heat, and smaller pieces less than that. In this time the soup takes on its flavour and lovely aroma. Do not add lots of ground spices midway, because the soup's own taste is the star of the dish. If you are adding vegetables to eat, like potato or zucchini, put them in for the last fifteen minutes so they do not fall apart."
+   },
+   {
+    "title": "Check the chicken is done and season",
+    "text": "The chicken is done when the meat is tender and separates from the bone easily, and the juices that come out are clear, not pink. If you have a kitchen thermometer, the thickest part of the chicken should reach at least 74 degrees Celsius. Only now add the salt and taste, because salt from the start dries the chicken a little, and the soup also reduces as it cooks so its salt concentrates."
+   },
+   {
+    "title": "Strain the soup and serve",
+    "text": "Take the chicken and vegetables out of the pot, and strain the soup through a fine sieve if you want it completely clear. Serve it hot with a squeeze of lemon and a sprinkle of parsley, with the chicken roasted or boiled beside it as you like. If you will use the soup in another dish, let it cool then keep it in the fridge, and lift off the layer of fat that sets on top if you want it lighter."
+   }
+  ],
+  "mistakesAr": [
+   "ما تشيلش الريم: الشوربة بتطلع معكرة وريحتها مش نضيفة. شيل الريم في أول الغليان وكرر لحد ما الوش ينضف.",
+   "غليان شديد طول الوقت: بيفتت الفراخ وبيعكّر الشوربة ويدوّب الدهن فيها. النار الهادية والغليان الخفيف هما السر.",
+   "بهارات مطحونة كتير: بتغطي طعم الفراخ وبتعكّر اللون. بهارات سليمة قليلة تكفي وتزيد.",
+   "مية كتير زيادة: الشوربة بتبقى خفيفة ومائية. المية تغطي الفراخ بسنتيمترات قليلة بس.",
+   "ملح كتير من الأول: بيخلي الفراخ تنشف، والشوربة بتقل فملحها بيزيد. ملّح في الآخر وذوق."
+  ],
+  "mistakesEn": [
+   "Not skimming the foam: the soup comes out cloudy with an unclean smell. Skim at the first boil and repeat until the surface is clean.",
+   "Hard boiling the whole time: it breaks the chicken apart, clouds the soup and melts the fat into it. Low heat and a gentle simmer are the secret.",
+   "Too many ground spices: they cover the chicken flavour and cloud the colour. A few whole spices are more than enough.",
+   "Too much water: the soup becomes thin and watery. The water should cover the chicken by only a few centimetres.",
+   "Lots of salt from the start: it dries the chicken, and the soup reduces so its saltiness grows. Salt at the end and taste."
+  ],
+  "faqAr": [
+   {
+    "q": "ينفع أعمل الشوربة بصدور فراخ بس؟",
+    "a": "ينفع، بس الشوربة هتبقى خفيفة الطعم لأن الصدور مفيهاش عظم ولا جلد ولا دهن. لو ده المتاح، شوّح الصدور مع البصل والخضار كويس وزود وقت التسوية شوية، أو زود جناحات أو رقاب مع الصدور عشان الطعم يقوى."
+   },
+   {
+    "q": "الشوربة بتقعد قد إيه في التلاجة والفريزر؟",
+    "a": "في التلاجة من 3 ل4 أيام في علبة مقفولة، وفي الفريزر لحد 3 شهور. جمّدها في علب صغيرة على قد كل أكلة عشان ما تفكش الكمية كلها كل مرة. وسخّنها لحد الغليان قبل الاستعمال."
+   },
+   {
+    "q": "ليه الشوربة طلعت زفرة؟",
+    "a": "غالباً الفراخ ما اتنضفتش كويس، أو الريم ما اتشالش، أو البهارات قليلة. المرة الجاية ادعك الفراخ بملح وليمون، وشوّحها مع البصل، وشيل الريم أول بأول، وحط حبهان وورق لورا، وهتفرق جداً."
+   },
+   {
+    "q": "أعمل إيه بالفراخ بعد الشوربة؟",
+    "a": "حمّرها في سمنة أو تحت الشواية وكلها جنب الشوربة والرز، أو فصصها وحطها في فتة أو شوربة خضار أو ساندوتشات. ولو هتحفظها، دخّلها التلاجة في نفس اليوم وكلها خلال يومين تلاتة."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Can I make the soup with chicken breasts only?",
+    "a": "You can, but the soup will taste light because breasts have no bone, skin or fat. If that is what you have, sear the breasts well with the onion and vegetables and cook a little longer, or add wings or necks with the breasts so the flavour is stronger."
+   },
+   {
+    "q": "How long does the soup keep in the fridge and freezer?",
+    "a": "In the fridge, 3 to 4 days in a closed container; in the freezer, up to 3 months. Freeze it in small containers portioned for each dish so you do not thaw the whole amount every time. Bring it to the boil before using."
+   },
+   {
+    "q": "Why did my soup taste gamey?",
+    "a": "Usually the chicken was not cleaned well, the foam was not skimmed, or there were too few spices. Next time rub the chicken with salt and lemon, sear it with the onion, skim the foam as it rises, and add cardamom and bay leaves; it will make a big difference."
+   },
+   {
+    "q": "What do I do with the chicken after the soup?",
+    "a": "Brown it in ghee or under the grill and eat it beside the soup and rice, or shred it into fatta, vegetable soup or sandwiches. If you are keeping it, refrigerate it the same day and eat it within two or three days."
+   }
+  ],
+  "tipsAr": "لو عاوز شوربة دهبية وغنية، سيب الجلد على الفراخ وانت بتسويها، وشيل الدهن الزيادة بعد ما تبرد. حزمة بقدونس مربوطة بتدي ريحة حلوة وتتشال بسهولة في الآخر. وجمّد الشوربة الزيادة في قوالب تلج، هتنفعك في تظبيط أي أكلة محتاجة شوية شوربة. وافتكر إن الشوربة الحلوة بتتعمل على مهلها، فما تستعجلهاش بنار عالية.",
+  "tipsEn": "If you want golden, rich soup, leave the skin on the chicken while it cooks, and remove the excess fat after it cools. A tied bunch of parsley gives a lovely aroma and lifts out easily at the end. Freeze leftover soup in ice-cube trays; it will help you finish any dish that needs a little stock. And remember that good soup is made slowly, so do not rush it with high heat.",
+  "warningAr": "الفراخ النية ممكن تحمل جراثيم، فاغسل إيدك ولوح التقطيع والسكينة والحوض بمية سخنة وصابون بعد ما تتعامل معاها، وما تحطش الفراخ المستوية في نفس الطبق اللي كانت فيه نية. اتأكد إن الفراخ استوت تماماً ومفيهاش لحم وردي قبل الأكل. ولو الشوربة قعدت بره التلاجة أكتر من ساعتين، ما تاكلهاش وارميها.",
+  "warningEn": "Raw chicken can carry germs, so wash your hands, the cutting board, the knife and the sink with hot soapy water after handling it, and never put cooked chicken back on the plate that held it raw. Make sure the chicken is cooked through with no pink meat before eating. If the soup has sat out of the fridge for more than two hours, do not eat it; throw it away.",
+  "conclusionAr": "شوربة الفراخ المظبوطة مش سر ولا مكونات غالية: فراخ نضيفة، تشويح بسيط، شيل ريم، بهارات سليمة قليلة، ونار هادية. امشِ على الخطوات دي وهتطلع شوربة صافية ودهبية وريحتها تفتح النفس، تنفع تتاكل لوحدها أو تبقى أساس لأكلات كتير. وكل مرة هتعملها هتظبطها أكتر على ذوق بيتك.",
+  "conclusionEn": "Proper chicken soup is no secret and needs no expensive ingredients: clean chicken, a simple sear, skimming the foam, a few whole spices, and low heat. Follow these steps and you will get clear, golden soup with an appetising aroma, good eaten on its own or as the base for many dishes. Every time you make it, you will tune it more to your family's taste.",
+  "image": "make-chicken-soup.jpg",
+  "stepImages": [
+   "steps/make-chicken-soup-step1.jpg",
+   "steps/make-chicken-soup-step2.jpg",
+   "steps/make-chicken-soup-step3.jpg",
+   "steps/make-chicken-soup-step4.jpg",
+   "steps/make-chicken-soup-step5.jpg",
+   "steps/make-chicken-soup-step6.jpg",
+   "steps/make-chicken-soup-step7.jpg",
+   "steps/make-chicken-soup-step8.jpg",
+   "steps/make-chicken-soup-step9.jpg",
+   "steps/make-chicken-soup-step10.jpg"
+  ]
+ },
+ {
+  "slug": "make-rice-pudding",
+  "titleAr": "إزاي تعمل رز بلبن",
+  "titleEn": "How to Make Rice Pudding",
+  "introAr": "الرز بلبن من أبسط وأحب الحلويات في البيت: رز ولبن وسكر، وطبق صغير ساقع بيخلص في دقايق. هو حلوى المناسبات الخفيفة وأيام الشتا، وبيتقدم في كاسات صغيرة مزينة بقرفة أو مكسرات أو جوز هند. ورغم بساطته، ناس كتير بيطلع معاهم يا سايل زي الشوربة يا ناشف وملزق، والفرق كله في النسب وفي التقليب.\n\nالرز بلبن الحلو قوامه كريمي، وحبة الرز فيه طرية ومستوية على الآخر من غير ما تدوب، وطعمه لبن غني وحلاوته مظبوطة مش تقيلة. ده بيتحقق لما الرز يستوي الأول في المية، وبعدين يكمل سواه في اللبن على نار هادية مع تقليب مستمر، لأن اللبن والرز الاتنين بيحبوا يلزقوا في قاع الحلة لو سيبتهم.\n\nفي الدليل ده هتمشي خطوة خطوة: غسيل الرز ونقعه، تسويته، إضافة اللبن، التحلية، النكهات زي الفانيليا والمستكة، وتظبيط القوام بالنشا لو احتجت، وبعدين الصب والتزيين والتبريد. وفي الآخر أخطاء شائعة وأسئلة زي: ينفع أستعمل رز بسمتي؟ وأحفظه قد إيه؟",
+  "introEn": "Rice pudding is one of the simplest and most loved desserts at home: rice, milk and sugar, and a small cold bowl that disappears in minutes. It is the dessert of light occasions and winter days, served in small bowls decorated with cinnamon, nuts or coconut. Despite its simplicity, for many people it comes out either runny like soup or dry and sticky, and the whole difference is in the proportions and the stirring.\n\nGood rice pudding has a creamy body, the rice grains in it are soft and fully cooked without dissolving, and its taste is rich milk with balanced sweetness that is not heavy. That happens when the rice cooks first in water, then finishes cooking in the milk over low heat with constant stirring, because both milk and rice love to stick to the bottom of the pot if you leave them.\n\nIn this guide you will walk step by step: washing and soaking the rice, cooking it, adding the milk, sweetening, flavours like vanilla and mastic, adjusting the texture with cornstarch if needed, then pouring, decorating and chilling. At the end there are common mistakes and questions like: can I use basmati rice, and how long does it keep?",
+  "needsAr": [
+   "نص كوباية رز مصري قصير الحبة",
+   "لتر لبن كامل الدسم",
+   "نص كوباية سكر، وتتزود أو تقل حسب الذوق",
+   "كوباية مية لتسوية الرز الأول",
+   "معلقة صغيرة فانيليا، أو حبتين مستكة مطحونة مع سكر",
+   "معلقة كبيرة نشا مدوبة في ربع كوباية لبن ساقع (اختياري، لقوام أتقل)",
+   "رشة ملح صغيرة جداً",
+   "قرفة مطحونة أو مكسرات أو جوز هند للتزيين",
+   "حلة تقيلة القاع وكبشة أو معلقة خشب"
+  ],
+  "needsEn": [
+   "1/2 cup short-grain Egyptian rice",
+   "1 litre whole milk",
+   "1/2 cup sugar, more or less to taste",
+   "1 cup water for cooking the rice first",
+   "1 teaspoon vanilla, or 2 grains of mastic ground with sugar",
+   "1 tablespoon cornstarch dissolved in 1/4 cup cold milk (optional, for a thicker body)",
+   "A very small pinch of salt",
+   "Ground cinnamon, nuts or coconut for decorating",
+   "A heavy-bottomed pot and a ladle or wooden spoon"
+  ],
+  "stepsAr": [
+   {
+    "title": "اغسل الرز كويس",
+    "text": "حط الرز في طبق واغسله بمية باردة وافركه بإيدك، وصفّي المية وكرر لحد ما المية تبقى شبه صافية. الغسيل بيشيل النشا الزيادة اللي على سطح الحبة، وده بيمنع الرز بلبن يبقى ملزق زيادة عن اللزوم. ما تفركش بعنف عشان الحبة ما تتكسرش، لأن الرز المكسور بيدوب وبيخلي القوام معجن."
+   },
+   {
+    "title": "انقع الرز نص ساعة",
+    "text": "غطي الرز المغسول بمية وسيبه من 20 ل30 دقيقة، وبعدين صفّيه. النقع بيخلي الحبة تستوي أسرع وبالتساوي، وبتطلع طرية من قلبها من غير ما تفضل ناشفة من جوه. لو مستعجل ممكن تتخطى النقع، بس هتحتاج وقت تسوية أطول وشوية مية زيادة، والنتيجة مش هتبقى بنفس النعومة."
+   },
+   {
+    "title": "سوّي الرز في المية الأول",
+    "text": "حط الرز في الحلة مع كوباية المية ورشة الملح الصغيرة، وولّع نار متوسطة لحد ما يغلي، وبعدين وطّي وسيبه يستوي لحد ما يشرب المية ويبقى طري تقريباً. الخطوة دي مهمة لأن الرز لو استوى في اللبن من الأول بياخد وقت طويل وممكن يفضل ناشف، واللبن ممكن يتحرق قبل ما الرز يستوي. الرز هنا لازم يبقى قريب من السوا الكامل."
+   },
+   {
+    "title": "زود اللبن بالتدريج",
+    "text": "صب اللبن فوق الرز المستوي شوية شوية وانت بتقلب، مش مرة واحدة. اللبن كامل الدسم هو اللي بيدي الطعم الغني والقوام الكريمي، فما تستعملش لبن خالي الدسم إلا لو مضطر. خلي النار هادية من اللحظة دي لآخر الوصفة، لأن اللبن على نار عالية بيفور ويلزق ويتحرق من تحت بسرعة."
+   },
+   {
+    "title": "قلّب باستمرار على نار هادية",
+    "text": "دي خطوة الصبر: قلّب بالكبشة أو المعلقة الخشب كل شوية، واكشط قاع الحلة وجوانبها عشان مفيش حاجة تلزق. سيب الرز بلبن يغلي غليان هادي من 20 ل30 دقيقة، لحد ما الرز يكمل سواه والقوام يتقل ويبقى كريمي. لو سيبته من غير تقليب، هيعمل طبقة محروقة تحت هتبوظ الطعم كله."
+   },
+   {
+    "title": "حط السكر في الوقت الصح",
+    "text": "بعد ما الرز يستوي تماماً ويقرب القوام يتقل، زود السكر وقلّب لحد ما يدوب. السكر لو اتحط من الأول بيأخر سوا الرز وبيخلي الحبة ناشفة. ذوق وعدّل الحلاوة على ذوقك، وافتكر إن الرز بلبن وهو ساقع حلاوته بتبان أقل من وهو سخن، فخليه أحلى سنة صغيرة وهو على النار."
+   },
+   {
+    "title": "زود النكهة: فانيليا أو مستكة",
+    "text": "حط الفانيليا في آخر التسوية عشان ريحتها ما تروحش مع الغليان الطويل. ولو بتحب الطعم الأصلي، اطحن حبتين مستكة مع معلقة سكر وحطهم في الآخر وقلّب، هيدوا ريحة وطعم مميزين جداً. ما تكترش من المستكة لأن زيادتها بتمرر الطعم. وممكن تجمع بين رشة قرفة خفيفة والفانيليا لو بتحب."
+   },
+   {
+    "title": "ظبط القوام بالنشا لو احتجت",
+    "text": "لو الرز بلبن لسه سايل بعد التسوية وانت بتحبه تقيل، دوّب معلقة نشا في ربع كوباية لبن ساقع وصبها خيط رفيع وانت بتقلب بسرعة، وسيبه يغلي دقيقتين هيتقل على طول. ما تزودش نشا كتير عشان ما يبقاش زي المهلبية الناشفة. وافتكر إنه هيتقل أكتر لما يبرد، فشيله من على النار وهو أخف سنة من القوام اللي عاوزه."
+   },
+   {
+    "title": "اتأكد من القوام والطعم",
+    "text": "الرز بلبن جاهز لما المعلقة تسيب أثر وراها في الحلة، وحبة الرز طرية تماماً لما تدوقها، والقوام كريمي بيصب ببطء. ذوق آخر مرة وظبط السكر أو النكهة. لو تقيل زيادة، خففه برشة لبن سخن وقلّب. ولو خفيف، سيبه على النار الهادية خمس دقايق كمان مع التقليب."
+   },
+   {
+    "title": "صبّه في كاسات وبرّده",
+    "text": "صب الرز بلبن وهو سخن في كاسات أو أطباق صغيرة، وسيبه يهدى بره شوية وبعدين دخّله التلاجة ساعتين على الأقل لحد ما يسقع ويمسك قوامه. زيّن الوش بقرفة مطحونة أو مكسرات مجروشة أو جوز هند قبل التقديم على طول عشان التزيين يفضل شكله حلو. بيتاكل ساقع، وده أحلى ما فيه."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Wash the rice well",
+    "text": "Put the rice in a bowl, wash it in cold water rubbing with your hand, drain, and repeat until the water is nearly clear. Washing removes the extra starch on the surface of the grains, which keeps the pudding from becoming overly sticky. Do not rub violently so the grains do not break, because broken rice dissolves and makes the texture pasty."
+   },
+   {
+    "title": "Soak the rice for half an hour",
+    "text": "Cover the washed rice with water and leave it 20 to 30 minutes, then drain it. Soaking makes the grains cook faster and evenly, so they come out soft to the centre without staying hard inside. If you are in a hurry you can skip the soaking, but you will need longer cooking and a little more water, and the result will not be as smooth."
+   },
+   {
+    "title": "Cook the rice in water first",
+    "text": "Put the rice in the pot with the cup of water and the small pinch of salt, bring to the boil over medium heat, then lower the heat and let it cook until it absorbs the water and is nearly tender. This step matters because rice cooked in milk from the start takes a long time and may stay hard, and the milk can burn before the rice is done. The rice here should be close to fully cooked."
+   },
+   {
+    "title": "Add the milk gradually",
+    "text": "Pour the milk over the cooked rice little by little while stirring, not all at once. Whole milk is what gives the rich taste and creamy body, so do not use skimmed milk unless you must. Keep the heat low from this moment to the end of the recipe, because milk on high heat foams over, sticks, and burns underneath quickly."
+   },
+   {
+    "title": "Stir constantly over low heat",
+    "text": "This is the patience step: stir with the ladle or wooden spoon every little while, scraping the bottom and sides of the pot so nothing sticks. Let the pudding simmer gently for 20 to 30 minutes, until the rice finishes cooking and the body thickens and turns creamy. If you leave it unstirred, it will form a burnt layer underneath that ruins the whole taste."
+   },
+   {
+    "title": "Add the sugar at the right time",
+    "text": "After the rice is fully cooked and the body is nearly thick, add the sugar and stir until it dissolves. Sugar added from the start delays the rice cooking and keeps the grains hard. Taste and adjust the sweetness to your liking, and remember that rice pudding tastes less sweet cold than hot, so make it a touch sweeter while it is on the stove."
+   },
+   {
+    "title": "Add the flavour: vanilla or mastic",
+    "text": "Add the vanilla at the end of cooking so its aroma does not disappear with long boiling. If you love the classic taste, grind two grains of mastic with a spoon of sugar, add them at the end and stir; they give a very distinctive aroma and flavour. Do not overdo the mastic, because too much makes the taste bitter. You can combine a light pinch of cinnamon with the vanilla if you like."
+   },
+   {
+    "title": "Adjust the texture with cornstarch if needed",
+    "text": "If the pudding is still runny after cooking and you like it thick, dissolve a tablespoon of cornstarch in a quarter cup of cold milk and pour it in a thin stream while stirring quickly; let it boil two minutes and it will thicken right away. Do not add lots of cornstarch or it will become like stiff mahalabia. Remember it thickens more as it cools, so take it off the heat a touch thinner than the texture you want."
+   },
+   {
+    "title": "Check the texture and taste",
+    "text": "The pudding is ready when the spoon leaves a trail behind it in the pot, a grain of rice is completely soft when you taste it, and the body is creamy and pours slowly. Taste one last time and adjust sugar or flavour. If it is too thick, thin it with a splash of hot milk and stir. If it is thin, leave it on low heat five more minutes with stirring."
+   },
+   {
+    "title": "Pour into bowls and chill",
+    "text": "Pour the hot pudding into small bowls or glasses, let it cool down a little outside, then put it in the fridge for at least two hours until it is cold and its body sets. Decorate the top with ground cinnamon, crushed nuts or coconut just before serving so the decoration stays looking good. It is eaten cold, and that is the best thing about it."
+   }
+  ],
+  "mistakesAr": [
+   "السكر من الأول: بيأخر سوا الرز وبيخلي الحبة ناشفة. حط السكر بعد ما الرز يستوي تماماً.",
+   "نار عالية وقلة تقليب: اللبن والرز بيلزقوا ويتحرقوا من تحت وبيبوظوا الطعم. نار هادية وتقليب مستمر.",
+   "رز كتير على لبن قليل: بيطلع ناشف وملزق زي الرز المعجن. التزم بالنسب: نص كوباية رز على لتر لبن.",
+   "نشا كتير: بيحوله لمهلبية ناشفة وبيضيع قوامه الكريمي. معلقة واحدة بالكتير، ولو القوام ظبط من غيره يبقى أحسن.",
+   "تقديمه سخن على طول: طعمه وقوامه بيبقوا أحلى بكتير وهو ساقع وماسك نفسه. اديله وقته في التلاجة."
+  ],
+  "mistakesEn": [
+   "Sugar from the start: it delays the rice cooking and keeps the grains hard. Add the sugar after the rice is fully cooked.",
+   "High heat and little stirring: the milk and rice stick and burn underneath and ruin the taste. Low heat and constant stirring.",
+   "Too much rice for too little milk: it comes out dry and sticky like pasty rice. Keep the ratio: half a cup of rice to a litre of milk.",
+   "Too much cornstarch: it turns it into stiff mahalabia and loses the creamy body. One tablespoon at most, and if the texture is right without it, even better.",
+   "Serving it hot right away: its taste and texture are far better cold and set. Give it its time in the fridge."
+  ],
+  "faqAr": [
+   {
+    "q": "ينفع أستعمل رز بسمتي بدل الرز المصري؟",
+    "a": "ينفع، بس النتيجة مختلفة: حبة البسمتي طويلة ونشاها أقل، فالقوام بيبقى أخف والحبة باينة أكتر. الرز المصري قصير الحبة هو الأصلي للرز بلبن لأنه بيدي القوام الكريمي. لو استعملت بسمتي، ممكن تحتاج معلقة النشا عشان القوام يمسك."
+   },
+   {
+    "q": "الرز بلبن بيقعد قد إيه في التلاجة؟",
+    "a": "من 3 ل4 أيام في التلاجة في علبة أو كاسات متغطية. غطيه كويس عشان ما ياخدش ريحة من أكل تاني وما يعملش قشرة ناشفة على الوش. ولو ريحته أو طعمه اتغير، ارميه."
+   },
+   {
+    "q": "ليه طلع سايل ومش ماسك نفسه؟",
+    "a": "غالباً اللبن كان كتير على الرز، أو ما استواش وقت كفاية، أو شلته من على النار بدري. سيبه يغلي على نار هادية وقت أطول مع التقليب، أو زود معلقة نشا مدوبة في لبن ساقع. وافتكر إنه بيتقل لما يبرد، فاحكم على قوامه بعد التبريد."
+   },
+   {
+    "q": "أقدر أعمله بلبن نباتي؟",
+    "a": "أيوه، لبن جوز الهند بيدي طعم حلو وقوام كريمي، ولبن الشوفان قريب من اللبن العادي في القوام. لبن اللوز خفيف فممكن تحتاج نشا. الطعم هيختلف عن الأصلي، بس النتيجة حلوة للي ما بياكلش منتجات ألبان."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Can I use basmati rice instead of Egyptian rice?",
+    "a": "You can, but the result is different: basmati grains are long with less starch, so the body is lighter and the grains show more. Short-grain Egyptian rice is the original for rice pudding because it gives the creamy body. If you use basmati, you may need the spoon of cornstarch for the body to hold."
+   },
+   {
+    "q": "How long does rice pudding keep in the fridge?",
+    "a": "Three to four days in the fridge, in a container or covered bowls. Cover it well so it does not pick up smells from other food or form a dry skin on top. If its smell or taste changes, throw it away."
+   },
+   {
+    "q": "Why did it come out runny and not set?",
+    "a": "Usually there was too much milk for the rice, it did not cook long enough, or you took it off the heat early. Let it simmer on low heat longer with stirring, or add a spoon of cornstarch dissolved in cold milk. Remember it thickens as it cools, so judge its texture after chilling."
+   },
+   {
+    "q": "Can I make it with plant milk?",
+    "a": "Yes, coconut milk gives a lovely taste and creamy body, and oat milk is close to regular milk in texture. Almond milk is thin, so you may need cornstarch. The taste will differ from the original, but the result is good for those who do not eat dairy."
+   }
+  ],
+  "tipsAr": "لو عاوز وش دهبي زي بتاع المحلات، صب الرز بلبن في طواجن فخار صغيرة ودخّله تحت الشواية دقايق لحد ما الوش ياخد لون، وبعدين برّده. حتة قشطة على الوش وقت التقديم بتخليه غني جداً. والمكسرات المحمصة بتفرق في الطعم عن النية. ولو هتعمل كمية كبيرة لضيوف، ضاعف المقادير بنفس النسب واستعمل حلة أوسع عشان التقليب يبقى أسهل.",
+  "tipsEn": "If you want a golden top like the shops make, pour the pudding into small clay pots and put them under the grill for a few minutes until the top colours, then chill. A spoon of cream on top at serving makes it very rich. Toasted nuts taste noticeably better than raw ones. If you are making a big batch for guests, double the amounts in the same ratios and use a wider pot so stirring is easier.",
+  "warningAr": "اللبن وهو بيغلي بيفور فجأة وبيبقى سخن جداً، فما تسيبش الحلة من غير مراقبة وقلّب بمعلقة طويلة عشان البخار ما يلسعش إيدك. امسك الحلة بفوطة أو جوانتي فرن وانت بتصب. ولو الرز بلبن قعد بره التلاجة أكتر من ساعتين، ما تاكلهوش وارميه، لأنه معمول بلبن وبيبوظ بسرعة.",
+  "warningEn": "Boiling milk foams over suddenly and is very hot, so do not leave the pot unwatched, and stir with a long spoon so the steam does not scald your hand. Hold the pot with a towel or oven glove while pouring. If the pudding has sat out of the fridge for more than two hours, do not eat it; throw it away, because it is made with milk and spoils quickly.",
+  "conclusionAr": "الرز بلبن وصفة من تلات مكونات أساسية، بس نتيجتها طبق كريمي ساقع بيفرّح البيت كله. رز مغسول ومنقوع، سوا في المية الأول، وبعدين لبن ونار هادية وتقليب وصبر، وسكر في الآخر. امشِ على الخطوات دي وهتطلع قوام مظبوط كل مرة، وبعدها زيّنه على ذوقك وقدمه ساقع.",
+  "conclusionEn": "Rice pudding is a recipe of three basic ingredients, but the result is a creamy cold bowl that makes the whole house happy. Washed, soaked rice, cooked in water first, then milk, low heat, stirring and patience, and sugar at the end. Follow these steps and you will get the right texture every time; then decorate it to your taste and serve it cold.",
+  "image": "make-rice-pudding.jpg",
+  "stepImages": [
+   "steps/make-rice-pudding-step1.jpg",
+   "steps/make-rice-pudding-step2.jpg",
+   "steps/make-rice-pudding-step3.jpg",
+   "steps/make-rice-pudding-step4.jpg",
+   "steps/make-rice-pudding-step5.jpg",
+   "steps/make-rice-pudding-step6.jpg",
+   "steps/make-rice-pudding-step7.jpg",
+   "steps/make-rice-pudding-step8.jpg",
+   "steps/make-rice-pudding-step9.jpg",
+   "steps/make-rice-pudding-step10.jpg"
+  ]
  }
 ]
