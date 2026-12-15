@@ -11550,5 +11550,731 @@
   "conclusionAr": "الكركديه مشروب سهل وسريع، ونجاحه كله في خامة كويسة، وشطفة سريعة، ونقع مظبوط من غير غلي عنيف، وتحلية تدريجية على ذوقك. مرة تعمله سخن يدفيك في الشتا، ومرة مثلج ينعشك في الصيف، وبنفس المقادير تقريبًا. جرب الوصفة الأساسية الأول، وبعدين ظبط التركيز والحلاوة على ذوقك، وهتلاقيه بقى مشروب ثابت في تلاجتك وعلى سفرتك.",
   "conclusionEn": "Hibiscus is an easy, quick drink, and its success rests entirely on good petals, a quick rinse, proper steeping without hard boiling, and gradual sweetening to your taste. One day you make it hot to warm you in winter, another day iced to refresh you in summer, with almost the same amounts. Try the basic recipe first, then adjust the strength and sweetness to your own taste, and it will become a fixture in your refrigerator and on your table.",
   "image": "make-hibiscus-drink.jpg"
+ },
+ {
+  "slug": "make-sobia",
+  "titleAr": "إزاي تعمل سوبيا",
+  "titleEn": "How to Make Sobia",
+  "introAr": "السوبيا من أشهر مشروبات رمضان على الفطار، كوباية بيضا ساقعة وطعمها كريمي وحلو، وبتروي العطش بعد يوم صيام طويل. بس لازم تعرف إن فيه نوعين: السوبيا البيضا المشهورة في مصر ودي اللي هنعملها هنا من الرز واللبن وجوز الهند والسكر والفانيليا، وفيه نوع تاني قديم بيتعمل من العيش المخمر، وده مش موضوعنا النهاردة.\n\nسر السوبيا الحلوة مش مكونات غالية، السر في النقع الكويس والضرب الناعم والتصفية الصح، وبعدين التبريد وقت كافي قبل التقديم. الرز المنقوع بيديها القوام التقيل الخفيف اللي يميزها عن كوباية لبن بسكر، وجوز الهند والفانيليا بيدوها الريحة والطعم اللي كلنا عارفينه.\n\nفي الدليل ده هنمشي من أول غسيل الرز ونقعه لحد الضرب والتصفية والتسخين الخفيف والتبريد والتقديم، وهنقولك إزاي تظبط الحلاوة والقوام على ذوقك، وإزاي تحفظها بأمان لأنها مشروب لبن وبيبوظ بسرعة لو اتساب بره التلاجة.",
+  "introEn": "Sobia is one of the most loved Ramadan drinks at iftar: a cold, white, creamy, sweet glass that quenches your thirst after a long fast. There are two kinds, though. The white sobia common in Egypt is the one we make here, from rice, milk, coconut, sugar, and vanilla. An older fermented bread version also exists, but that is not this guide.\n\nThe secret of good sobia is not expensive ingredients. It is proper soaking, smooth blending, careful straining, and enough chilling before serving. The soaked rice gives it the light, thick body that separates it from sweetened milk, while coconut and vanilla give the familiar smell and taste.\n\nHere we go from washing and soaking the rice to blending, straining, gentle heating, chilling, and serving. You will also learn how to adjust sweetness and thickness, and how to store it safely, because it is a milk drink and spoils quickly if left out.",
+  "needsAr": [
+   "نص كوباية رز أبيض (حوالي 100 جرام)، أو دقيق رز لو مستعجل",
+   "لتر لبن ساقع، كامل الدسم لقوام أغنى",
+   "نص كوباية سكر، حسب ذوقك",
+   "3 إلى 4 معالق كبيرة جوز هند مبشور ناعم",
+   "معلقة صغيرة فانيليا",
+   "رشة ملح صغيرة جداً (اختياري)",
+   "تلج للتقديم، وجوز هند أو قرفة للتزيين (اختياري)",
+   "خلاط قوي، ومصفاة ناعمة أو شاش نضيف، وإزازة بغطا للحفظ"
+  ],
+  "needsEn": [
+   "Half a cup of white rice (about 100 grams), or rice flour if you are in a hurry",
+   "One litre of cold milk, whole milk for a richer body",
+   "Half a cup of sugar, to your taste",
+   "3 to 4 tablespoons of finely grated coconut",
+   "One teaspoon of vanilla",
+   "A very small pinch of salt (optional)",
+   "Ice for serving, plus coconut or cinnamon to garnish (optional)",
+   "A strong blender, a fine strainer or clean cheesecloth, and a lidded bottle for storage"
+  ],
+  "stepsAr": [
+   {
+    "title": "اغسل الرز كويس",
+    "text": "غطي نص كوباية الرز بالمية وقلبه بإيدك، وصفي المية وكرر الغسيل مرتين أو تلاتة لحد ما المية تبقى صافية على قد ما تقدر. الغسيل بيشيل النشا الزيادة والتراب من سطح الرز، فطعم السوبيا يطلع نضيف ومش معكر."
+   },
+   {
+    "title": "انقع الرز وقت كافي",
+    "text": "غطي الرز المغسول بمية نضيفة وسيبه منقوع من 4 إلى 6 ساعات على الأقل، والأحسن طول الليل في التلاجة لو الجو حر. النقع بيطري الحبة وبيخليها تتضرب ناعم من غير حبيبات خشنة. لو مستعجل، استخدم دقيق الرز وعدي النقع."
+   },
+   {
+    "title": "صفي الرز من مية النقع",
+    "text": "صفي الرز في مصفاة وارمي مية النقع، واشطفه شطفة سريعة أخيرة. هتلاحظ إن الحبة بقت طرية وبتتكسر بسهولة بين صوابعك، ودي علامة إنه جاهز. متسيبش الرز المنقوع بره التلاجة ساعات في الحر عشان ميخمرش."
+   },
+   {
+    "title": "اضرب الرز مع جزء من اللبن",
+    "text": "حط الرز في الخلاط مع كوبايتين من اللبن الساقع واضرب على سرعة عالية من دقيقتين لتلاتة. وقف مرة في النص واكشط الجوانب بمعلقة، وكمل ضرب لحد ما الخليط يبقى أبيض وناعم على قد ما تقدر."
+   },
+   {
+    "title": "صفي الخليط كويس",
+    "text": "صب الخليط في مصفاة ناعمة أو شاش نضيف فوق حلة، واضغط بضهر معلقة أو اعصر الشاش عشان تنزل كل السائل الأبيض. بقايا الرز الخشنة اللي تفضل ارميها، لأنها هي اللي بتعمل الإحساس الرملي في الكوباية."
+   },
+   {
+    "title": "سخن الخليط على نار هادية",
+    "text": "حط السائل المصفى على نار هادية وقلب باستمرار لحد ما يتقل سنة بسيطة ويطلع بخار خفيف، من غير غليان جامد. التسخين ده بيطبخ نشا الرز وبيخلي القوام كريمي والطعم مش ني. أول ما يغطي ضهر المعلقة شيله من على النار."
+   },
+   {
+    "title": "سيبه يبرد تماماً",
+    "text": "صب الخليط في طبق واسع وسيبه يبرد شوية، وبعدين دخله التلاجة لحد ما يسقع تماماً. متضيفش باقي المكونات وهو سخن، لأن طعم جوز الهند والفانيليا بيضعف مع الحرارة والخليط ممكن يفصل."
+   },
+   {
+    "title": "اضرب الضربة الأخيرة بالمكونات",
+    "text": "رجع الخليط الساقع للخلاط مع باقي لتر اللبن والسكر وجوز الهند والفانيليا ورشة الملح. اضرب دقيقة أو دقيقتين لحد ما السكر يدوب والخليط يبقى متجانس. دوق هنا وظبط الحلاوة بزيادة السكر معلقة معلقة لو حابب."
+   },
+   {
+    "title": "سقعها في التلاجة قبل التقديم",
+    "text": "صب السوبيا في إزازة بغطا ودخلها التلاجة ساعتين على الأقل، والأحلى من بالليل للفطار. التبريد الكافي بيخلي الطعم يندمج والقوام يظبط. رج الإزازة كويس قبل الصب، لأن نشا الرز ممكن يرقد سنة تحت وده طبيعي."
+   },
+   {
+    "title": "قدمها ساقعة وبالهنا",
+    "text": "صب السوبيا في كوبايات فيها تلج، ورش على الوش جوز هند أو رشة قرفة لو حابب. قدمها على طول وهي ساقعة، ومتسيبهاش بره التلاجة وقت طويل خصوصاً في الحر. اللي يفضل رجعه التلاجة بسرعة وكمله في يوم أو يومين."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Wash the rice well",
+    "text": "Cover the half cup of rice with water, stir it with your hand, drain, and repeat two or three times until the water looks fairly clear. Washing removes extra surface starch and dust, so the sobia tastes clean and not cloudy."
+   },
+   {
+    "title": "Soak the rice long enough",
+    "text": "Cover the washed rice with clean water and soak it for at least 4 to 6 hours, or overnight in the fridge if it is hot. Soaking softens the grains so they blend smoothly with no grit. In a hurry, use rice flour and skip soaking."
+   },
+   {
+    "title": "Drain the soaking water",
+    "text": "Drain the rice, throw away the soaking water, and give it one quick final rinse. The grains should feel soft and break easily between your fingers, which means they are ready. Do not leave soaked rice out in the heat for hours, or it may ferment."
+   },
+   {
+    "title": "Blend the rice with some milk",
+    "text": "Put the rice in the blender with two cups of the cold milk and blend on high for two to three minutes. Stop once to scrape down the sides, then keep blending until the mixture is white and as smooth as possible."
+   },
+   {
+    "title": "Strain the mixture well",
+    "text": "Pour it through a fine strainer or clean cheesecloth over a pot, pressing with a spoon or squeezing the cloth to release all the white liquid. Throw away the coarse residue left behind; that is what makes the drink feel sandy."
+   },
+   {
+    "title": "Heat it gently",
+    "text": "Put the strained liquid on low heat and stir constantly until it thickens slightly and light steam rises, without boiling hard. This cooks the rice starch, making the texture creamy with no raw taste. Once it coats the back of a spoon, take it off the heat."
+   },
+   {
+    "title": "Let it cool completely",
+    "text": "Pour the mixture into a wide bowl, let it cool a little, then refrigerate until completely cold. Do not add the other ingredients while it is hot, because coconut and vanilla lose flavour with heat and the mixture may separate."
+   },
+   {
+    "title": "Blend everything together",
+    "text": "Return the cold mixture to the blender with the rest of the milk, the sugar, coconut, vanilla, and salt. Blend for one or two minutes until the sugar dissolves and everything is even. Taste now and add more sugar a spoon at a time if you like."
+   },
+   {
+    "title": "Chill before serving",
+    "text": "Pour the sobia into a lidded bottle and chill for at least two hours, or overnight until iftar. Proper chilling lets the flavours blend and the texture settle. Shake the bottle before pouring, as rice starch can settle slightly at the bottom."
+   },
+   {
+    "title": "Serve cold and enjoy",
+    "text": "Pour into glasses with ice and sprinkle coconut or cinnamon on top if you like. Serve straight away while cold, and do not leave it out of the fridge for long, especially in the heat. Refrigerate leftovers quickly and finish them within a day or two."
+   }
+  ],
+  "stepImages": [
+   "steps/make-sobia-step1.jpg",
+   "steps/make-sobia-step2.jpg",
+   "steps/make-sobia-step3.jpg",
+   "steps/make-sobia-step4.jpg",
+   "steps/make-sobia-step5.jpg",
+   "steps/make-sobia-step6.jpg",
+   "steps/make-sobia-step7.jpg",
+   "steps/make-sobia-step8.jpg",
+   "steps/make-sobia-step9.jpg",
+   "steps/make-sobia-step10.jpg"
+  ],
+  "mistakesAr": [
+   "نقع الرز وقت قصير أو بلاش نقع خالص، فتطلع السوبيا بحبيبات خشنة وإحساس رملي مهما ضربت.",
+   "عدم التصفية أو التصفية بمصفاة واسعة، فتدخل بقايا الرز الخشنة الكوباية وتبوظ النعومة.",
+   "التسخين على نار عالية أو الغليان الجامد، فيتقل الخليط زيادة ويبقى مهلبية بدل مشروب.",
+   "إضافة السكر وجوز الهند والفانيليا والخليط سخن، أو التقديم قبل ما تسقع كويس، فالطعم يضعف."
+  ],
+  "mistakesEn": [
+   "Soaking the rice too briefly or not at all, leaving gritty bits and a sandy feeling however long you blend.",
+   "Skipping the straining, or using a wide strainer, so coarse rice residue reaches the glass and ruins the smoothness.",
+   "Heating on high heat or boiling hard, so the mixture thickens too much and becomes pudding instead of a drink.",
+   "Adding sugar, coconut, and vanilla while hot, or serving before it is properly cold, which weakens the flavour."
+  ],
+  "faqAr": [
+   {
+    "q": "ينفع أعملها بدقيق الرز بدل الرز السليم؟",
+    "a": "أيوه، ودي أسرع طريقة. اضرب نص كوباية دقيق رز مع كوبايتين لبن من غير نقع، وكمل من خطوة التسخين الخفيف. القوام بيطلع ناعم جداً، بس ناس كتير بتفضل طعم الرز المنقوع شوية."
+   },
+   {
+    "q": "طلعت خفيفة زي اللبن، أعمل إيه؟",
+    "a": "غالباً الرز قليل أو التسخين قصير. المرة الجاية زود معلقة أو معلقتين رز منقوع وسخن لحد ما يغطي ضهر المعلقة. ولو عملتها خلاص، سقعها كويس وقدمها بتلج أقل عشان متخفش أكتر."
+   },
+   {
+    "q": "طلعت تقيلة زيادة، أخففها إزاي؟",
+    "a": "زود لبن ساقع شوية شوية وقلب أو اضرب بعد كل إضافة لحد ما توصل للقوام اللي يعجبك. متزودش مية بدل اللبن عشان الطعم ميضعفش، والمرة الجاية قلل الرز أو وقت التسخين."
+   },
+   {
+    "q": "أقدر أعملها من غير جوز هند؟",
+    "a": "تقدر، بس جوز الهند أساسي في طعم السوبيا البيضا وريحتها، ومن غيره هتبقى أقرب لرز بلبن خفيف. لو مش بتحبه قلله لمعلقة واحدة، ولو عندك حساسية منه شيله خالص وزود الفانيليا سنة."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Can I use rice flour instead of whole rice?",
+    "a": "Yes, and it is the fastest way. Blend half a cup of rice flour with two cups of milk, no soaking, then continue from the gentle heating step. The texture is very smooth, though many people slightly prefer soaked rice."
+   },
+   {
+    "q": "Mine came out thin like milk. What now?",
+    "a": "Probably too little rice or too short a heating. Next time add a tablespoon or two more soaked rice and heat until it coats a spoon. If it is already made, chill it well and serve with less ice."
+   },
+   {
+    "q": "Mine came out too thick. How do I thin it?",
+    "a": "Add cold milk a little at a time, stirring or blending after each addition, until it reaches the texture you like. Do not use water instead of milk or the flavour weakens. Next time use less rice or heat for less time."
+   },
+   {
+    "q": "Can I make it without coconut?",
+    "a": "You can, but coconut is essential to the taste and smell of white sobia; without it, it is closer to a light rice-and-milk drink. If you dislike it, reduce it to one tablespoon. If you are allergic, leave it out and add extra vanilla."
+   }
+  ],
+  "tipsAr": "لأحلى نتيجة استخدم لبن كامل الدسم، واضرب الرز أطول وقت يقدر عليه الخلاط من غير ما يسخن، وصفي بشاش لنعومة زيادة. ظبط السكر وهي ساقعة لأن الحلاوة بتبان أقل في الساقع. ولو عاوز طعم جوز الهند باين، انقعه في شوية لبن دافي ربع ساعة قبل إضافته. رشة قرفة أو شوية زبيب على الوش وقت التقديم تنويع بسيط وحلو.",
+  "tipsEn": "For the best result, use whole milk, blend the rice as long as your blender can manage without overheating, and strain through cheesecloth for extra smoothness. Adjust the sugar while it is cold, because sweetness tastes weaker cold. For a stronger coconut flavour, soak the coconut in a little warm milk for fifteen minutes first. A sprinkle of cinnamon or a few raisins on top is a simple, nice variation.",
+  "warningAr": "السوبيا مشروب لبن وبيبوظ بسرعة، فاحفظها دايماً في التلاجة في إزازة مقفولة واشربها في يوم أو يومين بالكتير. متسيبهاش بره التلاجة خصوصاً في الحر، ولو ريحتها بقت حامضة أو طعمها اتغير ارميها على طول. ولو عندك حساسية لبن أو مشاكل مع اللاكتوز، الوصفة أساسها اللبن، فجرب كمية صغيرة أو استخدم بديل يناسبك واسأل دكتورك لو مش متأكد.",
+  "warningEn": "Sobia is a milk drink and spoils quickly, so always keep it refrigerated in a closed bottle and drink it within one or two days at most. Do not leave it out, especially in the heat, and if it smells sour or tastes different, throw it away at once. If you have a milk allergy or lactose problems, this recipe is milk-based, so try a small amount, use a suitable alternative, and ask your doctor if unsure.",
+  "conclusionAr": "كده السوبيا البيضا جاهزة: رز منقوع مضروب ومتصفي، تسخين خفيف يظبط القوام، وضربة أخيرة باللبن والسكر وجوز الهند والفانيليا، وبعدين تبريد كويس. اعملها من بالليل عشان تلاقيها ساقعة على الفطار، وقدمها بتلج ورشة جوز هند، وبالهنا والشفا.",
+  "conclusionEn": "Your white sobia is ready: soaked rice blended and strained, gentle heating to set the texture, a final blend with milk, sugar, coconut, and vanilla, then proper chilling. Make it the night before so it is cold at iftar, serve with ice and a sprinkle of coconut, and enjoy.",
+  "image": "make-sobia.jpg"
+ },
+ {
+  "slug": "make-mahalabia",
+  "titleAr": "إزاي تعمل مهلبية",
+  "titleEn": "How to Make Mahalabia",
+  "introAr": "المهلبية من أبسط وألطف الحلويات اللي ممكن تعملها في البيت، لأنها في الأساس لبن متكثّف بالنشا وسكر، وطعمها ناعم وخفيف وبتتاكل ساقعة، فبتنفع جدًا بعد أكلة تقيلة أو في يوم حر. سرّها مش في مكونات غالية ولا خطوات معقدة، سرّها في التقليب المستمر وضبط كمية النشا، عشان تطلع متماسكة وطرية في نفس الوقت، مش سايلة زي اللبن ولا ناشفة زي العجينة.\n\nفي الدليل ده هتتعلم تعمل مهلبية مظبوطة من أول مرة: هتعرف المقادير الأساسية للتر لبن واحد، وإزاي تدوّب النشا صح عشان ما يعملش كتل، وإمتى تضيف الفانيليا أو المستكة أو ماء الورد أو ماء الزهر، وإزاي تصبها وتبردها وتزينها بالمكسرات أو جوز الهند أو القرفة. كمان هتلاقي الأخطاء اللي بتخلي المهلبية تلسع من تحت أو تطلع خفيفة، وإزاي تتجنبها من الأول.",
+  "introEn": "Mahalabia is one of the simplest desserts you can make at home: milk thickened with cornstarch, sweetened with sugar, and served cold. It is smooth and light, perfect after a heavy meal or on a hot day. Its secret is constant stirring and the right amount of cornstarch, so it sets firm yet tender, not runny and not stiff.\n\nIn this guide you will learn the quantities for one litre of milk, how to dissolve cornstarch without lumps, when to add vanilla, mastic, rose water, or orange blossom water, and how to chill and garnish it with nuts, coconut, or cinnamon. You will also learn how to avoid scorching and a too-thin texture.",
+  "needsAr": [
+   "لتر لبن كامل الدسم، ولو عاوزها أخف ممكن لبن قليل الدسم",
+   "من 5 إلى 6 معالق كبيرة نشا ذرة، حسب القوام اللي تحبه",
+   "نص كوباية سكر، وممكن تزود أو تقلل حسب ذوقك",
+   "نص كوباية لبن ساقع أو مية ساقعة لتدويب النشا",
+   "معلقة صغيرة فانيليا، أو رشة مستكة مطحونة مع شوية سكر",
+   "معلقة كبيرة ماء ورد أو ماء زهر، وده اختياري حسب النكهة",
+   "للتزيين: مكسرات مجروشة أو جوز هند مبشور أو رشة قرفة",
+   "حلة تقيلة القاعدة ومعلقة خشب أو مضرب سلك للتقليب",
+   "كاسات أو أطباق صغيرة للتقديم، ويفضل تكون جاهزة قبل ما تبدأ"
+  ],
+  "needsEn": [
+   "One litre of whole milk, or low-fat milk if you want it lighter",
+   "Five to six tablespoons of cornstarch, depending on how firm you like it",
+   "Half a cup of sugar, more or less to your taste",
+   "Half a cup of cold milk or cold water for dissolving the cornstarch",
+   "One teaspoon of vanilla, or a pinch of mastic ground with a little sugar",
+   "One tablespoon of rose water or orange blossom water, optional, for flavour",
+   "For garnish: crushed nuts, shredded coconut, or a sprinkle of cinnamon",
+   "A heavy-bottomed pot and a wooden spoon or a whisk for stirring",
+   "Small glasses or bowls for serving, ready before you start"
+  ],
+  "stepsAr": [
+   {
+    "text": "طلّع اللبن والسكر والنشا والفانيليا وحطهم قدامك، وجهّز الكاسات اللي هتصب فيها على صينية. المهلبية بتتقل بسرعة أول ما تسخن، فلو وقفت تدوّر على معلقة أو طبق في النص هتلاقيها لزقت أو كلكعت. التحضير المسبق بيخلي الشغل كله هادي ومن غير استعجال.",
+    "title": "جهّز كل حاجة قبل ما تولّع النار"
+   },
+   {
+    "text": "حط النشا في طبق صغير وصُب عليه نص كوباية لبن ساقع أو مية ساقعة، وقلّب كويس لحد ما يختفي تمامًا ويبقى سائل أبيض ناعم من غير أي كتل. الخطوة دي أهم خطوة في الوصفة كلها، لأن النشا لو نزل على اللبن السخن وهو بودرة هيعمل كتل صعب تتصلح. سيب الخليط على جنب وقلّبه تاني قبل ما تستخدمه على طول، لأن النشا بيرقد تحت بسرعة.",
+    "title": "دوّب النشا في سائل ساقع"
+   },
+   {
+    "text": "صُب باقي اللبن في الحلة التقيلة وحط السكر، وولّع نار متوسطة لهادية وقلّب كل شوية عشان السكر يدوب وما يلزقش تحت. اللبن بيتلسع بسرعة لو النار عالية، وطعم اللسعة بيبوّظ المهلبية كلها ومش بيتصلح بعد كده. خليك واقف جنب الحلة، لأن اللبن ممكن يفور فجأة أول ما يقرب يغلي.",
+    "title": "سخّن اللبن مع السكر على نار هادية"
+   },
+   {
+    "text": "أول ما اللبن يسخن ويبدأ يطلع بخار خفيف، قلّب خليط النشا مرة أخيرة وصُبه على اللبن في خط رفيع وانت بتقلّب بإيدك التانية من غير ما توقف. التقليب المستمر هنا بيوزّع النشا بالتساوي وبيمنع أي كتل تتكون. ما تصبش النشا مرة واحدة، لأن ده بيعمل كتل وبيخلي القوام مش متساوي.",
+    "title": "ضيف خليط النشا بالتدريج مع التقليب"
+   },
+   {
+    "text": "كمّل تقليب على نار هادية، وحرّك المعلقة في قاع الحلة وجوانبها بحركة دائرية عشان ما فيش حاجة تلزق تحت. بعد دقايق هتحس إن الخليط بدأ يتقل ويبقى قوامه زي الكريمة الخفيفة، وده طبيعي لأن النشا بيشتغل مع الحرارة. لو وقفت تقليب ولو دقيقة واحدة، ممكن تتكون قشرة أو تلزق طبقة في القاع وتتحرق.",
+    "title": "قلّب باستمرار لحد ما تتقل"
+   },
+   {
+    "text": "خلي المهلبية توصل لغلوة خفيفة، يعني فقاعات صغيرة تطلع على السطح، وسيبها دقيقة أو دقيقتين على النار الهادية وانت بتقلّب. الغلوة الخفيفة دي مهمة عشان طعم النشا الني يروح والقوام يثبت بعد ما تبرد. بس ما تزوّدش الغليان عن كده، لأن الغلي الطويل بيخلي القوام يخف تاني وبيزوّد فرصة اللسعة.",
+    "title": "استنى أول غلوة خفيفة"
+   },
+   {
+    "text": "ارفع المعلقة وشوف الخليط بيغطي ضهرها ولا بينزل زي المية، أو حط نقطة صغيرة على طبق ساقع واستنى ثواني وشوف هتمسك نفسها ولا لأ. افتكر إن المهلبية هتتقل أكتر وهي بتبرد، فالمفروض وهي سخنة تكون أطرى شوية من القوام اللي عاوزه في التقديم. لو حسيتها خفيفة أوي، دوّب معلقة نشا صغيرة في شوية لبن ساقع وضيفها وقلّب دقيقة كمان.",
+    "title": "اختبر القوام قبل ما تطفي"
+   },
+   {
+    "text": "اطفي النار وضيف الفانيليا، أو المستكة المطحونة، أو ماء الورد أو ماء الزهر، وقلّب كويس عشان النكهة تتوزع. النكهات دي بتتحط في الآخر لأن الحرارة العالية بتضعّف ريحتها وطعمها لو اتغلت كتير. دوق معلقة صغيرة بحذر لأنها سخنة، ولو محتاجة سكر زيادة ضيف شوية وقلّب لحد ما يدوب.",
+    "title": "ضيف النكهة في الآخر واطفي النار"
+   },
+   {
+    "text": "صُب المهلبية على طول في الكاسات أو الأطباق وهي لسه سخنة وسايلة، لأنها لو بردت في الحلة هتمسك وهيبقى صبّها صعب وشكلها مش ناعم. املا كل كاس لحد قبل الحافة بشوية عشان تسيب مكان للتزيين. لو ظهرت فقاعات على السطح، مرّر معلقة نضيفة عليها بخفة أو خبط الكاس خبطة خفيفة على الترابيزة.",
+    "title": "صُبها في الكاسات وهي سخنة"
+   },
+   {
+    "text": "سيب الكاسات تبرد على الترابيزة لحد ما تبقى دافية بس مش سخنة، وبعدين دخّلها التلاجة ساعتين على الأقل عشان تمسك وتتاكل ساقعة. قبل التقديم على طول، زين الوش بمكسرات مجروشة أو جوز هند أو رشة قرفة، لأن التزيين لو اتحط بدري بيطرى وبيفقد قرمشته. قدّمها ساقعة، ولو حابب ممكن تحط عليها شوية عسل أو شربات خفيف حسب ذوقك.",
+    "title": "برّدها وزينها قبل التقديم"
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Get everything ready first",
+    "text": "Set out the milk, sugar, cornstarch, and vanilla, and put the serving glasses on a tray. Mahalabia thickens quickly once hot, so stopping to look for a spoon or bowl can make it stick or form lumps."
+   },
+   {
+    "title": "Dissolve the cornstarch in cold liquid",
+    "text": "Stir the cornstarch into half a cup of cold milk or water until it becomes a smooth white liquid with no lumps. Never add it as powder to hot milk, or lumps will form. Stir it again just before using, as it settles quickly."
+   },
+   {
+    "title": "Heat the milk and sugar gently",
+    "text": "Pour the remaining milk into a heavy pot, add the sugar, and heat over medium-low heat, stirring now and then. High heat scorches milk quickly and ruins the taste. Stay nearby, because milk can boil over suddenly."
+   },
+   {
+    "title": "Add the cornstarch gradually",
+    "text": "When the milk is hot and steaming lightly, pour in the cornstarch mixture in a thin stream while stirring constantly with your other hand. This spreads it evenly and prevents lumps. Do not add it all at once."
+   },
+   {
+    "title": "Stir constantly until it thickens",
+    "text": "Keep stirring over low heat, reaching the bottom and sides of the pot so nothing sticks. After a few minutes it will thicken like light cream. Even one minute without stirring can leave a burnt layer underneath."
+   },
+   {
+    "title": "Let it boil gently",
+    "text": "Let small bubbles rise to the surface and keep it on low heat for one or two minutes, still stirring. This removes the raw starch taste and helps it set when cold. Longer boiling can thin it again and cause scorching."
+   },
+   {
+    "title": "Test the consistency",
+    "text": "Check whether the mixture coats the back of a spoon, or drop a little on a cold plate and see if it holds its shape. It thickens more as it cools, so while hot it should be slightly softer than you want for serving."
+   },
+   {
+    "title": "Add flavouring at the end",
+    "text": "Turn off the heat and stir in vanilla, ground mastic, rose water, or orange blossom water. Adding them at the end protects their aroma. Taste carefully, as it is hot, and add a little sugar if needed."
+   },
+   {
+    "title": "Pour while hot",
+    "text": "Pour it straight into glasses or bowls while still hot and liquid, leaving a little room at the top for garnish. If it cools in the pot, it sets and pours unevenly. Tap each glass gently to remove surface bubbles."
+   },
+   {
+    "title": "Chill and garnish",
+    "text": "Let the glasses cool until warm, then refrigerate for at least two hours until set and cold. Garnish just before serving with crushed nuts, coconut, or cinnamon, so the topping stays crisp. Serve cold, with honey or light syrup if you like."
+   }
+  ],
+  "stepImages": [
+   "steps/make-mahalabia-step1.jpg",
+   "steps/make-mahalabia-step2.jpg",
+   "steps/make-mahalabia-step3.jpg",
+   "steps/make-mahalabia-step4.jpg",
+   "steps/make-mahalabia-step5.jpg",
+   "steps/make-mahalabia-step6.jpg",
+   "steps/make-mahalabia-step7.jpg",
+   "steps/make-mahalabia-step8.jpg",
+   "steps/make-mahalabia-step9.jpg",
+   "steps/make-mahalabia-step10.jpg"
+  ],
+  "mistakesAr": [
+   "حط النشا بودرة على اللبن السخن: ده بيعمل كتل على طول، والصح تدويبه الأول في لبن أو مية ساقعة وتقليبه قبل الصب مباشرة.",
+   "النار العالية وترك الحلة من غير تقليب: اللبن بيتلسع من تحت بسرعة وطعمه بيبوظ، فخلي النار هادية وقلّب باستمرار لحد القاع.",
+   "نشا قليل أو كتير زيادة: القليل بيخليها سايلة حتى بعد التلاجة، والكتير بيخليها ناشفة ومطاطية، فابدأ بخمس أو ست معالق للتر وعدّل حسب ذوقك.",
+   "تغطية الكاسات وهي سخنة أوي أو تزيينها بدري: البخار بيعمل مية على الوش، والمكسرات بتطرى، فاستنى تبرد شوية وزين قبل التقديم على طول."
+  ],
+  "mistakesEn": [
+   "Adding cornstarch powder to hot milk: this forms lumps at once. Dissolve it first in cold milk or water and stir again before pouring.",
+   "High heat or not stirring: milk scorches on the bottom and the taste is ruined. Keep the heat low and stir constantly, reaching the bottom.",
+   "Too little or too much cornstarch: too little stays runny after chilling, too much becomes stiff and rubbery. Start with five or six tablespoons per litre.",
+   "Covering while very hot or garnishing early: steam leaves water on top and nuts go soft. Let it cool a little and garnish just before serving."
+  ],
+  "faqAr": [
+   {
+    "a": "أيوه، في ناس بتعملها بدقيق الرز وبتطلع ناعمة وطعمها مختلف شوية وأقرب للرز بلبن الخفيف. دوّب دقيق الرز في لبن ساقع زي النشا بالظبط، وخد بالك إنه ممكن يحتاج وقت أطول شوية على النار عشان يستوي وما يبقاش طعمه ني.",
+    "q": "ممكن أعمل المهلبية بدقيق الرز بدل النشا؟"
+   },
+   {
+    "a": "لو لسه سخنة، دوّب معلقة صغيرة نشا في شوية لبن ساقع وضيفها مع التقليب وسيبها تغلي غلوة خفيفة دقيقة. أما لو بردت خلاص في التلاجة، فالأسهل تقدمها زي ما هي في كاسات وتزينها كويس، وتزوّد النشا نص معلقة المرة الجاية.",
+    "q": "المهلبية طلعت خفيفة، أصلحها إزاي؟"
+   },
+   {
+    "a": "الفانيليا طعمها مألوف وهادي وبتناسب كل الناس، والمستكة بتدي ريحة مميزة وقوام مطاطي خفيف ومحبوبة في الحلويات الشرقية. ماء الورد وماء الزهر بيضيفوا ريحة عطرية واضحة، فحط معلقة واحدة بس في الأول عشان الطعم ما يبقاش تقيل.",
+    "q": "إيه الفرق بين نكهة المستكة وماء الورد والفانيليا؟"
+   },
+   {
+    "a": "المهلبية بتتاكل أحلى وهي ساقعة في نفس اليوم أو تاني يوم، وبتقعد في التلاجة من يومين لتلاتة بالكتير وهي متغطية. ما تسيبهاش بره التلاجة مدة طويلة لأنها معمولة من اللبن، ولو ريحتها أو طعمها اتغير ارميها وما تاكلهاش.",
+    "q": "المهلبية بتقعد قد إيه في التلاجة؟"
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Can I use rice flour instead of cornstarch?",
+    "a": "Yes. Rice flour gives a smooth texture and a taste closer to light rice pudding. Dissolve it in cold milk like cornstarch, and give it a little longer on the heat so it does not taste raw."
+   },
+   {
+    "q": "My mahalabia is too thin. How can I fix it?",
+    "a": "If it is still hot, stir in a teaspoon of cornstarch dissolved in cold milk and boil gently for a minute. If already chilled, serve it as it is and use a little more cornstarch next time."
+   },
+   {
+    "q": "What is the difference between vanilla, mastic, and rose water?",
+    "a": "Vanilla is mild and familiar. Mastic gives a distinctive aroma and slight stretch. Rose water and orange blossom water are floral, so start with one tablespoon to avoid a heavy flavour."
+   },
+   {
+    "q": "How long does mahalabia keep in the fridge?",
+    "a": "It tastes best the same day or the next, and keeps covered in the fridge for two to three days at most. Do not leave it out for long, and throw it away if the smell or taste changes."
+   }
+  ],
+  "tipsAr": "لو عاوز قوام أغنى، استبدل كوباية من اللبن بكريمة خفق أو ضيف معلقتين قشطة في الآخر مع الفانيليا. للمهلبية بالشوكولاتة، ضيف معلقتين كاكاو خام مع السكر وقلّب كويس، ولنسخة بالفواكه حط على الوش فراولة أو مانجة مقطعة قبل التقديم. لو ظهرت قشرة على وش الكاسات وانت بتبردها، غطي الوش ببلاستيك ملاصق للسطح بعد ما تهدى شوية. وجرب تقدمها في كاسات شفافة صغيرة، لأن شكل الطبقات والتزيين بيبان أحلى وبيفتح النفس.",
+  "tipsEn": "For a richer texture, replace one cup of milk with whipping cream or stir in two tablespoons of clotted cream at the end. For chocolate mahalabia, add two tablespoons of cocoa with the sugar; for a fruit version, top with strawberries or mango. Serve in small clear glasses so the garnish shows beautifully.",
+  "warningAr": "خد بالك إن اللبن السخن والمهلبية وهي بتغلي ممكن يحرقوا إيدك لو طرطشوا، فقلّب بهدوء وما تقربش وشك من الحلة. وبعد ما تبرد، حط المهلبية في التلاجة وما تسيبهاش بره مدة طويلة، وكلها خلال يومين أو تلاتة بالكتير وهي متغطية.",
+  "warningEn": "Hot milk and boiling mahalabia can burn if they splash, so stir gently and keep your face away from the pot. Once cooled, refrigerate it, do not leave it out for long, and eat it within two or three days, kept covered.",
+  "conclusionAr": "المهلبية حلوى بتثبت إن أبسط المكونات ممكن تعمل ألطف نتيجة، لو اديتها عشر دقايق تقليب هادي على نار هادية واحترمت خطوة تدويب النشا في الساقع. اعملها مرة بالمقادير دي، وبعدين عدّل السكر والنكهة والقوام على ذوق بيتك، مرة بالفانيليا ومرة بالمستكة ومرة بماء الورد. صبها في كاسات، سقعها كويس، زينها قبل التقديم، واستمتع بحلوى خفيفة وناعمة تنفع في أي وقت.",
+  "conclusionEn": "Mahalabia shows how simple ingredients can give a lovely result with ten minutes of gentle stirring and cornstarch dissolved in cold liquid. Make it once as written, then adjust the sugar, flavouring, and firmness to your taste. Chill it well, garnish before serving, and enjoy a light, smooth dessert any time.",
+  "image": "make-mahalabia.jpg"
+ },
+ {
+  "slug": "make-kunafa",
+  "titleAr": "إزاي تعمل كنافة",
+  "titleEn": "How to Make Kunafa",
+  "introAr": "الكنافة شكلها يخوّف ناس كتير، مع إنها من أسهل الحلويات الشرقية لو فهمت سرها. السر في حاجتين: العجينة لازم تتغلف كويس بالسمنة عشان تقرمش وتاخد لون دهبي، والشربات لازم ينزل في الوقت الصح عشان ما تعجنش. لو ظبطت النقطتين دول هتطلع صينية زي بتاعة المحلات، بالمكسرات أو بالقشطة.\n\nفي الدليل ده هنعملها على الطريقة المصرية خطوة بخطوة، من تفتيت العجينة وتشريبها بالسمنة لحد الحشو والتسوية وقلب الصينية. هنتكلم كمان عن الشربات وقوامه الصح، وإمتى تسقي الكنافة وهي سخنة وإمتى تبرد الشربات الأول. وكمان أخطاء شائعة بتخليها طرية أو ناشفة أو لازقة في الصينية وإزاي تتجنبها.\n\nمش محتاج أدوات خاصة، بس صينية مناسبة وفرن سخن وشوية صبر وانت بتكبس الطبقات. خد وقتك في توزيع السمنة وكبس الكنافة، لأن الخطوتين دول بيفرقوا بين كنافة عادية وكنافة تتطلب تاني.",
+  "introEn": "Kunafa looks intimidating to many people, but it is one of the easiest Middle Eastern desserts. The secret is two things: the shredded dough must be well coated with ghee so it crisps and turns golden, and the syrup must go on at the right moment so it does not turn soggy. Get those two points right and you will make a tray like the shops, with nuts or cream.\n\nIn this guide we will make it Egyptian-style step by step, from loosening the dough and coating it with ghee to the filling, baking, and flipping the tray. We will also cover the syrup and its right consistency, and when to pour it over hot kunafa and when to cool it first. You will also find common mistakes and how to avoid them.\n\nYou need only a suitable tray, a hot oven, and patience while pressing the layers. Take your time coating and pressing, because those steps separate ordinary kunafa from one people ask for again.",
+  "needsAr": [
+   "نص كيلو عجينة كنافة شعر (500 جرام)، طازة أو مفكوكة من التجميد",
+   "كوب سمنة بلدي أو زبدة سايحة (حوالي 200 جرام)",
+   "للحشو بالمكسرات: كوب مكسرات مجروشة ومعلقتين سكر ومعلقة صغيرة قرفة",
+   "أو للحشو بالقشطة: كوبين لبن و3 معالق نشا ومعلقة سكر وعلبة قشطة لو متوفرة",
+   "للشربات: كوبين سكر وكوب مية وعصير نص ليمونة وفانيليا",
+   "صينية فرن مقاس 28 أو 30 سم، ويفضل تكون تقيلة",
+   "صينية تانية أو طبق مسطح كبير لقلب الكنافة",
+   "فستق مجروش للتزيين على الوش",
+   "كوباية أو قعر صينية صغيرة لكبس الطبقات",
+   "جوانتي فرن سميك لمسك الصينية السخنة"
+  ],
+  "needsEn": [
+   "500 grams shredded kunafa (kataifi) dough, fresh or thawed",
+   "1 cup melted ghee or butter (about 200 grams)",
+   "For nut filling: 1 cup crushed nuts, 2 tablespoons sugar, 1 teaspoon cinnamon",
+   "Or for cream filling: 2 cups milk, 3 tablespoons cornstarch, 1 tablespoon sugar, clotted cream if available",
+   "For the syrup: 2 cups sugar, 1 cup water, juice of half a lemon, vanilla",
+   "A 28 or 30 cm baking tray, preferably heavy",
+   "A second tray or large flat plate for flipping",
+   "Crushed pistachios for garnishing the top",
+   "A glass or small tray base for pressing the layers",
+   "Thick oven gloves for the hot tray"
+  ],
+  "stepsAr": [
+   {
+    "title": "جهّز الشربات الأول وسيبه يبرد",
+    "text": "حط كوبين السكر وكوب المية في حلة على نار متوسطة وقلّب لحد ما السكر يدوب، وبعدين سيبه يغلي من غير تقليب 8 ل10 دقايق لحد ما يتقل شوية. ضيف عصير نص الليمونة في آخر الغليان عشان ما يسكرش، والفانيليا بعد ما تطفي النار. سيبه يبرد تماماً، لأن الشربات البارد على الكنافة السخنة بيحافظ على قرمشتها."
+   },
+   {
+    "title": "فتّت عجينة الكنافة",
+    "text": "لو الكنافة مجمدة سيبها تفك قبل الشغل، وما تشتغلش بيها وفيها تلج. حطها في طبق واسع وفتتها بإيدك لقطع صغيرة وفك أي كتل لازقة. كل ما كانت القطع صغيرة ومتفككة، طلعت الطبقة متساوية ومقرمشة من كل الجهات."
+   },
+   {
+    "title": "شرّب العجينة بالسمنة",
+    "text": "سيّح كوب السمنة على نار هادية من غير ما تغلي، وصبه على الكنافة شوية شوية وانت بتقلب بإيدك. افرك العجينة بين صوابعك لحد ما كل شعرة تتغلف وتبقى طرية ولامعة. دي أهم خطوة، لأن أي جزء من غير سمنة هيطلع ناشف وباهت ومش هيقرمش."
+   },
+   {
+    "title": "ادهن الصينية وحط الطبقة الأولى",
+    "text": "ادهن الصينية بمعلقة سمنة كويس، خصوصاً القعر والجوانب، عشان ما تلزقش وتتقلب بسهولة. وزع نص الكنافة طبقة متساوية وغطي أي فراغات. اكبسها بكوباية أو قعر صينية صغيرة كبس كويس ومتساوي، عشان الطبقة تتماسك وتتقطع حتت نظيفة."
+   },
+   {
+    "title": "حضّر الحشو ووزعه",
+    "text": "للمكسرات اخلطها مع السكر والقرفة ووزعها على الطبقة الأولى وسيب سم فاضي من الحواف عشان ما تطلعش بره وتتحرق. وللقشطة اعمل مهلبية تقيلة من اللبن والنشا والسكر، وسيبها تهدى ووزعها وهي دافية. ما تزودش الحشو، لأن الزيادة بتخلي الطبقة اللي فوق ما تمسكش وتتفكك وانت بتقطع."
+   },
+   {
+    "title": "غطي بالطبقة التانية واكبس",
+    "text": "وزع باقي الكنافة على الوش تغطي الحشو كله، وسد أي حتة باين منها الحشو. اضغط ضغط خفيف ومتساوي بإيدك أو بالكوباية من غير ما تعصرها جامد. لو عايز وش لامع ودهبي أكتر ادهنه بمعلقة سمنة سايحة قبل الفرن."
+   },
+   {
+    "title": "سخّن الفرن واخبز الكنافة",
+    "text": "سخّن الفرن على 180 ل200 درجة قبل دخول الصينية بعشر دقايق. دخلها على الرف اللي في النص من 30 ل40 دقيقة لحد ما الحواف تبقى دهبية وتفصل عن الجوانب. لو الوش احمر بسرعة والحواف لسه فاتحة قلل الحرارة وسيبها تكمل على مهلها."
+   },
+   {
+    "title": "اتأكد إنها استوت من تحت",
+    "text": "الكنافة بتستوي من تحت أسرع من فوق، فبص على الحواف: لو دهبية وبدأت تبعد عن الصينية يبقى القعر استوى. ممكن ترفع طرفها بمعلقة صغيرة بحذر وتشوف لون القعر. لو الوش فاتح والقعر استوى شغّل الشواية دقيقتين تلاتة وانت واقف جنبها."
+   },
+   {
+    "title": "اسقيها بالشربات وهي سخنة",
+    "text": "أول ما تطلع من الفرن وهي سخنة اسقيها بالشربات البارد ووزعه على الوش والحواف بالتساوي، وصوت التششيش طبيعي وعلامة إنه بيتشرب صح. القاعدة إن واحد يكون سخن والتاني بارد: شربات بارد على كنافة سخنة، أو شربات سخن على كنافة باردة. سيبها تشرب خمس دقايق قبل القلب."
+   },
+   {
+    "title": "اقلبها وزيّنها وقدمها",
+    "text": "حط صينية أو طبق مسطح أكبر على وشها وامسك الاتنين بجوانتي الفرن واقلبهم بحركة واحدة واثقة بعيد عن جسمك. ارفع الصينية اللي كانت تحت بالراحة هتلاقي الوش الدهبي المقرمش بقى فوق. رش فستق مجروش وقطعها وهي دافية وقدمها على طول."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Make the syrup first and let it cool",
+    "text": "Put 2 cups sugar and 1 cup water in a pot over medium heat and stir until the sugar dissolves, then boil without stirring for 8 to 10 minutes until it thickens slightly. Add the lemon juice near the end so it does not crystallize, and the vanilla after turning off the heat. Let it cool completely, because cold syrup on hot kunafa keeps it crisp."
+   },
+   {
+    "title": "Loosen the kunafa dough",
+    "text": "If the dough is frozen, let it thaw before starting, and never work with it while it still has ice. Put it in a wide bowl, tear it into small pieces, and pull apart any clumps. The smaller and looser the pieces, the more even and crisp the layer bakes."
+   },
+   {
+    "title": "Coat the dough with ghee",
+    "text": "Melt 1 cup of ghee over low heat without boiling, and pour it over the dough a little at a time while tossing with your hands. Rub it between your fingers until every strand is coated, soft, and glossy. This is the most important step, because any part without ghee bakes dry and pale."
+   },
+   {
+    "title": "Grease the tray and add the first layer",
+    "text": "Grease the tray well with a spoonful of ghee, especially the base and sides, so it does not stick and flips easily. Spread half the dough in an even layer, covering any gaps. Press firmly and evenly with a glass, so the layer holds together and cuts into clean pieces."
+   },
+   {
+    "title": "Prepare and spread the filling",
+    "text": "For nuts, mix them with sugar and cinnamon, spread over the first layer, and leave a centimeter clear at the edges so they do not spill and burn. For cream, cook a thick muhallabia from milk, cornstarch, and sugar, let it cool slightly, and spread while warm. Do not overfill, or the top layer will not bond."
+   },
+   {
+    "title": "Cover with the second layer and press",
+    "text": "Spread the remaining dough over the top covering all the filling, patching any spot where filling shows. Press gently and evenly with your hand or the glass without squashing it hard. For a shinier, deeper golden top, brush it with a spoonful of melted ghee before baking."
+   },
+   {
+    "title": "Heat the oven and bake",
+    "text": "Heat the oven to 180 to 200 degrees Celsius ten minutes before the tray goes in. Bake on the middle rack for 30 to 40 minutes, until the edges are golden and pull away from the sides. If the top browns fast while edges stay pale, lower the heat and let it finish slowly."
+   },
+   {
+    "title": "Check the base is done",
+    "text": "Kunafa cooks faster from below, so watch the edges: deep golden and pulling away means the base is done. Carefully lift one edge with a small spoon to peek at the color underneath. If the top is pale but the base is done, broil two or three minutes while standing by."
+   },
+   {
+    "title": "Pour syrup over it while hot",
+    "text": "As soon as it leaves the oven piping hot, pour the cold syrup evenly over the top and edges; the sizzling is normal and means it is absorbing properly. The rule is one hot, one cold: cold syrup on hot kunafa, or hot syrup on cold kunafa. Let it soak five minutes before flipping."
+   },
+   {
+    "title": "Flip, garnish, and serve",
+    "text": "Place a larger tray or flat plate over the top, hold both with oven gloves, and flip in one confident movement away from your body. Lift off the bottom tray slowly to reveal the golden, crisp face on top. Sprinkle crushed pistachios, cut while warm, and serve right away."
+   }
+  ],
+  "stepImages": [
+   "steps/make-kunafa-step1.jpg",
+   "steps/make-kunafa-step2.jpg",
+   "steps/make-kunafa-step3.jpg",
+   "steps/make-kunafa-step4.jpg",
+   "steps/make-kunafa-step5.jpg",
+   "steps/make-kunafa-step6.jpg",
+   "steps/make-kunafa-step7.jpg",
+   "steps/make-kunafa-step8.jpg",
+   "steps/make-kunafa-step9.jpg",
+   "steps/make-kunafa-step10.jpg"
+  ],
+  "mistakesAr": [
+   "سقي الكنافة بشربات سخن وهي سخنة فتعجن وتفقد قرمشتها؛ خلي واحد بارد والتاني سخن دايماً.",
+   "التقصير في السمنة أو ترك أجزاء من غيرها فتطلع ناشفة وباهتة؛ افرك العجينة لحد ما كل شعرة تتغلف.",
+   "عدم كبس الطبقات كويس فتتفكك وانت بتقطعها؛ اكبس الأولى جامد والتانية ضغط خفيف متساوي.",
+   "شربات خفيف يعجنها وتقيل ينشفها ويسكرها زيادة؛ اغليه 8 ل10 دقايق لحد ما يتقل سنة.",
+   "نسيان دهن الصينية أو الحشو لحد الحواف فتلزق أو يتحرق الحشو؛ ادهن كويس وسيب سم فاضي."
+  ],
+  "mistakesEn": [
+   "Pouring hot syrup on hot kunafa makes it soggy; always keep one cold and the other hot.",
+   "Skimping on ghee leaves patches dry and pale; rub until every strand is coated.",
+   "Not pressing the layers makes it fall apart when cut; press the first firmly, the top gently.",
+   "Thin syrup sogs it and thick syrup dries it; boil 8 to 10 minutes until slightly thickened.",
+   "Forgetting to grease the tray or filling to the edges makes it stick or burn; grease well and leave a centimeter clear."
+  ],
+  "faqAr": [
+   {
+    "q": "أعملها بالقشطة ولا بالمكسرات ولا بالجبنة؟",
+    "a": "التلاتة ينفعوا بنفس العجينة والطريقة والفرق في الحشو بس. القشطة مهلبية تقيلة، والمكسرات بسكر وقرفة، والجبنة محتاجة عكاوي أو موزاريلا قليلة الملح ومنقوعة عشان تسيح وما تبقاش مالحة. ابدأ بالمكسرات أو القشطة لو أول مرة."
+   },
+   {
+    "q": "ليه طلعت طرية ومش مقرمشة؟",
+    "a": "غالباً الشربات كان سخن والكنافة سخنة، أو السمنة قليلة، أو الشربات خفيف. برّد الشربات تماماً وزود السمنة سنة وسيب الشربات يتقل شوية. وما تغطيش الصينية وهي سخنة بعد السقي لأن البخار بيطري الوش."
+   },
+   {
+    "q": "أقدر أجهزها قبلها بيوم؟",
+    "a": "أيوه، رصها وغطيها ودخلها التلاجة واخبزها تاني يوم على طول. بس حشو القشطة الأفضل يتخبز في نفس اليوم عشان ما ينشفش. والشربات يتعمل قبلها ويتحفظ في التلاجة."
+   },
+   {
+    "q": "كمية الشربات المناسبة قد إيه؟",
+    "a": "كوبين سكر وكوب مية بيدوا حوالي كوب ونص شربات، وده مناسب لنص كيلو باعتدال. لو بتحبها غرقانة زي المحلات استخدمه كله على مرتين. ولو أخف، اسقي بتلتينه وقدم الباقي على جنب."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Cream, nuts, or cheese filling?",
+    "a": "All three work with the same dough and method; only the filling changes. Cream is a thick muhallabia, nuts go with sugar and cinnamon, and cheese needs low-salt akkawi or mozzarella, soaked so it melts without tasting salty. Start with nuts or cream."
+   },
+   {
+    "q": "Why did it come out soft, not crisp?",
+    "a": "Usually the syrup and kunafa were both hot, there was too little ghee, or the syrup was too thin. Cool the syrup completely, add a little more ghee, and boil the syrup until slightly thickened. Never cover the hot tray after syruping, as steam softens the top."
+   },
+   {
+    "q": "Can I assemble it a day ahead?",
+    "a": "Yes, layer it, cover, refrigerate, and bake the next day straight from the fridge. Cream filling is better baked the same day so it does not dry out. The syrup can also be made ahead and refrigerated."
+   },
+   {
+    "q": "How much syrup is right?",
+    "a": "Two cups sugar and one cup water give about a cup and a half of syrup, right for half a kilo at moderate sweetness. For shop-style soaked kunafa use it all in two pours. For lighter, use two-thirds and serve the rest aside."
+   }
+  ],
+  "tipsAr": "لو العجينة طازة وطرية زيادة حطها في الفريزر ساعة قبل الشغل هتتفتت أسهل. السمنة البلدي بتدي طعم أحلى من الزبدة، ولو استخدمت زبدة زود معلقة لأن فيها مية. صينية ألومنيوم تقيلة بتدي لون دهبي متساوي. سيبها تهدى عشر دقايق بعد القلب وقطع بسكينة حامية، واللي يبات سخنّه في فرن سخن خمس دقايق هيرجع يقرمش.",
+  "tipsEn": "If the dough is fresh and very soft, freeze it an hour before working and it crumbles more easily. Ghee tastes better than butter; if using butter add an extra spoonful, as it contains water. A heavy aluminum tray gives even color. Rest ten minutes after flipping, cut with a sharp knife, and re-crisp leftovers five minutes in a hot oven.",
+  "warningAr": "الصينية والشربات المغلي بيحرقوا بسرعة، فامسك الصينية بجوانتي فرن سميك وما تستخدمش فوطة مبلولة لأنها بتنقل الحرارة لإيدك. وانت بتقلب اعمل الحركة بعيد عن جسمك وعن اللي جنبك لأن الشربات السخن ممكن يطرطش. قرّب المعلقة من الوش وانت بتسقي وما تصبش من عالي.",
+  "warningEn": "The tray and boiling syrup burn quickly, so use thick oven gloves, never a wet towel, which conducts heat to your hand. Flip away from your body and anyone beside you, because hot syrup can splash. Keep the spoon close to the surface when syruping.",
+  "conclusionAr": "كده الكنافة جاهزة: وش دهبي مقرمش وحشو غني وشربات مظبوط لا معجنها ولا منشفها. افتكر القاعدتين: عجينة متغلفة بالسمنة كويس، وشربات بارد على كنافة سخنة. جربها مرة بالمكسرات ومرة بالقشطة وقدمها سخنة مع كباية شاي.",
+  "conclusionEn": "Your kunafa is ready: a golden crisp top, rich filling, and syrup that neither sogs nor dries it. Remember: dough well coated with ghee, and cold syrup over hot kunafa. Try nuts once and cream once, and serve hot with tea.",
+  "image": "make-kunafa.jpg"
+ },
+ {
+  "slug": "make-basbousa",
+  "titleAr": "إزاي تعمل بسبوسة",
+  "titleEn": "How to Make Basbousa",
+  "introAr": "البسبوسة من أحلى الحلويات الشرقية وأسهلها، وهي صينية سميد ذهبية طرية من جوة ومسقية بشربات خفيف يديها لمعة وطعم غني من غير ما تكون تقيلة. سرها مش في مكونات كتير، لكن في توازن بسيط بين السميد والسمنة والزبادي، وفي توقيت الشربات وهو سخن على البسبوسة وهي سخنة.\n\nناس كتير بتخاف تعملها في البيت لأنها ممكن تطلع ناشفة أو مفرولة أو الشربات يخليها معجنة. الحقيقة إن الخطوات واضحة لو مشيت عليها بالترتيب: ما تعجنش كتير، سيب الخليط يرتاح شوية، وما تزودش وقت الفرن عن اللازم.\n\nفي الدليل ده هتتعلم المقادير المظبوطة لصينية متوسطة، وإزاي تجهز الشربات الخفيف، وإزاي تعرف إن البسبوسة استوت من لون الحواف، وإزاي تقطعها قطع متماسكة بعد ما تشرب الشربات وترتاح.",
+  "introEn": "Basbousa is one of the most loved and easiest Middle Eastern desserts: a golden semolina cake that stays soft inside and is soaked with a light syrup that gives it shine and rich flavour without making it heavy. Its secret is not a long list of ingredients, but a simple balance between semolina, ghee and yogurt, and the timing of pouring hot syrup over hot basbousa.\n\nMany people hesitate to make it at home because it can turn out dry, crumbly, or soggy from the syrup. In truth, the steps are clear if you follow them in order: do not overmix, let the batter rest a little, and do not leave it in the oven longer than needed.\n\nIn this guide you will learn the right quantities for a medium tray, how to prepare the light syrup, how to tell the basbousa is done from the colour of its edges, and how to cut it into neat pieces after it absorbs the syrup and rests.",
+  "needsAr": [
+   "2 كوب سميد خشن، حوالي 500 جرام",
+   "نص كوب سكر أبيض للعجينة",
+   "نص كوب سمنة بلدي أو سمنة عادية سايحة ودافية",
+   "1 كوب زبادي بلدي أو زبادي عادي بدرجة حرارة الغرفة",
+   "1 معلقة صغيرة بيكنج بودر",
+   "ربع كوب جوز هند مبشور، اختياري",
+   "معلقة كبيرة طحينة أو سمنة لدهن الصينية",
+   "لوز مقشر أو بندق للتزيين، حسب الرغبة",
+   "للشربات: كوب ونص سكر وكوب ونص مية وعصرة ليمون",
+   "صينية فرن متوسطة، حوالي 28 سم"
+  ],
+  "needsEn": [
+   "2 cups coarse semolina, about 500 grams",
+   "Half a cup of white sugar for the batter",
+   "Half a cup of melted ghee, warm",
+   "1 cup plain yogurt at room temperature",
+   "1 teaspoon baking powder",
+   "Quarter of a cup of shredded coconut, optional",
+   "1 tablespoon tahini or ghee for greasing the tray",
+   "Blanched almonds or hazelnuts for decoration, as you like",
+   "For the syrup: 1.5 cups sugar, 1.5 cups water, and a squeeze of lemon",
+   "A medium baking tray, about 28 cm"
+  ],
+  "stepsAr": [
+   {
+    "text": "حط كوب ونص سكر مع كوب ونص مية في حلة على نار متوسطة وقلب لحد ما السكر يدوب. أول ما يغلي ضيف عصرة ليمون وسيبه يغلي على نار هادية حوالي 8 دقايق، وبعدين اطفي عليه وخليه على جنب دافي، لأننا هنحتاجه سخن وقت التسقية.",
+    "title": "جهز الشربات الأول"
+   },
+   {
+    "text": "في طبق كبير حط السميد والسكر والبيكنج بودر وجوز الهند لو هتستخدمه. قلبهم بمعلقة لحد ما يتوزعوا على بعض كويس، لأن توزيع البيكنج بودر من الأول بيمنع وجود حتت ما تخمرش وحتت تانية تنفش زيادة.",
+    "title": "اخلط المكونات الجافة"
+   },
+   {
+    "text": "صب السمنة السايحة الدافية على خليط السميد وقلب أو افرك بصوابعك بخفة لحد ما كل حبة سميد تتغلف بالسمنة. الخطوة دي هي اللي بتخلي البسبوسة طرية وغنية، لكن ما تفركش بعنف ولا تطول، مجرد تقليب لحد ما الخليط يبقى شبه الرمل المبلول.",
+    "title": "ضيف السمنة وافرك السميد"
+   },
+   {
+    "text": "ضيف كوب الزبادي وقلب بمعلقة أو بإيدك بخفة لحد ما الخليط يلم ويبقى عجينة طرية تقيلة شوية. وقف تقليب أول ما يختفي السميد الناشف، لأن العجن الكتير بيخلي البسبوسة مكتومة وناشفة بدل ما تكون هشة وطرية.",
+    "title": "ضيف الزبادي ولم العجينة"
+   },
+   {
+    "text": "غطي الطبق وسيب الخليط يرتاح من 15 لحد 30 دقيقة في حرارة الغرفة. في الوقت ده السميد بيشرب السوائل والسمنة وبيطرى، وده بيفرق جداً في القوام وبيخلي القطعة متماسكة ومش مفرولة بعد التسوية.",
+    "title": "سيب الخليط يرتاح"
+   },
+   {
+    "text": "ادهن الصينية بمعلقة طحينة أو سمنة، والطحينة بالذات بتدي لون حلو من تحت وبتسهل خروج القطع. حط الخليط وافرده بضهر معلقة مبلولة مية أو بإيدك المبلولة لحد ما السطح يبقى مستوي والسمك متساوي في كل الصينية.",
+    "title": "ادهن الصينية وافرد الخليط"
+   },
+   {
+    "text": "بسكينة مبلولة علم على سطح البسبوسة خطوط تقطيع خفيفة على شكل مربعات أو معينات من غير ما توصل للقاع. حط حبة لوز أو بندق في نص كل قطعة واضغط ضغطة خفيفة، لأن التزيين قبل الفرن بيخلي المكسرات تتحمص وتثبت مكانها.",
+    "title": "قطع وزين قبل الفرن"
+   },
+   {
+    "text": "دخل الصينية فرن سخن على 180 درجة في الرف اللي في النص حوالي 30 لحد 35 دقيقة. علامة الاستواء إن الحواف تاخد لون دهبي واضح والسطح يبقى دهبي فاتح، ولو السطح لسه فاتح والحروف دهبت ممكن تشغل الشواية دقيقة واحدة بس وانت واقف قدامها.",
+    "title": "اخبزها لحد ما الحواف تدهب"
+   },
+   {
+    "text": "أول ما تطلع الصينية من الفرن سخن الشربات لحد ما يبقى سخن قوي، وبعدين صبه بالراحة على البسبوسة السخنة كلها بالتساوي. هتسمع صوت تششيش وهتشوف الشربات بيتشرب بسرعة، وده طبيعي ومطلوب، فما تخافش وما توقفش في النص.",
+    "title": "اسقيها بالشربات السخن"
+   },
+   {
+    "text": "سيب البسبوسة ترتاح على الأقل نص ساعة، والأحلى ساعة، لحد ما تشرب الشربات كله وتتماسك. بعد كده كمل التقطيع على نفس الخطوط اللي علمتها بسكينة نضيفة، وقدمها دافية أو بدرجة حرارة الغرفة، ولو حبيت رشة جوز هند خفيفة على الوش.",
+    "title": "سيبها ترتاح وقطعها"
+   }
+  ],
+  "stepsEn": [
+   {
+    "text": "Put 1.5 cups of sugar with 1.5 cups of water in a pot over medium heat and stir until the sugar dissolves. Once it boils, add a squeeze of lemon and let it simmer gently for about 8 minutes, then turn off the heat and keep it warm, because we will need it hot for soaking.",
+    "title": "Prepare the syrup first"
+   },
+   {
+    "text": "In a large bowl, combine the semolina, sugar, baking powder and coconut if you are using it. Stir with a spoon until everything is evenly distributed, because spreading the baking powder from the start prevents parts that stay flat and others that puff up too much.",
+    "title": "Mix the dry ingredients"
+   },
+   {
+    "text": "Pour the warm melted ghee over the semolina mixture and stir or rub lightly with your fingers until every grain is coated. This step is what makes basbousa soft and rich, but do not rub hard or for long; just mix until it looks like wet sand.",
+    "title": "Add the ghee and rub the semolina"
+   },
+   {
+    "text": "Add the cup of yogurt and mix gently with a spoon or your hand until the mixture comes together into a soft, slightly thick batter. Stop mixing as soon as the dry semolina disappears, because overmixing makes basbousa dense and dry instead of tender and soft.",
+    "title": "Add the yogurt and bring the batter together"
+   },
+   {
+    "text": "Cover the bowl and let the batter rest for 15 to 30 minutes at room temperature. During this time the semolina absorbs the liquids and ghee and softens, which makes a big difference to the texture and helps each piece hold together instead of crumbling.",
+    "title": "Let the batter rest"
+   },
+   {
+    "text": "Grease the tray with a tablespoon of tahini or ghee; tahini in particular gives a nice colour underneath and makes the pieces easier to lift out. Add the batter and spread it with the back of a wet spoon or a wet hand until the surface is level and the thickness is even across the tray.",
+    "title": "Grease the tray and spread the batter"
+   },
+   {
+    "text": "With a wet knife, lightly mark cutting lines on the surface in squares or diamonds without reaching the bottom. Place an almond or hazelnut in the centre of each piece and press gently, because decorating before baking lets the nuts toast and stay in place.",
+    "title": "Score and decorate before baking"
+   },
+   {
+    "text": "Put the tray in a hot oven at 180 degrees Celsius on the middle rack for about 30 to 35 minutes. It is done when the edges take on a clear golden colour and the top is light golden; if the top is still pale while the edges are golden, use the grill for just one minute while you watch it.",
+    "title": "Bake until the edges turn golden"
+   },
+   {
+    "text": "As soon as the tray comes out of the oven, heat the syrup until it is very hot, then pour it slowly and evenly over the hot basbousa. You will hear a sizzling sound and see the syrup absorb quickly; that is normal and wanted, so do not worry and do not stop halfway.",
+    "title": "Pour over the hot syrup"
+   },
+   {
+    "text": "Let the basbousa rest for at least half an hour, ideally an hour, until it absorbs all the syrup and firms up. Then finish cutting along the lines you marked with a clean knife, and serve it warm or at room temperature, with a light sprinkle of coconut on top if you like.",
+    "title": "Let it rest, then cut"
+   }
+  ],
+  "stepImages": [
+   "steps/make-basbousa-step1.jpg",
+   "steps/make-basbousa-step2.jpg",
+   "steps/make-basbousa-step3.jpg",
+   "steps/make-basbousa-step4.jpg",
+   "steps/make-basbousa-step5.jpg",
+   "steps/make-basbousa-step6.jpg",
+   "steps/make-basbousa-step7.jpg",
+   "steps/make-basbousa-step8.jpg",
+   "steps/make-basbousa-step9.jpg",
+   "steps/make-basbousa-step10.jpg"
+  ],
+  "mistakesAr": [
+   "العجن الكتير بعد إضافة الزبادي، وده بيخلي البسبوسة مكتومة وناشفة، فقلب بس لحد ما الخليط يلم.",
+   "تخطي راحة الخليط، فالسميد ما يلحقش يشرب السوائل وتطلع القطع مفرولة.",
+   "تسقية بشربات بارد أو بسبوسة باردة، فالشربات يقعد على الوش وما يتشربش، والحل إن الاتنين يكونوا سخنين.",
+   "تزويد وقت الفرن لحد ما السطح يغمق قوي، وده بينشفها من جوة، فطلعها أول ما الحواف تدهب.",
+   "تقطيعها وتقديمها على طول بعد التسقية، فتتفكك، وسيبها ترتاح وتتماسك الأول."
+  ],
+  "mistakesEn": [
+   "Overmixing after adding the yogurt, which makes basbousa dense and dry, so mix only until the batter comes together.",
+   "Skipping the resting time, so the semolina does not absorb the liquids and the pieces crumble.",
+   "Soaking with cold syrup or onto cold basbousa, so the syrup sits on top instead of absorbing; both must be hot.",
+   "Baking too long until the top darkens a lot, which dries it inside, so take it out as soon as the edges turn golden.",
+   "Cutting and serving it right after soaking, so it falls apart; let it rest and firm up first."
+  ],
+  "faqAr": [
+   {
+    "a": "أيوه طبعاً، جوز الهند اختياري وبيضيف نكهة بس مش أساسي في القوام. لو شلته ما تغيرش باقي المقادير، وهتطلع البسبوسة طرية ومتماسكة زي ما هي.",
+    "q": "ينفع أعملها من غير جوز هند؟"
+   },
+   {
+    "a": "غالباً يا إما قعدت في الفرن زيادة، يا إما الشربات كان قليل أو بارد. المرة الجاية طلعها أول ما الحواف تدهب، واسقيها بكل الشربات وهو سخن وهي سخنة.",
+    "q": "ليه البسبوسة طلعت ناشفة؟"
+   },
+   {
+    "a": "الزبدة السايحة تنفع وبتدي طعم حلو قريب من السمنة، لكن الزيت بيقلل الغنى والنكهة الشرقية المميزة. لو لازم تستخدم زيت، خلي نص الكمية سمنة أو زبدة على الأقل عشان الطعم والقوام.",
+    "q": "ينفع أستبدل السمنة بزبدة أو زيت؟"
+   },
+   {
+    "a": "غطي الصينية وسيبها في حرارة الغرفة يوم واحد، وبعد كده حطها في علبة مقفولة في التلاجة لحد 4 أيام. قبل التقديم سيبها ترجع لحرارة الغرفة أو سخن القطعة ثواني بسيطة عشان ترجع طرية.",
+    "q": "إزاي أحفظ البسبوسة بعد ما تتعمل؟"
+   }
+  ],
+  "faqEn": [
+   {
+    "a": "Yes, of course. Coconut is optional and only adds flavour; it is not essential to the texture. If you leave it out, keep the other quantities the same and the basbousa will still be soft and hold together.",
+    "q": "Can I make it without coconut?"
+   },
+   {
+    "a": "Most likely it stayed in the oven too long, or the syrup was too little or cold. Next time, take it out as soon as the edges turn golden, and soak it with all the syrup while both are hot.",
+    "q": "Why did my basbousa turn out dry?"
+   },
+   {
+    "a": "Melted butter works well and gives a flavour close to ghee, while oil reduces the richness and the distinctive Eastern taste. If you must use oil, keep at least half the amount as ghee or butter for flavour and texture.",
+    "q": "Can I replace ghee with butter or oil?"
+   },
+   {
+    "a": "Cover the tray and keep it at room temperature for one day, then store it in a closed container in the fridge for up to 4 days. Before serving, let it return to room temperature or warm a piece for a few seconds so it softens again.",
+    "q": "How do I store basbousa after making it?"
+   }
+  ],
+  "tipsAr": "استخدم سميد خشن مش ناعم عشان القوام يبقى مظبوط ومش معجن، وخلي الزبادي بدرجة حرارة الغرفة عشان يندمج بسهولة. دهن الصينية بالطحينة بيدي لون وقرمشة خفيفة من تحت، وبل إيدك أو المعلقة بمية وانت بتفرد الخليط عشان السطح يطلع ناعم. لو عاوز نكهة أغنى ضيف معلقة عسل أبيض على وش البسبوسة قبل الفرن، ولو عاوزها أخف قلل الشربات شوية بس ما تلغيهوش.",
+  "tipsEn": "Use coarse semolina, not fine, so the texture stays right and not pasty, and bring the yogurt to room temperature so it blends easily. Greasing the tray with tahini gives colour and a light crispness underneath, and wetting your hand or spoon while spreading keeps the surface smooth. For a richer flavour, brush a spoon of honey over the top before baking, and if you want it lighter, reduce the syrup a little but do not skip it.",
+  "warningAr": "خد بالك إن الصينية والشربات بيكونوا سخنين جداً وقت التسقية، فامسك الصينية بفوطة ناشفة أو جوانتي فرن، وصب الشربات بالراحة بعيد عن إيدك ووشك عشان البخار والطرطشة ما يلسعوكش.",
+  "warningEn": "Be careful: the tray and the syrup are very hot when you soak the basbousa, so hold the tray with a dry towel or oven gloves, and pour the syrup slowly away from your hands and face so the steam and splashes do not burn you.",
+  "conclusionAr": "البسبوسة الحلوة مش محتاجة تعقيد، محتاجة بس سميد خشن وسمنة وزبادي وشربات سخن في الوقت الصح. امش على الخطوات، ما تعجنش كتير، وسيبها ترتاح بعد التسقية، وهتطلع معاك صينية دهبية طرية ومسقية مظبوط تستاهل تتقدم مع الشاي أو القهوة في أي وقت.",
+  "conclusionEn": "Good basbousa does not need complication; it only needs coarse semolina, ghee, yogurt and hot syrup at the right moment. Follow the steps, do not overmix, and let it rest after soaking, and you will get a golden, soft, perfectly soaked tray worth serving with tea or coffee any time.",
+  "image": "make-basbousa.jpg"
  }
 ]
