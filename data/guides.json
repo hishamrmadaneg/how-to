@@ -13028,5 +13028,735 @@
     "titleEn": "How to Fry Fish",
     "warningAr": "الزيت السخن خطر، فمتسيبش الطاسة من غير مراقبة، ونزل السمك براحة وبعيد عن جسمك عشان الطرطشة، ونشف السمك كويس قبل القلي لأن المية مع الزيت السخن بتطرطش جامد. خلي الأطفال بعيد عن البوتاجاز، ومتحطش مية أبدًا على زيت بيولع؛ غطي الطاسة بغطا معدني واطفي النار واتصل بالطوارئ لو النار كبرت.",
     "warningEn": "Hot oil is dangerous, so never leave the pan unattended. Lower the fish in gently and away from your body to avoid splashes, and dry the fish well before frying, because water with hot oil splatters violently. Keep children away from the stove, and never put water on burning oil; cover the pan with a metal lid, turn off the heat, and call emergency services if the fire grows."
+  },
+  {
+    "slug": "make-cheese-pizza",
+    "titleAr": "إزاي تعمل بيتزا بالجبنة",
+    "titleEn": "How to Make Cheese Pizza",
+    "introAr": "بيتزا الجبنة شكلها بسيط: عجينة وصلصة وجبنة، بس هي في الحقيقة اختبار حقيقي لاختيار الجبنة وتوزيعها. لما الجبنة تبقى مظبوطة هتلاقي وش دهبي بيغلي، ومطة طويلة وانت بتشيل الشريحة، وقاعدة مقرمشة من تحت مش طرية ومبلولة. ولما الاختيار أو الكمية يبقوا غلط، النتيجة تبقى بركة مية ودهن فوق عجينة معجنة، مهما كانت العجينة نفسها كويسة.\n\nسر الموضوع كله في التوازن. الموتزاريلا قليلة الرطوبة هي الأساس لأنها بتسيح وتمط من غير ما تنزّل مية كتير، وحتة صغيرة من جبنة أقوى في الطعم زي البارميزان أو الرومي أو الشيدر بتدي عمق من غير ما تسرق المطة. الكمية كمان مهمة: جبنة قليلة تبقى ناشفة، وجبنة كتير زيادة تعزل الحرارة عن العجينة وتخلي الوسط طري.\n\nفي الدليل ده هنمشي خطوة بخطوة من اختيار خلطة الجبنة وبشرها وهي ساقعة، لحد فرد العجينة والصلصة الخفيفة وتوزيع الجبنة في طبقات، وبعدين الخبز على حرارة عالية عشان الوش ياخد لون حلو من غير ما يتحرق. هتتعلم كمان إزاي تتجنب المية الزيادة، وإمتى تطلع البيتزا من الفرن بالظبط، وإزاي تسيبها ترتاح دقيقتين عشان المطة تبقى في أحلى حالاتها.",
+    "introEn": "Cheese pizza looks simple — dough, sauce and cheese — but it really tests how you choose and layer the cheese. Done right, you get a golden bubbling top, a long stretch as you lift a slice, and a crisp base. Done wrong, you get a pool of water and oil over soggy dough.\n\nThe secret is balance. Low-moisture mozzarella melts and stretches without releasing much water, while a little stronger cheese — Parmesan, aged rumi or mild cheddar — adds depth. Too little cheese turns dry; far too much insulates the dough and leaves the centre soft.\n\nHere we go from choosing and grating the blend, through thin sauce and even layering, to baking at high heat for browning without burning — plus how to avoid sogginess and why a short rest gives the best cheese pull.",
+    "needsAr": [
+      "لعجينة بيتزا كبيرة (حوالي ٣٠ سم): ٣٠٠ جرام دقيق، ٢٠٠ مل مية دافية، معلقة صغيرة خميرة فورية، معلقة صغيرة سكر، معلقة صغيرة ملح، معلقتين كبار زيت زيتون",
+      "٢٠٠–٢٥٠ جرام موتزاريلا قليلة الرطوبة (قطعة للبشر أحسن من المبشورة الجاهزة)",
+      "٣٠–٥٠ جرام بارميزان أو رومي قديم أو شيدر خفيف مبشور، للطعم",
+      "١٢٠–١٥٠ جرام صلصة طماطم سميكة (حوالي نص كوباية)",
+      "معلقة صغيرة أوريجانو مجفف ورشة ملح وفلفل للصلصة",
+      "ورق ريحان طازة وزيت زيتون للتقديم (اختياري)",
+      "صينية بيتزا أو حجر بيتزا أو صاج فرن تقيل",
+      "مبشرة، نشابة أو إيدك للفرد، وقطاعة بيتزا أو سكينة كبيرة"
+    ],
+    "needsEn": [
+      "For one large pizza (about 30 cm): 300 g flour, 200 ml warm water, 1 tsp instant yeast, 1 tsp sugar, 1 tsp salt, 2 tbsp olive oil",
+      "200–250 g low-moisture mozzarella (a block to grate is better than pre-shredded)",
+      "30–50 g grated Parmesan, aged rumi or mild cheddar, for flavour",
+      "120–150 g thick tomato sauce (about half a cup)",
+      "1 tsp dried oregano, plus salt and pepper for the sauce",
+      "Fresh basil leaves and olive oil to serve (optional)",
+      "A pizza pan, pizza stone or heavy oven tray",
+      "A grater, a rolling pin or just your hands, and a pizza cutter or large knife"
+    ],
+    "stepsAr": [
+      {
+        "title": "اختار خلطة الجبنة صح",
+        "text": "خلي الموتزاريلا قليلة الرطوبة هي حوالي ٨٠٪ من الجبنة، لأنها بتسيح بسلاسة وتمط من غير ما تنزّل مية. زوّد عليها ٢٠٪ جبنة أقوى في الطعم زي البارميزان أو الرومي أو شيدر خفيف عشان العمق واللون الدهبي. لو هتستخدم موتزاريلا طازة اللي بتيجي في مية، صفيها كويس ونشفها بمناديل مطبخ، واستخدمها بكميات صغيرة فوق الأساس مش بديل كامل عنه."
+      },
+      {
+        "title": "اعجن العجينة وسيبها تخمر",
+        "text": "دوّب الخميرة والسكر في المية الدافية وسيبها خمس دقايق لحد ما تعمل رغوة خفيفة، وبعدين ضيف الدقيق والملح والزيت واعجن حوالي تمن لعشر دقايق لحد ما العجينة تبقى ناعمة وبتمط من غير ما تتقطع بسرعة. غطيها وسيبها في مكان دافي من ساعة لساعة ونص لحد ما حجمها يضاعف. العجينة المخمرة كويس بتتحمل وزن الجبنة وبتطلع خفيفة من جوه ومقرمشة من تحت."
+      },
+      {
+        "title": "افرد العجينة وسيب حافة",
+        "text": "حط العجينة على سطح مرشوش دقيق خفيف وافردها بإيدك من النص لبره، وسيب حافة حوالي سنتيمتر من غير فرد عشان تعمل الإطار المنفوخ. خلي الوسط رفيع ومتساوي، لأن أي حتة تخينة في النص هتفضل طرية تحت الجبنة. لو العجينة بترجع تنكمش، غطيها وريحها عشر دقايق وبعدين كمّل فرد."
+      },
+      {
+        "title": "ابشر الجبنة وهي ساقعة ونشّفها",
+        "text": "ابشر الموتزاريلا وهي طالعة من التلاجة على طول عشان متلزقش في المبشرة وتطلع خيوط نضيفة. اخلطها مع الجبنة القوية المبشورة، ولو حاسس إنها مبلولة فردها على مناديل مطبخ عشر دقايق عشان تمتص أي رطوبة زيادة. الجبنة المبشورة طازة بتسيح أحسن من الجاهزة، لأن الجاهزة غالبًا عليها طبقة نشا بتمنعها تسيح وتمط بنفس النعومة."
+      },
+      {
+        "title": "افرد صلصة خفيفة وسميكة",
+        "text": "حط حوالي نص كوباية صلصة في النص ووزعها بضهر معلقة بحركة دائرية لبره، وسيب الحافة فاضية. الصلصة لازم تبقى سميكة وطبقتها رفيعة، لأن الصلصة المية أو الكتير هي أول سبب للبيتزا المبلولة. رش الأوريجانو فوق الصلصة قبل الجبنة عشان ريحته تفضل محبوسة تحتها ومتتحرقش."
+      },
+      {
+        "title": "وزّع الجبنة في طبقة متساوية",
+        "text": "رش الجبنة من بره لجوه عشان الحواف متبقاش فاضية، وخلي الطبقة متساوية من غير أكوام في النص. لبيتزا كبيرة، من ٢٠٠ لـ٢٥٠ جرام كفاية جدًا؛ المفروض تشوف لمحات صلصة صغيرة بين الجبنة قبل الخبز، وده معناه إنها هتغطي الوش كله وهي بتسيح. لو عايز طبقة تانية، حط رشة بارميزان خفيفة فوق الموتزاريلا عشان تساعد على اللون الدهبي."
+      },
+      {
+        "title": "سخّن الفرن على أعلى حرارة",
+        "text": "شغّل الفرن على أعلى حرارة عندك، غالبًا ٢٥٠–٢٧٥ درجة، وسخّن الصاج أو حجر البيتزا جواه من ٣٠ لـ٤٥ دقيقة قبل الخبز. السطح السخن جدًا هو اللي بيقرمش القاعدة بسرعة قبل ما الجبنة تنزّل دهنها ومايتها على العجينة. حط البيتزا على ورقة زبدة عشان تنقلها بسهولة من غير ما الجبنة تتزحلق."
+      },
+      {
+        "title": "اخبز وراقب اللون والفقاعات",
+        "text": "دخّل البيتزا واخبزها من ٨ لـ١٢ دقيقة حسب حرارة فرنك، وراقبها من الدقيقة السابعة. علامة النضج إن الجبنة تسيح كلها وتعمل فقاعات، وتظهر بقع دهبية خفيفة على الوش، والحافة تبقى دهبية ومنفوخة. لو الوش بياخد لون قبل القاعدة، قرّب البيتزا من تحت، ولو القاعدة استوت والوش لسه باهت، شغّل الشواية دقيقة واحدة بس وانت واقف جنبها."
+      },
+      {
+        "title": "ريحها وحط الريحان والزيت",
+        "text": "طلّع البيتزا وسيبها ترتاح على شبكة أو لوح خشب من دقيقتين لتلاتة قبل التقطيع. الراحة دي بتخلي الجبنة تمسك نفسها شوية فالمطة تبقى طويلة ونضيفة بدل ما الجبنة كلها تتزحلق مع أول شريحة. حط ورق الريحان الطازة ورشة زيت زيتون خفيفة بعد الخبز، لأن الريحان لو دخل الفرن بيسوّد وبيفقد ريحته."
+      },
+      {
+        "title": "قطّع واستمتع بالمطة",
+        "text": "قطّع بقطاعة بيتزا أو سكينة كبيرة بحركة واحدة واثقة، واضغط لتحت بدل ما تنشر رايح جاي عشان متشدش الجبنة من مكانها. شيل أول شريحة ببطء واستمتع بالمطة، ولو الجبنة بتمط زيادة عن اللزوم استنى دقيقة كمان. قدّمها على طول وهي سخنة، لأن بيتزا الجبنة أحلى ما تكون في أول عشر دقايق بعد خروجها من الفرن."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose the right cheese blend",
+        "text": "Make low-moisture mozzarella about 80% of the cheese; it melts smoothly and stretches without much water. Add 20% Parmesan, aged rumi or mild cheddar for depth and colour. Fresh mozzarella in water must be drained and dried, and used in small pieces over the base, not instead of it."
+      },
+      {
+        "title": "Knead the dough and let it rise",
+        "text": "Dissolve yeast and sugar in warm water, leave five minutes until foamy, then add flour, salt and oil and knead eight to ten minutes until smooth and stretchy. Cover and rise one to one and a half hours until doubled. Well-risen dough carries the cheese and bakes light with a crisp base."
+      },
+      {
+        "title": "Stretch the dough, leaving a rim",
+        "text": "On a lightly floured surface, stretch from the centre outward, leaving a one-centimetre rim for the puffy edge. Keep the middle thin and even; thick patches stay soft under cheese. If it shrinks back, rest it covered for ten minutes, then continue."
+      },
+      {
+        "title": "Grate the cheese cold and dry it",
+        "text": "Grate mozzarella straight from the fridge for clean strands, mix with the stronger cheese, and spread on kitchen paper for ten minutes if damp. Freshly grated cheese melts better than pre-shredded, whose starch coating limits melting and stretch."
+      },
+      {
+        "title": "Spread a thin layer of thick sauce",
+        "text": "Spread about half a cup of sauce from the centre outward, leaving the rim bare. Keep it thick and thin; watery or excessive sauce is the first cause of sogginess. Sprinkle oregano over the sauce so its aroma stays trapped under the cheese."
+      },
+      {
+        "title": "Layer the cheese evenly",
+        "text": "Scatter cheese from outside inward so edges are covered, with no piles in the centre. For a large pizza 200–250 g is plenty; small glimpses of sauce should still show, meaning it will cover everything as it melts. A dusting of Parmesan on top helps browning."
+      },
+      {
+        "title": "Heat the oven as hot as it goes",
+        "text": "Heat the oven to its maximum, usually 250–275°C, with the tray or stone inside for 30–45 minutes. A very hot surface crisps the base before cheese releases fat and moisture. Build the pizza on baking paper for easy transfer."
+      },
+      {
+        "title": "Bake and watch colour and bubbles",
+        "text": "Bake 8–12 minutes, watching from minute seven. It is done when cheese bubbles, golden spots appear, and the rim is puffed and golden. If the top colours first, move it lower; if pale when the base is done, grill one minute while watching."
+      },
+      {
+        "title": "Rest it, then add basil and oil",
+        "text": "Rest on a rack or board for two to three minutes before slicing, so cheese sets slightly and stretches cleanly instead of sliding off. Add basil and a drizzle of olive oil after baking; basil blackens in the oven."
+      },
+      {
+        "title": "Slice and enjoy the pull",
+        "text": "Cut in one confident motion, pressing down rather than sawing, so cheese is not dragged out of place. Lift the first slice slowly; if it pulls too much, wait a minute. Serve hot — cheese pizza is best in its first ten minutes."
+      }
+    ],
+    "stepImages": [
+      "steps/make-cheese-pizza-step1.jpg",
+      "steps/make-cheese-pizza-step2.jpg",
+      "steps/make-cheese-pizza-step3.jpg",
+      "steps/make-cheese-pizza-step4.jpg",
+      "steps/make-cheese-pizza-step5.jpg",
+      "steps/make-cheese-pizza-step6.jpg",
+      "steps/make-cheese-pizza-step7.jpg",
+      "steps/make-cheese-pizza-step8.jpg",
+      "steps/make-cheese-pizza-step9.jpg",
+      "steps/make-cheese-pizza-step10.jpg"
+    ],
+    "mistakesAr": [
+      "استخدام موتزاريلا طازة مبلولة بكمية كبيرة لوحدها، فتنزّل مية وتعمل بركة فوق العجينة؛ نشّفها واخلطها مع موتزاريلا قليلة الرطوبة.",
+      "جبنة زيادة عن اللزوم بتكوّن طبقة تخينة تعزل العجينة عن الحرارة، فالوسط يفضل طري والدهن يطفو على الوش؛ التزم بحدود ٢٠٠–٢٥٠ جرام للبيتزا الكبيرة.",
+      "صلصة مية أو طبقة صلصة تخينة، وهي سبب رئيسي للقاعدة المبلولة؛ خلي الصلصة سميكة ورفيعة.",
+      "فرن مش سخن كفاية أو صاج بارد، فالبيتزا تقعد مدة طويلة والجبنة تنشف قبل ما القاعدة تقرمش؛ سخّن الفرن والصاج كويس قبل الخبز.",
+      "تقطيع البيتزا أول ما تطلع من الفرن، فالجبنة السايحة تتزحلق كلها مع أول شريحة؛ سيبها ترتاح دقيقتين أو تلاتة."
+    ],
+    "mistakesEn": [
+      "Using lots of wet fresh mozzarella alone, which pools water over the dough; dry it and blend with low-moisture mozzarella.",
+      "Far too much cheese, insulating the dough and leaving the centre soft with floating oil; use 200–250 g for a large pizza.",
+      "Watery or thick sauce, a main cause of a soggy base; keep sauce thick and the layer thin.",
+      "A cool oven or cold tray, drying the cheese before the base crisps; preheat both properly.",
+      "Slicing immediately, so melted cheese slides off with the first slice; rest two to three minutes."
+    ],
+    "faqAr": [
+      {
+        "q": "إيه أحسن جبنة لبيتزا الجبنة؟",
+        "a": "الموتزاريلا قليلة الرطوبة هي الأساس للمطة والنعومة، وحتة بارميزان أو رومي أو شيدر خفيف فوقها بتدي طعم أعمق ولون دهبي. الخلطة دي بتجمع بين المطة والطعم من غير مية زيادة."
+      },
+      {
+        "q": "ليه البيتزا بتطلع مبلولة من النص؟",
+        "a": "غالبًا من صلصة مية أو كتير، أو جبنة طازة مبلولة، أو جبنة زيادة، أو فرن مش سخن كفاية. قلّل الصلصة، نشّف الجبنة، وسخّن الصاج كويس، وهتلاقي النص نشف وبقى مقرمش."
+      },
+      {
+        "q": "ينفع أستخدم جبنة مبشورة جاهزة؟",
+        "a": "ينفع، بس غالبًا عليها نشا بيخليها تسيح أقل وتمط أقل. لو ده المتاح، اخلطها مع شوية بارميزان مبشور طازة ومتزودش الكمية، وهتطلع نتيجة كويسة."
+      },
+      {
+        "q": "إزاي أخلي الوش ياخد لون دهبي من غير ما يتحرق؟",
+        "a": "رشة بارميزان فوق الموتزاريلا بتساعد على اللون، والخبز على حرارة عالية مدة قصيرة بيدي بقع دهبية حلوة. لو الوش لسه باهت والقاعدة استوت، دقيقة واحدة تحت الشواية وانت واقف جنبها كفاية."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "What is the best cheese for cheese pizza?",
+        "a": "Low-moisture mozzarella for stretch, plus Parmesan, aged rumi or mild cheddar for flavour and golden colour — stretch and taste without excess water."
+      },
+      {
+        "q": "Why is the middle soggy?",
+        "a": "Usually watery or excessive sauce, wet cheese, too much cheese, or a cool oven. Use less sauce, dry the cheese and preheat the tray well."
+      },
+      {
+        "q": "Can I use pre-shredded cheese?",
+        "a": "Yes, but its starch coating limits melting and stretch. Mix in freshly grated Parmesan and do not increase the quantity."
+      },
+      {
+        "q": "How do I get a golden top without burning?",
+        "a": "Dust Parmesan over the mozzarella and bake briefly at high heat. If still pale when the base is done, grill one minute while watching."
+      }
+    ],
+    "tipsAr": "ابشر الجبنة وهي ساقعة وسيبها بره التلاجة عشر دقايق قبل الاستخدام عشان تسيح بالتساوي. لو بتحب حافة جبنة مقرمشة، رش شوية جبنة على الإطار نفسه. رشة زيت زيتون خفيفة قبل الخبز بتساعد على اللون واللمعة، بس متكترش. ولو فاضت شريحة، سخّنها في طاسة ناشفة على نار هادية بغطا؛ هترجع مقرمشة وسايحة أحسن من الميكروويف بكتير.",
+    "tipsEn": "Grate cheese cold, then leave it out ten minutes before topping so it melts evenly. For a crispy cheese edge, scatter some over the rim. A light drizzle of oil helps colour and shine — do not overdo it. Reheat leftovers in a dry lidded pan on low heat; far better than a microwave.",
+    "warningAr": "خلي بالك إن الفرن والصاج بيبقوا على أعلى حرارة، فاستخدم جوانتي فرن سميك وجاف وانت بتدخّل البيتزا وبتطلعها، ومتقربش وشك وانت بتفتح باب الفرن عشان موجة الحرارة. الجبنة السايحة سخنة جدًا وبتلزق في الجلد، فاستنى دقيقتين الراحة قبل الأكل عشان متلسعش بُقك، وخلي الأطفال بعيد عن الفرن وقت الخبز.",
+    "warningEn": "The oven and tray are at maximum heat: use thick, dry oven gloves and keep your face back from the blast when opening the door. Melted cheese burns and sticks to skin, so rest the pizza before eating and keep children away while it bakes.",
+    "conclusionAr": "بيتزا الجبنة الناجحة مش محتاجة مكونات كتير، محتاجة قرارات صح: موتزاريلا قليلة الرطوبة، لمسة جبنة قوية، صلصة رفيعة وسميكة، وفرن سخن على آخره. احترم الكميات واديها دقيقتين راحة، وهتطلع شريحة بمطة طويلة ووش دهبي وقاعدة مقرمشة. جرّب الخلطة مرة، وبعدين عدّل نسبة الجبن على ذوقك.",
+    "conclusionEn": "Great cheese pizza needs right decisions, not many ingredients: low-moisture mozzarella, a touch of stronger cheese, thin thick sauce, and a fully hot oven. Respect quantities, rest it briefly, and you get a long stretch, golden top and crisp base. Then adjust the blend to your taste.",
+    "image": "make-cheese-pizza.jpg"
+  },
+  {
+    "slug": "make-molokhia-shrimp",
+    "titleAr": "إزاي تعمل ملوخية بالجمبري",
+    "titleEn": "How to Make Molokhia With Shrimp",
+    "introAr": "الملوخية بالجمبري من أجمل نسخ الملوخية، لأنها بتجمع بين قوام الملوخية الأخضر الناعم وطعم البحر الحلو اللي بييجي من الجمبري. السر الحقيقي مش في الجمبري نفسه بس، لكن في الشوربة اللي بتتعمل من قشره وراسه، فتطلع الملوخية غنية وريحتها تفتح النفس من غير ما تحتاج شوربة فراخ أو لحمة. دي أكلة بيتية فخمة في نفس الوقت، وتنفع غدا يوم إجازة أو عزومة صغيرة لما تحب تقدم حاجة مميزة من غير تعقيد.\n\nالفرق بينها وبين الملوخية العادية إن التوقيت هنا حساس جدًا: الجمبري بيستوي في دقايق قليلة، ولو قعد زيادة في الحلة بيبقى مطاطي وناشف وبيفقد حلاوته. وكمان الملوخية نفسها ما ينفعش تغلي بعد ما تحط الطشة، عشان ما تفصلش ويفضل لونها أخضر وقوامها مظبوط. في الدليل ده هتمشي خطوة بخطوة: تنضيف الجمبري صح، عمل شوربة قشر مركزة، تظبيط قوام الملوخية، وطشة الثوم والكزبرة اللي بتدي الصوت والريحة المشهورة.\n\nهتتعلم كمان إزاي تختار جمبري طازة وتحافظ على طراوته، وإيه الغلطات اللي بتخلي الملوخية تقيلة أو خفيفة أو لونها يغمق. النتيجة طبق أخضر غني فيه حبات جمبري وردية طرية، يتقدم سخن مع رز أبيض أو رز بالشعيرية وعيش محمص.",
+    "introEn": "Molokhia with shrimp is one of the finest versions of molokhia, because it combines the smooth green texture of the leaves with the sweet taste of the sea that comes from the shrimp. The real secret is not only the shrimp itself, but the stock made from its shells and heads, which gives the molokhia a rich flavor and an appetizing aroma without any chicken or meat stock. It is a homey dish and a luxurious one at the same time, perfect for a weekend lunch or a small gathering when you want to serve something special without complication.\n\nThe difference from plain molokhia is that timing here is very sensitive: shrimp cooks in just a few minutes, and if it stays too long in the pot it becomes rubbery, dry, and loses its sweetness. The molokhia itself must also never boil after the garlic tasha is added, so it does not separate and keeps its green color and proper texture. In this guide you will go step by step: cleaning the shrimp properly, making a concentrated shell stock, adjusting the molokhia's consistency, and preparing the garlic and coriander tasha that gives the famous sizzle and aroma.\n\nYou will also learn how to choose fresh shrimp and keep it tender, and which mistakes make molokhia too thick, too thin, or dark. The result is a rich green dish with tender pink shrimp, served hot with white or vermicelli rice and toasted bread.",
+    "needsAr": [
+      "نص كيلو جمبري بقشره، متوسط أو كبير الحجم",
+      "نص كيلو ملوخية خضرا مفرومة، أو كيس ملوخية مجمدة 400 جرام",
+      "بصلة صغيرة مقطعة أرباع لشوربة القشر",
+      "جزرة صغيرة مقطعة حلقات (اختياري لشوربة القشر)",
+      "ورقتين لورا و3 حبات حبهان",
+      "معلقة صغيرة كمون مطحون، ونص معلقة صغيرة فلفل أسود",
+      "معلقة صغيرة ملح، أو حسب الذوق",
+      "راس ثوم كبيرة مفرومة ناعم للطشة، حوالي 8 فصوص",
+      "معلقتين كبار كزبرة ناشفة مطحونة للطشة",
+      "معلقتين كبار سمنة أو زبدة للطشة",
+      "معلقة كبيرة زيت لتحمير قشر الجمبري",
+      "عصير نص ليمونة للتقديم (اختياري)",
+      "حلة واسعة، ومصفاة ناعمة، وطاسة صغيرة للطشة"
+    ],
+    "needsEn": [
+      "500 grams of shell-on shrimp, medium or large",
+      "500 grams of finely chopped fresh molokhia, or a 400-gram bag of frozen molokhia",
+      "1 small onion, quartered, for the shell stock",
+      "1 small carrot, sliced (optional, for the shell stock)",
+      "2 bay leaves and 3 cardamom pods",
+      "1 teaspoon ground cumin and half a teaspoon black pepper",
+      "1 teaspoon salt, or to taste",
+      "1 large head of garlic, finely minced for the tasha, about 8 cloves",
+      "2 tablespoons ground dried coriander for the tasha",
+      "2 tablespoons ghee or butter for the tasha",
+      "1 tablespoon oil for toasting the shrimp shells",
+      "The juice of half a lemon for serving (optional)",
+      "A wide pot, a fine strainer, and a small pan for the tasha"
+    ],
+    "stepsAr": [
+      {
+        "title": "اختار جمبري طازة",
+        "text": "الجمبري الطازة ريحته ريحة بحر خفيفة، مش ريحة نفاذة أو أمونيا، وقشره متماسك ولامع ولحمه مش طري زيادة. بص على الراس: لو سودا أو منفصلة عن الجسم بسهولة، غالبًا مش طازة."
+      },
+      {
+        "title": "نضف الجمبري وقشره",
+        "text": "شيل الراس والقشر وحطهم على جنب في طبق، وسيب الديل لو تحب شكله في التقديم أو شيله خالص حسب راحتك في الأكل. اعمل شق خفيف بطرف سكينة صغيرة على ضهر كل جمبراية وشيل الخيط الأسود الرفيع، وهو الجهاز الهضمي، لأنه ممكن يدي طعم مر وملمس رملي. اشطف الجمبري بسرعة بمية باردة ونشفه، وحطه في التلاجة لحد وقت الاستعمال عشان يفضل طازة."
+      },
+      {
+        "title": "حمّر القشر واعمل الشوربة",
+        "text": "سخن معلقة الزيت في حلة على نار متوسطة، ونزل قشر وراس الجمبري وقلبهم 3 أو 4 دقايق لحد ما لونهم يبقى وردي وريحتهم تطلع قوية وحلوة. التحمير ده هو اللي بيطلع أعمق طعم من القشر، فما تستعجلش عليه. بعدين زود البصلة والجزرة وورق اللورا والحبهان، وصب حوالي 4 كوبايات مية سخنة."
+      },
+      {
+        "title": "سيب الشوربة تستوي وصفيها",
+        "text": "سيب الشوربة تغلي على نار هادية من 20 إلى 25 دقيقة، وشيل أي ريم يطلع على الوش بمعلقة. بعدين صفيها في مصفاة ناعمة واضغط على القشر بضهر المعلقة عشان تطلع كل الطعم، وارمي القشر والخضار."
+      },
+      {
+        "title": "جهز الملوخية",
+        "text": "لو الملوخية خضرا طازة، قطف الورق واغسله كويس ونشفه، وبعدين افرمه ناعم بالمخرطة أو الكبة على دفعات قصيرة عشان ما يبقاش عجينة. لو مجمدة، سيبها تفك في التلاجة أو على الرخامة من غير ما تعصرها، وخليها جاهزة جنب البوتاجاز. الملوخية المفرومة ناعم زيادة أو الخشنة زيادة بتأثر على القوام، فخلي الفرم متوسط ناعم."
+      },
+      {
+        "title": "اغلي الشوربة ونزل الملوخية",
+        "text": "رجع شوربة الجمبري المصفاة للحلة وحط الملح والكمون والفلفل الأسود، وسيبها توصل لغليان هادي. نزل الملوخية مرة واحدة وقلب بمضرب سلك أو معلقة خشب لحد ما تدوب وتتوزع في الشوربة من غير كتل. لو القوام تقيل زيادة، زود شوربة أو مية سخنة شوية بشوية، ولو خفيف، سيبه على نار هادية دقيقة أو اتنين من غير غليان جامد."
+      },
+      {
+        "title": "نزل الجمبري في التوقيت الصح",
+        "text": "أول ما الملوخية تبقى سخنة وبتعمل فقاعات خفيفة على الأطراف، نزل الجمبري المقشر وقلب براحة. الجمبري المتوسط بياخد من 2 إلى 3 دقايق بس، وبيستوي لما لونه يقلب وردي واللحم يبقى أبيض معتم ويلف على شكل حرف سي خفيف. لو لف جامد وبقى شبه الحلقة المقفولة، يبقى استوى زيادة وهيبقى مطاطي، فشيل الحلة من على النار فورًا."
+      },
+      {
+        "title": "اعمل طشة الثوم والكزبرة",
+        "text": "في طاسة صغيرة، سيح السمنة أو الزبدة على نار متوسطة وحط الثوم المفروم وقلبه لحد ما يبقى دهبي فاتح وريحته تطلع، من غير ما يتحرق ويمرر. نزل الكزبرة الناشفة المطحونة في آخر ثواني وقلب بسرعة، لأن الكزبرة بتتحمص بسرعة وبتدي ريحة مميزة جدًا. الطشة لازم تكون جاهزة والحلة سخنة، لأن لحظة نزولها هي أهم لحظة في الطبق كله."
+      },
+      {
+        "title": "طش واطفي النار فورًا",
+        "text": "صب الطشة السخنة على وش الملوخية واسمع صوت الطشة المشهور، وبعدين قلب تقليبة واحدة خفيفة أو سيب جزء منها على الوش للشكل. اطفي النار على طول وما تخليش الملوخية تغلي بعد الطشة أبدًا، لأن الغليان بيخليها تفصل ويغمق لونها ويضيع ريحة الثوم."
+      },
+      {
+        "title": "قدمها على طول",
+        "text": "قدم الملوخية بالجمبري سخنة مع رز أبيض أو رز بالشعيرية وعيش بلدي محمص، وحط على السفرة ليمون وشطة حسب الرغبة. وزع حبات الجمبري بالعدل على الأطباق عشان كل واحد ياخد نصيبه، وما تسيبش الطبق يبرد لأن قوام الملوخية بيبقى أحلى وهي سخنة وطازة. لو فضل منها حاجة، احفظها في التلاجة وسخنها تاني يوم على نار هادية من غير غليان."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose fresh shrimp",
+        "text": "Fresh shrimp smells lightly of the sea, not strong or like ammonia, and its shell is firm and shiny while the flesh is not overly soft. Look at the head: if it is black or separates from the body too easily, the shrimp is probably not fresh."
+      },
+      {
+        "title": "Clean and peel the shrimp",
+        "text": "Remove the heads and shells and set them aside in a bowl, leaving the tail on if you like the look when serving, or removing it entirely depending on how you prefer to eat. Make a shallow cut with the tip of a small knife along the back of each shrimp and pull out the thin dark vein, which is the digestive tract, because it can add a bitter taste and a sandy texture. Rinse the shrimp quickly in cold water, pat it dry, and keep it in the fridge until use so it stays fresh."
+      },
+      {
+        "title": "Toast the shells and start the stock",
+        "text": "Heat the tablespoon of oil in a pot over medium heat, add the shrimp shells and heads, and stir them for 3 to 4 minutes until they turn pink and smell strong and sweet. This toasting is what draws the deepest flavor out of the shells, so do not rush it. Then add the onion, carrot, bay leaves, and cardamom, and pour in about 4 cups of hot water."
+      },
+      {
+        "title": "Simmer and strain the stock",
+        "text": "Let the stock simmer gently for 20 to 25 minutes, skimming off any foam that rises to the surface with a spoon. Then strain it through a fine strainer, pressing on the shells with the back of the spoon to extract every bit of flavor, and discard the shells and vegetables."
+      },
+      {
+        "title": "Prepare the molokhia",
+        "text": "If the molokhia is fresh, pick the leaves, wash them well, dry them, then chop them finely with a mezzaluna or in a food processor in short pulses so they do not become a paste. If it is frozen, let it thaw in the fridge or on the counter without squeezing it, and keep it ready next to the stove."
+      },
+      {
+        "title": "Boil the stock and add the molokhia",
+        "text": "Return the strained shrimp stock to the pot, add the salt, cumin, and black pepper, and bring it to a gentle boil. Add the molokhia all at once and whisk or stir with a wooden spoon until it melts and spreads through the stock without lumps. If the consistency is too thick, add stock or hot water a little at a time, and if it is too thin, leave it over low heat for a minute or two without a hard boil."
+      },
+      {
+        "title": "Add the shrimp at the right moment",
+        "text": "As soon as the molokhia is hot with light bubbles around the edges, add the peeled shrimp and stir gently. Medium shrimp needs only 2 to 3 minutes, and it is done when it turns pink, the flesh becomes white and opaque, and it curls into a loose C shape. If it curls tightly into a closed ring, it is overcooked and will be rubbery, so take the pot off the heat immediately."
+      },
+      {
+        "title": "Make the garlic and coriander tasha",
+        "text": "In a small pan, melt the ghee or butter over medium heat, add the minced garlic, and stir until it turns light golden and fragrant, without burning and becoming bitter. Add the ground dried coriander in the last few seconds and stir quickly, because coriander toasts fast and gives a very distinctive aroma. The tasha must be ready while the pot is hot, because the moment it goes in is the most important moment of the whole dish."
+      },
+      {
+        "title": "Pour the tasha and turn off the heat",
+        "text": "Pour the hot tasha over the surface of the molokhia and listen for the famous sizzle, then stir once lightly or leave part of it on top for presentation. Turn off the heat right away and never let the molokhia boil after the tasha, because boiling makes it separate, darkens its color, and kills the garlic aroma."
+      },
+      {
+        "title": "Serve it right away",
+        "text": "Serve the molokhia with shrimp hot, with white rice or vermicelli rice and toasted baladi bread, and put lemon and chili on the table for whoever wants them. Distribute the shrimp fairly among the bowls so everyone gets their share, and do not let the dish go cold, because molokhia's texture is at its best when hot and fresh."
+      }
+    ],
+    "stepImages": [
+      "steps/make-molokhia-shrimp-step1.jpg",
+      "steps/make-molokhia-shrimp-step2.jpg",
+      "steps/make-molokhia-shrimp-step3.jpg",
+      "steps/make-molokhia-shrimp-step4.jpg",
+      "steps/make-molokhia-shrimp-step5.jpg",
+      "steps/make-molokhia-shrimp-step6.jpg",
+      "steps/make-molokhia-shrimp-step7.jpg",
+      "steps/make-molokhia-shrimp-step8.jpg",
+      "steps/make-molokhia-shrimp-step9.jpg",
+      "steps/make-molokhia-shrimp-step10.jpg"
+    ],
+    "mistakesAr": [
+      "رمي قشر وراس الجمبري وعمل الملوخية بمية عادية، فتطلع باهتة؛ الشوربة من القشر هي سر الطعم البحري الغني.",
+      "تسوية الجمبري زيادة عن 3 دقايق، فيبقى مطاطي وناشف؛ نزل الجمبري في الآخر وشيل الحلة أول ما يقلب وردي.",
+      "غليان الملوخية بعد الطشة، فتفصل ويغمق لونها وتروح ريحة الثوم؛ اطفي النار فورًا بعد ما تطش.",
+      "حرق الثوم في الطشة لحد ما يغمق ويمرر الطبق كله؛ خليه دهبي فاتح بس ونزل الكزبرة في آخر ثواني.",
+      "تزويد الشوربة مرة واحدة فتطلع الملوخية خفيفة زي الشوربة؛ زود السائل شوية بشوية لحد ما توصل لقوام ناعم بيغطي ضهر المعلقة."
+    ],
+    "mistakesEn": [
+      "Throwing away the shrimp shells and heads and making the molokhia with plain water, so it turns out bland; the shell stock is the secret of the rich seafood flavor.",
+      "Cooking the shrimp for more than 3 minutes, so it becomes rubbery and dry; add the shrimp last and take the pot off the heat as soon as it turns pink.",
+      "Boiling the molokhia after the tasha, so it separates, darkens, and loses the garlic aroma; turn off the heat immediately after pouring the tasha.",
+      "Burning the garlic in the tasha until it darkens and makes the whole dish bitter; keep it light golden and add the coriander in the last few seconds.",
+      "Adding all the stock at once so the molokhia comes out thin like soup; add the liquid a little at a time until you reach a smooth consistency that coats the back of a spoon."
+    ],
+    "faqAr": [
+      {
+        "q": "ينفع أعملها بجمبري مجمد مقشر جاهز؟",
+        "a": "ينفع، بس هتخسر شوربة القشر اللي هي أهم مصدر للطعم، فالنتيجة هتبقى أخف. لو ده المتاح، فك الجمبري في التلاجة ونشفه كويس، وممكن تزود شوربة سمك جاهزة أو مكعب مرقة سمك لو متوفر عندك عشان تعوض الطعم البحري."
+      },
+      {
+        "q": "أعرف منين إن الجمبري استوى من غير ما ينشف؟",
+        "a": "لونه بيقلب وردي، واللحم بيبقى أبيض معتم بدل الشفاف، وبيلف على شكل حرف سي مفتوح. ده بيحصل في 2 إلى 3 دقايق للجمبري المتوسط في ملوخية سخنة، وأول ما تشوف العلامات دي اطفي النار لأن الحرارة الباقية هتكمل تسويته."
+      },
+      {
+        "q": "الملوخية فصلت وبقت المية على الوش، أصلحها إزاي؟",
+        "a": "غالبًا غليت بعد الطشة أو قعدت على النار كتير. شيلها من على النار وقلبها بمضرب سلك بسرعة، ولو لسه فاصلة زود معلقة ملوخية مفرومة نية وقلب على نار هادية جدًا من غير غليان، وفي المرة الجاية اطفي فورًا بعد الطشة."
+      },
+      {
+        "q": "أقدم جنبها إيه؟",
+        "a": "الرز الأبيض أو الرز بالشعيرية هو الاختيار الأشهر، مع عيش بلدي محمص للي يحب يغمس. الليمون والشطة على السفرة بيظبطوا الطعم، وممكن سلطة خضرا بسيطة عشان تكسر غنى الطبق."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I make it with ready-peeled frozen shrimp?",
+        "a": "You can, but you will lose the shell stock, which is the most important source of flavor, so the result will be lighter. If that is what you have, thaw the shrimp in the fridge, dry it well, and add ready fish stock or a fish stock cube if available to make up for the seafood flavor."
+      },
+      {
+        "q": "How do I know the shrimp is cooked without drying out?",
+        "a": "It turns pink, the flesh becomes white and opaque instead of translucent, and it curls into an open C shape. This happens in 2 to 3 minutes for medium shrimp in hot molokhia, and as soon as you see these signs, turn off the heat because the residual heat will finish cooking it."
+      },
+      {
+        "q": "The molokhia separated and water rose to the top. How do I fix it?",
+        "a": "It probably boiled after the tasha or stayed on the heat too long. Take it off the heat and whisk it quickly, and if it is still separated, stir in a spoonful of raw chopped molokhia over very low heat without boiling. Next time, turn off the heat immediately after the tasha."
+      },
+      {
+        "q": "What should I serve with it?",
+        "a": "White rice or vermicelli rice is the most popular choice, with toasted baladi bread for those who like to dip. Lemon and chili on the table balance the flavor, and a simple green salad can cut through the richness of the dish."
+      }
+    ],
+    "tipsAr": "لو الجمبري صغير، قلل وقت تسويته لدقيقة أو اتنين بس، ولو كبير زود نص دقيقة وراقب اللون. رشة كمون صغيرة على الجمبري نفسه قبل ما ينزل الحلة بتقوي طعمه، وعصرة ليمون على الطبق عند التقديم بتفتح النكهة من غير ما تغير قوام الملوخية. ما تغطيش الحلة وهي على النار بعد نزول الملوخية عشان اللون يفضل أخضر، وخلي الطشة آخر خطوة دايمًا. ولو عاوز الطبق أغنى، زود معلقة سمنة صغيرة في الطشة، ولو عاوزه أخف، استبدل جزء منها بزيت.",
+    "tipsEn": "If the shrimp is small, reduce its cooking time to just a minute or two, and if it is large, add half a minute and watch the color. A small pinch of cumin on the shrimp itself before it goes into the pot strengthens its flavor, and a squeeze of lemon over the bowl when serving brightens the taste without changing the molokhia's texture. Do not cover the pot while it is on the heat after adding the molokhia, so the color stays green, and always keep the tasha as the last step. For a richer dish, add a small extra spoon of ghee to the tasha, and for a lighter one, replace part of it with oil.",
+    "warningAr": "الجمبري من الأكلات البحرية اللي ممكن تسبب حساسية شديدة عند بعض الناس، فلو حد عنده حساسية من الجمبري أو المحار ما يقدمش له الطبق ده أبدًا، ولو ظهرت أعراض زي تورم الشفايف أو صعوبة في التنفس أو طفح شديد بعد الأكل، روح لأقرب مستشفى أو اطلب الإسعاف فورًا. اشتري الجمبري طازة من مصدر موثوق، واحفظه في التلاجة واستعمله في نفس اليوم، وما تسيبش الجمبري الني بره التلاجة مدة طويلة، واغسل إيدك والأدوات بعد تنضيفه قبل ما تمسك أكل تاني.",
+    "warningEn": "Shrimp is a seafood that can cause a severe allergy in some people, so never serve this dish to anyone allergic to shrimp or shellfish, and if symptoms such as swollen lips, difficulty breathing, or a severe rash appear after eating, go to the nearest hospital or call an ambulance immediately. Buy fresh shrimp from a trusted source, keep it refrigerated and use it the same day, do not leave raw shrimp out of the fridge for long, and wash your hands and tools after cleaning it before touching other food.",
+    "conclusionAr": "الملوخية بالجمبري معادلة بسيطة لو فهمتها: شوربة قشر مركزة، جمبري بينزل في آخر لحظة وبيتشال أول ما يقلب وردي، وطشة ثوم وكزبرة بتتطش والنار بتتطفي فورًا. لما تمشي على التوقيت ده، هتطلع ملوخية خضرا ناعمة بطعم بحري غني وحبات جمبري طرية وحلوة، طبق يليق بسفرة البيت والعزومات. جربها مرة وعدل الملح والحار والليمون على ذوق عيلتك، وهتبقى من أكلاتك المعتمدة كل ما يتوفر جمبري طازة.",
+    "conclusionEn": "Molokhia with shrimp is a simple equation once you understand it: a concentrated shell stock, shrimp that goes in at the last moment and comes off the heat as soon as it turns pink, and a garlic and coriander tasha poured in with the heat turned off immediately. When you follow this timing, you get smooth green molokhia with a rich seafood flavor and tender, sweet shrimp, a dish worthy of both the family table and guests. Try it once, adjust the salt, chili, and lemon to your family's taste, and it will become one of your trusted dishes whenever fresh shrimp is available.",
+    "image": "make-molokhia-shrimp.jpg"
+  },
+  {
+    "slug": "clean-fish",
+    "titleAr": "إزاي تنضّف السمك",
+    "titleEn": "How to Clean Fish",
+    "introAr": "تنضيف السمك في البيت مش صعب زي ما ناس كتير متخيلة، هو بس محتاج ترتيب وهدوء وسكينة حامية. لما تنضف السمكة بنفسك، انت بتتأكد إنها طازة، وبتشيل القشر والخياشيم والأحشاء صح، وده بيفرق جدًا في الطعم وبيقلل الزفارة بشكل واضح مهما كانت طريقة الطبخ بعد كده، قلي أو شوي أو صينية في الفرن.\n\nالمشكلة اللي بتخوف أغلب الناس هي الريحة والقشر اللي بيطير في كل حتة، وخوفهم يبوظوا السمكة أو يجرحوا نفسهم بالسكينة. الحقيقة إن شوية حيل بسيطة، زي التنضيف جوه كيس أو تحت مية خفيفة، واستخدام مقص للزعانف، بتخلي الموضوع نضيف وسريع من غير بهدلة في المطبخ.\n\nفي الدليل ده هتمشي خطوة بخطوة: إزاي تختار سمكة طازة من الأساس، وتجهز أدواتك، وتشيل القشر والزعانف والخياشيم والأحشاء، وتغسل السمكة صح، وتقلل الزفارة بالليمون والملح، وفي الآخر تخزنها بطريقة آمنة وتحافظ على نضافة إيدك وأدواتك عشان متلوثش أكل تاني.",
+    "introEn": "Cleaning fish at home is easier than most people think; it just needs a clear order, a calm hand, and a sharp knife. Doing it yourself means you know the fish is fresh and that the scales, gills, and innards are properly removed, which improves the taste and greatly reduces any fishy smell, whether you fry, grill, or bake it.\n\nWhat puts people off is the smell, scales flying everywhere, and fear of ruining the fish or cutting themselves. Simple tricks fix all three: scale inside a bag or under gentle water, and use scissors for the fins.\n\nThis guide takes you step by step: choosing a fresh fish, setting up your tools, removing scales, fins, gills, and innards, rinsing properly, reducing the smell with lemon and salt, and storing the fish safely without contaminating other food.",
+    "needsAr": [
+      "سكينة حامية متوسطة الحجم",
+      "مقص مطبخ قوي لقص الزعانف",
+      "لوح تقطيع ثابت مخصص للسمك واللحوم النية",
+      "أداة تنضيف قشر، أو معلقة معدنية، أو ضهر سكينة",
+      "طبق كبير أو حوض نضيف",
+      "كيس بلاستيك كبير أو ورق جرايد قديم لاحتواء القشر",
+      "ليمون وملح وشوية دقيق لو حابب",
+      "مناديل مطبخ لتجفيف السمكة",
+      "كيس أو علبة محكمة للتخلص من البواقي والتخزين"
+    ],
+    "needsEn": [
+      "A sharp medium-sized knife",
+      "Strong kitchen scissors for trimming the fins",
+      "A stable cutting board kept for raw fish and meat",
+      "A fish scaler, or a metal spoon, or the back of a knife",
+      "A large bowl or a clean sink",
+      "A large plastic bag or old newspaper to contain the scales",
+      "Lemon, salt, and a little flour if you like",
+      "Kitchen paper towels for drying the fish",
+      "A bag or sealed container for the waste and for storage"
+    ],
+    "stepsAr": [
+      {
+        "title": "اختار سمكة طازة من الأساس",
+        "text": "السمكة الطازة عينيها لامعة وواضحة مش غايمة، وخياشيمها لونها أحمر أو وردي زاهي مش بني أو رمادي. اضغط بصوبعك على جسمها، اللحم لازم يكون متماسك ويرجع مكانه بسرعة، والقشر لازق في الجلد مش بيقع بسهولة. والأهم الريحة: الطازة ريحتها خفيفة زي ريحة البحر، لو الريحة نفاذة وحامضة أو شبه الأمونيا سيبها فورًا."
+      },
+      {
+        "title": "جهّز مكانك واغسل إيدك",
+        "text": "قبل ما تلمس السمكة اغسل إيدك بالمية والصابون كويس، وحط لوح التقطيع على فوطة مبلولة عشان ميتزحلقش وانت شغال. جهز جنبك السكينة والمقص وطبق للبواقي وكيس للقشر، عشان متفضلش رايح جاي وإيدك ملوثة. وخلي السمك في التلاجة لحد لحظة الشغل، متسيبوش بره على الرخامة وقت طويل."
+      },
+      {
+        "title": "شيل القشر عكس الاتجاه",
+        "text": "امسك السمكة من ديلها، ولو بتتزحلق امسكها بفوطة أو مناديل، واكحت القشر بأداة التنضيف أو معلقة معدنية من الديل ناحية الراس، عكس اتجاه القشر الطبيعي. اشتغل بحركات قصيرة وثابتة على الناحيتين، وركز حوالين الزعانف والبطن والديل لأن القشر بيستخبى هناك. عشان القشر ميطيرش في المطبخ، نضف جوه كيس بلاستيك كبير مفتوح أو تحت مية خفيفة جدًا."
+      },
+      {
+        "title": "اشطف واتأكد إن القشر خلص",
+        "text": "اشطف السمكة بسرعة تحت مية باردة جارية ومرر إيدك على جسمها من الديل للراس، لو حسيت بحواف خشنة يبقى لسه فيه قشر محتاج يتشال. ركز عند قاعدة الزعانف وحوالين الراس، دي أكتر أماكن بتفوت. متطولش تحت المية عشان لحم السمكة ميطراش ويفقد طعمه، شطفة سريعة كفاية في المرحلة دي."
+      },
+      {
+        "title": "قص الزعانف بالمقص",
+        "text": "بمقص المطبخ قص الزعانف الجانبية والعلوية والسفلية قريب من الجسم، واشتغل بحذر لأن شوك الزعانف ممكن يشكك ويوجعك. الزعنفة العلوية في سمك كتير بتتشد وتطلع بشوكها لو مسكتها من عند الديل وشدتها ناحية الراس، بس لو مقاومة قصها بالمقص وخلاص. ممكن تسيب الديل زي ما هو لو هتقلي أو تشوي، شكله حلو وبيساعدك تقلب السمكة."
+      },
+      {
+        "title": "افتح البطن ونضّف الأحشاء",
+        "text": "حط السمكة على جنبها، ودخل طرف السكينة في فتحة صغيرة عند آخر البطن قريب من الديل، وافتح بخط مستقيم ناحية الراس لحد الخياشيم، وخللي النصل لفوق عشان متخرمش الأحشاء من جوه. اسحب الأحشاء كلها بإيدك أو بمعلقة وارميها في كيس البواقي على طول. لو فيه بطارخ وانت بتحبها، طلعها براحة واشطفها لوحدها وحطها على جنب."
+      },
+      {
+        "title": "شيل الخياشيم، سر الزفارة",
+        "text": "الخياشيم هي أكتر حتة بتسبب الزفارة والطعم المر، فمتسيبهاش أبدًا. ارفع غطا الخياشيم على جنب الراس، واقطع الخياشيم الحمرا من فوق وتحت بالمقص أو طرف السكينة، واسحبها بره، واعمل نفس الكلام في الناحية التانية. لو هتطبخ السمكة براسها، الخطوة دي أهم خطوة في التنضيف كله، ولو هتشيل الراس أصلًا يبقى خلاص."
+      },
+      {
+        "title": "اغسل من جوه وبره كويس",
+        "text": "اشطف تجويف البطن تحت مية باردة واكحت بصباعك أو ضهر معلقة أي بقايا دم أو الغشاء الأسود اللي على العمود الفقري من جوه، لأنه بيمرر الطعم. اشطف السمكة كلها من بره بسرعة، وبعدين حطها في مصفاة أو على مناديل مطبخ. متسيبهاش منقوعة في المية، النقع الطويل بيخلي اللحم طري وبيضيع نكهته."
+      },
+      {
+        "title": "قلّل الزفارة بالليمون والملح",
+        "text": "ادعك السمكة من جوه وبره بشوية ملح وعصرة ليمون، أو حطها عشر دقايق في مية فيها ملح وليمون، وبعدين اشطفها بسرعة ونشفها. ناس كتير بتدعكها بشوية دقيق قبل الشطف وده بيساعد يشيل الريحة واللزوجة من على الجلد. متبالغش في الليمون ومتسيبهاش فيه طويل، لأنه بيبدأ يطبخ اللحم من بره وبيغير قوامه."
+      },
+      {
+        "title": "نشّف وخزّن صح ونضّف وراك",
+        "text": "نشف السمكة كويس بمناديل مطبخ، لأن السطح الناشف بيتحمر أحلى في القلي وبيشرب تتبيلة أفضل. لو مش هتطبخ على طول، حطها في علبة محكمة في أبرد حتة في التلاجة واطبخها في نفس اليوم أو تاني يوم بالكتير، أو جمدها ملفوفة كويس. وفي الآخر اغسل إيدك والسكينة ولوح التقطيع والحوض بالمية السخنة والصابون، وارمي كيس البواقي بره البيت عشان الريحة."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose a truly fresh fish first",
+        "text": "A fresh fish has bright, clear eyes and vivid red or pink gills, not brown or grey ones. Press the body: the flesh should feel firm and spring back, and the scales should sit tight against the skin. Above all, trust the smell: fresh fish smells mild, like the sea. If it smells sharp, sour, or like ammonia, walk away."
+      },
+      {
+        "title": "Set up your station and wash your hands",
+        "text": "Wash your hands with soap and water, and put the cutting board on a damp towel so it does not slide. Lay out the knife, scissors, a bowl for waste, and a bag for scales, so you are not walking around with dirty hands. Keep the fish in the fridge until you start; never leave it sitting out."
+      },
+      {
+        "title": "Scale against the grain",
+        "text": "Hold the fish by the tail, using a towel if it is slippery, and scrape with a scaler or metal spoon from tail to head, against the direction of the scales. Use short, steady strokes on both sides, especially around the fins, belly, and tail. To stop scales flying everywhere, work inside a large open plastic bag or under gentle water."
+      },
+      {
+        "title": "Rinse and check the scales are gone",
+        "text": "Rinse quickly under cold water and run your hand from tail to head; rough edges mean scales remain. Check the base of the fins and around the head, the spots most often missed. Keep the rinse short, or the flesh softens and loses flavour."
+      },
+      {
+        "title": "Trim the fins with scissors",
+        "text": "Cut the side, top, and bottom fins close to the body with kitchen scissors, carefully, because fin spines can prick you. The top fin on many fish pulls out with its spines if gripped near the tail and pulled toward the head; if it resists, just cut it. Leave the tail on for frying or grilling if you like."
+      },
+      {
+        "title": "Open the belly and remove the innards",
+        "text": "Lay the fish on its side, slip the knife tip into the belly near the tail, and cut toward the head up to the gills, blade pointing up so you do not pierce the innards. Pull everything out by hand or with a spoon, straight into the waste bag. If there is roe you enjoy, lift it out gently and rinse it separately."
+      },
+      {
+        "title": "Remove the gills, the secret of the smell",
+        "text": "The gills cause most of the fishy smell and bitter flavour, so never leave them in. Lift the gill cover, cut the red gills free at top and bottom with scissors or the knife tip, pull them out, and repeat on the other side. If the head stays on for cooking, this is the most important step of all."
+      },
+      {
+        "title": "Rinse inside and out properly",
+        "text": "Rinse the belly cavity under cold water and scrape away any blood or the dark membrane along the backbone, which tastes bitter. Rinse the outside quickly, then drain the fish in a colander or on paper towels. Never leave it soaking; that softens the flesh and washes away flavour."
+      },
+      {
+        "title": "Reduce the fishy smell with lemon and salt",
+        "text": "Rub the fish inside and out with salt and a squeeze of lemon, or rest it ten minutes in salted lemon water, then rinse and dry. Rubbing with a little flour before rinsing also lifts smell and sliminess. Do not overdo the lemon or leave it long; it starts cooking the surface."
+      },
+      {
+        "title": "Dry, store safely, and clean up",
+        "text": "Dry the fish well with paper towels; a dry surface browns better and takes marinade evenly. If not cooking now, seal it in a container in the coldest part of the fridge and cook it today or tomorrow at the latest, or freeze it well wrapped. Wash hands, knife, board, and sink with hot soapy water, and take the waste outside."
+      }
+    ],
+    "stepImages": [
+      "steps/clean-fish-step1.jpg",
+      "steps/clean-fish-step2.jpg",
+      "steps/clean-fish-step3.jpg",
+      "steps/clean-fish-step4.jpg",
+      "steps/clean-fish-step5.jpg",
+      "steps/clean-fish-step6.jpg",
+      "steps/clean-fish-step7.jpg",
+      "steps/clean-fish-step8.jpg",
+      "steps/clean-fish-step9.jpg",
+      "steps/clean-fish-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تنضيف السمك بسكينة مش حامية، فبتزحلق وتقطع اللحم وبتزود خطر الجرح.",
+      "نسيان الخياشيم أو الغشاء الأسود جوه البطن، وده سبب رئيسي للزفارة والمرارة.",
+      "نقع السمكة في المية وقت طويل، فاللحم يطرى ويفقد طعمه وقوامه.",
+      "استخدام نفس لوح التقطيع والسكينة للخضار أو الأكل الجاهز من غير غسيل، وده بينقل التلوث.",
+      "ترك السمك المنضف بره التلاجة أو أكتر من يوم فيها، فبيبوظ بسرعة وريحته تبقى وحشة."
+    ],
+    "mistakesEn": [
+      "Using a dull knife, which slips, tears the flesh, and risks a cut.",
+      "Forgetting the gills or the dark membrane inside the belly, a main cause of smell and bitterness.",
+      "Soaking the fish in water for a long time, softening the flesh and losing flavour.",
+      "Using the same board and knife for vegetables or ready food without washing.",
+      "Leaving cleaned fish out of the fridge, or in it over a day, so it spoils."
+    ],
+    "faqAr": [
+      {
+        "q": "أقدر أطلب من السماك ينضفها وأريح نفسي؟",
+        "a": "أيوه طبعًا، وده اختيار عملي جدًا، بس اطلب منه يشيل القشر والخياشيم والأحشاء، وبص على السمكة قبل ما تمشي واتأكد إن الخياشيم اتشالت. ولما توصل البيت اشطفها بسرعة ونشفها، ومتسيبهاش في الكيس بتاعها في التلاجة."
+      },
+      {
+        "q": "إزاي أشيل ريحة السمك من إيدي بعد التنضيف؟",
+        "a": "ادعك إيدك بعصرة ليمون أو بشوية ملح، وبعدين اغسلها بالمية والصابون. دعك الإيد على معلقة أو حتة ستانلس تحت المية بيساعد كمان يقلل الريحة. ولو لابس جوانتي من الأول هتريح نفسك من الموضوع كله."
+      },
+      {
+        "q": "ينفع أنضف السمك وأجمده على طول؟",
+        "a": "ينفع، والأفضل تنضفه وتشطفه وتنشفه كويس قبل التجميد، وتلف كل سمكة لوحدها أو تحط بينهم فواصل عشان متفكش الكل مرة واحدة. لما تيجي تستخدمه فكه في التلاجة على مهله، ومتجمدوش تاني بعد ما يفك."
+      },
+      {
+        "q": "السمكة الصغيرة زي السردين بتتنضف بنفس الطريقة؟",
+        "a": "نفس الفكرة بس أبسط: القشر بيطلع بسهولة بصوبعك أو بضهر معلقة، وبتفتح البطن وتشيل الأحشاء والخياشيم لو الراس هتفضل. ناس كتير بتسيب راس السردين الصغير، بس الخياشيم برضه الأفضل تتشال لو تقدر."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I ask the fishmonger to clean it for me?",
+        "a": "Yes, and it is very practical, but ask for scales, gills, and innards to be removed, and check the gills are gone before you leave. At home, rinse and dry it quickly; do not leave it in its bag in the fridge."
+      },
+      {
+        "q": "How do I get the fish smell off my hands?",
+        "a": "Rub your hands with lemon or a little salt, then wash with soap and water. Rubbing them on a stainless steel spoon under running water also helps. Gloves from the start avoid the problem entirely."
+      },
+      {
+        "q": "Can I clean fish and freeze it straight away?",
+        "a": "Yes. Clean, rinse, and dry it well first, wrapping each fish separately so you need not thaw everything at once. Thaw slowly in the fridge, and never refreeze after thawing."
+      },
+      {
+        "q": "Are small fish like sardines cleaned the same way?",
+        "a": "The same idea, but simpler: scales rub off with a finger or spoon, then open the belly and remove the innards and gills if the head stays on. Many people leave sardine heads on, but removing the gills is still better."
+      }
+    ],
+    "tipsAr": "نضّف السمك أول ما ترجع البيت ومتأجلش، كل ما كان أطزج كان التنضيف أسهل والريحة أخف. لو السمكة بتتزحلق منك، ادعكها بشوية ملح خشن أو امسكها بفوطة ناشفة. حط بواقي التنضيف في كيس واقفله وحطه في الفريزر لحد ما ترميه، كده مش هيعمل ريحة في الزبالة. ولو عندك كمية كبيرة، نضف واحدة واحدة وسيب الباقي في التلاجة، ومتطلعش الكل بره مرة واحدة.",
+    "tipsEn": "Clean the fish as soon as you get home; the fresher it is, the easier and milder-smelling the job. If it slips, rub it with coarse salt or hold it with a dry towel. Seal the waste in a bag and keep it in the freezer until bin day so it does not smell. With a large quantity, clean one fish at a time and keep the rest in the fridge.",
+    "warningAr": "خلي بالك من السكينة وشوك الزعانف، واشتغل دايمًا والنصل بعيد عن صوابعك، ولو اتجرحت اغسل الجرح ونضفه وغطيه، ولو الجرح عميق أو النزيف موقفش روح للدكتور أو المستشفى. لو السمكة ريحتها وحشة أو لحمها طري وبيتهري، ارميها ومتاكلش منها مهما كان تمنها. ولو عندك حساسية من السمك متلمسوش ولا تاكله، ولو تعبت بعد أكله بأعراض زي طفح أو ضيق نفس أو قيء شديد اطلب مساعدة طبية فورًا.",
+    "warningEn": "Watch the knife and fin spines, and keep the blade away from your fingers. If you cut yourself, wash, clean, and cover the wound; if it is deep or bleeding will not stop, see a doctor or go to hospital. If the fish smells bad or the flesh is soft and falling apart, throw it away. If you have a fish allergy, do not handle or eat it, and get medical help at once if eating it causes a rash, breathing difficulty, or severe vomiting.",
+    "conclusionAr": "تنضيف السمك مهارة بسيطة بتتعلمها بالممارسة، وبعد مرتين تلاتة هتلاقي نفسك بتخلص السمكة في دقايق من غير بهدلة ولا ريحة مزعجة. السر كله في سمكة طازة، وترتيب الخطوات، وشيل الخياشيم، والتجفيف الكويس قبل الطبخ. جرب مرة بنفسك وقارن الطعم، وهتكتشف إن السمك اللي منضفه بإيدك طعمه أنضف وأحلى بكتير.",
+    "conclusionEn": "Cleaning fish is a simple skill learned by doing, and after two or three tries you will finish a fish in minutes with no mess or lingering smell. The secret is a fresh fish, steps in the right order, gills removed, and thorough drying before cooking. Try it once and compare: fish you cleaned yourself tastes cleaner and far better.",
+    "image": "clean-fish.jpg"
+  },
+  {
+    "conclusionAr": "الحفظ الصح معادلة بسيطة: لحمة طازة، حصص على قد الأكلة، تغليف محكم من غير هوا، كتابة النوع والتاريخ، وحرارة ثابتة عند سالب 18. امشِ على الخطوات دي وفك في التلاجة بهدوء، وهتوفر فلوس ووقت وتطلع كل طبخة بطعم قريب من الطازة.",
+    "conclusionEn": "Proper storage is a simple equation: fresh meat, meal-sized portions, tight wrapping without air, a label with type and date, and a steady minus 18 degrees. Follow these steps and thaw calmly in the fridge, and you will save money and time while every meal tastes close to fresh.",
+    "faqAr": [
+      {
+        "q": "ينفع أجمد اللحمة في تغليف المحل؟",
+        "a": "لأيام قليلة ممكن، لكنه غالبًا رفيع ومش محكم فالهوا بيعمل حرق تجميد بسرعة. للتخزين أسابيع أو شهور انقلها لكيس تجميد سميك واكتب التاريخ."
+      },
+      {
+        "q": "إزاي أعرف إن اللحمة المجمدة باظت؟",
+        "a": "بعد الفك، الريحة النفاذة أو الحامضة أو الملمس اللزج أو اللون الغريب في كل القطعة معناه ارميها. حرق التجميد البسيط اقطعه واطبخ الباقي، لكن الشك في الريحة واللزوجة معناه التخلص منها فورًا."
+      },
+      {
+        "q": "ينفع أتبل اللحمة قبل تجميدها؟",
+        "a": "ينفع وبيوفر وقت، واكتب نوع التتبيلة والتاريخ على الكيس. بس التتبيلات الكتير الملح والليمون والخل لو قعدت شهور بتغير القوام، فاستهلك الأكياس المتبلة الأول."
+      },
+      {
+        "q": "نسيت أطلعها من بالليل، أفكها بسرعة إزاي؟",
+        "a": "حط الكيس المقفول في مية باردة وغيّرها كل نص ساعة لحد ما تفك، وبعدين اطبخها على طول. متستخدمش مية سخنة أبدًا لأنها بتدفي السطح وبتشجع البكتيريا."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I freeze meat in the shop packaging?",
+        "a": "For a few days it can work, but it is usually thin and not airtight, so air causes freezer burn quickly. For weeks or months, move it to a thick freezer bag and label the date."
+      },
+      {
+        "q": "How do I know frozen meat has gone bad?",
+        "a": "After thawing, a strong or sour smell, slimy feel, or odd color across the whole piece means throw it away. Trim minor freezer burn and cook the rest, but any doubt about smell or sliminess means discard it at once."
+      },
+      {
+        "q": "Can I marinate meat before freezing?",
+        "a": "Yes, and it saves time; label the marinade and date on the bag. Marinades heavy in salt, lemon, or vinegar can change texture over many months, so use marinated bags first."
+      },
+      {
+        "q": "I forgot to take it out last night — how do I thaw it fast?",
+        "a": "Put the sealed bag in cold water, changing it every half hour until thawed, then cook it right away. Never use hot water, which warms the surface and encourages bacteria."
+      }
+    ],
+    "image": "store-meat-freezer.jpg",
+    "introAr": "شراء اللحمة بكميات وتخزينها في الفريزر بيوفر وقت وفلوس وبيخليك جاهز لطبخة سريعة في أي وقت. بس التجميد الغلط بيبوّظ الطعم: لحمة ناشفة، بقع رمادية على السطح، وكيس منسي محدش عارف ده إيه ولا اتجمد إمتى. الحفظ الصح مش محتاج أدوات غالية، هو شوية خطوات بسيطة من الأول بتفرق جدًا في النتيجة.\n\nفي الدليل ده هتتعلم تقسّم اللحمة على قد كل أكلة، تلفها وتطلع منها الهوا، تكتب عليها النوع والتاريخ، وتظبط حرارة الفريزر. وكمان هتعرف كل نوع بيقعد قد إيه، وإزاي تفك التجميد بأمان في التلاجة، وتتصرف إزاي لو النور قطع.",
+    "introEn": "Buying meat in larger quantities and storing it in the freezer saves time and money and keeps you ready to cook at any moment. But freezing done badly ruins the flavor: dry meat, grey patches on the surface, and a forgotten bag nobody can identify or date. Storing meat properly needs no expensive tools — just a few simple steps done right from the start.\n\nIn this guide you will learn to portion meat for each meal, wrap it and remove the air, label it with type and date, and set the freezer temperature. You will also learn how long each type keeps, how to thaw safely in the fridge, and what to do if the power goes out.",
+    "mistakesAr": [
+      "تجميد كمية كبيرة في كيس واحد فتضطر تفكها كلها؛ قسّمها حصص على قد كل أكلة.",
+      "ترك هوا كتير في الكيس أو استخدام أكياس رفيعة، وده أسرع طريق لحرق التجميد؛ استخدم أكياس سميكة وطلّع الهوا.",
+      "نسيان كتابة النوع والتاريخ فتتراكم أكياس مجهولة؛ اكتب على كل كيس قبل التجميد.",
+      "فك اللحمة على الرخامة في حرارة الأوضة؛ فكها في التلاجة من قبلها بيوم.",
+      "إعادة تجميد لحمة نية بعد الفك أو تركها أيام في التلاجة قبل تجميدها؛ جمّدها طازة وبعد الفك اطبخها."
+    ],
+    "mistakesEn": [
+      "Freezing a large amount in one bag so you must thaw it all; portion it into single meals.",
+      "Leaving lots of air in the bag or using thin bags, the fastest route to freezer burn; use thick bags and remove the air.",
+      "Forgetting to label type and date, so mystery bags pile up; label every bag before freezing.",
+      "Thawing meat on the counter at room temperature; thaw it in the fridge from the day before.",
+      "Refreezing raw meat after thawing, or leaving it days in the fridge before freezing; freeze it fresh and cook it after thawing."
+    ],
+    "needsAr": [
+      "أكياس تجميد سميكة بسوستة، أو أكياس تفريغ هوا لو متوفرة عندك",
+      "استرتش بلاستيك أو ورق زبدة للف القطع وفصلها عن بعض",
+      "قلم ماركر ثابت وملصقات أو شريط لاصق للكتابة على الأكياس",
+      "سكينة حامية ولوح تقطيع نضيف مخصص للحمة النية",
+      "مناديل مطبخ لتنشيف اللحمة قبل التغليف",
+      "ميزان مطبخ صغير لو حابب تقسم الحصص بالتساوي، وهو اختياري",
+      "ترمومتر فريزر صغير للتأكد من الحرارة، وهو اختياري لكنه مفيد"
+    ],
+    "needsEn": [
+      "Thick zip-top freezer bags, or vacuum-sealer bags if you have them",
+      "Plastic wrap or parchment paper for wrapping pieces and separating them",
+      "A permanent marker and labels or masking tape for writing on the bags",
+      "A sharp knife and a clean cutting board kept for raw meat",
+      "Paper towels for drying the meat before wrapping",
+      "A small kitchen scale if you like equal portions — optional",
+      "A small freezer thermometer to check the temperature — optional but useful"
+    ],
+    "slug": "store-meat-freezer",
+    "stepImages": [
+      "steps/store-meat-freezer-step1.jpg",
+      "steps/store-meat-freezer-step2.jpg",
+      "steps/store-meat-freezer-step3.jpg",
+      "steps/store-meat-freezer-step4.jpg",
+      "steps/store-meat-freezer-step5.jpg",
+      "steps/store-meat-freezer-step6.jpg",
+      "steps/store-meat-freezer-step7.jpg",
+      "steps/store-meat-freezer-step8.jpg",
+      "steps/store-meat-freezer-step9.jpg",
+      "steps/store-meat-freezer-step10.jpg"
+    ],
+    "stepsAr": [
+      {
+        "title": "ابدأ بلحمة طازة وجمّدها بسرعة",
+        "text": "التجميد بيحافظ على حالة اللحمة زي ما هي ومش بيصلّح لحمة بدأت تبوظ. اختار لحمة لونها طبيعي وريحتها خفيفة ومفيهاش لزوجة، ولو مش هتطبخها النهاردة أو بكرة جمّدها على طول بدل ما تسيبها في التلاجة أيام."
+      },
+      {
+        "title": "قسّمها حصص على قد كل أكلة",
+        "text": "قسّم اللحمة أكياس صغيرة على قد طبخة واحدة، بدل كيس كبير تضطر تفكه كله كل مرة. قطّعها بالحجم اللي هتطبخه وشيل الدهن الزيادة، لأن الدهن بيغير طعمه أسرع مع طول التخزين، والحصة الصغيرة بتتجمد وبتفك أسرع."
+      },
+      {
+        "title": "نشّف اللحمة وافصل القطع",
+        "text": "طبطب بمناديل مطبخ لتشيل المية والدم من السطح، لأن الرطوبة بتتحول لتلج وبتزود حرق التجميد. حط ورق زبدة أو استرتش بين القطع في نفس الكيس عشان ما تلزقش، وافرد المفروم طبقة رفيعة مسطحة عشان يجمد ويفك بسرعة."
+      },
+      {
+        "title": "لفّ كويس وطلّع الهوا",
+        "text": "الهوا هو العدو الأول للحمة المجمدة وبيسبب حرق التجميد وتغير الطعم. حطها في كيس تجميد سميك واضغط عليه وانت بتقفله لتطلع أكبر كمية هوا، ولو مفيش جهاز تفريغ هوا لف القطع باسترتش محكم الأول وبعدين حطها في الكيس."
+      },
+      {
+        "title": "اكتب النوع والتاريخ على كل كيس",
+        "text": "اكتب نوع اللحمة ووزنها التقريبي وتاريخ التجميد بقلم ماركر ثابت أو على ملصق قبل ما تدخل الفريزر. بعد التجميد كل الأكياس بتشبه بعض، والكتابة هتخليك تستخدم الأقدم الأول ومفيش حاجة تتنسى لحد ما جودتها تروح."
+      },
+      {
+        "title": "ظبّط الفريزر على سالب 18",
+        "text": "الحرارة المثالية سالب 18 درجة مئوية أو أقل، وعندها نمو البكتيريا بيقف والجودة بتثبت. رتّب الأكياس مسطحة لحد ما تجمد وبعدين وقّفها زي الكتب لتوفير المكان، ومتزحمش الفريزر على الآخر عشان الهوا البارد يتحرك."
+      },
+      {
+        "title": "اعرف مدة الحفظ لكل نوع",
+        "text": "لأفضل جودة: المفروم والكبدة والأحشاء خلال 3 إلى 4 شهور، وقطع البقري والضأن زي الستيك والريش والقطع الكبيرة من 6 إلى 12 شهر، والفراخ الكاملة لحد سنة وقطعها حوالي 9 شهور، والمطبوخ من شهرين لتلاتة. دي مدد جودة وطعم، فاللحمة المجمدة على طول عند سالب 18 بتفضل آمنة لكن جودتها بتقل مع الوقت."
+      },
+      {
+        "title": "احميها من حرق التجميد",
+        "text": "حرق التجميد بقع رمادية ناشفة بتظهر لما الهوا يوصل للسطح، وسببه التغليف الضعيف وفتح الفريزر كتير. امنعه بالتغليف المحكم ومتقفش والباب مفتوح وانت بتدور. الحتة الصغيرة المحروقة اقطعها بعد الفك، ولو الحرق مغطي أغلب القطعة فجودتها راحت."
+      },
+      {
+        "title": "فك التجميد في التلاجة ومتعيدش تجميد الني",
+        "text": "انقل اللحمة للتلاجة قبل الطبخ بيوم وحطها في طبق على الرف اللي تحت عشان سوائلها ما تلوثش أكل تاني، والحصة الصغيرة بتفك في ليلة والكبيرة ممكن تحتاج يوم أو أكتر. متسيبهاش على الرخامة، وبعد ما النية تفك اطبخها ومتعيدش تجميدها نية، وإنما الطبخة المطبوخة تتجمد عادي."
+      },
+      {
+        "title": "اتصرف صح لو النور قطع",
+        "text": "متفتحش باب الفريزر على قد ما تقدر، فكل فتحة بتطلع الهوا البارد، والفريزر المليان بيحافظ على برودته أطول من الفاضي، ولو القطع طول غطيه ببطانية تقيلة من بره من غير سد التهوية. لما النور يرجع، لو اللحمة لسه فيها تلج أو باردة جدًا اطبخها بسرعة، ولو دفيت ساعات في حرارة الأوضة ارميها."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Start with fresh meat and freeze it promptly",
+        "text": "Freezing preserves meat as it is; it does not fix meat that has started to spoil. Choose meat with a natural color, mild smell, and no sliminess, and if you are not cooking it today or tomorrow, freeze it right away instead of leaving it in the fridge for days."
+      },
+      {
+        "title": "Portion it for one meal at a time",
+        "text": "Divide the meat into small bags sized for one meal, instead of one large bag you must thaw all at once. Cut it to cooking size and trim excess fat, which changes flavor faster in storage; small portions also freeze and thaw faster."
+      },
+      {
+        "title": "Dry the meat and separate the pieces",
+        "text": "Pat it with paper towels to remove surface water and blood, since moisture turns to ice and increases freezer burn. Put parchment or plastic wrap between pieces in the same bag so they do not stick, and flatten ground meat into a thin layer so it freezes and thaws quickly."
+      },
+      {
+        "title": "Wrap tightly and remove the air",
+        "text": "Air is the main enemy of frozen meat, causing freezer burn and off flavors. Use a thick freezer bag and press it as you seal to push out as much air as possible; without a vacuum sealer, wrap pieces tightly in plastic wrap first, then bag them."
+      },
+      {
+        "title": "Label every bag with type and date",
+        "text": "Write the type, approximate weight, and freezing date on each bag with a permanent marker or label before it enters the freezer. Frozen bags all look alike, and labels let you use the oldest first so nothing is forgotten until its quality is gone."
+      },
+      {
+        "title": "Set the freezer to minus 18 degrees",
+        "text": "The ideal temperature is minus 18 degrees Celsius or colder, where bacterial growth stops and quality stays stable. Lay bags flat until solid, then stand them upright like books to save space, and do not pack the freezer completely full so cold air can circulate."
+      },
+      {
+        "title": "Know how long each type keeps",
+        "text": "For best quality: ground meat, liver, and offal within 3 to 4 months; beef and lamb cuts such as steaks, chops, and roasts for 6 to 12 months; whole chicken up to a year and pieces about 9 months; cooked meat 2 to 3 months. These are quality guidelines — meat kept frozen at minus 18 stays safe, but taste and texture decline over time."
+      },
+      {
+        "title": "Protect it from freezer burn",
+        "text": "Freezer burn is the dry grey patches that appear when air reaches the surface, caused by weak wrapping and frequent door opening. Prevent it with tight wrapping, and do not search with the door standing open. Trim a small burned spot after thawing; if burn covers most of the piece, its quality is gone."
+      },
+      {
+        "title": "Thaw in the fridge; never refreeze raw meat",
+        "text": "Move the meat to the fridge the day before cooking, on a plate on the bottom shelf so drips cannot contaminate other food; a small portion thaws overnight, large cuts may need a day or more. Never thaw on the counter, and once raw meat has thawed, cook it — do not refreeze it raw, though the cooked dish can be frozen."
+      },
+      {
+        "title": "Handle a power cut correctly",
+        "text": "Keep the freezer door closed as much as possible, since every opening lets cold air out; a full freezer holds its cold longer than an empty one, and a heavy blanket over the outside adds insulation without blocking vents. When power returns, cook meat that still has ice crystals or is very cold promptly, and discard meat that sat warm at room temperature for hours."
+      }
+    ],
+    "tipsAr": "خلي الأقدم قدام أو فوق عشان تستخدمه الأول، واعمل جرد سريع كل شهر. افرد أكياس المفروم مسطحة ووقّف المجمدة زي الكتب في علبة أو درج. جمّد الكميات الكبيرة على دفعات عشان ما ترفعش حرارة الفريزر، ومتحطش لحمة سخنة أبدًا؛ سيب المطبوخ يبرد في التلاجة الأول.",
+    "tipsEn": "Keep the oldest bags at the front or on top to use first, and check the freezer quickly once a month. Flatten ground-meat bags and stand frozen bags upright like books in a box or drawer. Freeze bulk buys in batches so you do not raise the freezer temperature, and never add hot meat — let cooked food cool in the fridge first.",
+    "titleAr": "إزاي تحفظ اللحمة في الفريزر",
+    "titleEn": "How to Store Meat in the Freezer",
+    "warningAr": "اللحمة النية ممكن تحمل بكتيريا تسبب تسمم غذائي، فاغسل إيديك والسكينة ولوح التقطيع بعدها ومتخليش سوائلها تلمس أكل جاهز. أي لحمة ريحتها وحشة أو لزجة بعد الفك ارميها فورًا، فالطبخ مش بيصلّح لحمة باظت. ولو حد حس بمغص شديد أو قيء أو إسهال مستمر أو حرارة، يروح لدكتور أو مستشفى بسرعة خصوصًا الأطفال وكبار السن.",
+    "warningEn": "Raw meat can carry bacteria that cause food poisoning, so wash your hands, knife, and board afterwards and keep its juices away from ready-to-eat food. Throw away any meat that smells bad or feels slimy after thawing; cooking does not fix spoiled meat. Anyone with severe stomach pain, vomiting, persistent diarrhea, or fever should see a doctor or go to hospital quickly, especially children and older people."
   }
 ]
