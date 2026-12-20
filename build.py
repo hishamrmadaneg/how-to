@@ -53,13 +53,13 @@ def header_guide(lang, slug):
 def footer(lang):
     if lang == "ar":
         return ('<footer class="site-footer"><div class="container">'
-                '<p><a href="{books}">كتب مجانية</a> · <a href="{brand}">موقعي</a></p>'
+                '<p><a href="{books}">كتب مجانية</a> · <a href="{brand}">موقعي</a> · <a href="https://pet-game-2uu.pages.dev/">لعبة الحيوان الأليف</a></p>'
                 '<p class="credit">تصميم: <a href="{blog}">hishamrmadan</a></p>'
                 '<p class="credit">Designed by <a href="{blog}">hishamrmadan</a></p>'
                 '<p class="copy">© 2026 How To</p>'
                 '</div></footer>').format(books=BOOKS_URL, brand=BRAND_URL, blog=BLOG_URL)
     return ('<footer class="site-footer"><div class="container">'
-            '<p><a href="{books}">Free books</a> · <a href="{brand}">My website</a></p>'
+            '<p><a href="{books}">Free books</a> · <a href="{brand}">My website</a> · <a href="https://pet-game-2uu.pages.dev/">Virtual Pet Game</a></p>'
             '<p class="credit">تصميم: <a href="{blog}">hishamrmadan</a></p>'
             '<p class="credit">Designed by <a href="{blog}">hishamrmadan</a></p>'
             '<p class="copy">© 2026 How To</p>'
