@@ -14346,5 +14346,639 @@
   "conclusionAr": "قصب طازة، تقشير وتقطيع صغير، عصر على دفعات، وليمون وتلج وشرب فوري: كده عصير قصب بيتي يقرب جدًا من بتاع المحلات.",
   "conclusionEn": "Fresh cane, peeling and small cuts, batch extraction, lemon, ice, and drinking at once: that is homemade cane juice very close to the shops.",
   "image": "sugarcane-juice-home.jpg"
+ },
+ {
+  "slug": "mango-ice-cream",
+  "titleAr": "إزاي تعمل آيس كريم بالمانجو",
+  "titleEn": "How to Make Mango Ice Cream",
+  "introAr": "آيس كريم المانجو البيتي من أسهل الحلويات الصيفية، لأن المانجو الناضجة فيها سكر وطعم قوي يخليك مش محتاج ماكينة ولا مكونات كتير. السر الحقيقي في قوام كريمي مش تلجي، وده بييجي من نسبة دهون كويسة وتقليب أثناء التجميد.\n\nفي الدليل ده هتعمل آيس كريم مانجو ناعم بالخلاط أو من غير ماكينة، بمقادير واضحة وخطوات تمنع البلورات الثلجية. هتعرف كمان إزاي تظبط الحلاوة حسب نوع المانجو، وإمتى تضيف ليمون أو فانيليا من غير ما تضيع طعم الفاكهة.",
+  "introEn": "Homemade mango ice cream is one of the easiest summer desserts, because ripe mango brings natural sweetness and strong flavor, so you need no machine and few ingredients. The real secret to a creamy, not icy, texture is enough fat plus stirring while it freezes.\n\nIn this guide you will make smooth mango ice cream with a blender and no ice-cream maker, using clear quantities and steps that prevent ice crystals. You will also learn how to adjust sweetness for your mango variety and when lemon or vanilla helps without hiding the fruit.",
+  "needsAr": [
+   "3 حبات مانجو ناضجة كبيرة، حوالي 500 جرام لب",
+   "كوب كريمة خفق باردة",
+   "نصف كوب لبن مكثف محلى، أو سكر حسب الذوق",
+   "نصف كوب لبن كامل الدسم",
+   "عصرة ليمون صغيرة",
+   "رشة فانيليا اختيارية",
+   "علبة محكمة الغلق للتجميد"
+  ],
+  "needsEn": [
+   "3 large ripe mangoes, about 500 g flesh",
+   "1 cup cold whipping cream",
+   "1/2 cup sweetened condensed milk, or sugar to taste",
+   "1/2 cup whole milk",
+   "A small squeeze of lemon",
+   "A pinch of vanilla, optional",
+   "A sealed container for freezing"
+  ],
+  "stepsAr": [
+   {
+    "title": "اختار مانجو ناضجة وحلوة",
+    "text": "المانجو الناضجة ريحتها قوية وبتضغط خفيف تحت صابعك، ودي أهم خطوة لأن الطعم كله منها. لو المانجو حامضة أو لسه خضرا، الآيس كريم هيطلع باهت مهما زودت سكر."
+   },
+   {
+    "title": "قشّر وقطّع اللب",
+    "text": "اغسل المانجو، قشّرها، وقطّع اللب مكعبات بعيد عن البذرة. شيل أي أجزاء ليفية أو غامقة عشان القوام يفضل ناعم واللون مشرق."
+   },
+   {
+    "title": "اعمل بيوريه ناعم",
+    "text": "اضرب لب المانجو في الخلاط لحد ما يبقى ناعم تمامًا من غير كتل. دوق البيوريه دلوقتي، لأن حلاوته هتحدد كمية اللبن المكثف أو السكر اللي هتحتاجها."
+   },
+   {
+    "title": "اخلط القاعدة الكريمية",
+    "text": "في بولة كبيرة اخلط الكريمة الباردة مع اللبن واللبن المكثف والليمون والفانيليا. الليمون هنا نقطة صغيرة تبرز طعم المانجو، مش تخليه حامض."
+   },
+   {
+    "title": "ادمج المانجو بالتدريج",
+    "text": "ضيف بيوريه المانجو على القاعدة وقلّب بهدوء لحد ما اللون يتوحد. بلاش ضرب عنيف بعد الخلط عشان ما تدخلش هوا زيادة يخلي القوام هش."
+   },
+   {
+    "title": "برّد الخليط قبل الفريزر",
+    "text": "حط الخليط في التلاجة ساعة على الأقل قبل التجميد. الخليط البارد بيتجمد أسرع، وكل ما التجميد كان أسرع قلت بلورات التلج وبقى أنعم."
+   },
+   {
+    "title": "جمّد وقلّب كل ساعة",
+    "text": "صب الخليط في علبة واسعة وغطي سطحه ببلاستيك ملاصق، ودخله الفريزر. قلّب بقوة كل ساعة 3 أو 4 مرات، واكشط الجوانب، عشان تكسر البلورات وتوزع الكريمة."
+   },
+   {
+    "title": "سيبه يتماسك وقدمه صح",
+    "text": "بعد آخر تقليبة سيبه 4 ساعات على الأقل أو ليلة كاملة. قبل التقديم طلعه 10 دقائق بره الفريزر، واغرف بمعلقة دافية عشان الكور تطلع ناعمة ومتساوية."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Choose ripe, sweet mangoes",
+    "text": "Ripe mango smells fragrant and gives slightly under your finger, and this matters most because all the flavor comes from it. Sour or green mango makes dull ice cream no matter how much sugar you add."
+   },
+   {
+    "title": "Peel and cut the flesh",
+    "text": "Wash the mangoes, peel them, and cut the flesh into cubes away from the pit. Remove fibrous or dark parts so the texture stays smooth and the color bright."
+   },
+   {
+    "title": "Blend a smooth purée",
+    "text": "Blend the mango flesh until completely smooth with no lumps. Taste the purée now, because its sweetness decides how much condensed milk or sugar you need."
+   },
+   {
+    "title": "Mix the creamy base",
+    "text": "In a large bowl, mix cold cream with milk, condensed milk, lemon, and vanilla. The lemon is just a touch to lift the mango flavor, not make it sour."
+   },
+   {
+    "title": "Fold in the mango",
+    "text": "Add the mango purée to the base and stir gently until the color is even. Avoid hard beating after mixing, which adds excess air and makes the texture fragile."
+   },
+   {
+    "title": "Chill before freezing",
+    "text": "Refrigerate the mixture for at least an hour before freezing. A cold mixture freezes faster, and faster freezing means fewer ice crystals and a smoother result."
+   },
+   {
+    "title": "Freeze and stir hourly",
+    "text": "Pour into a wide container, press wrap onto the surface, and freeze. Stir firmly every hour, 3 or 4 times, scraping the sides to break crystals and distribute the cream."
+   },
+   {
+    "title": "Set fully and serve right",
+    "text": "After the last stir, leave it at least 4 hours or overnight. Take it out 10 minutes before serving and scoop with a warm spoon for smooth, even balls."
+   }
+  ],
+  "stepImages": [
+   "steps/mango-ice-cream-step1.jpg",
+   "steps/mango-ice-cream-step2.jpg",
+   "steps/mango-ice-cream-step3.jpg",
+   "steps/mango-ice-cream-step4.jpg",
+   "steps/mango-ice-cream-step5.jpg",
+   "steps/mango-ice-cream-step6.jpg",
+   "steps/mango-ice-cream-step7.jpg",
+   "steps/mango-ice-cream-step8.jpg"
+  ],
+  "mistakesAr": [
+   "مانجو مش ناضجة فالطعم يبقى حامض وباهت.",
+   "لبن خالي الدسم بس، فيطلع الآيس كريم تلجي وقاسي.",
+   "نسيان التقليب أثناء التجميد فتتكون بلورات كبيرة.",
+   "سكر زيادة يغطي طعم المانجو ويخلي القوام طري زيادة."
+  ],
+  "mistakesEn": [
+   "Unripe mango, making the flavor sour and dull.",
+   "Only low-fat milk, making the ice cream icy and hard.",
+   "Forgetting to stir while freezing, forming large crystals.",
+   "Too much sugar, hiding the mango and making it overly soft."
+  ],
+  "faqAr": [
+   {
+    "q": "ينفع من غير كريمة؟",
+    "a": "ينفع بزبادي يوناني أو لبن جوز هند تقيل، بس القوام هيبقى أقرب للفروزن يوجرت وأقل كريمية."
+   },
+   {
+    "q": "ليه طلع فيه تلج؟",
+    "a": "غالبًا المية كتير أو ما قلبتش أثناء التجميد. استخدم كريمة ولبن كامل وقلّب كل ساعة."
+   },
+   {
+    "q": "يقعد قد إيه في الفريزر؟",
+    "a": "أفضل طعم وقوام خلال أسبوعين، وبعدها يفضل صالح لو محفوظ كويس لكن البلورات بتزيد."
+   },
+   {
+    "q": "أزود قطع مانجو؟",
+    "a": "أيوه، ضيف مكعبات صغيرة بعد آخر تقليبة عشان ما تنزلش لتحت وتتجمد كتلة واحدة."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Can I make it without cream?",
+    "a": "Yes, with Greek yogurt or thick coconut milk, but the texture will be closer to frozen yogurt and less creamy."
+   },
+   {
+    "q": "Why is it icy?",
+    "a": "Usually too much water or no stirring while freezing. Use cream and whole milk and stir every hour."
+   },
+   {
+    "q": "How long does it keep?",
+    "a": "Best flavor and texture within two weeks; after that it keeps if stored well, but crystals increase."
+   },
+   {
+    "q": "Can I add mango pieces?",
+    "a": "Yes, add small cubes after the last stir so they do not sink and freeze into one block."
+   }
+  ],
+  "tipsAr": "حط العلبة في أبرد مكان في الفريزر بعيد عن الباب، وقدم الآيس كريم مع مكعبات مانجو فريش ونعناع. لو عايز لون أقوى، اختار مانجو عويسي أو سكري ناضجة جدًا.",
+  "tipsEn": "Put the container in the coldest part of the freezer away from the door, and serve with fresh mango cubes and mint. For deeper color, choose very ripe, intensely flavored mangoes.",
+  "warningAr": "المانجو واللبن لازم يكونوا فريش وريحتهم سليمة، وما تعيدش تجميد آيس كريم ساح وفضل بره التلاجة مدة طويلة. خلي بالك لو عندك حساسية ألبان وبدّل المكونات ببدائل مناسبة.",
+  "warningEn": "Mango and dairy must be fresh and smell sound, and do not refreeze ice cream that melted and sat out for a long time. Mind dairy allergies and swap ingredients for suitable alternatives.",
+  "conclusionAr": "مانجو ناضجة، قاعدة كريمية، تبريد قبل التجميد، وتقليب كل ساعة: أربع حاجات بسيطة تعملك آيس كريم مانجو بيتي ناعم وطعمه مركز من غير ماكينة.",
+  "conclusionEn": "Ripe mango, a creamy base, chilling before freezing, and hourly stirring: four simple things give you smooth homemade mango ice cream with concentrated flavor and no machine.",
+  "image": "mango-ice-cream.jpg"
+ },
+ {
+  "slug": "caramel-popcorn",
+  "titleAr": "إزاي تعمل فشار بالكراميل",
+  "titleEn": "How to Make Caramel Popcorn",
+  "introAr": "فشار الكراميل البيتي أحلى من الجاهز لما يطلع مقرمش ومتغلف بطبقة دهبية خفيفة، مش كتل سكر لازقة في السنان. الفرق كله في توقيت الكراميل: لون كهرماني فاتح، وبيكنج صودا في الآخر تعمل رغوة تخلي التغليف هش.\n\nفي الدليل ده هتعمل فشار نظيف من غير حبات محروقة، وكراميل بالزبدة والسكر البني يوزع بسرعة قبل ما يجمد. هتتعلم كمان إزاي تخبزه خبزة قصيرة في الفرن عشان يفضل مقرمش أيام، وإزاي تحفظه من الرطوبة.",
+  "introEn": "Homemade caramel popcorn beats store-bought when it is crisp with a light golden coating, not sticky sugar clumps on your teeth. The difference is caramel timing: light amber color, plus baking soda at the end for foam that makes the coating delicate.\n\nIn this guide you will pop clean popcorn with no burnt kernels and make a butter and brown-sugar caramel that spreads fast before it sets. You will also learn a short oven bake that keeps it crisp for days and how to store it away from humidity.",
+  "needsAr": [
+   "نصف كوب ذرة فشار",
+   "معلقتين زيت نباتي",
+   "كوب سكر بني أو أبيض",
+   "نصف كوب زبدة",
+   "ربع كوب عسل أو شراب ذرة لو متوفر",
+   "نصف معلقة صغيرة بيكنج صودا",
+   "نصف معلقة صغيرة ملح",
+   "معلقة صغيرة فانيليا",
+   "صينية واسعة وورق زبدة"
+  ],
+  "needsEn": [
+   "1/2 cup popcorn kernels",
+   "2 tablespoons vegetable oil",
+   "1 cup brown or white sugar",
+   "1/2 cup butter",
+   "1/4 cup honey or corn syrup if available",
+   "1/2 teaspoon baking soda",
+   "1/2 teaspoon salt",
+   "1 teaspoon vanilla",
+   "A wide tray and parchment paper"
+  ],
+  "stepsAr": [
+   {
+    "title": "جهز الصينية قبل ما تبدأ",
+    "text": "افرش صينية واسعة بورق زبدة وحضر كل المكونات جنبك. الكراميل بيجمد بسرعة، فمفيش وقت تدور على معلقة وهو على النار."
+   },
+   {
+    "title": "اعمل الفشار على نار متوسطة",
+    "text": "سخن الزيت في حلة واسعة بغطا، وحط 3 حبات اختبار. لما يفرقعوا ضيف باقي الذرة، غطي، وهز الحلة كل شوية لحد ما صوت الفرقعة يهدى لثانيتين بين كل واحدة."
+   },
+   {
+    "title": "شيل الحبات اللي ما فرقعتش",
+    "text": "انقل الفشار لبولة كبيرة جدًا وشيل أي حبات ناشفة ما فرقعتش. الخطوة دي تحمي سنانك وتخلي كل قضمة مقرمشة."
+   },
+   {
+    "title": "سيّح الزبدة والسكر",
+    "text": "في حلة تقيلة على نار متوسطة سيّح الزبدة مع السكر والعسل والملح، وقلّب لحد ما يدوبوا. بعد الغليان سيب الخليط يغلي بهدوء 4 دقائق من غير تقليب كتير."
+   },
+   {
+    "title": "راقب لون الكراميل",
+    "text": "الكراميل الجاهز لونه كهرماني فاتح وريحته غنية، مش غامق ومر. لو غمق زيادة هيبقى طعمه محروق، فشيله من النار بدري ثانية أحسن من متأخر."
+   },
+   {
+    "title": "ضيف البيكنج صودا والفانيليا",
+    "text": "شيل الحلة من النار وضيف البيكنج صودا والفانيليا وقلّب بسرعة، هتلاقي رغوة فاتحة طلعت. الرغوة دي هي اللي تخلي طبقة الكراميل خفيفة وهشة بدل ما تبقى صلبة."
+   },
+   {
+    "title": "غلّف الفشار بسرعة",
+    "text": "صب الكراميل خيط رفيع على الفشار وقلّب بمعلقتين كبار من تحت لفوق. اشتغل بسرعة وبهدوء عشان التغليف يوزع قبل ما يبرد ويكلكع."
+   },
+   {
+    "title": "اخبز خبزة قصيرة وبرّد",
+    "text": "افرد الفشار على الصينية ودخله فرن هادي 120 درجة لمدة 30 دقيقة مع تقليب كل 10 دقائق. سيبه يبرد تمامًا وبعدين كسّره وحطه في علبة محكمة."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Prepare the tray first",
+    "text": "Line a wide tray with parchment and set all ingredients beside you. Caramel sets fast, so there is no time to hunt for a spoon while it is on the heat."
+   },
+   {
+    "title": "Pop over medium heat",
+    "text": "Heat oil in a wide lidded pot and add 3 test kernels. When they pop, add the rest, cover, and shake often until pops slow to two seconds apart."
+   },
+   {
+    "title": "Remove unpopped kernels",
+    "text": "Move popcorn to a very large bowl and remove hard unpopped kernels. This protects your teeth and keeps every bite crisp."
+   },
+   {
+    "title": "Melt butter and sugar",
+    "text": "In a heavy pot over medium heat, melt butter with sugar, honey, and salt, stirring until dissolved. Once boiling, let it bubble gently for 4 minutes without much stirring."
+   },
+   {
+    "title": "Watch the caramel color",
+    "text": "Ready caramel is light amber with a rich smell, not dark and bitter. Too dark tastes burnt, so taking it off a second early beats a second late."
+   },
+   {
+    "title": "Add baking soda and vanilla",
+    "text": "Off the heat, add baking soda and vanilla and stir quickly; light foam will rise. That foam makes the coating light and delicate instead of hard."
+   },
+   {
+    "title": "Coat the popcorn fast",
+    "text": "Pour caramel in a thin stream over popcorn and toss with two large spoons from bottom to top. Work quickly and gently so it spreads before cooling into clumps."
+   },
+   {
+    "title": "Bake briefly and cool",
+    "text": "Spread on the tray and bake at a low 120°C for 30 minutes, stirring every 10 minutes. Cool completely, break apart, and store in a sealed container."
+   }
+  ],
+  "stepImages": [
+   "steps/caramel-popcorn-step1.jpg",
+   "steps/caramel-popcorn-step2.jpg",
+   "steps/caramel-popcorn-step3.jpg",
+   "steps/caramel-popcorn-step4.jpg",
+   "steps/caramel-popcorn-step5.jpg",
+   "steps/caramel-popcorn-step6.jpg",
+   "steps/caramel-popcorn-step7.jpg",
+   "steps/caramel-popcorn-step8.jpg"
+  ],
+  "mistakesAr": [
+   "كراميل غامق زيادة فيبقى مر ومحروق.",
+   "نسيان البيكنج صودا فالطبقة تبقى صلبة ولازقة.",
+   "تغليف بطيء فالكراميل يجمد كتل بدل ما يوزع.",
+   "حفظه وهو دافي أو في رطوبة فيطرى ويفقد قرمشته."
+  ],
+  "mistakesEn": [
+   "Caramel taken too dark, turning bitter and burnt.",
+   "Forgetting baking soda, making the coating hard and sticky.",
+   "Slow coating, so caramel sets in clumps instead of spreading.",
+   "Storing it warm or in humidity, making it soft."
+  ],
+  "faqAr": [
+   {
+    "q": "ينفع سكر أبيض بس؟",
+    "a": "ينفع، بس السكر البني بيدي طعم كراميل أعمق ولون أجمل. راقب اللون كويس لأن الأبيض بيغمق فجأة."
+   },
+   {
+    "q": "ليه الفشار طري؟",
+    "a": "غالبًا الكراميل ما غليش كفاية أو اتحفظ في رطوبة. الخبزة القصيرة في الفرن والحفظ المحكم بيحلوا المشكلة."
+   },
+   {
+    "q": "أضيف مكسرات؟",
+    "a": "أيوه، فول سوداني أو لوز محمص يضاف مع الفشار قبل التغليف عشان الكراميل يمسك فيه."
+   },
+   {
+    "q": "يقعد قد إيه؟",
+    "a": "في علبة محكمة بعيد عن الرطوبة يفضل مقرمش حوالي أسبوع، وأحلى طعم في أول 3 أيام."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Can I use only white sugar?",
+    "a": "Yes, but brown sugar gives deeper caramel flavor and color. Watch closely because white sugar darkens suddenly."
+   },
+   {
+    "q": "Why is it soft?",
+    "a": "Usually the caramel did not boil enough or it was stored in humidity. The short bake and sealed storage fix it."
+   },
+   {
+    "q": "Can I add nuts?",
+    "a": "Yes, roasted peanuts or almonds go in with the popcorn before coating so caramel sticks to them."
+   },
+   {
+    "q": "How long does it keep?",
+    "a": "Sealed away from humidity it stays crisp about a week, with best flavor in the first 3 days."
+   }
+  ],
+  "tipsAr": "رشة ملح بحري على الوش وهو دافي تعمل توازن حلو ومالح يخلي الطعم يشد. وقدمه في أكواب ورقية صغيرة لو عامل سهرة فيلم، هيبقى شكله زي السينما بالظبط.",
+  "tipsEn": "A pinch of sea salt on top while warm creates a sweet-salty balance that keeps you reaching back. Serve in small paper cups for a movie night and it looks just like the cinema.",
+  "warningAr": "الكراميل السخن بيحرق جامد وبيلزق في الجلد، فاشتغل بحذر وبعيد عن الأطفال، وما تدوقش من الحلة مباشرة. استخدم معلقة خشب طويلة وسيب الفشار يبرد قبل الأكل.",
+  "warningEn": "Hot caramel burns badly and sticks to skin, so work carefully away from children and never taste from the pot. Use a long wooden spoon and let the popcorn cool before eating.",
+  "conclusionAr": "فشار نظيف، كراميل كهرماني فاتح، رغوة بيكنج صودا، وخبزة قصيرة: كده فشار كراميل مقرمش ومتغلف خفيف يقعد معاك أيام من غير ما يطرى.",
+  "conclusionEn": "Clean popcorn, light amber caramel, baking-soda foam, and a short bake: that is crisp caramel popcorn with a light coating that stays crunchy for days.",
+  "image": "caramel-popcorn.jpg"
+ },
+ {
+  "slug": "wash-vegetables-properly",
+  "titleAr": "إزاي تغسل الخضار صح",
+  "titleEn": "How to Wash Vegetables Properly",
+  "introAr": "غسل الخضار صح مش معناه نقع طويل ولا صابون ولا كلور، لأن الحاجات دي ممكن تضر أكتر ما تنفع. المطلوب ببساطة إزالة التراب وبقايا المبيدات السطحية والميكروبات اللي على القشرة بمية جارية وفرك مناسب لنوع الخضار.\n\nفي الدليل ده هتعرف الطريقة الصح لكل نوع: ورقيات زي الخس والجرجير، وخضار صلب زي الخيار والجزر، وحاجات حساسة زي المشروم والطماطم. هتعرف كمان إمتى تغسل، وإزاي تنشف وتحفظ عشان الخضار ما يدبلش بسرعة.",
+  "introEn": "Washing vegetables properly does not mean long soaking, soap, or bleach, which can do more harm than good. The goal is simply removing dirt, surface pesticide residue, and microbes on the skin with running water and scrubbing suited to each vegetable.\n\nIn this guide you will learn the right method for each type: leafy greens like lettuce and arugula, firm vegetables like cucumber and carrots, and delicate ones like mushrooms and tomatoes. You will also learn when to wash, and how to dry and store so vegetables do not wilt fast.",
+  "needsAr": [
+   "مية جارية نظيفة",
+   "بولة واسعة أو حوض نظيف",
+   "فرشة خضار ناعمة",
+   "مصفاة",
+   "فوطة مطبخ نظيفة أو مناديل ورقية",
+   "خل أبيض اختياري للنقع القصير"
+  ],
+  "needsEn": [
+   "Clean running water",
+   "A wide bowl or clean sink",
+   "A soft vegetable brush",
+   "A colander",
+   "A clean kitchen towel or paper towels",
+   "White vinegar, optional, for a short soak"
+  ],
+  "stepsAr": [
+   {
+    "title": "اغسل إيدك ونضف الحوض الأول",
+    "text": "ابدأ بغسل إيدك بالصابون وتنضيف الحوض أو البولة اللي هتغسل فيها. مفيش فايدة تغسل الخضار في مكان فيه بقايا لحمة نية أو أطباق وسخة."
+   },
+   {
+    "title": "شيل الأجزاء التالفة والتراب الظاهر",
+    "text": "ارمي الورق الدبلان أو المضروب، واقطع أي جزء معفن، وانفض التراب الكبير بإيدك. الجزء التالف ممكن ينقل ميكروبات لباقي الخضار أثناء الغسل."
+   },
+   {
+    "title": "اغسل تحت مية جارية",
+    "text": "حط الخضار تحت مية جارية فاترة وحرّكه بإيدك عشان المية توصل لكل الأسطح. المية الجارية بتشيل الوسخ بعيد، عكس النقع الطويل اللي بيرجع يوزعه."
+   },
+   {
+    "title": "افرك الخضار الصلب بفرشة",
+    "text": "الخيار والجزر والبطاطس والفلفل يستحملوا فرشة ناعمة تحت المية. الفرك الخفيف بيشيل التراب العالق في القشرة من غير ما يجرح الخضار."
+   },
+   {
+    "title": "عامل الورقيات بهدوء",
+    "text": "فك ورق الخس والجرجير والسبانخ واغسل كل ورقة أو مجموعة صغيرة تحت المية، أو انقعهم دقائق قليلة في بولة وارفعهم منها لفوق. ما تصبش مية النقع عليهم تاني لأن التراب بيكون نزل تحت."
+   },
+   {
+    "title": "نقع خل قصير لو حابب",
+    "text": "لو عايز خطوة زيادة، انقع الخضار 5 دقائق في مية فيها معلقة خل كبيرة لكل لتر، وبعدين اشطف كويس بمية جارية. الخل يساعد في التنضيف السطحي لكنه مش تعقيم كامل، والشطف ضروري عشان الطعم."
+   },
+   {
+    "title": "المشروم والطماطم بحساسية",
+    "text": "المشروم يمسح بفوطة مبلولة أو شطفة سريعة جدًا لأنه بيشرب مية ويطرى. الطماطم والفاكهة الطرية تتغسل تحت المية قبل الأكل مباشرة من غير فرك عنيف."
+   },
+   {
+    "title": "نشّف كويس قبل الحفظ أو الأكل",
+    "text": "صفّي الخضار ونشفه بفوطة نظيفة أو مناديل، خصوصًا الورقيات. المية الزيادة بتسرع الذبول والعفن في التلاجة وبتخلي السلطة مبلولة."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Wash hands and clean the sink first",
+    "text": "Start by washing your hands with soap and cleaning the sink or bowl you will use. There is no point washing vegetables where raw meat residue or dirty dishes sit."
+   },
+   {
+    "title": "Remove damaged parts and visible dirt",
+    "text": "Discard wilted or bruised leaves, cut away any moldy part, and shake off loose dirt by hand. Damaged parts can spread microbes to the rest during washing."
+   },
+   {
+    "title": "Rinse under running water",
+    "text": "Hold vegetables under lukewarm running water and move them by hand so water reaches every surface. Running water carries dirt away, unlike long soaking that redistributes it."
+   },
+   {
+    "title": "Scrub firm vegetables with a brush",
+    "text": "Cucumber, carrots, potatoes, and peppers can take a soft brush under water. Gentle scrubbing removes dirt stuck in the skin without wounding the vegetable."
+   },
+   {
+    "title": "Handle leafy greens gently",
+    "text": "Separate lettuce, arugula, and spinach leaves and rinse each leaf or small handful, or soak briefly in a bowl and lift them out upward. Do not pour soak water back over them, since dirt settled at the bottom."
+   },
+   {
+    "title": "Optional short vinegar soak",
+    "text": "For an extra step, soak 5 minutes in water with a tablespoon of vinegar per liter, then rinse well under running water. Vinegar helps surface cleaning but is not full disinfection, and rinsing is essential for taste."
+   },
+   {
+    "title": "Mushrooms and tomatoes need care",
+    "text": "Wipe mushrooms with a damp towel or give a very quick rinse, because they absorb water and go soft. Tomatoes and soft fruit get rinsed right before eating without hard scrubbing."
+   },
+   {
+    "title": "Dry well before storing or eating",
+    "text": "Drain and dry vegetables with a clean towel or paper, especially leafy greens. Excess water speeds wilting and mold in the fridge and makes salads soggy."
+   }
+  ],
+  "stepImages": [
+   "steps/wash-vegetables-properly-step1.jpg",
+   "steps/wash-vegetables-properly-step2.jpg",
+   "steps/wash-vegetables-properly-step3.jpg",
+   "steps/wash-vegetables-properly-step4.jpg",
+   "steps/wash-vegetables-properly-step5.jpg",
+   "steps/wash-vegetables-properly-step6.jpg",
+   "steps/wash-vegetables-properly-step7.jpg",
+   "steps/wash-vegetables-properly-step8.jpg"
+  ],
+  "mistakesAr": [
+   "استخدام صابون أو كلور على الخضار، وده خطر ومش مطلوب.",
+   "نقع طويل في مية واحدة فالوسخ يرجع للخضار.",
+   "غسل الخضار قبل الحفظ بأيام فتذبل وتعفن أسرع.",
+   "نسيان تنضيف الحوض والإيدين قبل الغسل."
+  ],
+  "mistakesEn": [
+   "Using soap or bleach on vegetables, which is unsafe and unnecessary.",
+   "Long soaking in one water, returning dirt to the vegetables.",
+   "Washing days before storage, so they wilt and mold faster.",
+   "Forgetting to clean the sink and hands before washing."
+  ],
+  "faqAr": [
+   {
+    "q": "أغسل الخضار قبل ما أحطه في التلاجة؟",
+    "a": "الأفضل تحفظه من غير غسل وتغسله قبل الاستخدام، ما عدا الورقيات لو هتنشفها كويس جدًا وتحفظها في علبة مبطنة بمناديل."
+   },
+   {
+    "q": "الخل بيعقم الخضار؟",
+    "a": "الخل يساعد يقلل بعض الميكروبات السطحية لكنه مش تعقيم كامل. المية الجارية والفرك المناسب هما الأساس."
+   },
+   {
+    "q": "أقشر الخيار والجزر ولا أغسل بس؟",
+    "a": "الغسل والفرك كفاية لمعظم الناس، والتقشير اختيار إضافي لو القشرة تخينة أو شاكك في مصدر الخضار."
+   },
+   {
+    "q": "أغسل الخضار المجمد؟",
+    "a": "الخضار المجمد الجاهز للطبخ عادة مش محتاج غسل، واغسله بس لو مكتوب على العبوة أو شكله فيه شوائب."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "Wash before refrigerating?",
+    "a": "Better store unwashed and wash before use, except leafy greens if you dry them very well and store in a paper-lined box."
+   },
+   {
+    "q": "Does vinegar disinfect vegetables?",
+    "a": "Vinegar helps reduce some surface microbes but is not full disinfection. Running water and suitable scrubbing are the base."
+   },
+   {
+    "q": "Peel cucumber and carrots or just wash?",
+    "a": "Washing and scrubbing is enough for most people; peeling is an extra choice if skin is thick or you doubt the source."
+   },
+   {
+    "q": "Wash frozen vegetables?",
+    "a": "Ready-to-cook frozen vegetables usually need no washing; rinse only if the pack says so or you see debris."
+   }
+  ],
+  "tipsAr": "خلي فرشة خضار ثابتة جنب الحوض، واغسل الخضار وانت بتحضر الأكل عشان تبقى عادة سريعة. الورقيات المغسولة والمنشفة كويس في علبة بمناديل بتقعد فريش أيام أطول.",
+  "tipsEn": "Keep a vegetable brush by the sink and wash produce while prepping food so it becomes a quick habit. Well-dried washed greens in a paper-lined box stay fresh days longer.",
+  "warningAr": "ما تستخدمش صابون أطباق أو كلور أو مطهرات على الخضار أبدًا، لأن بقاياها ممكن تضر صحتك. ولو الخضار ريحته وحشة أو لزج أو فيه عفن منتشر، ارميه بدل ما تحاول تنقذه بالغسل.",
+  "warningEn": "Never use dish soap, bleach, or disinfectants on vegetables, because residues can harm your health. If produce smells bad, feels slimy, or has spreading mold, throw it away instead of trying to save it by washing.",
+  "conclusionAr": "إيدين وحوض نظاف، مية جارية، فرك مناسب لكل نوع، وتنشيف كويس: كده خضارك نظيف وآمن وطعمه وقوامه محفوظين من غير مبالغة.",
+  "conclusionEn": "Clean hands and sink, running water, scrubbing suited to each type, and good drying: that keeps your vegetables clean and safe with flavor and texture intact, no exaggeration needed.",
+  "image": "wash-vegetables-properly.jpg"
+ },
+ {
+  "slug": "clean-fridge-inside",
+  "titleAr": "إزاي تنضّف التلاجة من جوه",
+  "titleEn": "How to Clean the Fridge Inside",
+  "introAr": "تنضيف التلاجة من جوه مش رفاهية، لأن بقايا الأكل والانسكابات بتعمل ريحة وبتساعد البكتيريا تنتقل للأكل الفريش. الخبر الحلو إن تنضيفة كاملة بتاخد حوالي ساعة لو اشتغلت بترتيب، وبعدها المحافظة عليها بتبقى دقائق كل أسبوع.\n\nفي الدليل ده هتفضي التلاجة بأمان من غير ما الأكل يبوظ، وتنضف الأرفف والأدراج والجوان بمواد بسيطة آمنة على الأكل. هتعرف كمان إزاي ترتب الأكل بعد التنضيف عشان تشوف كل حاجة وما تنساش حاجة لحد ما تعفن.",
+  "introEn": "Cleaning inside the fridge is not a luxury, because food residue and spills create odor and help bacteria spread to fresh food. The good news is a full clean takes about an hour with a system, and keeping it up afterward is minutes a week.\n\nIn this guide you will empty the fridge safely without spoiling food, and clean shelves, drawers, and seals with simple food-safe materials. You will also learn how to arrange food afterward so you see everything and nothing is forgotten until it molds.",
+  "needsAr": [
+   "بولة مية دافية",
+   "معلقتين بيكنج صودا أو خل أبيض",
+   "فوط نظيفة وإسفنجة ناعمة",
+   "فرشة أسنان قديمة للجوان والزوايا",
+   "أكياس قمامة",
+   "علب محكمة لتنظيم الأكل",
+   "مناديل ورقية للتنشيف"
+  ],
+  "needsEn": [
+   "A bowl of warm water",
+   "2 tablespoons baking soda or white vinegar",
+   "Clean towels and a soft sponge",
+   "An old toothbrush for seals and corners",
+   "Trash bags",
+   "Sealed containers for organizing food",
+   "Paper towels for drying"
+  ],
+  "stepsAr": [
+   {
+    "title": "جهز مكان للأكل الأول",
+    "text": "طلع الأكل على ترابيزة قريبة، وحط الحاجات الحساسة زي اللحمة والألبان في بولة فيها تلج لو التنضيف هيطول. ما تسيبش الأكل القابل للفساد بره أكتر من ساعتين، وساعة واحدة لو الجو حر."
+   },
+   {
+    "title": "افرز وارمي المنتهي",
+    "text": "وانت بتفضي، شيك على تاريخ كل حاجة وارمي المنتهي أو اللي ريحته اتغيرت أو شكله عفن. دي أهم خطوة، لأن ترجيع أكل بايظ لتلاجة نظيفة يضيع مجهودك كله."
+   },
+   {
+    "title": "شيل الأرفف والأدراج القابلة للفك",
+    "text": "فك الأرفف والأدراج ودرج الباب اللي بتتفك، واغسلها في الحوض بمية دافية وصابون أطباق خفيف. الأرفف الإزاز الباردة ما تحطهاش في مية سخنة فجأة عشان ما تتشققش، سيبها تدفى الأول."
+   },
+   {
+    "title": "اعمل محلول تنضيف آمن",
+    "text": "اخلط معلقتين بيكنج صودا في لتر مية دافية، أو نص كوب خل مع نص كوب مية. المحلولين بينضفوا وبيشيلوا الريحة من غير كيماويات قوية جنب الأكل."
+   },
+   {
+    "title": "امسح من فوق لتحت",
+    "text": "ابدأ بسقف التلاجة والجدران وبعدين الأرضية، عشان الوسخ ينزل لتحت وما ترجعش تنضف نفس المكان مرتين. ركز على البقع اللازقة وسيب المحلول عليها دقائق قبل الفرك."
+   },
+   {
+    "title": "نضف الجوان والزوايا بفرشة",
+    "text": "جوان الباب المطاطي بيجمع فتافيت وعفن وبيأثر على قفل الباب وكفاءة التبريد. مرر فرشة أسنان قديمة بمحلول التنضيف في ثنايا الجوان، وبعدين نشف كويس."
+   },
+   {
+    "title": "نشّف كل حاجة قبل التركيب",
+    "text": "نشف الجدران والأرفف والأدراج بفوطة نظيفة قبل ما ترجعها. الرطوبة الزيادة تعمل ريحة وتساعد العفن، خصوصًا في الأدراج المقفولة."
+   },
+   {
+    "title": "رجّع الأكل بترتيب واضح",
+    "text": "حط اللحمة النية في علبة محكمة في أبرد رف تحت، والأكل الجاهز فوق، والخضار في أدراجه. خلي الحاجات الأقرب للانتهاء قدام عشان تستخدمها الأول، وامسح أي انسكاب جديد في ساعتها."
+   }
+  ],
+  "stepsEn": [
+   {
+    "title": "Prepare a place for food first",
+    "text": "Move food to a nearby table, and put sensitive items like meat and dairy in a bowl with ice if cleaning will take a while. Do not leave perishable food out over two hours, or one hour in hot weather."
+   },
+   {
+    "title": "Sort and discard expired items",
+    "text": "While emptying, check dates and throw away expired items or anything with changed smell or mold. This is the key step, because returning spoiled food to a clean fridge wastes all your work."
+   },
+   {
+    "title": "Remove detachable shelves and drawers",
+    "text": "Take out removable shelves, drawers, and door bins, and wash them in the sink with warm water and mild dish soap. Do not put cold glass shelves straight into hot water or they may crack; let them warm first."
+   },
+   {
+    "title": "Make a food-safe cleaning solution",
+    "text": "Mix two tablespoons of baking soda in a liter of warm water, or half a cup of vinegar with half a cup of water. Both clean and remove odor without harsh chemicals near food."
+   },
+   {
+    "title": "Wipe top to bottom",
+    "text": "Start with the fridge ceiling and walls, then the floor, so dirt falls down and you do not clean the same spot twice. Focus on sticky spots and let solution sit a few minutes before scrubbing."
+   },
+   {
+    "title": "Clean seals and corners with a brush",
+    "text": "The rubber door seal collects crumbs and mold and affects door closure and cooling efficiency. Run an old toothbrush with cleaning solution through seal folds, then dry well."
+   },
+   {
+    "title": "Dry everything before reassembling",
+    "text": "Dry walls, shelves, and drawers with a clean towel before putting them back. Excess moisture creates odor and helps mold, especially in closed drawers."
+   },
+   {
+    "title": "Return food in a clear order",
+    "text": "Put raw meat in a sealed container on the coldest lower shelf, ready food above, and vegetables in their drawers. Keep soonest-to-expire items at the front to use first, and wipe new spills immediately."
+   }
+  ],
+  "stepImages": [
+   "steps/clean-fridge-inside-step1.jpg",
+   "steps/clean-fridge-inside-step2.jpg",
+   "steps/clean-fridge-inside-step3.jpg",
+   "steps/clean-fridge-inside-step4.jpg",
+   "steps/clean-fridge-inside-step5.jpg",
+   "steps/clean-fridge-inside-step6.jpg",
+   "steps/clean-fridge-inside-step7.jpg",
+   "steps/clean-fridge-inside-step8.jpg"
+  ],
+  "mistakesAr": [
+   "ترك الأكل بره مدة طويلة أثناء التنضيف فيفسد.",
+   "استخدام منظفات قوية أو كلور جوه التلاجة جنب الأكل.",
+   "غسل رف إزاز بارد بمية سخنة فجأة فيتشقق.",
+   "نسيان جوان الباب فتفضل الريحة والعفن موجودين."
+  ],
+  "mistakesEn": [
+   "Leaving food out too long while cleaning, spoiling it.",
+   "Using harsh cleaners or bleach inside the fridge near food.",
+   "Washing a cold glass shelf with sudden hot water, cracking it.",
+   "Forgetting the door seal, leaving odor and mold behind."
+  ],
+  "faqAr": [
+   {
+    "q": "أنضف التلاجة كل قد إيه؟",
+    "a": "مسحة سريعة للانسكابات فورًا، وتنضيفة كاملة كل 3 أو 4 شهور، أو قبل رمضان والأعياد لما التلاجة بتتملي."
+   },
+   {
+    "q": "أفصل التلاجة أثناء التنضيف؟",
+    "a": "مش لازم لو التنضيف سريع، لكن لو هتاخد وقت طويل أو فيه تلج كتير، افصلها وحافظ على الأكل في مكان بارد."
+   },
+   {
+    "q": "الريحة لسه موجودة بعد التنضيف؟",
+    "a": "حط بولة صغيرة بيكنج صودا مفتوحة أو فحم نشط في التلاجة وغيّرها كل شهر، وتأكد إن مفيش أكل بايظ مستخبي ورا."
+   },
+   {
+    "q": "إزاي أمنع العفن في درج الخضار؟",
+    "a": "نشف الخضار قبل الحفظ، وبطّن الدرج بمنديل ورقي يمتص الرطوبة وغيّره لما يبتل."
+   }
+  ],
+  "faqEn": [
+   {
+    "q": "How often should I clean the fridge?",
+    "a": "Wipe spills immediately, and do a full clean every 3 or 4 months, or before holidays when the fridge fills up."
+   },
+   {
+    "q": "Unplug the fridge while cleaning?",
+    "a": "Not needed for a quick clean, but if it will take long or there is heavy ice, unplug it and keep food somewhere cold."
+   },
+   {
+    "q": "Odor remains after cleaning?",
+    "a": "Put a small open bowl of baking soda or activated charcoal inside and change monthly, and check no spoiled food hides at the back."
+   },
+   {
+    "q": "How do I prevent mold in the vegetable drawer?",
+    "a": "Dry vegetables before storing and line the drawer with paper towel to absorb moisture, changing it when wet."
+   }
+  ],
+  "tipsAr": "خلي علب شفافة بأحجام موحدة، هتشوف كل حاجة وتوفر مساحة. ولزق ورقة صغيرة على الباب فيها تاريخ فتح العلب عشان ما تحتارش بعدين.",
+  "tipsEn": "Use clear containers in uniform sizes so you see everything and save space. Stick a small note on the door with opening dates of jars so you never guess later.",
+  "warningAr": "ما تخلطش خل مع كلور أو منظفات تانية أبدًا لأن الخلط ممكن يطلع غازات خطيرة. ولو شاكك إن أكل فضل بره التلاجة مدة طويلة أو ريحته اتغيرت، ارميه وما تدوقوش عشان تتأكد.",
+  "warningEn": "Never mix vinegar with bleach or other cleaners, because mixing can release dangerous gases. If food sat out too long or smells changed, throw it away and do not taste it to check.",
+  "conclusionAr": "فرز صارم، محلول بسيط آمن، تنضيف من فوق لتحت مع الجوان، وتنشيف وترتيب واضح: كده تلاجتك نظيفة وريحتها حلوة وأكلك محفوظ صح.",
+  "conclusionEn": "Strict sorting, a simple safe solution, top-to-bottom cleaning including seals, and drying with clear organization: that keeps your fridge clean, fresh-smelling, and your food properly stored.",
+  "image": "clean-fridge-inside.jpg"
  }
 ]

@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-1. إزاي تعمل آيس كريم بالمانجو | How to Make Mango Ice Cream
-2. إزاي تعمل فشار بالكراميل | How to Make Caramel Popcorn
-3. إزاي تغسل الخضار صح | How to Wash Vegetables Properly
-4. إزاي تنضّف التلاجة من جوه | How to Clean the Fridge Inside
 5. إزاي تنضّف الغسالة | How to Clean a Washing Machine
 6. إزاي تنضّف المروحة | How to Clean a Fan
 7. إزاي تنضّف السجاد | How to Clean a Carpet
