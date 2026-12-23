@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-9. إزاي تنضّف الشبابيك | How to Clean Windows
-10. إزاي تتخلص من ريحة الحمام | How to Get Rid of Bathroom Smell
-11. إزاي تتخلص من الصراصير | How to Get Rid of Cockroaches
-12. إزاي تتخلص من الذباب | How to Get Rid of Flies
 13. إزاي تتخلص من الفئران | How to Get Rid of Mice
 14. إزاي تصلّح كرسي مكسور | How to Fix a Broken Chair
 15. إزاي تدهن حيطة | How to Paint a Wall

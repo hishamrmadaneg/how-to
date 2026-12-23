@@ -15688,5 +15688,709 @@
     "conclusionAr": "تيكت يتقري، تراب يتشال قبل الغسيل، مية باردة ومسحوق قليل، وتنشيف في الضل وتعليق وهي ندية: كده ستايرك ترجع منورة ومفرودة من غير انكماش ولا بهتان.",
     "conclusionEn": "Read the label, remove dust before washing, cold water and little detergent, shade drying and hanging while damp: that brings your curtains back bright and smooth without shrinkage or fading.",
     "image": "clean-curtains.jpg"
+  },
+  {
+    "slug": "clean-windows",
+    "titleAr": "إزاي تنضّف الشبابيك",
+    "titleEn": "How to Clean Windows",
+    "introAr": "الشباك المتّسخ بيقلل النور اللي داخل الأوضة وبيخلي المنظر برّه ضبابي حتى لو باقي الأوضة نضيفة. التراب وبصمات الإيد وبقع المطر ودهون المطبخ بتتراكم على الإزاز بالتدريج، وكل ما اتأخر التنضيف بقى أصعب وسيب خطوط وتلطيخ.\n\nالخبر الحلو إن تنضيف الشبابيك مش محتاج منتجات غالية ولا مجهود كبير، محتاج بس ترتيب صح وأدوات بسيطة. في الدليل ده هتتعلم تجهّز محلول التنضيف، وتنضّف الإطار قبل الإزاز، وتمسح من غير خطوط، وتتعامل مع البقع الصعبة والشبابيك العالية بأمان.",
+    "introEn": "Dirty windows reduce the light coming into a room and make the view outside look foggy even when the rest of the room is clean. Dust, fingerprints, rain spots, and kitchen grease build up on the glass gradually, and the longer cleaning is delayed, the harder it gets and the more streaks it leaves.\n\nThe good news is that cleaning windows needs no expensive products and no great effort, only the right order and simple tools. In this guide you will learn to prepare a cleaning solution, clean the frame before the glass, wipe without streaks, and deal with stubborn spots and high windows safely.",
+    "needsAr": [
+      "فوطتين مايكروفايبر نضاف أو قماش قطن ما بيطلعش وبر",
+      "مسّاحة إزاز صغيرة (سكويجي) لو متاحة",
+      "بخاخة فيها مية وخل أبيض أو منظف إزاز",
+      "جردل مية دافية ونقطة صابون أطباق",
+      "فرشة صغيرة أو فرشة أسنان قديمة للأركان",
+      "سلم ثابت للشبابيك العالية"
+    ],
+    "needsEn": [
+      "Two clean microfiber cloths or lint-free cotton cloths",
+      "A small window squeegee if available",
+      "A spray bottle with water and white vinegar or glass cleaner",
+      "A bucket of warm water with a drop of dish soap",
+      "A small brush or old toothbrush for corners",
+      "A sturdy ladder for high windows"
+    ],
+    "stepsAr": [
+      {
+        "title": "اختار وقت مناسب وابعّد اللي حوالين الشباك",
+        "text": "نضّف في يوم غائم أو والشمس مش ضاربة في الإزاز مباشرة، لأن الحرارة بتنشف المحلول قبل ما تمسحه وبتسيب خطوط. شيل الستاير أو ابعدها، وفضّي عتبة الشباك من الزرع والحاجات الصغيرة عشان ما تتبلش ولا تقع. وحط فوطة قديمة على العتبة والأرض تحت الشباك عشان تلقط أي مية نازلة."
+      },
+      {
+        "title": "جهّز محلول التنضيف",
+        "text": "أبسط محلول: كوباية مية وكوباية خل أبيض في بخاخة، وده بيقطع الدهون وبيلمع الإزاز من غير ما يسيب طبقة. لو الإزاز متّسخ جدًا، استخدم جردل مية دافية فيه نقطة واحدة صابون أطباق، لأن الصابون الزيادة هو سبب الخطوط والتلطيخ. جرّب المحلول على حتة صغيرة الأول لو الإزاز عليه فيلم تظليل أو ملصقات."
+      },
+      {
+        "title": "نضّف الإطار والعتبة الأول",
+        "text": "امسح الإطار والعتبة والمجرى بفوطة مندية أو مكنسة بفوهة فرشة قبل ما تلمس الإزاز. التراب اللي في الأركان لو اتبل هيعمل طينة ويوسّخ الإزاز وانت بتمسح. استخدم فرشة صغيرة في مجرى الشباك المنزلق، وشيل التراب المتراكم بفوطة ناشفة الأول وبعدين فوطة مندية."
+      },
+      {
+        "title": "شيل التراب السايب من الإزاز",
+        "text": "عدّي على الإزاز بفوطة ناشفة أو منفضة عشان تشيل التراب والعناكب قبل البلل. الخطوة دي بتمنع إنك تفرك التراب في الإزاز وتعمل خدوش خفيفة أو تلطيخ. لو فيه بقع طين أو فضلات طيور ناشفة، بلّلها وسيبها دقيقة تلين بدل ما تحكها وهي ناشفة."
+      },
+      {
+        "title": "رش المحلول من فوق لتحت",
+        "text": "رش المحلول على الإزاز من فوق لتحت بحيث يغطي السطح كله من غير ما يغرق الإطار. ما ترشش كمية كبيرة مرة واحدة على شباك كبير؛ اشتغل على جزء جزء عشان المحلول ما ينشفش قبل المسح. وخلي البخاخة قريبة من الإزاز عشان الرذاذ ما يطيرش على الحيطة والأثاث."
+      },
+      {
+        "title": "امسح بحركات منظمة",
+        "text": "امسح بفوطة مايكروفايبر بحركات أفقية أو على شكل حرف S من فوق لتحت، واضغط ضغط خفيف ثابت. اقلب الفوطة على وش نضيف كل ما تتوسخ، لأن الفوطة المتّسخة بترجع تنقل الوسخ للإزاز. لو بتستخدم مسّاحة، اسحبها من فوق لتحت بخطوط مستقيمة وامسح نصلها بفوطة بعد كل سحبة."
+      },
+      {
+        "title": "عالج البقع الصعبة لوحدها",
+        "text": "بقع الدهون وبصمات الإيد بتروح بفوطة مبلولة خل وتفركها بحركة دائرية خفيفة. آثار اللاصق والدهان بتتلين بمية دافية وصابون وبعدين تتقشّر بحافة بلاستيك براحة، وما تستخدمش شفرة معدن على إزاز عليه فيلم. بقع المية الجيرية الخفيفة بتتحسن بالخل، ولو فضلت بعد كذا مرة يبقى دي علامات قديمة في الإزاز نفسه."
+      },
+      {
+        "title": "نضّف الوش التاني بنفس الطريقة",
+        "text": "كرر نفس الخطوات على وش الإزاز التاني، ولو الشباك بيفتح لجوه استغل ده بدل ما تمد إيدك برّه. امسح وش باتجاه أفقي والوش التاني باتجاه رأسي، عشان لو ظهرت خطوط تعرف هي من أنهي وش. ما تطلعش برّه الشباك ولا تقف على العتبة عشان توصل لحتة بعيدة."
+      },
+      {
+        "title": "لمّع بفوطة ناشفة وبص من زاوية",
+        "text": "بعد المسح، عدّي بفوطة ناشفة نضيفة أو ورقة جرنال على الإزاز عشان تشيل أي رطوبة وخطوط فاضلة. بص على الإزاز من زاوية مائلة وعلى نور، لأن الخطوط بتبان من الجنب أكتر ما بتبان وانت واقف قدامه. أي حتة ملطخة عيد عليها بفوطة مندية خفيف وبعدين ناشفة."
+      },
+      {
+        "title": "ركّب كل حاجة ورتّب مكانك",
+        "text": "رجّع الستاير والحاجات اللي على العتبة بعد ما تتأكد إن العتبة ناشفة. اغسل الفوط اللي استخدمتها عشان تبقى جاهزة للمرة الجاية، لأن الفوط المتّسخة هتلطّخ الإزاز مهما كان المحلول كويس. وبص بصة أخيرة على الشباك من بعيد عشان تتأكد إن مفيش حتة فاتتك."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Pick the right time and clear the area",
+        "text": "Clean on a cloudy day or when the sun is not hitting the glass directly, because heat dries the solution before you wipe it and leaves streaks. Remove or pull back curtains, and clear the sill of plants and small items so they do not get wet or fall. Put an old towel on the sill and floor under the window to catch drips."
+      },
+      {
+        "title": "Prepare the cleaning solution",
+        "text": "The simplest solution is one cup of water and one cup of white vinegar in a spray bottle; it cuts grease and shines glass without leaving a film. If the glass is very dirty, use a bucket of warm water with a single drop of dish soap, because extra soap is what causes streaks and smearing. Test the solution on a small spot first if the glass has tint film or stickers."
+      },
+      {
+        "title": "Clean the frame and sill first",
+        "text": "Wipe the frame, sill, and track with a damp cloth or a vacuum brush nozzle before touching the glass. Dust in the corners turns to mud when wet and dirties the glass as you wipe. Use a small brush in sliding-window tracks, removing built-up dust with a dry cloth first, then a damp one."
+      },
+      {
+        "title": "Remove loose dust from the glass",
+        "text": "Go over the glass with a dry cloth or duster to remove dust and cobwebs before wetting it. This prevents rubbing grit into the glass and causing light scratches or smearing. If there are dried mud spots or bird droppings, wet them and let them soften for a minute instead of scraping them dry."
+      },
+      {
+        "title": "Spray the solution top to bottom",
+        "text": "Spray the solution over the glass from top to bottom so it covers the surface without flooding the frame. Do not spray a huge amount at once on a large window; work section by section so the solution does not dry before wiping. Keep the bottle close to the glass so mist does not drift onto walls and furniture."
+      },
+      {
+        "title": "Wipe in organized strokes",
+        "text": "Wipe with a microfiber cloth in horizontal strokes or an S pattern from top to bottom, with light steady pressure. Flip the cloth to a clean side whenever it gets dirty, because a dirty cloth puts grime back on the glass. If using a squeegee, pull it top to bottom in straight lines and wipe its blade with a cloth after each pull."
+      },
+      {
+        "title": "Treat stubborn spots separately",
+        "text": "Grease spots and fingerprints come off with a vinegar-dampened cloth rubbed in a gentle circular motion. Sticker and paint residue softens with warm soapy water, then peels off with a plastic edge gently; never use a metal blade on filmed glass. Light hard-water spots improve with vinegar, and if they remain after several tries they are old marks in the glass itself."
+      },
+      {
+        "title": "Clean the other side the same way",
+        "text": "Repeat the same steps on the other side of the glass, and if the window opens inward, use that instead of reaching outside. Wipe one side horizontally and the other vertically, so if streaks appear you know which side they are on. Never climb out of the window or stand on the sill to reach a far spot."
+      },
+      {
+        "title": "Polish with a dry cloth and check at an angle",
+        "text": "After wiping, go over the glass with a clean dry cloth or newspaper to remove remaining moisture and streaks. Look at the glass from a slanted angle in the light, because streaks show from the side more than from straight on. Redo any smeared spot with a lightly damp cloth, then a dry one."
+      },
+      {
+        "title": "Put everything back and tidy up",
+        "text": "Return curtains and sill items after making sure the sill is dry. Wash the cloths you used so they are ready next time, because dirty cloths smear glass no matter how good the solution is. Take a final look at the window from a distance to make sure no spot was missed."
+      }
+    ],
+    "stepImages": [
+      "steps/clean-windows-step1.jpg",
+      "steps/clean-windows-step2.jpg",
+      "steps/clean-windows-step3.jpg",
+      "steps/clean-windows-step4.jpg",
+      "steps/clean-windows-step5.jpg",
+      "steps/clean-windows-step6.jpg",
+      "steps/clean-windows-step7.jpg",
+      "steps/clean-windows-step8.jpg",
+      "steps/clean-windows-step9.jpg",
+      "steps/clean-windows-step10.jpg"
+    ],
+    "mistakesAr": [
+      "التنضيف والشمس ضاربة في الإزاز فالمحلول ينشف ويسيب خطوط.",
+      "استخدام صابون كتير أو منظف مركز زيادة فيعمل طبقة ملطخة.",
+      "مسح الإزاز قبل تنضيف الإطار فالتراب يتحول لطينة.",
+      "استخدام فوطة واحدة متّسخة طول الشغلانة.",
+      "حك البقع الناشفة بقوة فيتخدش الإزاز."
+    ],
+    "mistakesEn": [
+      "Cleaning while the sun hits the glass, so the solution dries and streaks.",
+      "Using too much soap or concentrated cleaner, leaving a smeared film.",
+      "Wiping the glass before cleaning the frame, turning dust into mud.",
+      "Using one dirty cloth for the whole job.",
+      "Scrubbing dried spots hard and scratching the glass."
+    ],
+    "faqAr": [
+      {
+        "q": "أنضّف الشبابيك كل قد إيه؟",
+        "a": "من برّه كل كام شهر حسب التراب والمطر، ومن جوّه أسرع لو فيه تدخين أو طبخ كتير أو أطفال بيحطوا إيديهم على الإزاز. التنضيف الخفيف المنتظم أسهل بكتير من تنضيفة تقيلة بعد سنة."
+      },
+      {
+        "q": "الخل آمن على كل أنواع الإزاز؟",
+        "a": "آمن على الإزاز العادي، لكن ابعده عن الإطارات الحجرية والرخام حوالين الشباك لأنه حمضي. ولو الإزاز عليه فيلم تظليل، استخدم مية وصابون خفيف بس واسأل عن تعليمات الفيلم."
+      },
+      {
+        "q": "إزاي أمنع الخطوط؟",
+        "a": "محلول خفيف، فوطة مايكروفايبر نضيفة، شغل بعيد عن الشمس المباشرة، وتلميع أخير بفوطة ناشفة. أغلب الخطوط سببها صابون زيادة أو فوطة متّسخة."
+      },
+      {
+        "q": "الشباك عالي ومش طايله، أعمل إيه؟",
+        "a": "استخدم مسّاحة بعصاية طويلة من الأرض، أو سلم ثابت وحد يسندك. ما تقفش على كرسي ولا تمد جسمك برّه الشباك، ولو الوصول خطر سيبه لمتخصص."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How often should I clean windows?",
+        "a": "Outside every few months depending on dust and rain, and inside more often if there is smoking, lots of cooking, or children touching the glass. Light regular cleaning is far easier than one heavy clean after a year."
+      },
+      {
+        "q": "Is vinegar safe on all glass?",
+        "a": "It is safe on ordinary glass, but keep it off stone frames and marble around the window because it is acidic. If the glass has tint film, use only water and mild soap and check the film instructions."
+      },
+      {
+        "q": "How do I prevent streaks?",
+        "a": "A light solution, a clean microfiber cloth, working away from direct sun, and a final dry polish. Most streaks come from too much soap or a dirty cloth."
+      },
+      {
+        "q": "The window is high and I cannot reach it, what now?",
+        "a": "Use a squeegee on a long pole from the ground, or a sturdy ladder with someone supporting you. Never stand on a chair or lean your body out of the window, and if reaching it is dangerous, leave it to a specialist."
+      }
+    ],
+    "tipsAr": "اشتغل شباك شباك وخلّصه من الإطار للتلميع قبل ما تنقل للي بعده، عشان ما تسيبش نص الشغل مبلول وينشف بخطوط. وحط أدوات التنضيف كلها في جردل واحد تتنقل بيه بين الأوض، ده بيوفّر رايح جاي كتير. ولو عندك شبابيك كتير، قسّمها على يومين بدل ما تتعب وتستعجل آخر شبابيك فتطلع ملطخة. ولو الشباك على شارع مترب، مسحة سريعة جافة للعتبة والمجرى كل أسبوع بتقلل التراب اللي بيتراكم على الإزاز وبتخلي التنضيفة الكاملة أخف وأسرع بكتير. وكمان صوّر الشباك قبل التنضيف وبعده أول مرة، هتشوف الفرق في النور والمنظر وهتتشجع تحافظ على العادة دي من غير ما تحس إنها شغلانة تقيلة عليك.",
+    "tipsEn": "Work window by window, finishing each from frame to polish before moving to the next, so nothing sits wet and dries streaky. Keep all cleaning tools in one bucket you carry between rooms; it saves many trips. If you have many windows, split them over two days instead of tiring and rushing the last ones into smears.",
+    "warningAr": "ما تقفش على عتبة الشباك ولا تمد جسمك برّه أبدًا، واستخدم سلم ثابت على أرض مستوية وحد قريب منك. ولو الإزاز مكسور أو مشروخ، ما تضغطش عليه وانت بتمسح وبدّله الأول. وخلي المنظفات بعيد عن عينك وإيد الأطفال.",
+    "warningEn": "Never stand on the window sill or lean your body outside, and use a sturdy ladder on level ground with someone nearby. If the glass is cracked or broken, do not press on it while wiping; replace it first. Keep cleaners away from your eyes and from children.",
+    "conclusionAr": "وقت صح بعيد عن الشمس، إطار يتنضف الأول، محلول خفيف، مسح منظم، وتلميع ناشف: كده شبابيكك ترجع تنوّر الأوضة والمنظر يبان نضيف من غير خطوط.",
+    "conclusionEn": "Right timing away from the sun, frame cleaned first, a light solution, organized wiping, and a dry polish: that brings your windows back to lighting the room with a clean, streak-free view.",
+    "image": "clean-windows.jpg"
+  },
+  {
+    "slug": "get-rid-of-bathroom-smell",
+    "titleAr": "إزاي تتخلص من ريحة الحمام",
+    "titleEn": "How to Get Rid of Bathroom Smell",
+    "introAr": "ريحة الحمام الكريهة نادرًا ما بتكون من حاجة واحدة؛ غالبًا هي خليط من بلاعة ريحتها طالعة، وفوط مبلولة ما نشفتش، وسلة زبالة مليانة، ورطوبة محبوسة من غير تهوية. المعطر لوحده بيغطي الريحة ساعة وبعدين ترجع، لأن المصدر لسه موجود.\n\nفي الدليل ده هتتعلم تدوّر على مصدر الريحة الحقيقي خطوة خطوة، وتنضّف الأماكن اللي الناس بتنساها، وتحافظ على الحمام من غير ريحة بعادة يومية بسيطة. الهدف مش ريحة معطر قوية، الهدف حمام نضيف ريحته محايدة ومريحة.",
+    "introEn": "Bathroom smell rarely comes from one thing; it is usually a mix of a smelly drain, wet towels that never dried, a full trash bin, and trapped humidity with no ventilation. Air freshener alone covers the smell for an hour and then it returns, because the source is still there.\n\nIn this guide you will learn to hunt down the real source of the smell step by step, clean the places people forget, and keep the bathroom odor-free with a simple daily habit. The goal is not a strong perfume smell; it is a clean bathroom that smells neutral and comfortable.",
+    "needsAr": [
+      "فرشة تواليت ومنظف حمام",
+      "بيكربونات صوديوم وخل أبيض",
+      "فوط مايكروفايبر وجوانتي",
+      "أكياس زبالة صغيرة للسلة",
+      "شفاط شغال أو شباك بيفتح",
+      "منظف بلاعات مناسب عند اللزوم"
+    ],
+    "needsEn": [
+      "A toilet brush and bathroom cleaner",
+      "Baking soda and white vinegar",
+      "Microfiber cloths and gloves",
+      "Small trash bags for the bin",
+      "A working exhaust fan or opening window",
+      "A suitable drain cleaner if needed"
+    ],
+    "stepsAr": [
+      {
+        "title": "حدّد مصدر الريحة قبل أي تنضيف",
+        "text": "ادخل الحمام وشم بهدوء: الريحة جاية من ناحية التواليت ولا البلاعة ولا السلة ولا الفوط؟ قرّب من كل مصدر محتمل لوحده عشان تعرف المتهم الحقيقي بدل ما تنضف عشوائي. ريحة المجاري القوية غالبًا من بلاعة أو سيفون، وريحة العفن من فوط أو ستارة دش رطبة، وريحة الزبالة واضحة من السلة."
+      },
+      {
+        "title": "فضّي السلة واغسلها",
+        "text": "فضّي سلة الحمام كل يومين بالكتير، خصوصًا لو فيها حفاضات أو مناديل أو بقايا أكل. اغسل السلة نفسها بمية وصابون ونشّفها قبل ما تحط كيس جديد، لأن الريحة بتسكن في جدران السلة مش في الكيس بس. وسلة بغطا بتفرق كتير في حبس الريحة بين كل تفريغ والتاني."
+      },
+      {
+        "title": "نضّف التواليت من جوّه وبرّه",
+        "text": "حط منظف في قاعدة التواليت وسيبه دقايق، وبعدين ادعك بالفرشة تحت الحافة وفي القاع. امسح القاعدة من برّه والغطا والمفصلات وقاعدة التواليت عند الأرض، لأن دي أماكن بتتجمع فيها روائح ومحدش بياخد باله. ولو فيه تسريب صغير حوالين القاعدة، صلّحه لأن المية الراكدة بتعمل ريحة عفن."
+      },
+      {
+        "title": "عالج ريحة البلاعة والسيفون",
+        "text": "صب مية سخنة في بلاعة الحوض والدش، وبعدين نص كوباية بيكربونات وبعدها كوباية خل وسيب الفوران يشتغل ربع ساعة واشطف بمية سخنة. شيل الشعر والرواسب من مصفاة البلاعة لأنها سبب رئيسي للريحة. ولو البلاعة نادرًا ما بتستخدم، صب فيها مية كل فترة عشان مصيدة المية ما تنشفش وتطلع ريحة المجاري."
+      },
+      {
+        "title": "اغسل الفوط ونشّفها صح",
+        "text": "الفوطة المبلولة المتكومة في ركن هي مصنع ريحة عفن. علّق كل فوطة مفرودة بعد الاستخدام عشان تنشف، واغسل فوط الحمام بانتظام بمية سخنة على قد ما القماش يستحمل. ولو الفوطة ريحتها فضلت بعد الغسيل، انقعها في مية وخل قبل غسلة تانية أو بدّلها."
+      },
+      {
+        "title": "نضّف ستارة الدش وحوائط الرطوبة",
+        "text": "ستارة الدش وسجادة الحمام بيحبسوا رطوبة وريحة. اغسل الستارة أو امسحها بمنظف وسيبها مفرودة تنشف بعد كل دش بدل ما تلزق في بعضها. وامسح أي عفن ظاهر على السيراميك والسيليكون بمنظف مناسب، ولو العفن منتشر وكبير يبقى فيه مشكلة رطوبة لازم تتحل من أصلها."
+      },
+      {
+        "title": "هوّي الحمام كل يوم",
+        "text": "شغّل الشفاط أثناء الدش وبعده بنص ساعة، أو افتح الشباك لو مفيش شفاط. التهوية بتطلع الرطوبة اللي هي غذاء العفن والريحة، وبتفرق أكتر من أي معطر. اتأكد إن الشفاط شغال فعلًا وبيسحب هوا، ونضّف غطاه من التراب كل فترة."
+      },
+      {
+        "title": "امسح الأسطح اللي بتلمسها الإيد",
+        "text": "الحنفية ومقبض السيفون وأوكر الباب ومفاتيح النور بتتجمع عليها أوساخ وروائح. امسحها بفوطة مندية بمنظف خفيف مرة في الأسبوع على الأقل. ونشّف حوالين الحوض بعد الاستخدام، لأن المية الراكدة حوالين الحنفية بتعمل ريحة ورواسب جيرية."
+      },
+      {
+        "title": "استخدم معطر طبيعي بعد التنضيف بس",
+        "text": "بعد ما المصدر يروح، حط طبق صغير بيكربونات في ركن الحمام عشان يمتص الروائح، أو استخدم معطر خفيف لو بتحب. المعطر قبل التنضيف بيخبي المشكلة وبيخلي الريحة أتقل. وبدّل البيكربونات كل شهر عشان تفضل شغالة."
+      },
+      {
+        "title": "اعمل عادة يومية صغيرة",
+        "text": "كل يوم: شد السيفون بعد كل استخدام، علّق الفوط مفرودة، وسيب باب الحمام موارب أو الشفاط شغال شوية. وكل أسبوع: فضّي السلة واغسلها، نضّف التواليت، وامسح الأسطح. العادة الصغيرة دي بتمنع الريحة من الأساس بدل مطاردتها كل مرة."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Find the source before any cleaning",
+        "text": "Walk in and smell calmly: is it coming from the toilet, the drain, the bin, or the towels? Get close to each possible source separately to find the real culprit instead of cleaning randomly. A strong sewage smell usually means a drain or trap, a musty smell means towels or a damp shower curtain, and a trash smell clearly comes from the bin."
+      },
+      {
+        "title": "Empty and wash the bin",
+        "text": "Empty the bathroom bin every two days at most, especially if it holds diapers, tissues, or food remains. Wash the bin itself with soap and water and dry it before putting a new bag, because smell lives in the bin walls, not only the bag. A lidded bin makes a big difference in containing odor between emptyings."
+      },
+      {
+        "title": "Clean the toilet inside and out",
+        "text": "Put cleaner in the bowl and leave it a few minutes, then scrub with the brush under the rim and at the bottom. Wipe the outside, the seat, hinges, and the base at the floor, because odors collect there unnoticed. If there is a small leak around the base, fix it, because standing water creates a musty smell."
+      },
+      {
+        "title": "Treat drain and trap smell",
+        "text": "Pour hot water into the sink and shower drains, then half a cup of baking soda followed by a cup of vinegar, let the fizz work for fifteen minutes, and rinse with hot water. Remove hair and residue from the drain strainer because they are a main cause of smell. If a drain is rarely used, pour water into it regularly so the water trap does not dry out and let sewage smell up."
+      },
+      {
+        "title": "Wash towels and dry them properly",
+        "text": "A wet towel bunched in a corner is a musty-smell factory. Hang each towel spread out after use so it dries, and wash bathroom towels regularly in water as hot as the fabric allows. If a towel still smells after washing, soak it in water and vinegar before another wash, or replace it."
+      },
+      {
+        "title": "Clean the shower curtain and damp walls",
+        "text": "The shower curtain and bath mat trap moisture and smell. Wash the curtain or wipe it with cleaner and leave it spread to dry after each shower instead of stuck together. Wipe any visible mold on tiles and silicone with a suitable cleaner, and if mold is widespread there is a moisture problem to fix at its root."
+      },
+      {
+        "title": "Ventilate the bathroom daily",
+        "text": "Run the exhaust fan during the shower and for half an hour after, or open the window if there is no fan. Ventilation removes the humidity that feeds mold and smell, and it matters more than any freshener. Make sure the fan actually works and pulls air, and clean its cover from dust regularly."
+      },
+      {
+        "title": "Wipe surfaces hands touch",
+        "text": "The faucet, flush handle, door handles, and light switches collect dirt and odors. Wipe them with a cloth dampened with mild cleaner at least once a week. Dry around the sink after use, because standing water around the faucet creates smell and limescale."
+      },
+      {
+        "title": "Use natural deodorizing only after cleaning",
+        "text": "After the source is gone, put a small dish of baking soda in a corner to absorb odors, or use a light freshener if you like. Freshener before cleaning hides the problem and makes the smell heavier. Replace the baking soda monthly so it keeps working."
+      },
+      {
+        "title": "Build a small daily habit",
+        "text": "Every day: flush after each use, hang towels spread out, and leave the door ajar or the fan running a while. Every week: empty and wash the bin, clean the toilet, and wipe surfaces. This small habit prevents smell at the root instead of chasing it each time."
+      }
+    ],
+    "stepImages": [
+      "steps/get-rid-of-bathroom-smell-step1.jpg",
+      "steps/get-rid-of-bathroom-smell-step2.jpg",
+      "steps/get-rid-of-bathroom-smell-step3.jpg",
+      "steps/get-rid-of-bathroom-smell-step4.jpg",
+      "steps/get-rid-of-bathroom-smell-step5.jpg",
+      "steps/get-rid-of-bathroom-smell-step6.jpg",
+      "steps/get-rid-of-bathroom-smell-step7.jpg",
+      "steps/get-rid-of-bathroom-smell-step8.jpg",
+      "steps/get-rid-of-bathroom-smell-step9.jpg",
+      "steps/get-rid-of-bathroom-smell-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تغطية الريحة بالمعطر من غير علاج مصدرها.",
+      "تسييب فوط مبلولة متكومة في الحمام.",
+      "تفريغ السلة من غير غسيلها نفسها.",
+      "نسيان بلاعة نادرًا ما بتستخدم فتنشف وتطلع ريحة مجاري.",
+      "قفل باب الحمام وشباكه على طول فالرطوبة تتحبس."
+    ],
+    "mistakesEn": [
+      "Covering smell with freshener without treating its source.",
+      "Leaving wet towels bunched up in the bathroom.",
+      "Emptying the bin without washing the bin itself.",
+      "Forgetting a rarely used drain until it dries and releases sewage smell.",
+      "Keeping the bathroom door and window always shut so humidity stays trapped."
+    ],
+    "faqAr": [
+      {
+        "q": "ريحة المجاري طالعة رغم التنضيف، ليه؟",
+        "a": "غالبًا مصيدة مية ناشفة في بلاعة قليلة الاستخدام، أو تسريب في وصلة، أو مشكلة في الصرف نفسه. جرّب تصب مية في كل البلاعات، ولو الريحة فضلت قوية أو رجعت بسرعة، هات سباك يشيك على الوصلات والتهوية."
+      },
+      {
+        "q": "البيكربونات والخل كفاية للبلاعة؟",
+        "a": "لريحة خفيفة ورواسب بسيطة أيوه، لكن انسداد حقيقي أو شعر متراكم محتاج تنضيف يدوي أو سباك. ما تخلطش منظفات كيميائية مختلفة مع بعض أبدًا."
+      },
+      {
+        "q": "إزاي أخلي الحمام ريحته حلوة على طول؟",
+        "a": "نضافة وتهوية وفوط ناشفة وسلة فاضية، وبعدين معطر خفيف أو بيكربونات. الريحة الحلوة الدائمة نتيجة عادة، مش منتج واحد."
+      },
+      {
+        "q": "العفن على السيليكون بيروح؟",
+        "a": "العفن السطحي بيتنضف بمنظف مناسب وفرشة، لكن لو السيليكون نفسه اسود من جوّه فالأفضل يتبدل. وحل الرطوبة بالتهوية عشان ما يرجعش."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Sewage smell remains despite cleaning, why?",
+        "a": "Usually a dried water trap in a rarely used drain, a leaking joint, or a problem in the drainage itself. Try pouring water into every drain, and if the smell stays strong or returns quickly, get a plumber to check joints and venting."
+      },
+      {
+        "q": "Are baking soda and vinegar enough for the drain?",
+        "a": "For light smell and simple residue yes, but a real blockage or built-up hair needs manual cleaning or a plumber. Never mix different chemical cleaners together."
+      },
+      {
+        "q": "How do I keep the bathroom smelling good always?",
+        "a": "Cleanliness, ventilation, dry towels, and an empty bin, then a light freshener or baking soda. A lasting good smell is the result of a habit, not one product."
+      },
+      {
+        "q": "Does mold on silicone come off?",
+        "a": "Surface mold cleans off with a suitable cleaner and brush, but if the silicone itself is black inside, it is better replaced. Fix the humidity with ventilation so it does not return."
+      }
+    ],
+    "tipsAr": "خلي أدوات تنضيف الحمام جوه الحمام نفسه في مكان مقفول بعيد عن الأطفال، عشان التنضيفة السريعة ما تتأجلش. وحط كيس زبالة احتياطي في قاع السلة تحت الكيس اللي شغال، فالتفريغ يبقى أسرع. ولو عندك ضيوف جايين، تهوية ربع ساعة وتنضيفة سريعة للتواليت والسلة بتفرق أكتر من معطر تقيل. ولو الحمام صغير وما فيهوش شباك، شفاط كويس بيفرق فرق ضخم في الريحة والرطوبة وبيستاهل تمنه. وخلي بالك إن ريحة الصرف القوية اللي بتظهر فجأة بعد مطر أو بعد فترة سفر طويلة غالبًا سببها مصيدة مية نشفت، وصب مية في كل البلاعات بيحلها في دقايق من غير أي منظفات ولا مجهود يذكر.",
+    "tipsEn": "Keep bathroom cleaning tools inside the bathroom itself in a closed place away from children, so a quick clean never gets postponed. Put a spare trash bag at the bottom of the bin under the working bag, making emptying faster. If guests are coming, fifteen minutes of ventilation and a quick toilet and bin clean matter more than heavy freshener.",
+    "warningAr": "ما تخلطش منظفات الحمام مع بعض، خصوصًا الكلور مع منظفات حمضية، لأن الخلط ممكن يطلع غازات خطيرة. وافتح الشباك أو شغل الشفاط وانت بتنضف، وخلي المنظفات بعيد عن الأطفال. ولو الريحة مصحوبة بتسريب مية أو عفن منتشر، صلّح السبب بدل التنضيف المتكرر.",
+    "warningEn": "Never mix bathroom cleaners together, especially bleach with acidic cleaners, because mixing can release dangerous gases. Open the window or run the fan while cleaning, and keep cleaners away from children. If the smell comes with a water leak or widespread mold, fix the cause instead of repeated cleaning.",
+    "conclusionAr": "دوّر على المصدر، نضّف التواليت والبلاعة والسلة والفوط، وهوّي كل يوم: كده ريحة الحمام تروح من أصلها ومترجعش.",
+    "conclusionEn": "Find the source, clean the toilet, drain, bin, and towels, and ventilate daily: that removes bathroom smell at its root so it does not return.",
+    "image": "get-rid-of-bathroom-smell.jpg"
+  },
+  {
+    "slug": "get-rid-of-cockroaches",
+    "titleAr": "إزاي تتخلص من الصراصير",
+    "titleEn": "How to Get Rid of Cockroaches",
+    "introAr": "ظهور صرصار واحد في المطبخ بالليل غالبًا معناه إن فيه غيره مستخبي، لأن الصراصير بتعيش في مجموعات وبتطلع تدور على أكل ومية وهي الدنيا ضلمة وهادية. هي مش بس منظر مقزز؛ ممكن تلوث الأكل والأسطح وهي ماشية عليها، وبتتكاثر بسرعة لو لقت أكل ومخبأ.\n\nالخلاص منها مش برشة مبيد واحدة، لكن بخطة: تقطع عنها الأكل والمية، وتسد مخابئها، وتستخدم طُعم أو مبيد صح، وتتابع لحد ما تختفي. في الدليل ده هتتعلم الخطوات بالترتيب وبأمان، خصوصًا لو عندك أطفال أو حيوانات في البيت.",
+    "introEn": "Seeing one cockroach in the kitchen at night usually means more are hiding, because cockroaches live in groups and come out looking for food and water when it is dark and quiet. They are not just disgusting to look at; they can contaminate food and surfaces as they walk over them, and they multiply fast if they find food and shelter.\n\nGetting rid of them is not one spray of insecticide, but a plan: cut off their food and water, seal their hiding places, use bait or insecticide correctly, and follow up until they disappear. In this guide you will learn the steps in order and safely, especially if you have children or pets at home.",
+    "needsAr": [
+      "علب محكمة الغلق للأكل الجاف",
+      "سيليكون أو معجون لسد الشقوق",
+      "طُعم صراصير جاهز أو مبيد مناسب للاستخدام المنزلي",
+      "مكنسة وفوط تنضيف وجوانتي",
+      "أكياس زبالة وسلة بغطا",
+      "كشاف لفحص الأماكن الضلمة"
+    ],
+    "needsEn": [
+      "Airtight containers for dry food",
+      "Silicone or filler to seal cracks",
+      "Ready cockroach bait or a suitable household insecticide",
+      "A vacuum, cleaning cloths, and gloves",
+      "Trash bags and a lidded bin",
+      "A flashlight to inspect dark places"
+    ],
+    "stepsAr": [
+      {
+        "title": "اعرف أماكن اختبائها الأول",
+        "text": "بالليل وبكشاف، بص تحت الحوض، وورا التلاجة والبوتاجاز، وجوه ضلف المطبخ، وحول مواسير الصرف. علامات وجودها: نقط سودا صغيرة شبه الفلفل، وقشر بيض بني صغير، وريحة غريبة في الضلف المقفولة. معرفة أماكنها بتخليك تحط الطُعم وتسد الشقوق في المكان الصح بدل التخمين."
+      },
+      {
+        "title": "اقطع عنها الأكل",
+        "text": "خزّن الدقيق والسكر والحبوب والمكرونة في علب محكمة بدل الأكياس المفتوحة، وامسح فتافيت الأكل من على الرخامة والأرض كل يوم. ما تسيبش أكل مكشوف بالليل، وغطي أكل الحيوانات أو شيله بعد ما ياكل. الصرصار يقدر يعيش على فتافيت صغيرة جدًا، فالنضافة اليومية هي أساس الخطة."
+      },
+      {
+        "title": "اقطع عنها المية",
+        "text": "صلّح أي حنفية بتنقط أو تسريب تحت الحوض، ونشّف الحوض وحواليه قبل النوم. الصراصير محتاجة مية أكتر ما محتاجة أكل، والرطوبة تحت الحوض وحوالين المواسير هي بيئتها المفضلة. وما تسيبش فوط مبلولة متكومة في المطبخ أو الحمام."
+      },
+      {
+        "title": "نضّف الدهون والأماكن المستخبية",
+        "text": "الدهون المتراكمة ورا البوتاجاز وتحت التلاجة وحول الشفاط أكل جاهز للصراصير. اسحب الأجهزة بحذر ونضّف وراها وتحتها، وامسح ضلف المطبخ من جوّه خصوصًا الأركان. وشيل الكراتين والورق المتراكم، لأن الصراصير بتحب تستخبى وتبيض في الكرتون."
+      },
+      {
+        "title": "سد الشقوق ومداخلها",
+        "text": "سد الشقوق حوالين المواسير والحوائط والوزرة بالسيليكون أو المعجون، وصلّح السلك الشبكي المقطوع في الشبابيك. الصرصار الصغير يقدر يدخل من شق رفيع جدًا، فكل سد بيقلل أماكن الاختباء والدخول. وبص على مدخل باب الشقة وحط عتبة أو سدادة لو فيه فراغ تحته."
+      },
+      {
+        "title": "فضّي الزبالة كل يوم",
+        "text": "سلة المطبخ المليانة بالليل وليمة مفتوحة. فضّيها كل يوم خصوصًا لو فيها بقايا أكل، واغسل السلة نفسها كل فترة، واستخدم سلة بغطا محكم. وما تسيبش أكياس زبالة مربوطة جوه الشقة لحد الصبح."
+      },
+      {
+        "title": "استخدم الطُعم صح",
+        "text": "طُعم الصراصير الجاهز غالبًا أنفع من الرش، لأن الصرصار بياكل منه ويرجع لمخبأه فيعدي غيره. حط الطُعم في أماكن الاختباء اللي لقيتها: تحت الحوض، ورا الأجهزة، وفي أركان الضلف، بعيد عن إيد الأطفال والحيوانات وعن الأكل. ما ترشش مبيد فوق الطُعم أو حواليه، لأن الرش بيبعد الصراصير عنه وبيبوظ الخطة."
+      },
+      {
+        "title": "لو هترش مبيد، رش بأمان",
+        "text": "اختار مبيد مخصص للاستخدام المنزلي واقرا التعليمات كلها قبل الاستخدام. رش في الشقوق والأركان وأماكن الاختباء مش في الهوا ولا على الأسطح اللي بيتحط عليها أكل، وطلّع الأطفال والحيوانات من الأوضة لحد ما ينشف ويتهوى المكان. وما تخلطش مبيدات مع بعض، وما ترشش قرب نار أو أكل مكشوف."
+      },
+      {
+        "title": "تابع وكرر على فترات",
+        "text": "الصراصير مش بتختفي في يوم؛ بيضها بيفقس على دفعات، فالمتابعة أسابيع جزء طبيعي من الخطة. راقب بالليل كل كام يوم، وبدّل الطُعم لما يخلص أو ينشف، وكمل نضافة وسد شقوق. لو العدد بيقل تدريجيًا يبقى انت ماشي صح، ولو ثابت أو بيزيد يبقى فيه مصدر أكل أو مخبأ لسه ما اتقفلش."
+      },
+      {
+        "title": "امتى تجيب متخصص؟",
+        "text": "لو الإصابة كبيرة، أو الصراصير في كل الأوض، أو رجعت بعد محاولات منتظمة، هات شركة مكافحة موثوقة. اسألهم عن المادة المستخدمة وأمانها على الأطفال والحيوانات ومدة خروجكم من الشقة. وفي العمارات، أحيانًا المصدر شقة مجاورة أو منور، فالمكافحة الجماعية أنفع من مجهود شقة واحدة."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Find their hiding places first",
+        "text": "At night with a flashlight, look under the sink, behind the fridge and stove, inside kitchen cabinets, and around drain pipes. Signs include tiny black specks like pepper, small brown egg cases, and a strange smell in closed cabinets. Knowing their places lets you put bait and seal cracks in the right spot instead of guessing."
+      },
+      {
+        "title": "Cut off their food",
+        "text": "Store flour, sugar, grains, and pasta in airtight containers instead of open bags, and wipe crumbs off counters and floors daily. Do not leave uncovered food at night, and cover pet food or remove it after eating. A cockroach can live on tiny crumbs, so daily cleanliness is the foundation of the plan."
+      },
+      {
+        "title": "Cut off their water",
+        "text": "Fix any dripping faucet or leak under the sink, and dry the sink and around it before bed. Cockroaches need water more than food, and the dampness under sinks and around pipes is their favorite environment. Do not leave wet cloths bunched up in the kitchen or bathroom."
+      },
+      {
+        "title": "Clean grease and hidden places",
+        "text": "Grease built up behind the stove, under the fridge, and around the hood is ready food for cockroaches. Carefully pull appliances out and clean behind and under them, and wipe inside kitchen cabinets, especially corners. Remove accumulated cardboard and paper, because cockroaches love to hide and lay eggs in cardboard."
+      },
+      {
+        "title": "Seal cracks and entry points",
+        "text": "Seal cracks around pipes, walls, and skirting with silicone or filler, and repair torn window screens. A small cockroach can enter through a very thin crack, so every seal reduces hiding and entry places. Check the apartment door entrance and add a threshold or seal if there is a gap under it."
+      },
+      {
+        "title": "Empty the trash daily",
+        "text": "A full kitchen bin at night is an open feast. Empty it daily, especially if it holds food remains, wash the bin itself regularly, and use a tightly lidded bin. Do not leave tied trash bags inside the apartment until morning."
+      },
+      {
+        "title": "Use bait correctly",
+        "text": "Ready cockroach bait is often more effective than spraying, because the cockroach eats it and returns to its hiding place, affecting others. Put bait in the hiding places you found: under the sink, behind appliances, and in cabinet corners, away from children, pets, and food. Do not spray insecticide over or around bait, because spraying repels cockroaches from it and ruins the plan."
+      },
+      {
+        "title": "If you spray insecticide, spray safely",
+        "text": "Choose an insecticide made for home use and read all instructions before use. Spray into cracks, corners, and hiding places, not into the air or on food surfaces, and keep children and pets out of the room until it dries and the place is ventilated. Never mix insecticides together, and never spray near fire or uncovered food."
+      },
+      {
+        "title": "Follow up and repeat over time",
+        "text": "Cockroaches do not disappear in a day; their eggs hatch in batches, so following up for weeks is a normal part of the plan. Check at night every few days, replace bait when it runs out or dries, and keep up cleaning and sealing. If numbers gradually fall you are on track; if they stay or rise, a food source or hiding place is still open."
+      },
+      {
+        "title": "When to bring a specialist",
+        "text": "If the infestation is large, cockroaches are in every room, or they returned after regular attempts, bring a trusted pest-control company. Ask about the substance used, its safety for children and pets, and how long you must leave the apartment. In apartment buildings the source is sometimes a neighboring flat or a shaft, so collective treatment works better than one flat alone."
+      }
+    ],
+    "stepImages": [
+      "steps/get-rid-of-cockroaches-step1.jpg",
+      "steps/get-rid-of-cockroaches-step2.jpg",
+      "steps/get-rid-of-cockroaches-step3.jpg",
+      "steps/get-rid-of-cockroaches-step4.jpg",
+      "steps/get-rid-of-cockroaches-step5.jpg",
+      "steps/get-rid-of-cockroaches-step6.jpg",
+      "steps/get-rid-of-cockroaches-step7.jpg",
+      "steps/get-rid-of-cockroaches-step8.jpg",
+      "steps/get-rid-of-cockroaches-step9.jpg",
+      "steps/get-rid-of-cockroaches-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الاعتماد على رشة مبيد واحدة وانتظار اختفاء فوري.",
+      "رش المبيد فوق الطُعم أو حواليه فيبوظ مفعوله.",
+      "تسييب أكل مكشوف وفتافيت وسلة مليانة بالليل.",
+      "تخزين الأكل الجاف في أكياس مفتوحة.",
+      "نسيان الكراتين والورق المتراكم كمخابئ."
+    ],
+    "mistakesEn": [
+      "Relying on one spray and expecting instant disappearance.",
+      "Spraying insecticide over or around bait, ruining its effect.",
+      "Leaving uncovered food, crumbs, and a full bin at night.",
+      "Storing dry food in open bags.",
+      "Forgetting accumulated cardboard and paper as hiding places."
+    ],
+    "faqAr": [
+      {
+        "q": "شفت صرصار واحد بس، ده معناه إصابة؟",
+        "a": "ممكن يكون دخل من برّه، لكن غالبًا فيه غيره مستخبي خصوصًا لو شفته بالنهار أو في المطبخ بالليل بانتظام. افحص أماكن الاختباء وابدأ خطوات النضافة والسد والطُعم بدري."
+      },
+      {
+        "q": "الطُعم ولا الرش أنفع؟",
+        "a": "الطُعم غالبًا أنفع على المدى الطويل لأنه بيوصل للمخبأ، والرش بيقتل اللي يلمسه بس وممكن يشتت الصراصير لأماكن تانية. الأهم من الاختيار هو قطع الأكل والمية وسد الشقوق."
+      },
+      {
+        "q": "المبيد آمن مع الأطفال؟",
+        "a": "استخدم منتج مخصص للبيوت واتبع التعليمات حرفيًا: بعيد عن الأطفال والأكل، وتهوية بعد الرش، وعدم دخول الأوضة لحد الجفاف. الطُعم المحطوط في أماكن مقفولة بعيدة عن الإيد خيار أأمن غالبًا."
+      },
+      {
+        "q": "ليه الصراصير رجعت بعد ما اختفت؟",
+        "a": "بيض فقس بعد العلاج، أو مصدر جديد: كرتونة جاية من برّه، أو شقة مجاورة، أو شق اتفتح. كمل متابعة وطُعم فترة بعد الاختفاء، وافحص أي كراتين داخلة البيت."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "I saw only one cockroach, does that mean infestation?",
+        "a": "It may have come from outside, but usually more are hiding, especially if you see it in daytime or regularly in the kitchen at night. Inspect hiding places and start cleaning, sealing, and baiting early."
+      },
+      {
+        "q": "Is bait or spray more effective?",
+        "a": "Bait is usually more effective long-term because it reaches the hiding place, while spray kills only what it touches and may scatter cockroaches elsewhere. More important than the choice is cutting food and water and sealing cracks."
+      },
+      {
+        "q": "Is insecticide safe with children?",
+        "a": "Use a product made for homes and follow instructions exactly: away from children and food, ventilate after spraying, and keep out of the room until dry. Bait placed in closed places out of reach is often a safer option."
+      },
+      {
+        "q": "Why did cockroaches return after disappearing?",
+        "a": "Eggs hatched after treatment, or a new source: a cardboard box from outside, a neighboring flat, or a reopened crack. Keep following up and baiting for a while after disappearance, and inspect any boxes entering the home."
+      }
+    ],
+    "tipsAr": "حط تذكير أسبوعي لتنضيفة سريعة تحت الحوض وورا البوتاجاز، لأن دي الأماكن اللي الإصابة بتبدأ منها في صمت. وافحص أكياس المشتريات والكراتين قبل ما تدخل المطبخ، خصوصًا كراتين الخضار والأجهزة. ولو ساكن في عمارة، اتفق مع الجيران على مكافحة في نفس الوقت لو المشكلة عامة، النتيجة بتفرق جدًا. ولو عندك أطفال صغيرين بياكلوا في كل حتة، مسحة سريعة تحت كراسي السفرة وحولها بعد كل أكلة بتقطع مصدر أكل مهم ما بناخدش بالنا منه. وكمان خلي أكل الحيوانات في علبة محكمة واغسل طبق المية بتاعهم كل يوم، لأن ركن الحيوانات ممكن يكون هو السبب الخفي لاستمرار الصراصير رغم نضافة المطبخ نفسه.",
+    "tipsEn": "Set a weekly reminder for a quick clean under the sink and behind the stove, because that is where infestation starts silently. Inspect shopping bags and boxes before they enter the kitchen, especially vegetable and appliance boxes. If you live in an apartment building, agree with neighbors on treatment at the same time if the problem is general; the result differs greatly.",
+    "warningAr": "خلي المبيدات والطُعم بعيد تمامًا عن الأطفال والحيوانات والأكل، واقرا تعليمات أي منتج قبل استخدامه وما تخلطش منتجات مع بعض. ولو حد بلع مبيد أو ظهرت عليه أعراض بعد الرش، اطلب مساعدة طبية فورًا وخد عبوة المنتج معاك. واغسل إيدك كويس بعد التعامل مع أي مبيد أو طُعم.",
+    "warningEn": "Keep insecticides and bait completely away from children, pets, and food, read any product instructions before use, and never mix products together. If someone swallows insecticide or shows symptoms after spraying, seek medical help immediately and take the product container with you. Wash your hands well after handling any insecticide or bait.",
+    "conclusionAr": "اقطع الأكل والمية، سد الشقوق، حط طُعم في مكانه الصح، وتابع بصبر: كده الصراصير تخسر بيتها وأكلها وتختفي من عندك.",
+    "conclusionEn": "Cut food and water, seal cracks, place bait in the right spot, and follow up patiently: that way cockroaches lose their home and food and disappear from your place.",
+    "image": "get-rid-of-cockroaches.jpg"
+  },
+  {
+    "slug": "get-rid-of-flies",
+    "titleAr": "إزاي تتخلص من الذباب",
+    "titleEn": "How to Get Rid of Flies",
+    "introAr": "الذباب في البيت مش بس إزعاج حوالين الأكل؛ الذبابة بتمشي على الزبالة وبقايا الأكل وبعدين على طبقك، فهي بتنقل أوساخ وجراثيم من مكان لمكان. وكل ما لقت أكل مكشوف وزبالة مفتوحة ومدخل سهل من شباك من غير سلك، زاد عددها بسرعة.\n\nالحل مش مطاردة كل ذبابة لوحدها، لكن تقفل عليها الأسباب: مداخل مقفولة بسلك، أكل متغطي، زبالة بتتفضى، ومصادر تكاثر بتتشال. في الدليل ده هتتعلم تخلص من الذباب اللي جوه وتقلل اللي جاي من برّه، بطرق بسيطة وآمنة حوالين الأكل والأطفال.",
+    "introEn": "Flies in the home are not just a nuisance around food; a fly walks on trash and food remains and then on your plate, carrying dirt and germs from place to place. The more it finds uncovered food, open trash, and an easy entry through an unscreened window, the faster its numbers grow.\n\nThe solution is not chasing each fly alone, but closing off the causes: entries screened, food covered, trash emptied, and breeding sources removed. In this guide you will learn to get rid of flies already inside and reduce those coming from outside, with simple safe methods around food and children.",
+    "needsAr": [
+      "سلك شبابيك سليم أو شريط إصلاح سلك",
+      "أغطية أكل أو ناموسية أكل صغيرة",
+      "سلة زبالة بغطا وأكياس",
+      "مصيدة ذباب جاهزة أو لاصق ذباب",
+      "منظف وفوط للمطبخ",
+      "مضرب ذباب للطوارئ"
+    ],
+    "needsEn": [
+      "Intact window screens or screen repair tape",
+      "Food covers or a small food net",
+      "A lidded trash bin and bags",
+      "A ready fly trap or fly sticky strip",
+      "Cleaner and cloths for the kitchen",
+      "A fly swatter for emergencies"
+    ],
+    "stepsAr": [
+      {
+        "title": "اقفل المداخل بالسلك",
+        "text": "أول خط دفاع هو سلك الشبابيك والبلكونة؛ صلّح أي قطع فيه ولو بشريط إصلاح مؤقت. الذباب بيدخل كمان من فراغ تحت باب الشقة، فسد الفراغ بعتبة أو سدادة. وعود نفسك تقفل الباب وراك بسرعة، خصوصًا وانت داخل بأكياس مشتريات."
+      },
+      {
+        "title": "غطّي الأكل على طول",
+        "text": "ما تسيبش أكل مكشوف على الرخامة أو السفرة، وغطيه بغطا أو ناموسية أكل، ورجع البواقي للتلاجة بسرعة. الفاكهة الناضجة جدًا برّه التلاجة بتجذب ذباب الفاكهة الصغير، فحطها في التلاجة أو استخدمها بسرعة. وامسح أي عصير أو أكل مسكوب فورًا، لأن البقعة الحلوة الصغيرة وليمة للذباب."
+      },
+      {
+        "title": "فضّي الزبالة واغسل السلة",
+        "text": "سلة المطبخ هي أكبر مغناطيس للذباب، خصوصًا لو فيها بقايا لحمة أو فاكهة. فضّيها كل يوم واربط الكيس كويس، واغسل السلة نفسها كل فترة عشان الريحة ما تسكنش فيها. واستخدم سلة بغطا بيقفل كويس، وما تسيبش أكياس زبالة مفتوحة في البلكونة."
+      },
+      {
+        "title": "دوّر على مصدر التكاثر",
+        "text": "لو الذباب صغير وحوالين الحوض، غالبًا مصدره بلاعة فيها رواسب أو فاكهة بايظة أو قماشة مبلولة متسابة. نضّف بلاعة الحوض من الرواسب وصب فيها مية سخنة، وارمي أي فاكهة أو خضار بايظ. وشيل أكل الحيوانات اللي فضل مكشوف، ونضّف مكان صندوق فضلات القطط لو عندك."
+      },
+      {
+        "title": "نضّف المطبخ آخر اليوم",
+        "text": "قبل النوم، امسح الرخامة والبوتاجاز، واغسل الأطباق أو حطها في الحوض بمية وصابون، وكنس فتافيت الأرض. الذباب اللي بيلاقي مطبخ نضيف بالليل مش هيلاقي سبب يقعد ويتكاثر. ونشّف الحوض وحواليه، لأن الرطوبة مع بقايا الأكل بيئة مثالية لذباب صغير."
+      },
+      {
+        "title": "استخدم المصايد في مكانها الصح",
+        "text": "المصيدة الجاهزة أو اللاصق بيشتغلوا أحسن قرب مصدر الذباب لكن بعيد عن الأكل وأسطح التحضير. حط المصيدة قرب الشباك أو السلة مش فوق السفرة، لأنها بتجذب الذباب ليها. وبدّل اللاصق لما يمتلئ أو يفقد لزوجته، وخليه بعيد عن إيد الأطفال والشعر والهدوم."
+      },
+      {
+        "title": "اعمل مصيدة بسيطة في البيت",
+        "text": "لذباب الفاكهة الصغير: حط في كوباية شوية خل تفاح ونقطة صابون أطباق وغطيها ببلاستيك مثقوب ثقوب صغيرة. الذباب بيدخل ورا ريحة الخل وبيقع في السائل. حطها قرب الفاكهة أو الحوض كام يوم لحد ما العدد يقل، وبعدين ارميها واعمل واحدة جديدة لو لزم."
+      },
+      {
+        "title": "اتخلص من اللي جوه بهدوء",
+        "text": "الذباب اللي جوه فعلًا ممكن يطلع بفتح شباك وطفي نور الأوضة وتوجيهه ناحية النور، أو بمضرب ذباب. ما ترشش مبيد حوالين أكل مكشوف أو أطباق، ولو استخدمت رش للذباب اعمله بعيد عن المطبخ واتبع التعليمات وهوّي المكان. المطاردة العشوائية بالمبيد فوق السفرة أسوأ من الذبابة نفسها."
+      },
+      {
+        "title": "قلل الجذب من برّه البيت",
+        "text": "لو عندك بلكونة أو جنينة، شيل بقايا الأكل والفضلات بسرعة وما تسيبش مية راكدة في أطباق الزرع. الزبالة برّه الباب لازم تكون في كيس مربوط وسلة بغطا. وكل ما محيط البيت أنضف، قل الذباب اللي بيحاول يدخل أصلًا."
+      },
+      {
+        "title": "تابع أسبوع وقيّم",
+        "text": "بعد أسبوع من قفل المداخل وتغطية الأكل وتفريغ الزبالة، المفروض العدد يقل جدًا. لو لسه كتير، راجع المصادر: بلاعة، فاكهة بايظة مستخبية، سلك مقطوع، أو زبالة جار قريبة. استمرار الذباب بكثافة رغم كل ده ممكن يشير لمصدر صرف أو زبالة خارجي محتاج يتحل مع الجيران أو الحي."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Close entries with screens",
+        "text": "The first line of defense is window and balcony screens; repair any tear, even with temporary repair tape. Flies also enter through the gap under the apartment door, so seal it with a threshold or door seal. Get used to closing the door quickly behind you, especially when carrying shopping bags."
+      },
+      {
+        "title": "Cover food always",
+        "text": "Never leave food uncovered on the counter or table; cover it with a lid or food net, and return leftovers to the fridge quickly. Very ripe fruit outside the fridge attracts small fruit flies, so refrigerate it or use it quickly. Wipe any spilled juice or food immediately, because a small sweet spot is a feast for flies."
+      },
+      {
+        "title": "Empty trash and wash the bin",
+        "text": "The kitchen bin is the biggest fly magnet, especially with meat or fruit remains. Empty it daily and tie the bag well, and wash the bin itself regularly so smell does not live in it. Use a bin with a well-closing lid, and do not leave open trash bags on the balcony."
+      },
+      {
+        "title": "Hunt the breeding source",
+        "text": "If flies are small and around the sink, the source is usually a drain with residue, spoiled fruit, or a wet cloth left aside. Clean the sink drain of residue and pour hot water into it, and throw away any spoiled fruit or vegetables. Remove pet food left uncovered, and clean the cat litter area if you have one."
+      },
+      {
+        "title": "Clean the kitchen at day's end",
+        "text": "Before bed, wipe the counter and stove, wash dishes or leave them in soapy water, and sweep floor crumbs. Flies finding a clean kitchen at night have no reason to stay and breed. Dry the sink and around it, because moisture with food residue is ideal for small flies."
+      },
+      {
+        "title": "Use traps in the right place",
+        "text": "Ready traps and sticky strips work best near the fly source but away from food and preparation surfaces. Put the trap near the window or bin, not over the table, because it attracts flies to it. Replace the sticky strip when full or no longer sticky, and keep it away from children, hair, and clothes."
+      },
+      {
+        "title": "Make a simple trap at home",
+        "text": "For small fruit flies: put some apple cider vinegar and a drop of dish soap in a cup and cover it with plastic pierced with small holes. Flies enter after the vinegar smell and fall into the liquid. Place it near fruit or the sink for a few days until numbers fall, then throw it away and make a new one if needed."
+      },
+      {
+        "title": "Remove indoor flies calmly",
+        "text": "Flies already inside can be let out by opening a window, turning off the room light, and guiding them toward the light, or with a fly swatter. Never spray insecticide around uncovered food or dishes, and if you use fly spray, do it away from the kitchen, follow instructions, and ventilate. Random spraying over the table is worse than the fly itself."
+      },
+      {
+        "title": "Reduce attraction outside the home",
+        "text": "If you have a balcony or garden, remove food remains and waste quickly and do not leave standing water in plant saucers. Trash outside the door must be in a tied bag and lidded bin. The cleaner the home surroundings, the fewer flies try to enter at all."
+      },
+      {
+        "title": "Follow up for a week and evaluate",
+        "text": "After a week of closing entries, covering food, and emptying trash, numbers should fall greatly. If still many, review sources: a drain, hidden spoiled fruit, a torn screen, or nearby neighbor trash. Persistent heavy flies despite all this may point to an external drainage or trash source to solve with neighbors or the district."
+      }
+    ],
+    "stepImages": [
+      "steps/get-rid-of-flies-step1.jpg",
+      "steps/get-rid-of-flies-step2.jpg",
+      "steps/get-rid-of-flies-step3.jpg",
+      "steps/get-rid-of-flies-step4.jpg",
+      "steps/get-rid-of-flies-step5.jpg",
+      "steps/get-rid-of-flies-step6.jpg",
+      "steps/get-rid-of-flies-step7.jpg",
+      "steps/get-rid-of-flies-step8.jpg",
+      "steps/get-rid-of-flies-step9.jpg",
+      "steps/get-rid-of-flies-step10.jpg"
+    ],
+    "mistakesAr": [
+      "رش المبيد فوق أكل مكشوف أو أطباق.",
+      "تسييب فاكهة ناضجة وزبالة مفتوحة طول اليوم.",
+      "تعليق لاصق الذباب فوق السفرة فيجذب الذباب للأكل.",
+      "إهمال سلك شباك مقطوع واعتباره تفصيلة صغيرة.",
+      "تنضيف الذباب الظاهر ونسيان مصدر التكاثر في البلاعة."
+    ],
+    "mistakesEn": [
+      "Spraying insecticide over uncovered food or dishes.",
+      "Leaving ripe fruit and open trash all day.",
+      "Hanging a fly strip over the table, attracting flies to food.",
+      "Ignoring a torn window screen as a small detail.",
+      "Cleaning visible flies and forgetting the breeding source in the drain."
+    ],
+    "faqAr": [
+      {
+        "q": "ذباب صغير حوالين الحوض، ده إيه؟",
+        "a": "غالبًا ذباب فاكهة أو ذباب بلاعات بييجي من رواسب عضوية في البلاعة أو فاكهة بايظة. نضّف البلاعة والرواسب، وشيل الفاكهة البايظة، وحط مصيدة خل التفاح كام يوم."
+      },
+      {
+        "q": "المبيد الرش حل كويس؟",
+        "a": "بيقتل اللي موجود لحظتها لكنه ما بيمنعش اللي جاي، وخطر حوالين الأكل لو استخدم غلط. اقفل المداخل وشيل المصادر الأول، وخلي الرش آخر حل وبعيد عن المطبخ."
+      },
+      {
+        "q": "إزاي أمنع الذباب وأنا بطبخ والشباك مفتوح؟",
+        "a": "سلك سليم على الشباك هو الحل الأساسي، مع تغطية الأكل الجاهز وتفريغ بقايا التقشير في كيس صغير على طول. ولو مفيش سلك، مروحة موجهة ناحية الشباك بتضعف دخول الذباب."
+      },
+      {
+        "q": "الذباب بيزيد في الصيف بس، طبيعي؟",
+        "a": "أيوه، الحرارة بتسرع تكاثره ونشاطه، فإجراءات السلك والنضافة والزبالة أهم في الصيف. ابدأها من أول الموسم قبل ما العدد يكبر."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Small flies around the sink, what are they?",
+        "a": "Usually fruit flies or drain flies from organic residue in the drain or spoiled fruit. Clean the drain and residue, remove spoiled fruit, and place an apple-vinegar trap for a few days."
+      },
+      {
+        "q": "Is insecticide spray a good solution?",
+        "a": "It kills what is present at that moment but does not stop what is coming, and it is risky around food if used wrongly. Close entries and remove sources first, and keep spray as a last resort away from the kitchen."
+      },
+      {
+        "q": "How do I stop flies while cooking with the window open?",
+        "a": "An intact screen is the main solution, with covering ready food and putting peelings straight into a small bag. If there is no screen, a fan aimed at the window weakens fly entry."
+      },
+      {
+        "q": "Flies increase only in summer, is that normal?",
+        "a": "Yes, heat speeds their breeding and activity, so screen, cleanliness, and trash measures matter most in summer. Start them at the beginning of the season before numbers grow."
+      }
+    ],
+    "tipsAr": "خلي غطا أكل خفيف دايمًا على السفرة، هتستخدمه من غير تفكير كل مرة. وحط كيس صغير لبقايا التقشير وانت بتطبخ واربطه وارميه في نفس اليوم بدل ما يبات في السلة. وافحص سلك الشبابيك مع بداية كل صيف وصلّح القطع الصغير قبل ما يبقى باب مفتوح للذباب. ولو بتاكل في البلكونة في الصيف، غطي الأكل بين كل لقمة والتانية وخلي كيس صغير لبقايا الأكل جنبك يتربط ويترمي على طول بعد الأكلة. وكمان فوط المطبخ المبلولة المتسابة على الحوض بتجذب ذباب صغير، فاعصرها وعلّقها تنشف وبدّلها بانتظام عشان ما تبقاش مصدر جذب وريحة في نفس الوقت.",
+    "tipsEn": "Keep a light food cover always on the table; you will use it without thinking each time. Put a small bag for peelings while cooking, tie it, and throw it the same day instead of leaving it overnight in the bin. Inspect window screens at the start of each summer and repair a small tear before it becomes an open door for flies.",
+    "warningAr": "ما ترشش مبيد قرب أكل أو أطباق أو أطفال، واقرا تعليمات أي منتج وخليه بعيد عن متناول الأطفال. والمصايد اللاصقة تتحط بعيد عن الأكل والشعر والهدوم. ولو استخدمت رش في أوضة، هوّيها كويس قبل ما ترجع تستخدمها.",
+    "warningEn": "Never spray insecticide near food, dishes, or children, read any product instructions, and keep it out of children's reach. Sticky traps go away from food, hair, and clothes. If you spray in a room, ventilate it well before using it again.",
+    "conclusionAr": "سلك سليم، أكل متغطي، زبالة بتتفضى، ومصدر تكاثر يتشال: كده الذباب يخسر مدخله وأكله ويقل لحد ما يختفي.",
+    "conclusionEn": "Intact screens, covered food, emptied trash, and a removed breeding source: that way flies lose their entry and food and dwindle until they disappear.",
+    "image": "get-rid-of-flies.jpg"
   }
 ]
