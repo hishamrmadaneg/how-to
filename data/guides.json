@@ -16392,5 +16392,725 @@
     "conclusionAr": "سلك سليم، أكل متغطي، زبالة بتتفضى، ومصدر تكاثر يتشال: كده الذباب يخسر مدخله وأكله ويقل لحد ما يختفي.",
     "conclusionEn": "Intact screens, covered food, emptied trash, and a removed breeding source: that way flies lose their entry and food and dwindle until they disappear.",
     "image": "get-rid-of-flies.jpg"
+  },
+  {
+    "slug": "get-rid-of-mice",
+    "titleAr": "إزاي تتخلص من الفئران",
+    "titleEn": "How to Get Rid of Mice",
+    "introAr": "وجود فأر في البيت نادراً ما بيكون صدفة، لأن الفئران بتدور على أكل سهل ومية ومكان دافي وضلمة تستخبى فيه. فضلات صغيرة جنب الحيطة، أو كيس رز مقضوم، أو خربشة بالليل ورا الثلاجة، كلها علامات إن المشكلة أكبر من فأر تايه. وكل ما سيبتها أكتر استقرت واتكاثرت ولوثت الأكل وقضمت الكراتين والأسلاك.\n\nالخطة هنا من تلات محاور بتكمل بعض: سد المداخل اللي بيدخلوا منها، وشيل الأكل والمية وأماكن الاختباء، واصطياد اللي موجودين بالمصايد في الأماكن الصح. ناس كتير تركز على المصيدة بس وتستغرب رجوع الفئران، والسبب إن الباب لسه مفتوح والمائدة لسه جاهزة.\n\nمتحكمش من أول يومين، لأن الفئران حذرة وبتتجنب أي حاجة جديدة في الأول. التزم أسبوعين على الأقل وراقب العلامات وهي بتقل: فضلات أقل، ولا قضم جديد، ولا أصوات بالليل.",
+    "introEn": "A mouse in the house is rarely just passing through. Mice look for easy food, water, and a warm, dark hiding place. Small droppings along a wall, a gnawed rice bag, or scratching behind the fridge at night mean the problem is bigger than one lost mouse. Left alone, they settle, multiply, contaminate food, and gnaw cardboard and wires.\n\nThe plan has three parts: seal the entry points, remove food, water, and hiding places, and trap the mice already inside where they travel. Traps alone fail when the door stays open and the table stays set.\n\nDo not judge results after two days; mice avoid anything new at first. Follow the steps for at least two weeks and watch the signs fade.",
+    "needsAr": [
+      "سلك صوف معدني أو شبك معدني ضيق لسد الفتحات",
+      "مصايد فئران قابلة لإعادة الاستخدام أو مصايد حية",
+      "جوانتي مطاطي سميك للتعامل مع المصايد والفضلات",
+      "مطهر منزلي أو محلول كلور مخفف للتنضيف",
+      "علب محكمة الغلق لحفظ الأكل والحبوب",
+      "أكياس زبالة سميكة بتتقفل كويس",
+      "كشاف صغير لفحص الزوايا الضلمة وورا الأجهزة",
+      "مادة سد أو شريط عازل للشقوق وتحت الأبواب"
+    ],
+    "needsEn": [
+      "Steel wool or narrow metal mesh for sealing gaps",
+      "Reusable mouse traps or live-catch traps",
+      "Thick rubber gloves for traps and droppings",
+      "Household disinfectant or diluted bleach solution",
+      "Sealed containers for food and grains",
+      "Thick trash bags that close tightly",
+      "A small flashlight for dark corners and behind appliances",
+      "Sealant or a door sweep for cracks and door gaps"
+    ],
+    "stepsAr": [
+      {
+        "text": "امشِ بالكشاف في المطبخ والمخزن وورا الثلاجة والبوتاجاز وتحت الحوض، ودور على فضلات صغيرة سودا شبه حبة الرز وآثار قضم على أكياس الأكل والكراتين. اسمع بالليل لأصوات الخربشة، ولاحظ أي ريحة نفاذة في الأماكن المقفولة. حدد أماكن العلامات الجديدة، لأن دي الطرق اللي هتحط عليها المصايد بعدين.",
+        "title": "اتأكد من علامات وجود فئران"
+      },
+      {
+        "text": "الفأر يعدي من فتحة صغيرة جداً، فافحص حوالين مواسير المية والصرف وفتحات التكييف وشقوق الحيطة والفراغ تحت الأبواب. املا الفتحات حوالين المواسير بسلك صوف معدني أو شبك معدني، لأن الفئران بتقضم الفوم والخشب لكنها بتتجنب المعدن. دي أهم خطوة على المدى الطويل، لأنك لو اصطدت اللي جوه وسيبت المدخل مفتوح هيدخل غيرهم.",
+        "title": "سد الفتحات والمداخل"
+      },
+      {
+        "text": "انقل الرز والدقيق والحبوب وأكل الحيوانات من الأكياس المفتوحة لعلب محكمة الغلق، لأن الكيس الخفيف مش حماية قدام أسنان الفأر. نضف الفتافيت من تحت الأجهزة وحوالين سلة الزبالة، واقفل الزبالة بغطا محكم وفضيها بانتظام. صلح أي تنقيط ونشف المية تحت الحوض، ومتسيبش طبق مية الحيوان الأليف مليان طول الليل.",
+        "title": "شيل الأكل والمية المكشوفة"
+      },
+      {
+        "text": "الفئران بتحب الكركبة: كراتين على الأرض وأكياس قديمة وأثاث لازق في الحيطة. ارفع الكراتين على أرفف، وتخلص من الفاضي منها والجرائد القديمة، وبعد الأثاث والأجهزة عن الحيطة مسافة بسيطة عشان تنضف وتفحص وراها. كل ما قللت الأماكن الضلمة الهادية، صعبت عليها الاستقرار والتعشيش عندك.",
+        "title": "فضّي أماكن الاختباء"
+      },
+      {
+        "text": "المصيدة التقليدية السريعة هي الأرخص والأكثر فاعلية غالباً، بشرط تتحط صح وتتفحص كل يوم. المصيدة الحية مناسبة لو مش عاوز تقتل الفأر، لكن لازم تطلقه بعيد جداً عن البيت وإلا هيرجع. الإلكترونية أغلى وتنفع لو مش عاوز تتعامل مع الفأر مباشرة. تجنب اللاصقة لأنها قاسية وبيعاني فيها الفأر ساعات طويلة.",
+        "title": "اختار نوع المصيدة المناسب"
+      },
+      {
+        "text": "الفئران بتتحرك لازقة في الحيطة وورا الأجهزة، مش في نص الأوضة، فحط المصيدة ملاصقة للحيطة وطرف الطُعم ناحيتها. ركز على أماكن الفضلات والقضم: ورا الثلاجة وتحت الحوض وجنب باب المخزن وحوالين المواسير. حط أكتر من مصيدة في المنطقة الواحدة، وبعيد عن إيد الأطفال والحيوانات الأليفة، ومتغيرش مكانها كل يوم.",
+        "title": "حط المصايد جنب الحيطة"
+      },
+      {
+        "text": "حط كمية صغيرة جداً من طُعم لزق ريحته قوية زي زبدة فول سوداني أو قطعة جبنة صغيرة، لأن الكمية الكبيرة بتخلي الفأر ياكل ويهرب من غير ما يفعل المصيدة. الطُعم اللزق بيجبره يشد المصيدة وهو بيحاول ياكله. لو بياكل الطُعم ويمشي، قلل الكمية وثبته كويس وجرب نوع تاني، وجدد الطُعم لو نشف.",
+        "title": "استخدم طُعم صغير وفعّال"
+      },
+      {
+        "text": "عدي على المصايد مرة على الأقل كل يوم، والأفضل الصبح بدري، لأن ترك فأر ميت أو محبوس بيسبب ريحة وبيجذب حشرات وبيخوف باقي الفئران. البس الجوانتي وحط الفأر الميت في كيس سميك مقفول وارميه في الزبالة الخارجية، وطهر المصيدة قبل إعادة استخدامها. استمر أسبوع على الأقل بعد آخر فأر تتمسك.",
+        "title": "افحص المصايد كل يوم"
+      },
+      {
+        "text": "متكنسش الفضلات ناشفة ومتستخدمش المكنسة عليها، لأن ده بينشر الغبار الملوث في الهوا. هوّي المكان الأول، والبس الجوانتي، وبلل الفضلات بمطهر أو محلول كلور مخفف وسيبه دقايق، وبعدين امسح بمناديل تترمي في كيس مقفول. طهر السطح مرة تانية واغسل إيدك بالمية والصابون حتى لو كنت لابس جوانتي.",
+        "title": "نضّف الفضلات بأمان"
+      },
+      {
+        "text": "حافظ على نفس النظام بعد اختفاء العلامات: أكل في علب محكمة وزبالة مقفولة وفتحات مسدودة وفحص سريع كل فترة ورا الأجهزة. راجع الشقوق كل كام شهر، وانتبه خصوصاً مع دخول الشتا. كلم متخصص لو العلامات مستمرة رغم أسابيع من الشغل الصح، أو المشكلة في سقف أو حيطة مجوفة، أو لقيت أسلاك مقضومة لأن دي مخاطرة حريق.",
+        "title": "امنع رجوعها واعرف إمتى تكلم متخصص"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "Check the kitchen, storage areas, behind the fridge and stove, and under the sink with a flashlight. Look for small dark droppings like grains of rice and gnaw marks on food bags and cardboard. Listen for scratching at night. Mark the freshest signs, because those routes are where your traps will go.",
+        "title": "Confirm the signs of mice"
+      },
+      {
+        "text": "A mouse squeezes through very small openings, so check around pipes, air-conditioning openings, wall cracks, and gaps under doors. Pack gaps around pipes with steel wool or metal mesh; mice gnaw foam and wood but avoid metal. Trap the mice inside yet leave an entrance open, and others will move in.",
+        "title": "Seal holes and entry points"
+      },
+      {
+        "text": "Move rice, flour, grains, and pet food from open bags into sealed containers; a thin bag is no protection against mouse teeth. Clean crumbs under appliances and around the trash bin, keep the bin covered, and empty it regularly. Fix drips and do not leave pet water out all night.",
+        "title": "Remove exposed food and water"
+      },
+      {
+        "text": "Mice love clutter: boxes on the floor, old bags, and furniture against a wall. Raise boxes onto shelves, throw out empty cartons and old newspapers, and pull furniture and appliances slightly from the wall to clean and inspect behind them. Fewer dark, quiet corners mean fewer nesting spots.",
+        "title": "Clear hiding places"
+      },
+      {
+        "text": "The classic snap trap is usually cheapest and most effective if placed correctly and checked daily. A live-catch trap works if you release the mouse far from home, or it will return. Electronic traps cost more and avoid direct contact. Avoid glue traps; they are cruel and cause hours of suffering.",
+        "title": "Choose the right trap type"
+      },
+      {
+        "text": "Mice travel pressed against walls and behind appliances, not across open rooms. Set each trap flush against the wall, bait end facing it, where you found droppings or gnawing: behind the fridge, under the sink, near pipes. Use several traps, keep them from children and pets, and do not move them daily.",
+        "title": "Place traps along walls"
+      },
+      {
+        "text": "Use a tiny amount of sticky, strong-smelling bait such as peanut butter or a small piece of cheese. Too much lets the mouse eat and escape without triggering the trap; sticky bait makes it pull at the mechanism. If bait disappears, use less, fix it firmly, and try another type.",
+        "title": "Use a small effective bait"
+      },
+      {
+        "text": "Check traps at least once a day, ideally early morning. A dead or trapped mouse left behind smells, attracts insects, and warns others away. Wear gloves, seal it in a thick bag for the outside trash, and disinfect the trap before reuse. Keep trapping a week after the last catch.",
+        "title": "Check traps daily"
+      },
+      {
+        "text": "Never sweep or vacuum dry droppings; that spreads contaminated dust into the air. Air out the area, wear gloves, soak droppings with disinfectant or diluted bleach for a few minutes, then wipe them into a sealed bag. Disinfect the surface again and wash your hands with soap and water.",
+        "title": "Clean droppings safely"
+      },
+      {
+        "text": "Keep the system after signs disappear: sealed food, covered trash, sealed gaps, and occasional checks behind appliances. Recheck cracks every few months, especially before winter. Call a professional if signs persist after weeks of correct work, mice are inside walls or ceilings, or wires are gnawed, which is a fire risk.",
+        "title": "Prevent their return and know when to call a professional"
+      }
+    ],
+    "stepImages": [
+      "steps/get-rid-of-mice-step1.jpg",
+      "steps/get-rid-of-mice-step2.jpg",
+      "steps/get-rid-of-mice-step3.jpg",
+      "steps/get-rid-of-mice-step4.jpg",
+      "steps/get-rid-of-mice-step5.jpg",
+      "steps/get-rid-of-mice-step6.jpg",
+      "steps/get-rid-of-mice-step7.jpg",
+      "steps/get-rid-of-mice-step8.jpg",
+      "steps/get-rid-of-mice-step9.jpg",
+      "steps/get-rid-of-mice-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الاعتماد على مصيدة واحدة، مع إن فأر واحد غالباً معناه وجود غيره.",
+      "حط المصيدة في نص الأوضة بعيد عن الحيطة اللي الفئران بتمشي جنبها.",
+      "استخدام طُعم كتير فياكل الفأر ويهرب من غير ما يفعل المصيدة.",
+      "سد الفتحات بالفوم أو الكرتون، وهي مواد بتتقضم بسهولة.",
+      "ترك الأكل في أكياس مفتوحة والزبالة من غير غطا."
+    ],
+    "mistakesEn": [
+      "Relying on one trap, even though one mouse usually means more.",
+      "Placing traps mid-room, away from the walls mice travel along.",
+      "Using too much bait, so the mouse eats and escapes safely.",
+      "Sealing gaps with foam or cardboard that mice gnaw through.",
+      "Leaving food in open bags and trash uncovered."
+    ],
+    "faqAr": [
+      {
+        "a": "غالباً هتلاحظ قلة العلامات خلال أسبوع لأسبوعين لو سدّيت المداخل وشلت الأكل المكشوف وحطيت مصايد كفاية في الأماكن الصح. لو بعد تلات أسابيع لسه فيه فضلات جديدة، راجع الفتحات أو كلم متخصص.",
+        "q": "الفئران بتختفي بعد قد إيه من بدء المصايد؟"
+      },
+      {
+        "a": "القطة النشيطة ممكن تقلل نشاطها، لكنها مش حل مضمون، والروائح زي النعناع تأثيرها مؤقت وضعيف غالباً. الأساس هو سد المداخل وشيل الأكل والمصايد، وأي حاجة تانية مساعدة إضافية بس.",
+        "q": "هل القطط أو الروائح القوية بتطرد الفئران؟"
+      },
+      {
+        "a": "البس جوانتي وحطه في كيس سميك واقفله كويس، وحطه جوه كيس تاني لو أمكن، وارميه في الزبالة الخارجية. طهر المكان اللي كان فيه واغسل إيدك بالمية والصابون.",
+        "q": "لقيت فأر ميت، أتخلص منه إزاي؟"
+      },
+      {
+        "a": "لما يعدي أسبوع على الأقل من غير فضلات أو قضم جديد ولا أصوات بالليل والمصايد فاضية. وحتى بعدها افحص كل فترة، لأن الوقاية أسهل من علاج مشكلة جديدة.",
+        "q": "إمتى أعرف إن المشكلة خلصت فعلاً؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long until the mice are gone?",
+        "a": "Usually signs fade within one to two weeks if you seal entries, remove exposed food, and set enough traps in the right places. Fresh droppings after three weeks mean missed openings or a need for a professional."
+      },
+      {
+        "q": "Do cats or strong smells keep mice away?",
+        "a": "An active cat may reduce activity, but neither cats nor scents like mint are reliable alone. Sealing, removing food, and trapping are what work."
+      },
+      {
+        "q": "I found a dead mouse. How do I dispose of it?",
+        "a": "Wear gloves, seal it in a thick bag inside a second bag if possible, and use the outside trash. Disinfect the spot and wash your hands."
+      },
+      {
+        "q": "How do I know the problem is really over?",
+        "a": "A week with no fresh droppings or gnawing, no night sounds, and empty traps. Keep checking occasionally; prevention beats a new infestation."
+      }
+    ],
+    "tipsAr": "اشتغل على البيت كله مرة واحدة مش أوضة أوضة، لأن الفئران هتنتقل للمكان اللي سيبته. لو المصايد مش بتمسك رغم وجود علامات، غير نوع الطُعم أو حرك المصيدة مسافة صغيرة على نفس الحيطة. وخليك صبور أول أيام، فالفأر ممكن يلف حوالين المصيدة الجديدة ليلة أو اتنين قبل ما يقرب. سجل فين لقيت فضلات جديدة وإمتى، والخريطة البسيطة دي هتوصلك لطريقهم والمدخل المفتوح.",
+    "tipsEn": "Treat the whole home at once, not room by room, or mice move to the area you left. If traps fail despite clear signs, change the bait or shift the trap slightly along the same wall. Be patient; a mouse may circle a new trap for a night or two. Note where fresh droppings appear to find their route and any open entrance.",
+    "warningAr": "سم الفئران خطر جداً على الأطفال والحيوانات الأليفة، فلو استخدمته لازم يكون بعيد تماماً عن إيديهم في أماكن مقفولة، والأفضل تتجنبه جوه البيت وتكتفي بالمصايد وسد المداخل، لأن الفأر المسموم ممكن يموت في مكان مخفي ويعمل ريحة أكبر. المصايد اللاصقة قاسية وغير مفضلة. وعند تنضيف الفضلات: هوّي المكان، والبس جوانتي، وبللها بمطهر ومتكنسش ناشف عشان الغبار. ولو حسيت بتعب أو أعراض، روح لدكتور وبلغه باللي حصل.",
+    "warningEn": "Mouse poison is very dangerous for children and pets. Keep it completely out of reach in closed places, or better, avoid it indoors and rely on traps and sealing; a poisoned mouse can die hidden and cause a worse smell. Glue traps are cruel and not recommended. When cleaning droppings, air out the area, wear gloves, soak them with disinfectant, and never sweep dry because of dust. If you feel unwell, see a doctor and explain what happened.",
+    "conclusionAr": "التخلص من الفئران مش محتاج منتجات سحرية، محتاج خطة كاملة ومتابعة هادية: سد المداخل، وشيل الأكل والمية وأماكن الاختباء، وحط مصايد كفاية جنب الحيطة وافحصها كل يوم. اعمل التلاتة مع بعض واصبر أسبوعين، والعلامات هتختفي، وبالمحافظة على نفس النظام مش هترجع المشكلة تاني.",
+    "conclusionEn": "Getting rid of mice needs no magic products, just a complete plan: seal entry points, remove food, water, and hiding places, and set enough traps along walls, checking them daily. Stay patient for two weeks, keep the system in place, and the problem should not return.",
+    "image": "get-rid-of-mice.jpg"
+  },
+  {
+    "slug": "fix-broken-chair",
+    "titleAr": "إزاي تصلّح كرسي مكسور",
+    "titleEn": "How to Fix a Broken Chair",
+    "introAr": "الكرسي المكسور مش لازم يترمي على طول، خصوصًا لو الخشب نفسه لسه سليم والكسر في وصلة أو رجل أو مسند. أغلب الكراسي بتضعف مع الوقت لأن الغراء بينشف، أو المسامير بتفك، أو الخشب بيتحرك من كتر القعدة والميل لورا، وده بيخلي الكرسي يزيّق ويهتز قبل ما يتكسر فعلًا. لو لحقت المشكلة بدري وصلّحتها صح، الكرسي ممكن يرجع ثابت ويعيش معاك سنين تانية.\n\nفي الدليل ده هتمشي خطوة بخطوة من أول تحديد نوع الكسر لحد اختبار الثبات بعد التصليح. الفكرة الأساسية بسيطة: نضّف مكان الوصلة كويس، جرّب التركيب قبل الغراء، اثبت القطع بالمشابك وسيب الغراء ينشف على راحته، وبعدين قوّي الوصلة لو محتاجة. متستعجلش في أي مرحلة، لأن أغلب التصليحات اللي بتفشل سببها الاستعجال أو تركيب القطع على غراء قديم ووسخ.",
+    "introEn": "A broken chair does not always need to be thrown away, especially if the wood is still sound and the damage is in a joint, a leg, or the backrest. Chairs usually weaken because glue dries out, screws work loose, or the wood moves after years of sitting and leaning back, causing creaks and wobbling before anything actually breaks.\n\nThis guide takes you from identifying the damage to testing the repair. Clean the joint well, test the fit before gluing, clamp the pieces while the glue dries fully, then reinforce if needed. Do not rush: most failed repairs come from hurrying or gluing over old, dirty glue.",
+    "needsAr": [
+      "غراء خشب أبيض أو أصفر مخصص للنجارة",
+      "مشابك أو قماطة لثبيت القطع أثناء النشفان",
+      "مفك مناسب لنوع المسامير الموجودة في الكرسي",
+      "مسامير خشب جديدة بأطوال مختلفة",
+      "صنفرة خشنة وناعمة لتنضيف وتشطيب السطح",
+      "معجون خشب بلون قريب من لون الكرسي",
+      "شاكوش مطاطي وقطعة قماش نضيفة",
+      "مثقاب صغير وزوايا معدنية عند الحاجة للتقوية"
+    ],
+    "needsEn": [
+      "Wood glue for carpentry",
+      "Clamps or a strap clamp",
+      "A screwdriver matching the chair screws",
+      "New wood screws in a few lengths",
+      "Coarse and fine sandpaper",
+      "Wood filler close to the chair color",
+      "A rubber mallet and clean cloth",
+      "A small drill and metal brackets if needed"
+    ],
+    "stepsAr": [
+      {
+        "text": "حرّك الكرسي بهدوء من كل ناحية ولاحظ مكان الاهتزاز بالظبط: هل هو في رجل، ولا في المسند، ولا في وصلة القاعدة؟ بص كمان على أي شقوق في الخشب نفسه، لأن الوصلة المفكوكة بتتصلح بالغراء، لكن الخشب المشقق محتاج تقوية إضافية. صوّر الكرسي قبل ما تفك أي حاجة عشان تفتكر مكان كل قطعة وقت التركيب.",
+        "title": "حدد نوع الكسر"
+      },
+      {
+        "text": "اشتغل على سطح مستوٍ وثابت، وافرش قماشة أو كرتون تحت الكرسي عشان تحمي الأرضية من الغراء والصنفرة. جهّز كل الأدوات جنبك قبل ما تبدأ، لأنك بعد ما تحط الغراء مش هيبقى عندك وقت تدور على مشبك أو مفك. لو الكرسي تقيل أو كبير، اطلب من حد يساعدك في مسكه وتثبيته.",
+        "title": "جهّز الأدوات ومكان الشغل"
+      },
+      {
+        "text": "فك المسامير أو القطعة المفكوكة بحرص، واستخدم الشاكوش المطاطي بخبطات خفيفة لو القطعة محشورة. شيل الغراء القديم الناشف من مكان الوصلة بسكينة معجون أو صنفرة خشنة لحد ما توصل لخشب نضيف. الخطوة دي مهمة جدًا، لأن الغراء الجديد مش بيمسك كويس على سطح مغطى بغراء قديم وتراب.",
+        "title": "فك الجزء التالف ونضّف الغراء القديم"
+      },
+      {
+        "text": "ركّب القطع في مكانها من غير غراء الأول وشوف هل بتدخل بسهولة وبتقفل على بعضها من غير فراغات كبيرة. لو الوصلة واسعة والقطعة بتتحرك جواها، ممكن تلف شريط رفيع من الخشب أو تستخدم حشو خشب رقيق عشان تملأ الفراغ. التجربة الجافة دي بتوفر عليك مفاجآت بعد ما الغراء يتحط ويبدأ ينشف.",
+        "title": "جرّب التركيب من غير غراء"
+      },
+      {
+        "text": "حط طبقة متساوية من غراء الخشب على سطحي الوصلة، من غير ما تزود لدرجة إنه يسيل بره بكميات كبيرة. ركّب القطع واضغطها في مكانها، وامسح أي غراء زيادة يطلع بره بقطعة قماش مبلولة على طول. اتأكد إن القطع في وضعها الصحيح ومستوية مع باقي الكرسي قبل ما تثبتها بالمشابك.",
+        "title": "حط الغراء وركّب"
+      },
+      {
+        "text": "ركّب المشابك على الوصلة واضغط بدرجة كافية تقفل الفراغ، لكن من غير قوة زايدة ممكن تشقق الخشب أو تعصر كل الغراء لبره. حط قطعة خشب أو قماش تحت فك المشبك عشان ما يعلّمش على سطح الكرسي. سيب الكرسي في مكان هادي لحد ما الغراء ينشف تمامًا حسب تعليمات العبوة، ومتحرّكوش أو تقعد عليه قبل كده.",
+        "title": "اثبت القطع بمشابك وسيبها تنشف"
+      },
+      {
+        "text": "لو الوصلة بتشيل حمل كبير، زي وصلات الرجلين بالقاعدة، قوّيها بمسمار خشب يعدي من قطعة للتانية بعد ما تعمل ثقب تجريبي صغير بالمثقاب. الثقب التجريبي بيمنع الخشب من الشق خصوصًا لو قريب من الطرف. في الأماكن المخفية تحت القاعدة ممكن تستخدم زاوية معدنية صغيرة، واتأكد إن المسامير مش أطول من سمك الخشب فتطلع من الناحية التانية.",
+        "title": "قوّي الوصلة بمسامير أو زوايا"
+      },
+      {
+        "text": "لو الرجل مشققة بالطول، افتح الشق بحرص بسيط، وحط غراء جواه، وبعدين اضغطه بالمشابك لحد ما يقفل وينشف. لو الرجل مكسورة قطعتين، الصق القطعتين الأول واثبتهما كويس، وبعد النشفان ممكن تقويها بمسمار طويل أو دعامة خشبية من ناحية مش باينة. لو الكسر في مكان بيتحمل وزن مباشر والخشب متفتت، التصليح المنزلي ممكن ما يكونش آمن.",
+        "title": "عالج رجل مكسورة أو مشققة"
+      },
+      {
+        "text": "بعد ما الغراء ينشف تمامًا، املأ أي فراغات أو ثقوب مسامير بمعجون خشب، وسيبه ينشف حسب التعليمات. صنفر المكان بصنفرة ناعمة بحركات خفيفة مع اتجاه ألياف الخشب لحد ما السطح يبقى مستوي. امسح التراب، وبعدين ادهن أو ورنش الجزء المصلح بلون قريب من باقي الكرسي لو حابب الشكل يبقى متناسق.",
+        "title": "صنفر واملأ الفراغات وشطّب"
+      },
+      {
+        "text": "حط الكرسي على أرض مستوية واضغط عليه بإيدك من كذا ناحية، ولاحظ أي حركة أو صوت تزييق. بعدين اقعد عليه بحرص ووزنك موزع، من غير ما تميل لورا أو تهتز، وزود الحمل بالتدريج لو حسيت إنه ثابت. لو لسه فيه اهتزاز، حدد مكانه وارجع قوّي الوصلة الضعيفة بدل ما تستخدم الكرسي وهو مش آمن.",
+        "title": "اختبر الثبات بالتدريج"
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Identify the type of damage",
+        "text": "Move the chair gently from each side and find exactly where it wobbles: a leg, the backrest, or a joint under the seat. Check for cracks in the wood too, because a loose joint needs glue, while split wood needs extra reinforcement. Photograph the chair before taking it apart so you remember where each piece belongs."
+      },
+      {
+        "title": "Prepare tools and workspace",
+        "text": "Work on a flat, stable surface, with a cloth or cardboard underneath to protect the floor from glue and dust. Get every tool ready before starting, because once glue is on there is no time to hunt for a clamp. If the chair is heavy, ask someone to help hold it steady."
+      },
+      {
+        "title": "Take apart and clean old glue",
+        "text": "Remove screws or the loose piece carefully, tapping lightly with a rubber mallet if a part is stuck. Scrape old dried glue from the joint with a putty knife or coarse sandpaper until you reach clean wood. New glue will not bond well to old glue and dust, so do not skip this."
+      },
+      {
+        "title": "Dry-fit the pieces first",
+        "text": "Assemble the pieces without glue and check they fit easily and close without large gaps. If a joint is loose, add a thin wood strip or shim to fill the space. This dry test prevents surprises once the glue starts to set."
+      },
+      {
+        "title": "Apply glue and reassemble",
+        "text": "Spread an even layer of wood glue on both joint surfaces, without using so much that it squeezes out everywhere. Press the pieces into place and wipe extra glue away at once with a damp cloth. Check the alignment with the rest of the chair before clamping."
+      },
+      {
+        "title": "Clamp and let it dry",
+        "text": "Clamp the joint firmly enough to close the gap, but not so hard that you crack the wood or squeeze out all the glue. Pad the clamp jaws with wood or cloth to avoid marks. Leave the chair undisturbed until the glue is fully dry as the bottle directs."
+      },
+      {
+        "title": "Reinforce with screws or brackets",
+        "text": "For load-bearing joints, such as legs meeting the seat frame, add a wood screw from one piece into the other after drilling a small pilot hole. The pilot hole prevents splitting, especially near an edge. Hidden areas under the seat can take a small metal bracket; check screw length first."
+      },
+      {
+        "title": "Repair a broken or split leg",
+        "text": "For a leg split along its length, open the crack slightly, work glue inside, then clamp it closed until dry. If the leg is in two pieces, glue and clamp them first, then reinforce with a long screw or hidden wooden support. Crumbling wood in a load-bearing spot may not be safe to repair."
+      },
+      {
+        "title": "Sand, fill gaps, and finish",
+        "text": "When the glue is fully dry, fill gaps and screw holes with wood filler and let it dry as directed. Sand lightly with fine sandpaper along the grain until the surface is level. Wipe off dust, then paint or varnish the repair to match the chair if you wish."
+      },
+      {
+        "title": "Test stability gradually",
+        "text": "Place the chair on a level floor and press it by hand from several directions, watching for movement or creaks. Then sit carefully with your weight centered, without leaning back, and add load gradually if it feels solid. If it still wobbles, reinforce the weak joint instead of using it."
+      }
+    ],
+    "stepImages": [
+      "steps/fix-broken-chair-step1.jpg",
+      "steps/fix-broken-chair-step2.jpg",
+      "steps/fix-broken-chair-step3.jpg",
+      "steps/fix-broken-chair-step4.jpg",
+      "steps/fix-broken-chair-step5.jpg",
+      "steps/fix-broken-chair-step6.jpg",
+      "steps/fix-broken-chair-step7.jpg",
+      "steps/fix-broken-chair-step8.jpg",
+      "steps/fix-broken-chair-step9.jpg",
+      "steps/fix-broken-chair-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تحط غراء جديد على غراء قديم ووسخ، فالوصلة تفك تاني بعد فترة قصيرة.",
+      "تستعجل وتقعد على الكرسي قبل ما الغراء ينشف تمامًا، فالوصلة تتحرك وتضعف.",
+      "تشد المشابك بقوة زيادة فتشقق الخشب أو تعصر الغراء كله لبره الوصلة.",
+      "تركّب مسامير من غير ثقب تجريبي، خصوصًا قرب طرف الخشب، فيتشق مكانه.",
+      "تعالج الاهتزاز من مكان واحد وتسيب باقي الوصلات المفكوكة من غير فحص."
+    ],
+    "mistakesEn": [
+      "Gluing over old, dirty glue, so the joint loosens again soon.",
+      "Sitting on the chair before the glue is fully dry.",
+      "Clamping too hard and cracking the wood or squeezing out the glue.",
+      "Driving screws without a pilot hole near a wood edge.",
+      "Fixing one wobble and leaving other loose joints unchecked."
+    ],
+    "faqAr": [
+      {
+        "a": "التزييق غالبًا علامة إن وصلة بدأت تفك أو مسمار ارتخى. شد المسامير الأول، ولو الصوت استمر فك الوصلة الضعيفة ونضّفها والصقها من جديد قبل ما الاهتزاز يكبر ويكسر الخشب.",
+        "q": "الكرسي بيزيّق بس مش مكسور، أعمل إيه؟"
+      },
+      {
+        "a": "المشابك مهمة لأنها بتضغط القطع على بعضها أثناء النشفان وبتخلي الوصلة أقوى. لو ما عندكش مشابك، ممكن تستخدم حزام قماش قوي أو شريط لاصق عريض ملفوف بإحكام كحل مؤقت، لكن النتيجة بالمشابك أفضل.",
+        "q": "ينفع أصلّح الكرسي بالغراء بس من غير مشابك؟"
+      },
+      {
+        "a": "التزم بالوقت المكتوب على عبوة الغراء، وسيب الكرسي من غير استخدام لحد ما ينشف تمامًا حتى لو شكله من بره ناشف. الاستعجال في النقطة دي من أكتر أسباب فشل التصليح.",
+        "q": "أسيب الغراء ينشف قد إيه قبل الاستخدام؟"
+      },
+      {
+        "a": "لو الخشب متفتت أو فيه سوس منتشر أو كذا رجل مكسورة في أماكن حاملة، التصليح ممكن يكلف وقت وخامات من غير ما يرجع آمن. في الحالة دي الأفضل تستبدل الكرسي أو تعرضه على نجار يقيّم حالته.",
+        "q": "إمتى التصليح ما يستاهلش وأشتري كرسي جديد؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "My chair creaks but is not broken. What should I do?",
+        "a": "Creaking usually means a loosening joint or screw. Tighten the screws first; if it continues, take the weak joint apart, clean it, and glue it again before the wobble breaks the wood."
+      },
+      {
+        "q": "Can I fix it with glue only, without clamps?",
+        "a": "Clamps press the pieces together while glue dries, making a stronger joint. A tight fabric strap or wide tape can substitute temporarily, but clamps give a better result."
+      },
+      {
+        "q": "How long should the glue dry before use?",
+        "a": "Follow the time on the glue bottle and keep the chair out of use until fully dry, even if the surface looks dry. Rushing this step often ruins repairs."
+      },
+      {
+        "q": "When is a chair not worth repairing?",
+        "a": "If wood is crumbling, infested, or several legs are broken in load-bearing places, repair may never make it safe. Replace it, or ask a carpenter to assess it."
+      }
+    ],
+    "tipsAr": "افحص باقي وصلات الكرسي وانت بتصلّح، لأن الوصلة اللي فكت غالبًا مش لوحدها، وشد أي مسامير مرتخية في نفس الوقت. بعد التصليح، تجنب الميل بالكرسي على رجلين أو سحبه على الأرض وهو محمّل، وحط لبادات تحت الرجلين لو الأرضية خشنة، فالعادات البسيطة دي بتطوّل عمر الكرسي وبتقلل الاهتزاز والتزييق مع الوقت.",
+    "tipsEn": "Check the other joints while repairing, because a loose joint is rarely alone, and tighten loose screws at the same time. Afterwards, avoid leaning back on two legs or dragging the chair while occupied, and add felt pads under the legs on rough floors. These habits reduce wobbling and creaking over time.",
+    "warningAr": "متختبرش الكرسي بوزنك كله مرة واحدة بعد التصليح، وجرّب الثبات بالتدريج زي ما هو مشروح في آخر خطوة. احذر الأدوات الحادة والكهربائية زي المثقاب، وثبّت القطعة كويس قبل الشغل عليها. ولو الكرسي هيشيل طفل أو شخص تقيل والكسر في جزء حامل أساسي زي رجل أو قاعدة، الأفضل توديه لنجار متخصص بدل التصليح المنزلي.",
+    "warningEn": "Do not test the chair with your full weight at once; check stability gradually as in the last step. Be careful with sharp and power tools, and secure pieces before drilling. If the chair will hold a child or a heavy person and a main load-bearing part is broken, take it to a specialist carpenter.",
+    "conclusionAr": "تصليح كرسي مكسور شغلانة بسيطة لو مشيت بهدوء: حدد الكسر، نضّف الوصلة، جرّب التركيب، الصق واثبت بالمشابك، وقوّي واختبر بالتدريج. بكده ترجع الكرسي ثابت وآمن وتوفر تمن كرسي جديد.",
+    "conclusionEn": "Work calmly: identify the damage, clean the joint, dry-fit, glue and clamp, then reinforce and test gradually. The chair should become solid and safe again, saving the cost of a new one.",
+    "image": "fix-broken-chair.jpg"
+  },
+  {
+    "slug": "paint-a-wall",
+    "titleAr": "إزاي تدهن حيطة",
+    "titleEn": "How to Paint a Wall",
+    "introAr": "دهان حيطة واحدة ممكن يغيّر شكل الأوضة كلها من غير ما تحتاج تجديد كبير أو مصاريف كتير. الفرق الحقيقي مش في اللون بس، لكن في التحضير: حيطة نضيفة ومتصلّحة ومدهونة بهدوء هتطلع ناعمة ومتساوية، وحيطة مستعجلة هتبان فيها كل عيوبها بعد ما تنشف.\n\nفي الدليل ده هنمشي خطوة بخطوة من اختيار الدهان وحساب الكمية لحد الوش التاني والتنضيف. اشتغل على مهلك، ومتستعجلش بين الوشوش، لأن أغلب مشاكل الدهان بتيجي من الاستعجال مش من صعوبة الشغل نفسه.\n\nقبل ما تبدأ، حدّد هتدهن حيطة واحدة ولا الأوضة كلها، وخد لونك على عيّنة صغيرة الأول لو متردد. اللون على الحيطة بيبان مختلف عن العلبة حسب الإضاءة، فجرّب واصبر عليه ينشف قبل ما تقرر.",
+    "introEn": "Painting a single wall can change the whole feel of a room without a big renovation or a large budget. The real difference is not only the colour, but the preparation: a clean, repaired wall painted calmly looks smooth and even, while a rushed wall shows every flaw once it dries.\n\nIn this guide we walk step by step from choosing the paint and estimating the quantity to the second coat and cleanup. Work calmly and do not rush between coats, because most painting problems come from hurry, not difficulty.\n\nBefore starting, decide whether you are painting one wall or the whole room, and test the colour on a small patch if unsure. Colour looks different on a wall than in the tin depending on light, so let the patch dry before deciding.",
+    "needsAr": [
+      "دهان حيطة باللون واللمعة اللي اخترتهم",
+      "رولة دهان مع عصاية تطويل لو الحيطة عالية",
+      "فرشة دهان متوسطة للحواف والزوايا",
+      "صينية دهان أو جردل صغير شبكي",
+      "شريط لاصق خاص بالدهان للحواف",
+      "معجون ترميم وسكينة معجون",
+      "صنفرة ناعمة ومتوسطة وقطعة قماش نضيفة",
+      "غطا بلاستيك أو جرايد قديمة وسلّم ثابت"
+    ],
+    "needsEn": [
+      "Wall paint in your chosen colour and finish",
+      "A paint roller with an extension pole for high walls",
+      "A medium paint brush for edges and corners",
+      "A paint tray or a small bucket with a grid",
+      "Painter's tape for clean edges",
+      "Wall filler and a filling knife",
+      "Fine and medium sandpaper and a clean cloth",
+      "Plastic sheeting or old newspapers and a stable ladder"
+    ],
+    "stepsAr": [
+      {
+        "text": "للحوائط الداخلية غالبًا الدهان المائي أسهل في الشغل والتنضيف وريحته أخف. اللمعة المطفي بتخفي عيوب الحيطة لكنها بتتوسخ أسرع، واللمعة النص لامعة أسهل في الغسيل ومناسبة للمطابخ والأماكن اللي بتتلمس كتير. لو الحيطة فيها عيوب واضحة، اختار مطفي أو ربع لمعة عشان متبرزش كل خدش.",
+        "title": "اختار نوع الدهان ولمعته"
+      },
+      {
+        "text": "قيس طول الحيطة في ارتفاعها عشان تجيب مساحتها بالمتر المربع، واطرح مساحة الشبابيك والأبواب الكبيرة لو موجودة. اقسم المساحة على رقم التغطية المكتوب على علبة الدهان، واضرب الناتج في عدد الوشوش اللي هتعملها، وغالبًا وشين. زوّد هامش صغير للهدر واللمسات الأخيرة، واحتفظ بباقي بسيط لأي ترميم بعدين.",
+        "title": "احسب الكمية اللي تحتاجها"
+      },
+      {
+        "text": "شيل أو ابعد الأثاث عن الحيطة على قد ما تقدر، وانزع اللوحات والمسامير وأغطية المفاتيح لو تعرف تركّبها تاني بأمان. افرش غطا بلاستيك أو جرايد على الأرض ولزّق أطرافه عشان ميتزحلقش وانت شغال. غطّي أي أثاث قريب، لأن نقط الدهان الصغيرة بتطير أبعد مما تتخيل.",
+        "title": "فضّي المكان وغطّي الأرض والأثاث"
+      },
+      {
+        "text": "امسح الحيطة بقطعة قماش جافة أو فرشة ناعمة عشان تشيل التراب وخيوط العنكبوت من الزوايا. لو فيه بقع دهون أو بصمات، اغسلها بمية دافية ونقطة منظف خفيف، وبعدين امسح بمية نضيفة وسيب الحيطة تنشف تمامًا. الدهان على تراب أو دهون بيقشّر بسرعة وبيبان مبقّع بعد النشفان.",
+        "title": "نضّف الحيطة من التراب والدهون"
+      },
+      {
+        "text": "وسّع الشق الرفيع سنة بسيطة بطرف سكينة المعجون عشان المعجون يمسك جواه، وشيل أي دهان مقشّر حوالين الثقوب. حط المعجون بضغط ثابت وامسح الزيادة، وسيب طبقة أعلى من الحيطة بحاجة بسيطة لأن المعجون بيهبط وهو بينشف. الثقوب العميقة املأها على مرتين بدل مرة واحدة سميكة بتتشقق.",
+        "title": "املأ الشقوق والثقوب بالمعجون"
+      },
+      {
+        "text": "بعد ما المعجون ينشف تمامًا، صنفره بصنفرة ناعمة بحركات دائرية خفيفة لحد ما يبقى مستوي مع الحيطة، وامسح التراب بقماشة مبلولة سنة. حط طبقة أساس على أماكن المعجون والحيطة الجديدة أو اللي لونها غامق وهتدهنها فاتح. الأساس بيمنع البقع الباهتة وبيخلي اللون النهائي متساوي.",
+        "title": "صنفر وحط طبقة أساس عند الحاجة"
+      },
+      {
+        "text": "الزق شريط الدهان على حواف السقف والوزرة وحول الشبابيك والمفاتيح بخط مستقيم، واضغط على طرفه بصوبعك أو ببطاقة بلاستيك. الشريط لازم يلزق كويس من غير فقاعات عشان الدهان ميسرّبش تحته. متسيبش الشريط أيام طويلة على الحيطة، وشيله في وقته عشان ميسيبش أثر.",
+        "title": "الزق الشريط على الحواف"
+      },
+      {
+        "text": "غمّس طرف الفرشة بس في الدهان وامسح الزيادة على حرف العلبة، وبعدين ادهن شريط بعرض بسيط حوالين الزوايا والحواف اللي الرولة متوصلّهاش. اشتغل بضربات طويلة وهادية ومتحمّلش الفرشة دهان كتير عشان ميعملش سيلان. ادهن جزء صغير بالفرشة وبعده على طول بالرولة عشان الحواف متنشفش وتعمل خط واضح.",
+        "title": "ادهن الحواف بالفرشة الأول"
+      },
+      {
+        "text": "حمّل الرولة بالدهان ووزّعه على شبكة الصينية لحد ما تبقى مغطاة بالتساوي من غير ما تنقّط. ادهن من فوق لتحت في أعمدة متداخلة، وارجع بخفة على آخر عمود عشان توحّد الملمس وتشيل أي خطوط. متضغطش جامد ومتفردش الدهان زيادة عن اللزوم، لأن الطبقة الرفيعة المتساوية أحسن من طبقة سميكة بتسيّل.",
+        "title": "ادهن بالرولة بحركات منتظمة"
+      },
+      {
+        "text": "سيب الوش الأول ينشف حسب المدة المكتوبة على العلبة، وبعدين ادهن الوش التاني بنفس الطريقة عشان اللون يغطي بالتساوي. شيل شريط اللاصق وهو الدهان لسه طري سنة، بشدّه بزاوية بعيد عن الحيطة وبهدوء. اغسل الرولة والفرشة على طول لو الدهان مائي، واقفل العلبة كويس واحتفظ بباقي صغير للترميمات.",
+        "title": "الوش التاني والتنضيف"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "For interior walls, water-based paint is usually easier to apply and clean, and its smell is milder. Matt hides flaws but marks more easily, while satin or semi-gloss wipes clean readily and suits kitchens and high-touch areas. If the wall has visible imperfections, choose matt or low-sheen so scratches are not highlighted.",
+        "title": "Choose paint type and finish"
+      },
+      {
+        "text": "Measure the wall's width multiplied by its height to get its area in square metres, and subtract large windows or doors if there are any. Divide the area by the coverage figure printed on the paint tin, then multiply by the number of coats you plan, usually two. Add a small margin for waste and touch-ups, and keep a little leftover paint for later repairs.",
+        "title": "Estimate how much paint you need"
+      },
+      {
+        "text": "Move furniture away from the wall as much as you can, and remove pictures, nails and switch covers if you can refit them safely. Lay plastic sheeting or newspapers on the floor and tape the edges so it does not slide. Cover nearby furniture, because tiny paint specks travel further than you expect.",
+        "title": "Clear the room and cover floors and furniture"
+      },
+      {
+        "text": "Wipe the wall with a dry cloth or soft brush to remove dust and cobwebs from the corners. If there are grease marks or fingerprints, wash them with warm water and a drop of mild detergent, then wipe with clean water and let the wall dry completely. Paint over dust or grease peels quickly and looks patchy once dry.",
+        "title": "Clean the wall of dust and grease"
+      },
+      {
+        "text": "Open a fine crack slightly with the tip of the filling knife so the filler can grip inside it, and remove any flaking paint around holes. Press the filler in firmly, scrape off the excess, and leave it very slightly proud of the wall because filler shrinks as it dries. Fill deep holes in two layers rather than one thick layer that cracks.",
+        "title": "Fill cracks and holes with filler"
+      },
+      {
+        "text": "Once the filler is fully dry, sand it with fine sandpaper in light circular motions until level with the wall, then wipe away dust with a slightly damp cloth. Prime filled patches, new plaster, or a dark wall you are painting lighter. Primer prevents dull patches and helps the final colour look even.",
+        "title": "Sand and prime where needed"
+      },
+      {
+        "text": "Apply painter's tape along the ceiling line, skirting boards, window frames and switches in a straight line, pressing its edge down with a finger or a plastic card. The tape must stick well with no bubbles so paint cannot creep underneath it. Do not leave tape on the wall for many days, and remove it in good time so it leaves no residue.",
+        "title": "Tape the edges"
+      },
+      {
+        "text": "Dip only the brush tip in paint, wipe the excess on the tin's rim, then paint a narrow band around corners and edges the roller cannot reach. Use long, calm strokes and do not overload the brush, or paint will run. Brush a small section and roll it straight after so edges do not dry into a visible line.",
+        "title": "Cut in the edges with a brush"
+      },
+      {
+        "text": "Load the roller and roll it on the tray grid until evenly coated without dripping. Paint top to bottom in overlapping columns, then lightly pass over the last column to unify the texture and remove lines. Do not press hard or stretch the paint too far; a thin even coat beats a thick coat that sags.",
+        "title": "Roll the wall with even strokes"
+      },
+      {
+        "text": "Let the first coat dry for the time stated on the tin, then apply the second coat the same way so the colour covers evenly. Remove the tape while the paint is still slightly soft, pulling it away from the wall at an angle and slowly. Wash the roller and brush straight away if the paint is water-based, seal the tin well, and keep a small amount for touch-ups.",
+        "title": "Second coat and cleanup"
+      }
+    ],
+    "stepImages": [
+      "steps/paint-a-wall-step1.jpg",
+      "steps/paint-a-wall-step2.jpg",
+      "steps/paint-a-wall-step3.jpg",
+      "steps/paint-a-wall-step4.jpg",
+      "steps/paint-a-wall-step5.jpg",
+      "steps/paint-a-wall-step6.jpg",
+      "steps/paint-a-wall-step7.jpg",
+      "steps/paint-a-wall-step8.jpg",
+      "steps/paint-a-wall-step9.jpg",
+      "steps/paint-a-wall-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الدهان على حيطة متربة أو مدهونة دهون من غير تنضيف، فالدهان يقشّر ويبقّع.",
+      "تخطي المعجون والصنفرة، فالشقوق والثقوب تبان أوضح بعد الدهان مش أقل.",
+      "تحميل الرولة دهان زيادة والضغط جامد، فيعمل سيلان وخطوط وملمس خشن.",
+      "الوش التاني قبل ما الأول ينشف، فيشد الدهان ويعمل بقع واختلاف لون.",
+      "شيل شريط اللاصق بعد ما الدهان نشف تمامًا، فيقشّر حرف الدهان معاه."
+    ],
+    "mistakesEn": [
+      "Painting over a dusty or greasy wall without cleaning, so the paint peels and looks patchy.",
+      "Skipping filler and sanding, so cracks and holes show up more clearly after painting, not less.",
+      "Overloading the roller and pressing hard, which causes runs, lines and a rough texture.",
+      "Applying the second coat before the first has dried, which drags the paint and creates patches and colour variation.",
+      "Removing the tape after the paint has fully dried, which tears the paint edge away with it."
+    ],
+    "faqAr": [
+      {
+        "a": "غالبًا وشين بيدّوا تغطية ولون متساوي، خصوصًا لو اللون اتغيّر أو الحيطة فيها ترميمات. وش واحد ممكن يكفي بس لو بتجدّد نفس اللون والحيطة حالتها كويسة.",
+        "q": "لازم وشين دهان ولا وش واحد يكفي؟"
+      },
+      {
+        "a": "التزم بالمدة المكتوبة على علبة الدهان، لأنها بتختلف حسب النوع والجو. الحيطة ممكن تبقى ناشفة في اللمس لكن لسه مش جاهزة لوش جديد.",
+        "q": "إمتى أدهن الوش التاني؟"
+      },
+      {
+        "a": "استنى لما ينشف تمامًا وشوفه في إضاءة النهار وإضاءة الأوضة بالليل، لأن اللون بيغمق سنة وهو بينشف. لو لسه مش عاجبك، عيّنة صغيرة قبل الدهان الكامل بتوفّر عليك إعادة الشغل.",
+        "q": "أعمل إيه لو اللون طلع مختلف عن العلبة؟"
+      },
+      {
+        "a": "ينفع بعد تنضيف وصنفرة خفيفة تخشن السطح، وطبقة أساس مناسبة لو اللمعة عالية. من غير كده الدهان الجديد ممكن ميمسكش ويقشّر مع الوقت.",
+        "q": "ينفع أدهن فوق دهان قديم لامع؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "a": "Two coats usually give even coverage and colour, especially if the colour has changed or the wall has repairs. One coat may be enough only if you are refreshing the same colour and the wall is in good condition.",
+        "q": "Do I need two coats, or is one enough?"
+      },
+      {
+        "a": "Follow the recoat time printed on the paint tin, because it varies by product and weather. A wall can feel dry to the touch but still not be ready for another coat.",
+        "q": "When should I apply the second coat?"
+      },
+      {
+        "a": "Wait until it dries fully and check it in daylight and evening light, because colour darkens slightly as it dries. A small test patch before painting fully saves redoing the work.",
+        "q": "What if the colour looks different from the tin?"
+      },
+      {
+        "a": "Yes, after cleaning and a light sanding to roughen the surface, plus a suitable primer if the gloss is high. Without that, the new paint may not grip and can peel over time.",
+        "q": "Can I paint over old glossy paint?"
+      }
+    ],
+    "tipsAr": "اشتغل بإضاءة كويسة وخلي لمبة جانبية تبين لك أي أماكن فاضية أو سيلان وانت شغال، وقلّب الدهان كويس قبل البدء وكل فترة أثناء الشغل. لو هتوقف وترجع تكمل، لف الرولة والفرشة في كيس بلاستيك مقفول عشان مينشفوش. واحتفظ بعلبة صغيرة من نفس اللون مكتوب عليها اسم الأوضة وتاريخ الدهان، هتنفعك في أي خدش أو ترميم بعدين من غير ما تدور على درجة اللون من جديد.",
+    "tipsEn": "Work in good light, with a side lamp shining across the wall so missed spots and runs show up, and stir the paint well before starting and now and then as you go. If you stop and return later, wrap the roller and brush in a sealed plastic bag so they do not dry out. Keep a small labelled pot of the same colour for later scratches or repairs.",
+    "warningAr": "هوّي الأوضة كويس أثناء الدهان وبعده بفتح الشبابيك، وابعد الأطفال عن الدهان والأدوات والعلب المفتوحة تمامًا. احذر السلم ومتقفش على كرسي مهزوز أو على آخر درجة، وانقل السلم بدل ما تمد جسمك بعيد. ولو الحيطة فيها رطوبة أو عفن، عالج سبب الرطوبة الأول وسيب الحيطة تنشف، لأن الدهان فوقها هيقشّر ويرجع العفن يظهر من تحته.",
+    "warningEn": "Ventilate the room well during and after painting by opening windows, and keep children completely away from the paint, tools and open tins. Be careful on the ladder: never stand on a wobbly chair or the top rung, and move the ladder instead of leaning far out. If the wall has damp or mould, fix the source of the moisture first and let the wall dry, because paint over it will peel and the mould will show through again.",
+    "conclusionAr": "دهان الحيطة شغل بسيط لو التحضير اتعمل صح والوشوش خدت وقتها في النشفان. نضّف، صلّح، الزق الحواف، وادهن بهدوء، وهتلاقي النتيجة ناعمة ومتساوية وتستاهل التعب.",
+    "conclusionEn": "Painting a wall is simple work when the preparation is done properly and each coat gets its drying time. Clean, repair, tape the edges and paint calmly, and the result will be smooth, even and worth the effort.",
+    "image": "paint-a-wall.jpg"
+  },
+  {
+    "slug": "hang-a-curtain",
+    "titleAr": "إزاي تعلّق ستارة",
+    "titleEn": "How to Hang a Curtain",
+    "introAr": "تعليق الستارة شكله بسيط، لكن الفرق بين ستارة متعلقة صح وستارة شكلها تعبان بيبان من أول نظرة، وغالباً سببه المقاس أو مكان الحوامل مش الستارة نفسها. لو الماسورة قصيرة أو واطية الشباك هيبان أصغر، ولو الحوامل مش على ميزان واحد الستارة هتنزل مايلة مهما ظبطتها.\n\nفي الدليل ده هنمشي من قياس الشباك واختيار الماسورة لحد تعليق الستارة وتظبيط طولها وكسراتها. الطريقة تنفع لمعظم الشبابيك والبلكونات، سواء الستارة بحلقات أو خطافات أو جيب قماش. أهم حاجة متستعجلش الخرم، لأن تعديل علامة بالقلم سهل، إنما تعديل خرم غلط بيسيب أثر في الحيطة. خد وقتك في القياس والتعليم، وبعدها التنفيذ هيبقى أسرع مما تتخيل.",
+    "introEn": "Hanging a curtain looks simple, but the difference between one that looks right and one that looks tired is obvious at a glance, and it usually comes down to measurements and bracket placement. A rod that is too short or too low makes the window look smaller, and brackets that are not level leave the curtain hanging crooked.\n\nThis guide walks from measuring the window and choosing the rod to hanging the curtain and adjusting its length and folds. It works for most windows and balcony doors, whether the curtain uses eyelets, hooks, or a fabric pocket. Do not rush the drilling: moving a pencil mark is easy, but fixing a wrong hole leaves a mark in the wall.",
+    "needsAr": [
+      "مازورة قياس طويلة",
+      "قلم رصاص للتعليم على الحيطة",
+      "ميزان مية لضبط استقامة الحوامل",
+      "شنيور ببنط مناسبة لنوع الحيطة",
+      "فيشر ومسامير مناسبة للحيطة ووزن الستارة",
+      "مفك يدوي أو كهربا لربط المسامير",
+      "سلم ثابت وآمن للشغل فوق",
+      "مكواة أو مكواة بخار لفرد الستارة"
+    ],
+    "needsEn": [
+      "A long tape measure",
+      "A pencil for marking the wall",
+      "A spirit level for straight brackets",
+      "A drill with bits suited to your wall type",
+      "Wall plugs and screws matched to the wall and curtain weight",
+      "A screwdriver or cordless driver",
+      "A sturdy, stable ladder",
+      "An iron or garment steamer"
+    ],
+    "stepsAr": [
+      {
+        "title": "قيس الشباك صح",
+        "text": "قيس عرض الشباك من الحلق للحلق، وارتفاعه من أعلى الحلق لحد الأرض أو لحد المكان اللي عايز الستارة توصله. سجّل المقاسات على ورقة، وقيس العرض في مكانين لأن الحيطة والحلق مش دايماً مظبوطين. لو الستارة جاهزة عندك، قيس طولها وعرضها وهي مفروشة عشان تعرف ارتفاع الماسورة المناسب."
+      },
+      {
+        "title": "اختار الماسورة والحوامل",
+        "text": "اختار ماسورة أطول من عرض الشباك بشوية من كل ناحية، عشان الستارة المفتوحة تتجمع على الحيطة ومتغطيش الإزاز وتحجب النور. لو الستارة تقيلة أو عريضة هات ماسورة تخينة وحوامل قوية، ولو العرض كبير هتحتاج حامل في النص عشان الماسورة متتنيش. اتأكد إن الحوامل طالعة من الحيطة بمسافة تسمح للستارة تعدي من غير ما تحك في الحلق."
+      },
+      {
+        "title": "حدد ارتفاع الماسورة وعرضها",
+        "text": "ركّب الماسورة فوق حلق الشباك بمسافة كافية تخلي الستارة تبان أطول والشباك أكبر، من غير ما تقرب من السقف بشكل يخنق الشكل. في العرض، خليها تعدي الشباك من الناحيتين عشان الستارة المفتوحة تقف على الحيطة مش على الإزاز. قبل القرار النهائي ارفع الماسورة بمساعدة حد وشوف شكلها من بعيد."
+      },
+      {
+        "title": "علّم أماكن الحوامل بالميزان",
+        "text": "علّم مكان أول حامل على الارتفاع اللي اخترته، وبعدين استخدم ميزان المية لتحديد مكان الحامل التاني على نفس المستوى بالظبط. قيس المسافة من حلق الشباك لكل حامل عشان تتأكد إن الماسورة متوسطة ومش مايلة لجهة. لو فيه حامل في النص علّم مكانه في المنتصف، وراجع كل العلامات قبل ما تمسك الشنيور."
+      },
+      {
+        "title": "اخرم وركّب الفيشر المناسب",
+        "text": "ركّب بنطة على قد الفيشر، واخرم بعمق يكفي طوله من غير ما تزود على الفاضي. نوع الفيشر بيفرق حسب الحيطة، فالطوب والخرسانة ليهم فيشر قوي، وحوائط الجبس ليها فيشر مخصوص بيفتح ورا اللوح ويمسك فيه. نضّف التراب من الخرم، ودخّل الفيشر لحد ما يبقى مستوي مع وش الحيطة."
+      },
+      {
+        "title": "ركّب الحوامل وثبّتها",
+        "text": "حط الحامل على مكانه واربط المسامير، وشدّها كويس من غير إفراط يكسر الفيشر أو يبوّظ راس المسمار. بعد ما تخلص الحوامل، حط الماسورة عليها من غير ستارة واتأكد بالميزان إنها مستقيمة، وشدّها لتحت شدة خفيفة عشان تطمن إنها ثابتة. لو حامل بيتحرك أو مسمار بيلف على الفاضي، عالج المشكلة دلوقتي قبل تعليق الستارة."
+      },
+      {
+        "title": "اكوي الستارة وجهّز الحلقات أو الخطافات",
+        "text": "اكوي الستارة أو مرّر عليها مكواة بخار، لأن الكرمشة اللي بتتعلق بيها بتفضل باينة وبتخلي شكلها قديم مهما كانت جديدة. لو بخطافات ركّبها في الشريط على مسافات متساوية عشان الكسرات تطلع منتظمة، ولو بحلقات اتأكد إنها كلها سليمة. جهّز كل حاجة على الأرض الأول، لأن الشغل ده على السلم متعب وبيوقع حاجات."
+      },
+      {
+        "title": "علّق الستارة على الماسورة",
+        "text": "نزّل الماسورة وحطها على سرير أو ترابيزة، وعدّيها في حلقات الستارة أو علّق الخطافات في حلقات الماسورة حسب نوع ستارتك. لو الستارة قطعتين خلي كل قطعة على ناحيتها، واتأكد إن وش القماش الصح باين لبرة قبل الرفع. ارفع الماسورة بالستارة وحطها على الحوامل بهدوء، ولو تقيلة خلي حد يسند الطرف التاني."
+      },
+      {
+        "title": "ظبّط الطول والكسرات",
+        "text": "بص على الستارة من بعيد وشوف طولها واصل لفين، ففيه ناس بتحبها تلمس الأرض لمسة خفيفة وناس بتحبها فوقها بشوية عشان التنضيف أسهل. وزّع الكسرات بإيدك على عرض الماسورة بحيث تبقى متساوية، وسيب الستارة يوم ولا اتنين عشان القماش يريح وياخد شكله. لو الطول زايد متقصش على طول، جرّب تتني الطرف بدبابيس الأول."
+      },
+      {
+        "title": "جرّب الفتح والقفل واعتني بيها",
+        "text": "حرّك الستارة فتح وقفل كذا مرة واتأكد إنها بتتزحلق بسلاسة ومفيش حاجة بتحك أو بتعلق في الحوامل. لو الحركة تقيلة، نقطة زيت خفيفة أو مسحة شمع على الماسورة ممكن تسهل مشي الحلقات حسب خامة الماسورة. نفض الستارة أو اشفطها بالمكنسة على قوة هادية كل فترة، واغسلها حسب تعليمات القماش."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Measure the window correctly",
+        "text": "Measure the width from one side of the frame to the other, and the height from the top of the frame to the floor or wherever you want the curtain to end. Write the numbers down, and measure the width in two places because frames are not always true. If you already have the curtain, measure it laid flat to work out the rod height."
+      },
+      {
+        "title": "Choose the rod and brackets",
+        "text": "Choose a rod that extends beyond the window on both sides, so the open curtain stacks on the wall instead of covering the glass and blocking light. For a heavy or wide curtain pick a thicker rod and strong brackets, and add a centre bracket on long spans so the rod does not bow. Check the brackets project far enough for the curtain to clear the frame."
+      },
+      {
+        "title": "Decide rod height and width",
+        "text": "Mount the rod a good distance above the frame so the curtain looks longer and the window bigger, without crowding the ceiling. For width, let it pass the window on both sides so the open curtain rests on the wall, not the glass. Before deciding, hold the rod up with help and view it from across the room."
+      },
+      {
+        "title": "Mark bracket positions with a level",
+        "text": "Mark the first bracket at your chosen height, then use the spirit level to place the second bracket at exactly the same height. Measure from the frame to each bracket to check the rod is centred and not shifted sideways. If there is a centre bracket, mark it in the middle, and recheck every mark before drilling."
+      },
+      {
+        "title": "Drill and fit the right wall plugs",
+        "text": "Fit a bit that matches your wall plugs and drill only as deep as the plug needs. Plug type depends on the wall: brick and concrete take standard heavy-duty plugs, while plasterboard needs fixings that open behind the board. Clear dust from each hole, then push the plug in flush with the wall."
+      },
+      {
+        "title": "Install and tighten the brackets",
+        "text": "Hold each bracket in place and tighten the screws firmly, without overdoing it and cracking the plug or damaging the screw head. Rest the rod on the brackets without the curtain, check it is level, and give it a gentle downward tug. If a bracket wobbles or a screw spins freely, fix it now, before hanging the curtain."
+      },
+      {
+        "title": "Iron the curtain and prepare rings or hooks",
+        "text": "Iron the curtain or steam it, because creases that go up with it stay visible and make it look old however new it is. Fit hooks into the heading tape at even intervals for regular folds, or check every eyelet ring is sound. Prepare everything on the floor first, since this work is awkward on a ladder."
+      },
+      {
+        "title": "Hang the curtain on the rod",
+        "text": "Lay the rod on a bed or table and thread it through the eyelets, or clip the hooks onto the rod rings, depending on your curtain type. With two panels, keep each on its own side and check the correct fabric face points outward. Lift the rod onto the brackets gently, with help if the curtain is heavy."
+      },
+      {
+        "title": "Adjust length and folds",
+        "text": "Stand back and check where the length ends: some people like the curtain to just touch the floor, others prefer it slightly above for easier cleaning. Arrange the folds evenly by hand across the rod, then leave it a day or two to relax into shape. If it is too long, pin the hem up before cutting anything."
+      },
+      {
+        "title": "Test opening and closing and care for it",
+        "text": "Slide the curtain open and closed several times, checking it glides smoothly with nothing rubbing or catching on the brackets. If movement is stiff, a little oil or wax on the rod can help the rings travel, depending on the rod material. Shake or gently vacuum the curtain regularly, and wash it following the fabric instructions."
+      }
+    ],
+    "stepImages": [
+      "steps/hang-a-curtain-step1.jpg",
+      "steps/hang-a-curtain-step2.jpg",
+      "steps/hang-a-curtain-step3.jpg",
+      "steps/hang-a-curtain-step4.jpg",
+      "steps/hang-a-curtain-step5.jpg",
+      "steps/hang-a-curtain-step6.jpg",
+      "steps/hang-a-curtain-step7.jpg",
+      "steps/hang-a-curtain-step8.jpg",
+      "steps/hang-a-curtain-step9.jpg",
+      "steps/hang-a-curtain-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تركيب ماسورة على قد الشباك بالظبط، فالستارة المفتوحة تغطي الإزاز وتحجب النور.",
+      "تعليق الحوامل بالنظر من غير ميزان، فتطلع الماسورة مايلة والستارة تنزلق للجهة الواطية.",
+      "استخدام فيشر مش مناسب للحيطة، فيفك الحامل مع الوقت خصوصاً مع ستارة تقيلة.",
+      "تعليق الستارة من غير كوي، فتفضل الكرمشة باينة وتدي إحساس إنها قديمة.",
+      "قص الستارة قبل ما تتعلق وتريح، فيطلع طولها أقصر من المطلوب."
+    ],
+    "mistakesEn": [
+      "Fitting a rod exactly the width of the window, so the open curtain covers the glass and blocks light.",
+      "Mounting brackets by eye without a level, so the rod slants and the curtain slides to the low side.",
+      "Using plugs unsuited to the wall, so brackets loosen over time, especially under a heavy curtain.",
+      "Hanging the curtain unironed, so creases stay visible and make it look old.",
+      "Cutting the curtain shorter before it has hung and relaxed, leaving it shorter than intended."
+    ],
+    "faqAr": [
+      {
+        "q": "أعلّق الماسورة فوق الشباك بقد إيه؟",
+        "a": "علّقها فوق الحلق بمسافة ملحوظة تخلي الستارة تبان أطول، وسيب مسافة معقولة عن السقف. جرّب ترفع الماسورة وتشوف الشكل من بعيد قبل التعليم والخرم."
+      },
+      {
+        "q": "أحتاج حامل في النص إمتى؟",
+        "a": "لو الماسورة طويلة أو الستارة تقيلة، الحامل الأوسط بيمنع الماسورة تتني في النص. ومع ستارة قطعتين مش هيعوق الفتح والقفل لأن كل قطعة بتتجمع على ناحيتها."
+      },
+      {
+        "q": "إيه الفرق بين الستارة بالحلقات والستارة بالخطافات؟",
+        "a": "الحلقات المعدنية بتتعدى فيها الماسورة وبتتحرك بسلاسة وكسراتها واسعة وواضحة. الخطافات بتتركب على شريط وحلقات صغيرة، وبتدي تحكم أكبر في الكسرات والطول حسب مكان الخطاف."
+      },
+      {
+        "q": "الستارة طلعت قصيرة بعد التعليق، أعمل إيه؟",
+        "a": "جرّب تنزّل مكان الخطافات في الشريط، أو فك تانية الطرف اللي تحت لو فيها قماش زيادة. ولو الفرق بسيط، تنزيل الماسورة شوية ممكن يحل المشكلة."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How far above the window should I mount the rod?",
+        "a": "Mount it a noticeable distance above the frame so the curtain looks longer, leaving a reasonable gap below the ceiling. Hold the rod up and view it from across the room before marking and drilling."
+      },
+      {
+        "q": "When do I need a centre bracket?",
+        "a": "On a long rod or with a heavy curtain, a centre bracket stops the rod bowing in the middle. With two panels it will not block opening and closing, since each panel stacks on its own side."
+      },
+      {
+        "q": "What is the difference between eyelet and hook curtains?",
+        "a": "Eyelet curtains have metal rings the rod passes through; they slide smoothly with wide, defined folds. Hook curtains attach to a heading tape and small rings, giving more control over folds and length."
+      },
+      {
+        "q": "The curtain turned out too short, what can I do?",
+        "a": "Move the hooks lower in the heading tape, or let down the bottom hem if extra fabric is folded inside. If the difference is small, lowering the rod slightly may solve it."
+      }
+    ],
+    "tipsAr": "اختار قماش أعرض بكتير من الماسورة، لأن الستارة المقفولة لازم تبقى فيها كسرات غنية مش مشدودة زي الملاية. ولو الشمس قوية في الأوضة، البطانة بتحمي القماش من البهتان وبتزود العزل من الحرارة والنور. وخلّي عندك فيشر ومسامير زيادة، عشان خرم في حتة ضعيفة ميوقفش الشغل كله.",
+    "tipsEn": "Choose fabric considerably wider than the rod, because a closed curtain should have rich folds, not sit stretched flat like a sheet. In a sunny room, a lining protects the fabric from fading and adds insulation against heat and light. Keep spare plugs and screws handy, so one hole in a weak spot does not stop the job.",
+    "warningAr": "قبل الخرم اتأكد إن مفيش أسلاك كهربا أو مواسير مية ورا مكان الخرم، خصوصاً حوالين البرايز ومفاتيح النور، ولو شاكك استخدم كاشف أسلاك أو غيّر مكان الحامل. وانت شغال فوق استخدم سلم ثابت ومتقفش على كرسي أو ترابيزة. ولو الستارة ليها حبل طويل فهو خطر على الأطفال الصغيرين، فلازم يتربط بعيد عن متناولهم تماماً.",
+    "warningEn": "Before drilling, make sure no electrical cables or water pipes run behind the marked spot, especially near sockets and light switches; if in doubt, use a cable detector or move the bracket. Work from a sturdy ladder, never a chair or table. A long curtain cord is a danger to small children, so tie it up completely out of their reach.",
+    "conclusionAr": "تعليق الستارة صح مش محتاج مهارة نجار، محتاج بس مقاس مظبوط وعلامات على الميزان وفيشر مناسب للحيطة. امشِ على الخطوات بالترتيب ومتستعجلش الخرم، وهتلاقي الشباك شكله اتغير تماماً بمجهود ساعة واحدة.",
+    "conclusionEn": "Hanging a curtain well takes no carpenter's skill, just accurate measurements, level marks, and the right plugs for your wall. Follow the steps in order, do not rush the drilling, and an hour's work will transform the window.",
+    "image": "hang-a-curtain.jpg"
   }
 ]

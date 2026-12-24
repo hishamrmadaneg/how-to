@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-13. إزاي تتخلص من الفئران | How to Get Rid of Mice
-14. إزاي تصلّح كرسي مكسور | How to Fix a Broken Chair
-15. إزاي تدهن حيطة | How to Paint a Wall
-16. إزاي تعلّق ستارة | How to Hang a Curtain
 17. إزاي تركّب رف على الحيطة | How to Mount a Shelf on the Wall
 18. إزاي تغيّر لمبة النجفة | How to Change a Chandelier Bulb
 19. إزاي تصلّح صنبور بينقط | How to Fix a Dripping Tap
