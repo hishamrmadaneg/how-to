@@ -17112,5 +17112,713 @@
     "conclusionAr": "تعليق الستارة صح مش محتاج مهارة نجار، محتاج بس مقاس مظبوط وعلامات على الميزان وفيشر مناسب للحيطة. امشِ على الخطوات بالترتيب ومتستعجلش الخرم، وهتلاقي الشباك شكله اتغير تماماً بمجهود ساعة واحدة.",
     "conclusionEn": "Hanging a curtain well takes no carpenter's skill, just accurate measurements, level marks, and the right plugs for your wall. Follow the steps in order, do not rush the drilling, and an hour's work will transform the window.",
     "image": "hang-a-curtain.jpg"
+  },
+  {
+    "slug": "mount-shelf-on-wall",
+    "titleAr": "إزاي تركّب رف على الحيطة",
+    "titleEn": "How to Mount a Shelf on the Wall",
+    "introAr": "رف الحيطة من أسرع الحلول لما المساحة تضيق: كتب، نباتات، أو حاجات المطبخ تلاقي مكانها من غير ما تشتري وحدة تخزين كبيرة. لكن الرف اللي بيتركّب غلط بيبان فوراً: مايل على جنب، أو بيتهز كل ما تحط عليه حاجة، وفي أسوأ الحالات بيقع باللي عليه. الفرق بين رف ثابت سنين ورف بيخوفك كل يوم هو شوية قياسات دقيقة وفيشر مناسب لنوع الحيطة، مش قوة إيدك في الشنيور.\n\nفي الدليل ده هتمشي خطوة خطوة من اختيار مكان الرف وقياسه، لحد تعليم أماكن الخرم بالميزان، واختيار الفيشر الصح حسب الحيطة طوب ولا جبس ولا خرسانة، وتركيب الحوامل وتثبيت الرف نفسه. هتعرف كمان إزاي تختبر ثباته قبل ما تحمّله، وإيه الغلطات اللي بتخلي الرف يميل أو يتشقق حواليه الدهان.\n\nالموضوع كله بياخد أقل من ساعة لو الأدوات جاهزة، ومش محتاج خبرة نجارة. أهم حاجة: متستعجلش الخرم، لأن الخرم الغلط هو الحاجة الوحيدة اللي صعب تتصلح بشكل نضيف.",
+    "introEn": "A wall shelf is one of the fastest fixes when space gets tight: books, plants, or kitchen items find a home without buying a big storage unit. But a badly mounted shelf shows immediately — tilted to one side, wobbling whenever you set something on it, and in the worst case falling with everything on it. The difference between a shelf that stays solid for years and one that worries you daily is a few accurate measurements and the right wall plug for your wall type, not how hard you push the drill.\n\nIn this guide you will go step by step from choosing the spot and measuring, to marking the drill points with a level, picking the correct plug for brick, drywall, or concrete, fitting the brackets, and fixing the shelf board itself. You will also learn how to test its strength before loading it, and which mistakes make a shelf tilt or crack the paint around it.\n\nThe whole job takes under an hour with the tools ready, and needs no carpentry experience. The main rule: do not rush the drilling, because a wrong hole is the one thing that is hard to fix cleanly.",
+    "needsAr": [
+      "رف خشبي أو جاهز بالمقاس اللي اخترته",
+      "حوامل رف (كابولي) أو طقم تركيب الرف العائم",
+      "شنيور ببنط مناسبة لنوع الحيطة",
+      "فيشر ومسامير مناسبة للحيطة ووزن الحمل",
+      "مازورة قياس وقلم رصاص",
+      "ميزان مية",
+      "مفك أو شنيور ببطارية لربط المسامير",
+      "شريط لاصق ورقي (اختياري لتجميع نشارة الخرم)"
+    ],
+    "needsEn": [
+      "A wooden or ready-made shelf board in your chosen size",
+      "Shelf brackets, or the fixing kit for a floating shelf",
+      "A drill with bits suited to your wall type",
+      "Wall plugs and screws matched to the wall and the load",
+      "A tape measure and a pencil",
+      "A spirit level",
+      "A screwdriver or cordless driver for the screws",
+      "Painter's tape (optional, to catch drilling dust)"
+    ],
+    "stepsAr": [
+      {
+        "title": "اختار المكان وفكّر في الحمل",
+        "text": "قبل أي قياس، حدد الرف هيشيل إيه بالظبط: كتب تقيلة غير نباتات خفيفة، وده بيحدد نوع الحوامل وعددها. اختار مكان بعيد عن مجرى أسلاك الكهربا والمواسير قدر الإمكان، ومتحطش رف تقيل فوق مكان قعدة أو سرير. لو الحيطة جبس (دريوال) الحمل المسموح أقل بكتير من الطوب والخرسانة، وده لازم يتحسب من الأول."
+      },
+      {
+        "title": "قيس الرف وحدد ارتفاعه",
+        "text": "قيس طول الرف وعمقه، وبعدين حدد الارتفاع اللي هيتركب عليه بحيث يبقى في متناول إيدك وميخبطش في راسك وانت ماشي. علّم على الحيطة خط خفيف بالقلم عند الارتفاع ده، أو الصق شريط ورقي مكان الرف عشان تشوف شكله قبل ما تخرم. الخطوة دي بتوفر عليك ندم بعد الخرم."
+      },
+      {
+        "title": "حدد أماكن الحوامل",
+        "text": "الحوامل بتتوزع بحيث كل حامل يبقى قريب من طرف الرف بمسافة بسيطة، ولو الرف طويل أكتر من متر تقريباً زوّد حامل في النص عشان الخشب ميتنيش. حط الحامل على الحيطة في مكانه وعلّم أماكن مساميره بالقلم. لو الرف عائم، علّم أماكن قضبان التثبيت حسب تعليمات الطقم بالظبط."
+      },
+      {
+        "title": "اضبط الاستقامة بالميزان",
+        "text": "حط ميزان المية على خط العلامات وتأكد إن نقط الخرم على مستوى واحد أفقياً. فرق بسيط في الارتفاع بين حامل والتاني بيخلي الرف مايل والحاجات تنزلق لجهة واحدة. عدّل العلامات قبل الخرم، لأن بعد الخرم التعديل بيبقى صعب وشكله وحش."
+      },
+      {
+        "title": "اتأكد مفيش أسلاك أو مواسير ورا الحيطة",
+        "text": "ابعد عن الأماكن اللي فوق البرايز ومفاتيح النور مباشرة، لأن الأسلاك غالباً ماشية عمودي أو أفقي منها. لو عندك كاشف أسلاك استخدمه على أماكن العلامات، ولو شاكك في مكان غيّره. الخرم في سلك كهربا خطر حقيقي، والخرم في ماسورة مية بيكلفك تصليح كبير."
+      },
+      {
+        "title": "اخرم بالبنطة المناسبة",
+        "text": "اختار بنطة قطرها قد قطر الفيشر بالظبط، واخرم بعمق أطول من الفيشر بحاجة بسيطة. ابدأ الخرم بسرعة هادية عشان البنطة متزحلقش من العلامة، وبعدين كمّل بثبات من غير ما تضغط جامد. لو الحيطة خرسانة استخدم وضع الطرق في الشنيور، ولو طوب أو جبس الخرم العادي يكفي."
+      },
+      {
+        "title": "نضّف الخرم وركّب الفيشر",
+        "text": "انفخ أو اشفط النشارة من الخرم، لأن النشارة المتراكمة بتخلي الفيشر ميقعدش مكانه صح. دخّل الفيشر بإيدك وبعدين دق عليه دقات خفيفة بالمطرقة لحد ما يبقى مستواه مع وش الحيطة، مش بارز ولا غائر زيادة. الفيشر البارز بيخلي الحامل مش لازق في الحيطة وبيضعف التثبيت."
+      },
+      {
+        "title": "ثبّت الحوامل بالمسامير",
+        "text": "حط الحامل على مكانه واربط المسامير بالمفك أو الشنيور بسرعة هادية، ومتقرّطش زيادة عشان الفيشر ميلفش جوه الخرم ويفقد تماسكه. اربط كل المسامير نص ربطة الأول، اتأكد من استقامة الحامل، وبعدين قرّط للآخر. كرر نفس الكلام مع الحامل التاني واتأكد بالميزان إنهم على مستوى واحد."
+      },
+      {
+        "title": "ركّب الرف على الحوامل",
+        "text": "حط الرف فوق الحوامل واضبط مكانه بحيث يبقى متوسّط وحوافه مظبوطة، وبعدين اربطه في الحوامل بمسامير قصيرة من تحت لو الحوامل فيها فتحات لكده. الربط ده بيمنع الرف ينزلق أو يتقلب لو حد خبطه. في الرف العائم، دخّل الرف على القضبان واربط مسامير التثبيت الجانبية حسب التعليمات."
+      },
+      {
+        "title": "اختبر الثبات قبل التحميل",
+        "text": "اضغط على الرف بإيدك لتحت ولبره بقوة متوسطة، وبص على الحوامل والمسامير: مفيش حركة ولا صوت تزييق ولا شرخ حوالين الفيشر يبقى تمام. حمّل الرف بالتدريج، وحط الحاجات التقيلة قريبة من الحيطة وفوق الحوامل مش في النص أو الطرف. لو لاحظت أي ميل أو حركة، فرّغ الرف وراجع التثبيت قبل ما تستخدمه."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose the spot and think about the load",
+        "text": "Before measuring anything, decide exactly what the shelf will carry: heavy books are very different from light plants, and that decides the type and number of brackets. Pick a spot away from likely cable and pipe runs, and do not put a heavy shelf above a seat or a bed. On drywall the safe load is far lower than on brick or concrete, and that must factor in from the start."
+      },
+      {
+        "title": "Measure the shelf and set its height",
+        "text": "Measure the board's length and depth, then choose a mounting height that is within easy reach and will not catch your head as you walk past. Mark a light pencil line on the wall at that height, or stick painter's tape where the shelf will sit so you can see how it looks before drilling. This step saves you from regret after the holes are made."
+      },
+      {
+        "title": "Mark the bracket positions",
+        "text": "Brackets sit near each end of the board, inset a little from the edges, and a shelf longer than about a metre needs an extra bracket in the middle so the wood does not sag. Hold each bracket against the wall and pencil-mark its screw holes. For a floating shelf, mark the fixing-rod positions exactly as the kit instructions show."
+      },
+      {
+        "title": "Level everything before drilling",
+        "text": "Put the spirit level across your marks and confirm all drill points sit on one horizontal line. A small height difference between brackets tilts the shelf and makes everything slide to one side. Adjust the marks now, because after drilling, corrections are difficult and look messy."
+      },
+      {
+        "title": "Check for cables and pipes behind the wall",
+        "text": "Avoid spots directly above sockets and light switches, since cables usually run vertically or horizontally from them. If you have a cable detector, run it over your marks, and if a spot looks doubtful, move it. Drilling into a live cable is a real danger, and drilling into a water pipe means an expensive repair."
+      },
+      {
+        "title": "Drill with the right bit",
+        "text": "Choose a bit exactly the diameter of your wall plug, and drill slightly deeper than the plug's length. Start slowly so the bit does not skate off the mark, then continue steadily without forcing it. Use hammer mode for concrete; plain drilling is enough for brick or drywall."
+      },
+      {
+        "title": "Clean the hole and fit the plug",
+        "text": "Blow or vacuum the dust out of the hole, because packed dust stops the plug seating properly. Push the plug in by hand, then tap it gently with a hammer until it sits flush with the wall surface — not proud, not sunk too deep. A proud plug keeps the bracket off the wall and weakens the fixing."
+      },
+      {
+        "title": "Fix the brackets with screws",
+        "text": "Hold the bracket in place and drive the screws with a screwdriver or driver at low speed, without over-tightening, which can spin the plug in the hole and ruin its grip. Half-tighten all screws first, check the bracket is straight, then tighten fully. Repeat for the other bracket and confirm with the level that both sit at the same height."
+      },
+      {
+        "title": "Fit the board onto the brackets",
+        "text": "Set the board on the brackets, centre it so the overhangs look right, then screw it to the brackets from below with short screws if the brackets have holes for that. This stops the board sliding or tipping if someone knocks it. For a floating shelf, slide the board onto its rods and tighten the side fixing screws as instructed."
+      },
+      {
+        "title": "Test the strength before loading",
+        "text": "Press down and pull outward on the shelf with moderate force, watching the brackets and screws: no movement, no creaking, and no cracking around the plugs means you are good. Load the shelf gradually, keeping heavy items near the wall and above the brackets rather than in the middle or at the ends. If you notice any tilt or movement, empty the shelf and recheck the fixings before using it."
+      }
+    ],
+    "mistakesAr": [
+      "تركيب حوامل قليلة على رف طويل، فيتني الخشب من النص مع الوقت.",
+      "استخدام فيشر عادي في حيطة جبس، فيطلع من مكانه مع أول حمل تقيل.",
+      "الخرم من غير ميزان، فيطلع الرف مايل والحاجات تنزلق.",
+      "القرط الزيادة على المسامير، فيلف الفيشر جوه الخرم ويفقد تماسكه.",
+      "تحميل الرف كله مرة واحدة قبل اختبار الثبات."
+    ],
+    "mistakesEn": [
+      "Too few brackets on a long shelf, so the board sags in the middle over time.",
+      "Using ordinary plugs in drywall, so they pull out under the first heavy load.",
+      "Drilling without a level, leaving a tilted shelf that everything slides off.",
+      "Over-tightening screws until the plug spins in its hole and loses grip.",
+      "Loading the shelf fully at once before testing its strength."
+    ],
+    "faqAr": [
+      {
+        "q": "أركّب الرف على حيطة جبس إزاي؟",
+        "a": "استخدم فيشر مخصص للجبس (فيشر فراشة أو حلزوني) وحمّل الرف بحاجات خفيفة بس، ولو تقدر توصل لقوائم الحيطة المعدنية أو الخشبية ورا الجبس ثبّت فيها مباشرة. الرف التقيل مكانه حيطة طوب أو خرسانة."
+      },
+      {
+        "q": "كام حامل يحتاجه الرف؟",
+        "a": "رف لحد متر تقريباً يكفيه حاملين، وكل ما الرف يطول أو الحمل يتقل زوّد حامل في النص أو قلّل المسافة بين الحوامل. القاعدة العملية: متسيبش مسافة طويلة من الخشب من غير دعم تحتها."
+      },
+      {
+        "q": "الفيشر بيلف جوه الخرم، أعمل إيه؟",
+        "a": "ده معناه الخرم واسع أو الفيشر صغير. طلّع الفيشر، واستخدم فيشر أكبر مقاس، أو املا الخرم بمادة تثبيت مناسبة واخرم من جديد بعد ما تنشف. متعتمدش على فيشر بيلف، لأنه مش هيشيل حمل."
+      },
+      {
+        "q": "أقدر أركّب الرف من غير شنيور؟",
+        "a": "على حيطة طوب أو خرسانة لأ، الشنيور أساسي. على جبس ممكن فيشر حلزوني يتركب بمفك بس، لكن الحمل بيبقى خفيف. لو معندكش شنيور، استعير واحد بدل ما تجازف بتثبيت ضعيف."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How do I mount a shelf on drywall?",
+        "a": "Use plugs made for drywall (toggle or self-drilling anchors) and keep the load light; if you can find the studs behind the board, fix into them directly. A heavy shelf belongs on brick or concrete."
+      },
+      {
+        "q": "How many brackets does a shelf need?",
+        "a": "A shelf up to about a metre is fine with two brackets; the longer the shelf or the heavier the load, the more you should add a middle bracket or shorten the spacing. The practical rule: never leave a long span of board unsupported."
+      },
+      {
+        "q": "The plug spins inside the hole. What do I do?",
+        "a": "The hole is too wide or the plug too small. Remove the plug and use a larger size, or fill the hole with a suitable filler, let it set, and drill again. Never rely on a spinning plug — it will not hold a load."
+      },
+      {
+        "q": "Can I mount a shelf without a drill?",
+        "a": "Not on brick or concrete; a drill is essential there. On drywall, self-drilling anchors go in with a screwdriver, but the load must stay light. If you have no drill, borrow one rather than risk a weak fixing."
+      }
+    ],
+    "tipsAr": "الصق ظرف ورقي أو شريط لاصق مطوي تحت مكان الخرم عشان يلم النشارة وميبهدلش الأرض. لو الرف خشب طبيعي، ادهنه أو ورنشه قبل التركيب أسهل بكتير من دهانه وهو على الحيطة. وحط الحاجات التقيلة دايماً فوق الحوامل وقريبة من الحيطة، والخفيفة في النص والأطراف، كده الرف يعيش أطول. لو هتركّب أكتر من رف فوق بعض، سيب مسافة كافية بينهم لطول الحاجات اللي هتتحط وإيدك وهي بتدخل وتطلع.",
+    "tipsEn": "Stick a paper envelope or folded tape under each drill point to catch the dust and keep the floor clean. If the board is natural wood, paint or varnish it before mounting — far easier than finishing it on the wall. Always place heavy items above the brackets and near the wall, light ones in the middle and at the ends, and the shelf will last longer. If you are stacking several shelves, leave enough gap between them for the height of the items and your hand going in and out.",
+    "warningAr": "قبل الخرم اتأكد إن مفيش أسلاك كهربا أو مواسير مية ورا مكان الخرم، خصوصاً فوق البرايز ومفاتيح النور وحولين الحمامات والمطابخ. ولو الحمل تقيل أو الحيطة ضعيفة أو مش متأكد من نوعها، متجازفش: خفف الحمل أو هات فني يركّبه، لأن رف يقع بحمله أخطر من تأخير التركيب.",
+    "warningEn": "Before drilling, make sure no electrical cables or water pipes run behind the marked spots, especially above sockets and switches and around bathrooms and kitchens. If the load is heavy, the wall is weak, or you are unsure what it is made of, do not gamble: lighten the load or get a professional to fit it, because a falling loaded shelf is more dangerous than a delayed installation.",
+    "image": "mount-shelf-on-wall.jpg",
+    "stepImages": [
+      "steps/mount-shelf-on-wall-step1.jpg",
+      "steps/mount-shelf-on-wall-step2.jpg",
+      "steps/mount-shelf-on-wall-step3.jpg",
+      "steps/mount-shelf-on-wall-step4.jpg",
+      "steps/mount-shelf-on-wall-step5.jpg",
+      "steps/mount-shelf-on-wall-step6.jpg",
+      "steps/mount-shelf-on-wall-step7.jpg",
+      "steps/mount-shelf-on-wall-step8.jpg",
+      "steps/mount-shelf-on-wall-step9.jpg",
+      "steps/mount-shelf-on-wall-step10.jpg"
+    ],
+    "conclusionAr": "تركيب رف على الحيطة شغلانة بسيطة لما تمشي بالترتيب: مكان مدروس، قياس مظبوط، علامات على الميزان، وفيشر مناسب لنوع الحيطة. متستعجلش الخرم ومتحمّلش الرف قبل اختبار ثباته، وهتلاقي عندك مساحة تخزين جديدة ثابتة وشكلها نضيف من غير ما تستنى فني. ولو الحيطة ضعيفة أو الحمل تقيل، خفف الحمل أو هات متخصص، لأن السلامة أهم من أي رف.",
+    "conclusionEn": "Mounting a wall shelf is a simple job when you follow the order: a considered spot, accurate measurements, level marks, and plugs matched to the wall. Do not rush the drilling and do not load the shelf before testing it, and you will have new, solid, clean-looking storage without waiting for a professional. If the wall is weak or the load heavy, lighten it or bring in a specialist, because safety matters more than any shelf."
+  },
+  {
+    "slug": "change-chandelier-bulb",
+    "titleAr": "إزاي تغيّر لمبة النجفة",
+    "titleEn": "How to Change a Chandelier Bulb",
+    "introAr": "لمبة نجفة محروقة بتبوّظ شكل الأوضة كلها، خصوصاً لو النجفة فيها لمبات كتير وواحدة بس مطفية باينة وسط الباقي. تغييرها في نفسه بسيط، لكن اللي بيصعّبه حاجتين: الوصول الآمن لارتفاع النجفة، واختيار لمبة بديلة بنفس القاعدة والشكل ولون الإضاءة عشان متبانش غريبة وسط أخواتها. وناس كتير بتأجل الموضوع أسابيع خوفاً من السلم أو الكهربا، مع إن الخطوات الصح بتخليه شغلانة عشر دقايق.\n\nفي الدليل ده هتعرف إزاي تفصل الكهربا بأمان قبل ما تمد إيدك، وإزاي تقرا بيانات اللمبة القديمة عشان تجيب زيها بالظبط، وإزاي تفك وتركّب من غير ما تكسر قاعدة اللمبة أو تلمس الزجاج بإيد مبلولة. هتعرف كمان تعمل إيه لو اللمبة اتكسرت وسابت قاعدتها المعدنية في الدواية، وإمتى الموضوع يبقى محتاج كهربائي مش مجرد تغيير لمبة.\n\nأهم قاعدة من الأول للآخر: مفيش لمس لأي جزء من النجفة والكهربا واصلة، ومفيش وقوف على كرسي بيتهز. الأمان هنا أهم من السرعة بكتير.",
+    "introEn": "One burnt-out chandelier bulb spoils the look of the whole room, especially when the chandelier has many bulbs and the dead one stands out among the rest. Changing it is simple in itself; what makes it awkward is reaching the chandelier safely and choosing a replacement with the same base, shape, and light colour so it does not look odd among its sisters. Many people postpone the job for weeks out of fear of the ladder or the electricity, even though the right steps make it a ten-minute task.\n\nIn this guide you will learn how to cut the power safely before reaching up, how to read the old bulb's markings so you buy an exact match, and how to remove and fit bulbs without breaking a base or touching glass with wet hands. You will also learn what to do if a bulb breaks and leaves its metal base in the socket, and when the job needs an electrician rather than a simple bulb change.\n\nThe rule from start to finish: never touch any part of the chandelier with the power on, and never stand on a wobbly chair. Safety here matters far more than speed.",
+    "needsAr": [
+      "لمبة بديلة بنفس نوع القاعدة والشكل ولون الإضاءة",
+      "سلم ثابت أو سلم درج مناسب لارتفاع السقف",
+      "قطعة قماش ناشفة ونضيفة",
+      "كشاف أو إضاءة بديلة للأوضة أثناء الشغل",
+      "جوانتي خفيف (اختياري للإمساك باللمبة)",
+      "بطاطساية أو كماشة معزولة (لحالة كسر قاعدة اللمبة فقط)"
+    ],
+    "needsEn": [
+      "A replacement bulb with the same base type, shape, and light colour",
+      "A stable step ladder suited to your ceiling height",
+      "A clean, dry cloth",
+      "A torch or alternative light for the room while you work",
+      "Light gloves (optional, for gripping the bulb)",
+      "A potato or insulated pliers (only if a bulb base breaks off)"
+    ],
+    "stepsAr": [
+      {
+        "title": "افصل الكهربا من المفتاح واللوحة",
+        "text": "اطفي مفتاح النجفة الأول، وبعدين افصل القاطع (الأوتوماتيك) الخاص بالأوضة من لوحة الكهربا عشان تضمن إن مفيش تيار واصل حتى لو حد شغّل المفتاح بالغلط. جرّب تشغّل المفتاح بعد الفصل للتأكد إن النجفة مش بتنور. الخطوة دي مش اختيارية، لأن دواية اللمبة ممكن يفضل فيها كهربا حتى والمفتاح مطفي لو التوصيلات مش مظبوطة."
+      },
+      {
+        "title": "سيب اللمبات تبرد",
+        "text": "لو النجفة كانت شغالة من قريب، استنى شوية لحد ما اللمبات تبرد، خصوصاً لمبات الهالوجين واللمبات العادية اللي بتسخن جامد. لمس لمبة سخنة بإيدك ممكن يحرقك ويخليك تسحب إيدك فجأة وانت واقف على السلم، وده خطر. اللمبات الليد بتسخن أقل، لكن الاحتياط واجب في كل الحالات."
+      },
+      {
+        "title": "جهّز سلم ثابت وحطه صح",
+        "text": "استخدم سلم درج ثابت وحطه على أرض مستوية تحت النجفة أو جنبها بحيث توصل لللمبة من غير ما تمد جسمك زيادة أو تقف على آخر درجة. متستخدمش كرسي أو ترابيزة، ولو السقف عالي والسلم مش واصل بأمان وقّف وهات سلم أطول أو فني. خلي حد قريب منك يمسك السلم لو أمكن، وحط اللمبة الجديدة في جيبك أو مكان قريب ثابت."
+      },
+      {
+        "title": "اقرا بيانات اللمبة القديمة",
+        "text": "قبل ما تفك، بص على اللمبة المحروقة أو واحدة شغالة جنبها: نوع القاعدة (غالباً قلاووظ صغير E14 في النجف أو E27)، وشكل اللمبة (شمعة، كورة، عادية)، وقدرتها بالوات أو ما يعادلها في الليد، ولون الإضاءة (أصفر دافي أو أبيض). خد اللمبة القديمة معاك المحل لو مش متأكد، عشان البديل يبقى زي الباقي بالظبط وميبانش مختلف."
+      },
+      {
+        "title": "فك اللمبة المحروقة بهدوء",
+        "text": "امسك اللمبة من قاعدتها المعدنية أو من جسمها بقطعة القماش الناشفة، ولفها عكس اتجاه عقارب الساعة بضغط ثابت ومن غير عنف. لو اللمبة معلّقة ومش بتلف، متزودش القوة على الزجاج عشان ميكسرش في إيدك؛ حرّكها حركات صغيرة رايح جاي لحد ما تفك. حط اللمبة القديمة في مكان آمن بعيد عن حافة السلم."
+      },
+      {
+        "title": "نضّف الدواية وبص عليها",
+        "text": "بص جوه الدواية (مكان تركيب اللمبة) واتأكد مفيش صدأ أو سواد أو بقايا من لمبة قديمة، وامسحها بالقماشة الناشفة لو فيها تراب. لو شفت أسلاك مكشوفة أو بلاستيك سايح أو ريحة شياط، وقّف الشغل ومتكملش، لأن دي علامة مشكلة في التوصيلات محتاجة كهربائي. الدواية السليمة نضيفة وجافة وثابتة في مكانها."
+      },
+      {
+        "title": "ركّب اللمبة الجديدة",
+        "text": "امسك اللمبة الجديدة بالقماشة ولفها في الدواية باتجاه عقارب الساعة لحد ما تثبت وتقعد مكانها، من غير قرط زيادة يكسر القاعدة أو يبوّظ القلاووظ. اللمبة لازم تبقى مستقيمة مش مايلة، ولو مالت فكها وابدأ اللف من جديد لأنها غالباً دخلت غلط في القلاووظ. متلمسش زجاج لمبة هالوجين بإيدك العارية، لأن دهون الجلد بتقصر عمرها."
+      },
+      {
+        "title": "لو القاعدة اتكسرت وسابت المعدن في الدواية",
+        "text": "لو زجاج اللمبة اتكسر وفضلت القاعدة المعدنية جوه الدواية، اتأكد الأول إن الكهربا مفصولة من اللوحة، وبعدين اضغط بطاطساية مقطوعة نصين على القاعدة المعدنية ولفها عكس عقارب الساعة، أو امسك حرف القاعدة بكماشة معزولة ولف بهدوء. لو القاعدة معلّقة جامد أو خايف، وقّف وهات كهربائي بدل ما تجازف. ومتستخدمش مفك معدني عادي أبداً في الحالة دي."
+      },
+      {
+        "title": "جرّب الإضاءة قبل ما تنزل",
+        "text": "وانت لسه على السلم، رجّع القاطع وشغّل المفتاح واتأكد إن اللمبة الجديدة نورت ولونها ماشي مع الباقي. لو منورتش، اطفي وافصل الكهربا تاني قبل ما تلمس أي حاجة، وراجع إن اللمبة مربوطة كويس أو جرّبها في دواية تانية عشان تعرف العيب من اللمبة ولا الدواية. متسيبش التجربة لبعد ما تنزل وتشيل السلم."
+      },
+      {
+        "title": "نضّف النجفة وانت فوق",
+        "text": "طالما انت واصل للنجفة، امسح اللمبات والكريستال أو الزجاج بقطعة قماش ناشفة أو مندية بسيط من التراب، لأن التراب بيقلل الإضاءة وبيبان على النجفة. متستخدمش مية كتير ولا منظفات قوية على الأجزاء المعدنية والكهربائية، ونشّف كويس قبل ما ترجع الكهربا. انزل من السلم بهدوء واتخلص من اللمبة المحروقة في مكان آمن بعيد عن الأطفال."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Cut the power at the switch and the panel",
+        "text": "Turn the chandelier switch off first, then switch off the room's breaker at the electrical panel so no current can reach the fitting even if someone flips the switch by mistake. Try the switch afterwards to confirm the chandelier stays dark. This step is not optional, because a socket can still be live with the switch off if the wiring is not correct."
+      },
+      {
+        "title": "Let the bulbs cool down",
+        "text": "If the chandelier was on recently, wait until the bulbs cool, especially halogen and old-style bulbs that get very hot. Touching a hot bulb can burn you and make you jerk your hand back while standing on a ladder, which is dangerous. LED bulbs run cooler, but caution applies either way."
+      },
+      {
+        "title": "Set up a stable ladder correctly",
+        "text": "Use a stable step ladder on level ground, positioned so you can reach the bulb without over-stretching or standing on the top step. Never use a chair or table, and if the ceiling is high and the ladder does not reach safely, stop and get a taller ladder or a professional. Have someone nearby hold the ladder if possible, and keep the new bulb in your pocket or on a stable surface close by."
+      },
+      {
+        "title": "Read the old bulb's markings",
+        "text": "Before removing anything, look at the dead bulb or a working neighbour: the base type (often small screw E14 on chandeliers, or E27), the shape (candle, globe, standard), the wattage or its LED equivalent, and the light colour (warm yellow or white). Take the old bulb to the shop if you are unsure, so the replacement matches the rest exactly and does not stand out."
+      },
+      {
+        "title": "Unscrew the dead bulb gently",
+        "text": "Hold the bulb by its metal base or with the dry cloth, and turn it anti-clockwise with steady pressure and no force. If it is stuck, do not push harder on the glass or it may break in your hand; rock it slightly back and forth until it frees. Put the old bulb somewhere safe, away from the ladder's edge."
+      },
+      {
+        "title": "Clean and inspect the socket",
+        "text": "Look inside the socket and check there is no rust, blackening, or remains of an old bulb, and wipe out any dust with the dry cloth. If you see exposed wires, melted plastic, or smell burning, stop and do not continue — that signals a wiring problem that needs an electrician. A healthy socket is clean, dry, and firmly fixed."
+      },
+      {
+        "title": "Fit the new bulb",
+        "text": "Hold the new bulb with the cloth and screw it clockwise into the socket until it seats firmly, without over-tightening, which can crack the base or damage the thread. The bulb should sit straight, not tilted; if it tilts, unscrew and start again because it has probably cross-threaded. Avoid touching halogen glass with bare fingers, as skin oils shorten its life."
+      },
+      {
+        "title": "If the base breaks off in the socket",
+        "text": "If the glass breaks and the metal base stays in the socket, first confirm the power is off at the panel, then press a halved potato onto the metal base and turn anti-clockwise, or grip the base's edge with insulated pliers and turn gently. If the base is firmly stuck or you feel unsure, stop and call an electrician rather than gamble. Never use a plain metal screwdriver for this."
+      },
+      {
+        "title": "Test the light before coming down",
+        "text": "While still on the ladder, restore the breaker, switch on, and confirm the new bulb lights and its colour matches the others. If it does not light, switch off and cut the power again before touching anything, then check the bulb is seated properly or test it in another socket to see whether the fault is the bulb or the socket. Do not leave the test until after you have climbed down and put the ladder away."
+      },
+      {
+        "title": "Clean the chandelier while you are up there",
+        "text": "While you can reach it, wipe the bulbs and any crystal or glass with a dry or slightly damp cloth to remove dust, which dims the light and shows on the fitting. Do not use lots of water or strong cleaners on metal and electrical parts, and dry everything well before restoring power. Climb down calmly and dispose of the dead bulb somewhere safe, away from children."
+      }
+    ],
+    "mistakesAr": [
+      "تغيير اللمبة والمفتاح بس مطفي من غير فصل القاطع من اللوحة.",
+      "الوقوف على كرسي أو ترابيزة بدل سلم ثابت.",
+      "شراء لمبة بقاعدة أو لون إضاءة مختلف، فتبان غريبة وسط النجفة.",
+      "القرط الزيادة على اللمبة الجديدة فيكسر قاعدتها أو يبوّظ القلاووظ.",
+      "لمس اللمبة وهي سخنة أو بإيد مبلولة."
+    ],
+    "mistakesEn": [
+      "Changing the bulb with only the switch off, without cutting the breaker at the panel.",
+      "Standing on a chair or table instead of a stable ladder.",
+      "Buying a bulb with a different base or light colour, so it looks odd in the chandelier.",
+      "Over-tightening the new bulb until its base cracks or the thread is damaged.",
+      "Touching the bulb while it is hot, or with wet hands."
+    ],
+    "faqAr": [
+      {
+        "q": "أعرف قاعدة اللمبة E14 ولا E27 إزاي؟",
+        "a": "قاعدة E14 رفيعة (قطرها 14 مللي) وهي الشائعة في النجف ولمبات الشمعة، وE27 أعرض (27 مللي) وهي قاعدة اللمبات العادية. أسهل طريقة: خد اللمبة القديمة معاك وقارنها في المحل قبل ما تشتري."
+      },
+      {
+        "q": "ينفع أركّب لمبة ليد مكان لمبة عادية في النجفة؟",
+        "a": "ينفع طالما نفس القاعدة والشكل، والليد بيستهلك كهربا أقل وبيسخن أقل. اختار لون إضاءة دافي لو باقي اللمبات صفرا، وخد بالك إن بعض النجف اللي فيها مخفت إضاءة (ديمر) محتاجة لمبات ليد قابلة للتخفيت."
+      },
+      {
+        "q": "اللمبة الجديدة منورتش، العيب منين؟",
+        "a": "اتأكد إنها مربوطة كويس في الدواية، وجرّبها في مكان تاني شغال. لو اشتغلت بره ومنورتش في النجفة، العيب غالباً في الدواية أو توصيلاتها، ودي شغلانة كهربائي، خصوصاً لو باقي لمبات النجفة شغالة."
+      },
+      {
+        "q": "لمبات النجفة بتتحرق بسرعة، ليه؟",
+        "a": "أسباب شائعة: لمبات رخيصة ضعيفة الجودة، أو حرارة محبوسة حوالين اللمبة، أو تذبذب في الكهربا، أو دواية فيها مشكلة. جرّب لمبات ليد من نوع كويس، ولو المشكلة فضلت في نفس الدواية بالذات خلي كهربائي يبص عليها."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How do I know if the base is E14 or E27?",
+        "a": "E14 is the slim base (14 mm across), common on chandeliers and candle bulbs; E27 is wider (27 mm), the standard bulb base. The easiest way: take the old bulb with you and compare it in the shop before buying."
+      },
+      {
+        "q": "Can I fit an LED bulb in place of an old-style one?",
+        "a": "Yes, as long as the base and shape match; LEDs use less power and run cooler. Choose a warm colour if the other bulbs are yellowish, and note that chandeliers with a dimmer need dimmable LED bulbs."
+      },
+      {
+        "q": "The new bulb did not light. Where is the fault?",
+        "a": "Check it is screwed in properly, and test it in another working socket. If it works elsewhere but not in the chandelier, the fault is likely the socket or its wiring — a job for an electrician, especially if the other bulbs work."
+      },
+      {
+        "q": "Why do my chandelier bulbs burn out quickly?",
+        "a": "Common causes: poor-quality cheap bulbs, heat trapped around the bulb, unstable voltage, or a faulty socket. Try good-quality LEDs, and if the problem keeps happening in the same socket, have an electrician inspect it."
+      }
+    ],
+    "tipsAr": "اشتري لمبة أو اتنين احتياطي من نفس النوع وانت بتشتري، عشان المرة الجاية متلفش على نفس الشكل واللون. لو لمبات النجفة قديمة كلها وبتتحرق ورا بعض، غيّر الطقم كله لليد مرة واحدة: شكل موحد وإضاءة ثابتة واستهلاك أقل. وصوّر اللمبة القديمة بموبايلك قبل ما تنزل من السلم، الصورة بتسهل الشراء لو نسيت البيانات.",
+    "tipsEn": "Buy one or two spare bulbs of the same type while you are at it, so next time you are not hunting for the same shape and colour. If all the chandelier's bulbs are old and failing one after another, replace the whole set with LEDs at once: a uniform look, steady light, and lower consumption. Photograph the old bulb with your phone before climbing down; the picture makes buying easier if you forget the markings.",
+    "warningAr": "الكهربا والسلم مبيهزروش: افصل القاطع من اللوحة قبل ما تلمس أي حاجة، ومتشتغلش بإيد مبلولة أو وانت واقف على حاجة بتتهز. لو شفت أسلاك مكشوفة أو بلاستيك سايح أو شميت ريحة شياط، أو السقف عالي ومش واصل بأمان، وقّف وهات كهربائي — تغيير لمبة مش مستاهل مخاطرة.",
+    "warningEn": "Electricity and ladders are no joke: cut the breaker at the panel before touching anything, and never work with wet hands or standing on something that wobbles. If you see exposed wires or melted plastic, smell burning, or cannot reach the ceiling safely, stop and call an electrician — changing a bulb is not worth the risk.",
+    "image": "change-chandelier-bulb.jpg",
+    "stepImages": [
+      "steps/change-chandelier-bulb-step1.jpg",
+      "steps/change-chandelier-bulb-step2.jpg",
+      "steps/change-chandelier-bulb-step3.jpg",
+      "steps/change-chandelier-bulb-step4.jpg",
+      "steps/change-chandelier-bulb-step5.jpg",
+      "steps/change-chandelier-bulb-step6.jpg",
+      "steps/change-chandelier-bulb-step7.jpg",
+      "steps/change-chandelier-bulb-step8.jpg",
+      "steps/change-chandelier-bulb-step9.jpg",
+      "steps/change-chandelier-bulb-step10.jpg"
+    ],
+    "conclusionAr": "تغيير لمبة النجفة مش محتاج كهربائي في أغلب الحالات، محتاج بس فصل كهربا صح من اللوحة، سلم ثابت، ولمبة بديلة زي القديمة بالظبط في القاعدة والشكل ولون الإضاءة. امشِ على الخطوات بهدوء وجرّب الإضاءة قبل ما تنزل، وهترجع النجفة تنور كاملة زي ما كانت. ولو قابلت أسلاك مكشوفة أو ريحة شياط أو سقف مش واصل له بأمان، وقّف وهات كهربائي من غير تردد.",
+    "conclusionEn": "Changing a chandelier bulb needs no electrician in most cases — just power cut properly at the panel, a stable ladder, and a replacement matching the old bulb exactly in base, shape, and light colour. Follow the steps calmly and test the light before climbing down, and the chandelier will shine complete again. If you meet exposed wires, a burning smell, or a ceiling you cannot reach safely, stop and call an electrician without hesitation."
+  },
+  {
+    "slug": "fix-dripping-tap",
+    "titleAr": "إزاي تصلّح صنبور بينقط",
+    "titleEn": "How to Fix a Dripping Tap",
+    "introAr": "صوت نقطة المية اللي بتنزل من الصنبور طول الليل مش بس مزعج، ده كمان مية بتضيع على الفاضي وفاتورة بتزيد، ومع الوقت النقطة بتسيب بقعة صدأ أو ترسبات في الحوض صعب تتنضف. الخبر الحلو إن أغلب الصنابير اللي بتنقط سببها بسيط: جوان (جلدة) اتآكلت، أو قلب الصنبور (الكارتردج) تعب، أو ترسبات كلسية مانعة القفل المحكم. والتصليح غالباً بيخلص في أقل من ساعة بأدوات موجودة في أي بيت.\n\nفي الدليل ده هتعرف إزاي تحدد نوع الصنبور اللي عندك، وتقفل المية صح قبل ما تفك أي حاجة، وتفك الصنبور خطوة خطوة من غير ما تكسر حاجة أو تضيّع مسمار صغير. هتعرف تغيّر الجوان أو القلب، وتنضف الترسبات، وتركّب كل حاجة مكانها وتختبر إن التنقيط وقف فعلاً.\n\nلو الصنبور قديم ومصدي جامد أو التسريب جاي من جسم الصنبور نفسه مش من فوهته، التصليح ممكن ميبقاش مجدي وساعتها تغيير الصنبور كله أوفر. الدليل هيوضح لك الفرق عشان تقرر صح.",
+    "introEn": "The sound of a tap dripping all night is not just annoying — it is water wasted, a bigger bill, and, over time, a rust or limescale stain in the basin that is hard to clean. The good news is that most dripping taps have a simple cause: a worn washer, a tired cartridge, or limescale stopping the tap from sealing properly. The repair usually takes under an hour with tools found in any home.\n\nIn this guide you will learn how to identify your tap type, shut the water off correctly before undoing anything, and take the tap apart step by step without breaking anything or losing a tiny screw. You will learn to replace the washer or cartridge, clean out scale, put everything back, and test that the dripping has really stopped.\n\nIf the tap is old and badly corroded, or the leak comes from the tap body rather than its spout, repair may not be worthwhile and replacing the whole tap is cheaper. The guide will show you the difference so you can decide well.",
+    "needsAr": [
+      "مفتاح إنجليزي قابل للتعديل (مفتاح فرنساوي)",
+      "مفك عادة ومفك صليبة",
+      "جوانات (جلد) بديلة بمقاسات مختلفة أو قلب صنبور جديد",
+      "قطعة قماش قديمة لحماية سطح الصنبور من الخدش",
+      "سدادة الحوض أو طبق صغير لحفظ المسامير الصغيرة",
+      "خل أبيض أو مزيل ترسبات (اختياري)",
+      "شريط تفلون (اختياري عند إعادة التركيب)"
+    ],
+    "needsEn": [
+      "An adjustable wrench",
+      "Flathead and Phillips screwdrivers",
+      "Replacement washers in assorted sizes, or a new tap cartridge",
+      "An old cloth to protect the tap's finish from scratches",
+      "The basin plug or a small dish to keep tiny screws safe",
+      "White vinegar or descaler (optional)",
+      "PTFE tape (optional, for reassembly)"
+    ],
+    "stepsAr": [
+      {
+        "title": "حدد مكان التنقيط وسببه المحتمل",
+        "text": "بص الأول: النقط بتنزل من فوهة الصنبور وانت قافله؟ ده غالباً جوان أو قلب تعبان. ولا المية بتسرب من حوالين المقبض أو من تحت الصنبور؟ ده ممكن يكون جوانات داخلية أو وصلات محتاجة ربط. تحديد مكان التسريب من الأول بيخليك تفك الجزء الصح بدل ما تفك الصنبور كله على الفاضي."
+      },
+      {
+        "title": "اقفل محبس المية",
+        "text": "اقفل محبس المية الخاص بالحوض، وغالباً هتلاقيه تحت الحوض على المواسير اللي طالعة للصنبور، ولفه باتجاه عقارب الساعة لحد ما يقفل. لو مفيش محبس للحوض أو مش شغال، اقفل المحبس الرئيسي للشقة. بعد القفل افتح الصنبور عشان تفضي المية اللي في المواسير وتتأكد إن المية وقفت فعلاً قبل ما تفك."
+      },
+      {
+        "title": "جهّز مكان الشغل",
+        "text": "سد فتحة صرف الحوض بالسدادة عشان أي مسمار صغير يقع ميروحش في الصرف، وحط طبق صغير جنبك ترتب فيه القطع بترتيب فكها. فرش قطعة قماش في الحوض لحمايته وحماية قطع الصنبور من الخدش والكسر. التصوير بموبايلك لكل خطوة فك بيسهّل عليك التركيب بعدين، خصوصاً لو أول مرة."
+      },
+      {
+        "title": "فك مقبض الصنبور",
+        "text": "أغلب المقابض تحتها غطا صغير بيخبي مسمار، ارفع الغطا بمفك عادة بهدوء وفك المسمار وارفع المقبض لفوق. لو المقبض معلّق من الترسبات، حرّكه حركات صغيرة من غير عنف، ونقطة خل حوالين قاعدته ممكن تساعد. متستخدمش قوة كبيرة عشان متكسرش المقبض أو تبوّظ سنانه."
+      },
+      {
+        "title": "فك قلب الصنبور أو صامولة الجوان",
+        "text": "بعد المقبض هتلاقي صامولة كبيرة أو غطا مزخرف، فكه بالمفتاح الإنجليزي مع لف قطعة قماش حواليه لحماية الطلاء من الخدش. تحتها قلب الصنبور: في الصنابير القديمة هتلاقي عمود آخره جوان جلد، وفي الحديثة قلب كارتردج بلاستيك أو نحاس بيطلع كقطعة واحدة. فك بهدوء وخد بالك من ترتيب أي جوانات أو حلقات صغيرة بتطلع معاك."
+      },
+      {
+        "title": "افحص الجوان أو القلب",
+        "text": "بص على الجوان الجلد: لو متشقق أو متآكل أو واخد شكل المضغوط، هو ده سبب التنقيط غالباً وبيتغير بواحد جديد نفس المقاس. لو الصنبور بقلب كارتردج، افحصه من الشروخ والترسبات، والكارتردج التعبان بيتغير كله بقطعة زيها بالظبط، وخد القديم معاك المحل للمطابقة. متشتريش بالشبه، لأن مقاسات القلوب بتختلف بحاجات بسيطة بتفرق في التركيب."
+      },
+      {
+        "title": "نضّف الترسبات من جوه",
+        "text": "قبل التركيب، نضّف مكان القعدة جوه جسم الصنبور من الترسبات الكلسية والرمل بقطعة قماش أو فرشة صغيرة، ونقطة خل بتساعد في إذابة الكلس. الترسبات اللي بتفضل مكانها بتخلي الجوان الجديد ميقفلش محكم ويرجع التنقيط بسرعة. اشطف المكان بشوية مية ونشّفه قبل ما تركّب القطع الجديدة."
+      },
+      {
+        "title": "ركّب الجوان أو القلب الجديد",
+        "text": "حط الجوان الجديد مكانه واتأكد إنه قاعد مستوي، أو دخّل القلب الجديد بنفس اتجاه القديم بالظبط لأن اتجاهه بيحدد فتح وقفل المية السخنة والباردة. اربط الصامولة بالمفتاح بربط محكم من غير قرط زيادة يكسر البلاستيك أو يبوّظ السنان. لو فيه وصلات قلاووظ فكيتها، لفة شريط تفلون عليها قبل الربط بتمنع التسريب."
+      },
+      {
+        "title": "ركّب المقبض وافتح المية بالتدريج",
+        "text": "رجّع المقبض ومسماره والغطا مكانه، وبعدين افتح محبس المية بالتدريج مش مرة واحدة، وبص على الصنبور وحواليه وتحت الحوض لأي تسريب. افتح الصنبور واقفله كذا مرة عشان الهوا يطلع والمية تمشي طبيعي. لو ظهر تسريب من وصلة، اقفل المحبس واربطها سنة صغيرة زيادة وجرّب تاني."
+      },
+      {
+        "title": "اختبر إن التنقيط وقف",
+        "text": "اقفل الصنبور قفلة عادية من غير ما تقرط عليه، وراقب الفوهة دقيقة كاملة: مفيش نقط يبقى التصليح نجح. نشّف حوالين الصنبور وتحت الحوض بمنديل ورقي وسيبه شوية، لو المنديل فضل ناشف يبقى مفيش تسريب خفي. لو التنقيط فضل موجود رغم جوان أو قلب جديد، غالباً قعدة الصنبور الداخلية متآكلة وساعتها تغيير الصنبور كله هو الحل العملي."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Pinpoint where the drip comes from",
+        "text": "Look first: do drops fall from the spout while the tap is closed? That is usually a worn washer or cartridge. Or does water seep around the handle or under the tap? That may be internal seals or connections needing tightening. Pinpointing the leak first means you dismantle the right part instead of the whole tap for nothing."
+      },
+      {
+        "title": "Turn off the water supply",
+        "text": "Close the isolation valve for the basin, usually under the sink on the pipes feeding the tap, turning it clockwise until it shuts. If there is no basin valve or it does not work, close the home's main stopcock. After closing, open the tap to drain the pipes and confirm the water has really stopped before undoing anything."
+      },
+      {
+        "title": "Prepare the work area",
+        "text": "Plug the basin drain so any tiny screw that falls does not vanish down the waste, and put a small dish beside you to lay out parts in the order you remove them. Lay a cloth in the basin to protect it and the tap parts from scratches and chips. Photographing each dismantling step on your phone makes reassembly much easier, especially the first time."
+      },
+      {
+        "title": "Remove the tap handle",
+        "text": "Most handles hide a screw under a small cap; lever the cap off gently with a flathead screwdriver, undo the screw, and lift the handle up. If the handle is stuck with scale, rock it slightly without force; a drop of vinegar around its base can help. Do not use heavy force or you may break the handle or damage its splines."
+      },
+      {
+        "title": "Undo the cartridge or washer nut",
+        "text": "Under the handle you will find a large nut or decorative cover; undo it with the adjustable wrench, wrapping a cloth around it to protect the finish. Beneath sits the tap's working part: older taps have a stem ending in a rubber washer, modern ones a plastic or brass cartridge that comes out as one piece. Work gently and note the order of any small seals or rings that come out with it."
+      },
+      {
+        "title": "Inspect the washer or cartridge",
+        "text": "Look at the rubber washer: if it is cracked, worn, or flattened, it is probably the cause of the drip and gets replaced with a new one of the same size. On a cartridge tap, check the cartridge for cracks and scale; a tired cartridge is replaced whole with an identical part, so take the old one to the shop for matching. Do not buy by resemblance — cartridge sizes differ by small amounts that matter for fitting."
+      },
+      {
+        "title": "Clean out the scale inside",
+        "text": "Before reassembly, clean limescale and grit from the seat inside the tap body with a cloth or small brush; a little vinegar helps dissolve scale. Scale left in place stops the new washer sealing tightly and brings the drip back quickly. Rinse the area with a little water and dry it before fitting the new parts."
+      },
+      {
+        "title": "Fit the new washer or cartridge",
+        "text": "Seat the new washer flat in its place, or insert the new cartridge in exactly the same orientation as the old one, because its direction controls the hot and cold flow. Tighten the nut firmly with the wrench without over-tightening, which can crack plastic or damage threads. On any threaded joints you undid, a wrap of PTFE tape before tightening prevents leaks."
+      },
+      {
+        "title": "Refit the handle and turn the water back on slowly",
+        "text": "Put the handle, its screw, and the cap back, then open the supply valve gradually rather than all at once, watching the tap, around it, and under the basin for leaks. Open and close the tap a few times so air escapes and the water runs normally. If a joint weeps, close the valve, tighten it a touch more, and test again."
+      },
+      {
+        "title": "Test that the dripping has stopped",
+        "text": "Close the tap normally without forcing it, and watch the spout for a full minute: no drops means the repair worked. Dry around the tap and under the basin with a paper towel and leave it a while; if the towel stays dry, there is no hidden leak. If dripping persists despite a new washer or cartridge, the tap's internal seat is probably worn, and replacing the whole tap is the practical answer."
+      }
+    ],
+    "mistakesAr": [
+      "فك الصنبور من غير قفل محبس المية، فتغرق الدنيا.",
+      "شراء قلب أو جوان بالشبه من غير مطابقة القديم، فميقعدش مكانه.",
+      "القرط الزيادة على الصواميل فيكسر البلاستيك أو يبوّظ السنان.",
+      "نسيان سد فتحة الصرف، فيضيع مسمار صغير في المواسير.",
+      "تركيب القلب الجديد باتجاه معكوس، فتتبدل المية السخنة والباردة."
+    ],
+    "mistakesEn": [
+      "Dismantling the tap without closing the water valve, and flooding the place.",
+      "Buying a cartridge or washer by resemblance without matching the old one, so it does not seat.",
+      "Over-tightening nuts until plastic cracks or threads are damaged.",
+      "Forgetting to plug the drain, so a tiny screw disappears down the pipes.",
+      "Fitting the new cartridge the wrong way round, swapping hot and cold."
+    ],
+    "faqAr": [
+      {
+        "q": "الصنبور بينقط بس لما أقفله جامد يقف، ده معناه إيه؟",
+        "a": "غالباً الجوان اتآكل أو القعدة الداخلية فيها ترسبات، فمحتاج قوة زيادة عشان يقفل. متعتمدش على القرط، لأنه بيبوّظ الجوان أكتر؛ غيّر الجوان ونضّف القعدة وهيرجع يقفل بقفلة عادية."
+      },
+      {
+        "q": "أغيّر الجوان ولا القلب كله؟",
+        "a": "الصنبور القديم بمقبضين غالباً جوانه بيتغير لوحده وده رخيص وسهل. الصنبور الحديث بمقبض واحد قلبه كارتردج بيتغير كقطعة واحدة. خد القطعة القديمة معاك المحل في الحالتين للمطابقة."
+      },
+      {
+        "q": "المحبس اللي تحت الحوض مش بيقفل المية، أعمل إيه؟",
+        "a": "اقفل المحبس الرئيسي للشقة واشتغل، ودي فرصة كمان تصلّح أو تغيّر محبس الحوض نفسه. متبدأش الفك والمية لسه واصلة مهما كان التنقيط بسيط."
+      },
+      {
+        "q": "بعد التصليح لسه فيه تنقيط بسيط، ليه؟",
+        "a": "أسباب محتملة: جوان مقاسه مش مظبوط، ترسبات فضلت على القعدة، أو قعدة الصنبور الداخلية متآكلة. راجع المقاس والتنضيف الأول، ولو فضل التنقيط فالصنبور نفسه وصل لآخر عمره وتغييره أوفر من تكرار التصليح."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "The tap only stops dripping when I force it shut. What does that mean?",
+        "a": "Usually the washer is worn or the internal seat is scaled, so it needs extra force to seal. Do not rely on forcing it, which damages the washer further; replace the washer and clean the seat and it will close normally again."
+      },
+      {
+        "q": "Should I replace the washer or the whole cartridge?",
+        "a": "An older two-handle tap usually takes a replaceable washer, cheap and easy. A modern single-lever tap has a cartridge that is replaced as one piece. Take the old part to the shop either way for matching."
+      },
+      {
+        "q": "The valve under the basin will not shut the water off. What do I do?",
+        "a": "Close the home's main stopcock and work from there — and take the chance to repair or replace the basin valve itself. Never start dismantling while water is still reaching the tap, however small the drip."
+      },
+      {
+        "q": "There is still a slight drip after the repair. Why?",
+        "a": "Possible causes: a washer of the wrong size, scale left on the seat, or a worn internal seat. Recheck the size and cleaning first; if the drip persists, the tap itself has reached the end of its life and replacing it beats repeated repairs."
+      }
+    ],
+    "tipsAr": "اشتري طقم جوانات بمقاسات مختلفة وخليه في درج العدة، هينقذك في أي تنقيط مفاجئ. وانت فاكك الصنبور، فك مصفاة فوهة الصنبور (الفلتر الصغير) ونضّفها من الرمل والترسبات، هتلاقي ضغط المية اتحسن. ومتقرطش على مقبض الصنبور وانت بتقفله في الاستخدام اليومي، القفلة العادية كفاية والقرط بيقصر عمر الجوان.",
+    "tipsEn": "Buy a pack of washers in assorted sizes and keep it in the tool drawer; it will save you at any sudden drip. While the tap is apart, unscrew the aerator (the small filter at the spout) and clean out grit and scale — you will notice the water flow improve. And do not force the handle when closing the tap in daily use; a normal close is enough, and forcing shortens the washer's life.",
+    "warningAr": "متفكش أي جزء والمية واصلة للصنبور، ولو المحابس مش شغالة أو المواسير مصدية وبتتكسر من اللمس، وقّف وهات سباك قبل ما المشكلة تكبر. ولو التسريب جاي من الحيطة أو من تحت الحوض بكمية كبيرة، اقفل المحبس الرئيسي فوراً واتصل بسباك، لأن تسريب المواسير المخفي بيبوّظ الحيطة والأرضية.",
+    "warningEn": "Never undo any part while water still reaches the tap, and if the valves do not work or the pipes are corroded and crumbling to the touch, stop and call a plumber before the problem grows. If the leak comes from the wall or under the basin in quantity, close the main stopcock immediately and call a plumber, because hidden pipe leaks ruin walls and flooring.",
+    "image": "fix-dripping-tap.jpg",
+    "stepImages": [
+      "steps/fix-dripping-tap-step1.jpg",
+      "steps/fix-dripping-tap-step2.jpg",
+      "steps/fix-dripping-tap-step3.jpg",
+      "steps/fix-dripping-tap-step4.jpg",
+      "steps/fix-dripping-tap-step5.jpg",
+      "steps/fix-dripping-tap-step6.jpg",
+      "steps/fix-dripping-tap-step7.jpg",
+      "steps/fix-dripping-tap-step8.jpg",
+      "steps/fix-dripping-tap-step9.jpg",
+      "steps/fix-dripping-tap-step10.jpg"
+    ],
+    "conclusionAr": "صنبور بينقط غالباً علاجه جوان أو قلب جديد وتنضيفة ترسبات، مش تغيير الصنبور كله. اقفل المية، فك بهدوء، طابق القطعة القديمة وانت بتشتري، وركّب من غير قرط زيادة، وهيرجع الصنبور يقفل محكم ويختفي صوت التنقيط الليلي. ولو التنقيط فضل رغم القطع الجديدة، يبقى الصنبور نفسه تعب وتغييره هو الحل العملي الأوفر على المدى الطويل.",
+    "conclusionEn": "A dripping tap is usually cured by a new washer or cartridge and a scale clean-out, not by replacing the whole tap. Shut the water off, dismantle gently, match the old part when you buy, and reassemble without over-tightening, and the tap will seal properly and the night-time dripping will stop. If the drip persists despite new parts, the tap itself is worn out and replacing it is the practical, cheaper answer in the long run."
+  },
+  {
+    "slug": "change-remote-batteries",
+    "titleAr": "إزاي تغيّر بطارية الريموت",
+    "titleEn": "How to Change Remote Control Batteries",
+    "introAr": "الريموت اللي بيستجيب مرة وميستجيبش عشرة، أو لازم تقرّبه من التليفزيون وتضغط جامد، غالباً مش بايظ: بطارياته خلصت. تغيير بطارية الريموت من أبسط الحاجات في البيت، لكن الغلطات الصغيرة فيه بتخلي ناس تفتكر الريموت نفسه باظ: بطارية راكبة بالعكس، أو مقاس غلط، أو بطارية قديمة سايلة بوّظت أطراف التوصيل. ومعرفة كام تفصيلة بتخلي الريموت يرجع يشتغل زي الجديد في دقيقة.\n\nفي الدليل ده هتعرف إزاي تتأكد إن المشكلة من البطارية فعلاً مش من الريموت أو الجهاز، وإزاي تفتح غطا البطارية من غير ما تكسر سنانه، وتقرا مقاس البطارية الصح، وتركّب الجديد بالاتجاه المظبوط. هتعرف كمان تعمل إيه لو البطارية القديمة سربت وسابت صدأ، وإزاي تتخلص من البطاريات القديمة بأمان بعيد عن الأطفال.\n\nالقاعدة الذهبية: غيّر البطاريات كلها مرة واحدة بنفس النوع، ومتخلطش قديم مع جديد ولا نوع مع نوع، لأن الخلط بيضعف الأداء وبيقصر عمر البطاريات الجديدة.",
+    "introEn": "A remote that responds once and ignores you ten times, or that you must point close to the TV while pressing hard, is usually not broken: its batteries are finished. Changing remote batteries is one of the simplest jobs in the home, but small mistakes make people think the remote itself has died — a battery fitted backwards, the wrong size, or an old battery that leaked and corroded the contacts. Knowing a few details brings the remote back to life in a minute.\n\nIn this guide you will learn how to confirm the problem really is the batteries and not the remote or the device, how to open the battery cover without breaking its clips, how to read the correct battery size, and how to fit the new ones the right way round. You will also learn what to do if an old battery has leaked and left corrosion, and how to dispose of old batteries safely away from children.\n\nThe golden rule: replace all the batteries at once with the same type, and never mix old with new or one type with another, because mixing weakens performance and shortens the new batteries' life.",
+    "needsAr": [
+      "بطاريات جديدة بنفس مقاس القديمة (غالباً AA أو AAA)",
+      "قطعة قماش ناشفة",
+      "عود قطن أو فرشة صغيرة (لتنضيف أطراف التوصيل لو فيها صدأ)",
+      "خل أبيض أو عصير ليمون (لإزالة تسريب البطارية لو موجود)",
+      "كيس أو علبة صغيرة لجمع البطاريات القديمة للتخلص الآمن منها"
+    ],
+    "needsEn": [
+      "New batteries in the same size as the old ones (usually AA or AAA)",
+      "A dry cloth",
+      "A cotton bud or small brush (for cleaning corroded contacts)",
+      "White vinegar or lemon juice (to remove battery leakage if present)",
+      "A small bag or box to collect old batteries for safe disposal"
+    ],
+    "stepsAr": [
+      {
+        "title": "اتأكد إن المشكلة من البطارية",
+        "text": "قبل ما تفتح الريموت، قرّبه من الجهاز واضغط: لو بيشتغل من قريب وميشتغلش من بعيد، أو لمبة الريموت ضعيفة أو مطفية، دي علامات بطارية بتخلص. ولو عندك كاميرا موبايل، وجّه الريموت ليها واضغط أي زرار وبص على الشاشة: لو شفت وميض من لمبة الريموت يبقى بيبعت إشارة. لو مفيش وميض خالص، البطارية أول مشتبه فيه."
+      },
+      {
+        "title": "اقلب الريموت وافتح غطا البطارية",
+        "text": "اقلب الريموت على ضهره وهتلاقي غطا البطارية غالباً في الجزء اللي تحت، بيفتح بالزحلقة لبره أو بالضغط على سنانه ورفعه. ادفع الغطا في اتجاه السهم المرسوم عليه بهدوء من غير عنف عشان سنانه البلاستيك متتكسرش. لو الغطا معلّق، اضغط ضغطة خفيفة وانت بتزحلقه، ومتستخدمش مفك حاد يجرح البلاستيك إلا لو الغطا مربوط بمسمار صغير."
+      },
+      {
+        "title": "طلّع البطاريات القديمة ولاحظ اتجاهها",
+        "text": "قبل ما تطلع البطاريات، لاحظ اتجاه كل واحدة: الطرف الموجب (+) اللي فيه نتوء صغير رايح لأي جهة، وغالباً مرسوم جوه مكان البطارية علامات + و−. طلّع البطاريات بضغطة خفيفة من الطرف السالب وارفعها، ومتستخدمش أداة معدنية حادة. حط القديمة على جنب بعيد عن الجديدة عشان ميتلخبطوش."
+      },
+      {
+        "title": "اقرا مقاس البطارية الصح",
+        "text": "بص على البطارية القديمة: مكتوب عليها مقاسها، وغالباً AA (القلم) أو AAA (الرفيعة) في الريموتات، وأحياناً بطارية دائرية صغيرة في ريموتات معينة. هات نفس المقاس بالظبط، لأن بطارية أصغر هتلقلق ومتوصلش كويس، وأكبر مش هتركب أصلاً. ولو الريموت بياخد بطاريتين أو أكتر، غيّرهم كلهم مع بعض حتى لو واحدة بس اللي باينة ضعيفة."
+      },
+      {
+        "title": "افحص أطراف التوصيل المعدنية",
+        "text": "بص على السوست والأطراف المعدنية جوه مكان البطارية: لو لامعة ونضيفة يبقى تمام، ولو عليها بودرة بيضا أو صدأ أخضر فده تسريب من بطارية قديمة وبيمنع التوصيل. نضّف التسريب بعود قطن مبلول بسيط بخل أو ليمون، وبعدين نشّف كويس بقطعة قماش قبل تركيب الجديد. متلمسش مادة التسريب بإيدك العارية واغسل إيدك بعد التنضيف."
+      },
+      {
+        "title": "ركّب البطاريات الجديدة بالاتجاه الصح",
+        "text": "حط كل بطارية جديدة بحيث الطرف الموجب (+) يطابق علامة + المرسومة جوه الريموت، والطرف السالب المسطح يطابق علامة −. اضغط البطارية من جهة السالب الأول على السوستة وبعدين نزّل الطرف التاني مكانه لحد ما تقعد ثابتة من غير لقلقة. البطارية الراكبة بالعكس مش هتشغّل الريموت وممكن تضر البطاريات التانية مع الوقت."
+      },
+      {
+        "title": "اقفل الغطا وجرّب الريموت",
+        "text": "رجّع غطا البطارية مكانه وزحلقه أو اضغطه لحد ما تسمع أو تحس إنه قفل في سنانه، واتأكد إنه مش بارز ولا بيتحرك. وجّه الريموت للجهاز من مسافتك العادية وجرّب كذا زرار: المفروض الاستجابة تبقى فورية من غير ما تقرّب أو تضغط جامد. لو لسه ضعيف، راجع اتجاه البطاريات وتنضيف الأطراف قبل ما تحكم على الريموت."
+      },
+      {
+        "title": "لو الريموت لسه مش شغال",
+        "text": "جرّب البطاريات الجديدة نفسها في جهاز تاني عشان تتأكد إنها شغالة، لأن بطارية جديدة ممكن تكون فاضية لو مركونة من زمان. واتأكد إن مفيش حاجة حاجبة بين الريموت وحساس الجهاز، وإن عدسة الريموت الأمامية نضيفة من التراب. لو كل ده تمام والريموت ميت، المشكلة غالباً في الريموت نفسه وساعتها البديل أو الصيانة هي الحل."
+      },
+      {
+        "title": "اتخلص من البطاريات القديمة بأمان",
+        "text": "متسيبش البطاريات القديمة مرمية في درج في متناول الأطفال، ومتحطهاش في زبالة البيت العادية لو عندك مكان لتجميع البطاريات أو إعادة تدويرها. حطها في علبة أو كيس مقفول لحد ما تسلمها لمكان تجميع، والبطارية اللي سربت حطها لوحدها في كيس مقفول. البطاريات الصغيرة الدائرية بالذات خطيرة لو طفل بلعها، فخليها دايماً بعيد ومقفول عليها."
+      },
+      {
+        "title": "حافظ على عمر البطاريات الجديدة",
+        "text": "متسيبش الريموت في الشمس أو جنب مصدر حرارة، لأن الحرارة بتقصر عمر البطارية وبتزود فرصة التسريب. لو هتسافر أو مش هتستخدم الجهاز فترة طويلة، طلّع البطاريات من الريموت عشان متسربش وهي مركونة. واشتري بطاريات من نوع معروف ومن مكان موثوق، لأن البطاريات المضروبة بتخلص بسرعة وبتسرب أكتر."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Confirm the problem is the batteries",
+        "text": "Before opening the remote, hold it close to the device and press: if it works up close but not from your usual distance, or its indicator light is weak or dead, those are signs of dying batteries. With a phone camera, point the remote at it, press any button, and watch the screen: a flicker from the remote's front means it is sending a signal. No flicker at all makes the batteries the first suspect."
+      },
+      {
+        "title": "Turn the remote over and open the battery cover",
+        "text": "Flip the remote onto its back; the battery cover is usually at the lower end and opens by sliding outward or by pressing its clip and lifting. Push the cover in the direction of the arrow moulded on it, gently, so its plastic clips do not snap. If it sticks, press lightly while sliding, and avoid sharp tools that gouge the plastic unless the cover is held by a small screw."
+      },
+      {
+        "title": "Remove the old batteries and note their direction",
+        "text": "Before taking the batteries out, note which way each one faces: where the positive (+) end with its small bump points, with + and − marks usually moulded inside the compartment. Ease each battery out by pressing at the negative end and lifting, without sharp metal tools. Set the old batteries aside, away from the new ones, so they do not get mixed up."
+      },
+      {
+        "title": "Read the correct battery size",
+        "text": "Look at the old battery: its size is printed on it, usually AA or AAA in remotes, and occasionally a small round cell in certain models. Get exactly the same size — a smaller battery will rattle and connect poorly, a larger one will not fit at all. If the remote takes two or more batteries, replace them all together even if only one looks weak."
+      },
+      {
+        "title": "Inspect the metal contacts",
+        "text": "Look at the springs and metal contacts inside the compartment: shiny and clean is good; white powder or green corrosion means an old battery leaked and is blocking the connection. Clean leakage with a cotton bud lightly dampened with vinegar or lemon juice, then dry thoroughly with a cloth before fitting the new batteries. Do not touch leaked material with bare hands, and wash your hands after cleaning."
+      },
+      {
+        "title": "Fit the new batteries the right way round",
+        "text": "Place each new battery so its positive (+) end matches the + mark moulded inside the remote and the flat negative end matches the − mark. Press the negative end against the spring first, then lower the other end into place until the battery sits firmly without rattling. A battery fitted backwards will not power the remote and can harm the other batteries over time."
+      },
+      {
+        "title": "Close the cover and test the remote",
+        "text": "Put the battery cover back and slide or press it until you hear or feel it click into its clips, checking it sits flush and does not move. Point the remote at the device from your usual distance and try several buttons: the response should be instant, without moving closer or pressing hard. If it is still weak, recheck the battery direction and contact cleaning before blaming the remote."
+      },
+      {
+        "title": "If the remote still does not work",
+        "text": "Test the new batteries themselves in another device to confirm they are alive, since a 'new' battery stored for a long time can be flat. Make sure nothing blocks the path between the remote and the device's sensor, and that the remote's front lens is clean of dust. If all that is fine and the remote is dead, the fault is probably in the remote itself, and replacement or repair is the answer."
+      },
+      {
+        "title": "Dispose of the old batteries safely",
+        "text": "Do not leave old batteries loose in a drawer within children's reach, and do not put them in ordinary household rubbish if you have a battery collection or recycling point. Keep them in a closed box or bag until you hand them in, with any leaked battery sealed in its own bag. Small round cells are especially dangerous if a child swallows one, so always keep them away and locked up."
+      },
+      {
+        "title": "Make the new batteries last",
+        "text": "Keep the remote out of sunlight and away from heat sources, because heat shortens battery life and raises the chance of leakage. If you are travelling or will not use the device for a long time, take the batteries out of the remote so they cannot leak while stored. Buy batteries of a known brand from a trusted shop, because counterfeit batteries run out fast and leak more."
+      }
+    ],
+    "mistakesAr": [
+      "تركيب بطارية بالعكس، فالريموت مينطقش وتفتكره باظ.",
+      "خلط بطارية قديمة مع جديدة، فالقديمة تضعف الجديدة وتقصر عمرها.",
+      "شراء مقاس غلط بالاعتماد على الذاكرة بدل قراءة البطارية القديمة.",
+      "فتح غطا البطارية بعنف فتكسر سنانه ويفضل يقع كل شوية.",
+      "ترك بطاريات قديمة في الريموت المركون، فتسرب وتبوّظ أطراف التوصيل."
+    ],
+    "mistakesEn": [
+      "Fitting a battery backwards, so the remote stays dead and you think it is broken.",
+      "Mixing an old battery with new ones, so the old one drags the new ones down and shortens their life.",
+      "Buying the wrong size from memory instead of reading the old battery.",
+      "Forcing the battery cover open and snapping its clips, so it keeps falling off.",
+      "Leaving old batteries in a stored remote, so they leak and corrode the contacts."
+    ],
+    "faqAr": [
+      {
+        "q": "الريموت بياخد AA ولا AAA، أعرف إزاي من غير ما أفتحه؟",
+        "a": "الأضمن تفتح الغطا وتبص على البطارية القديمة، المقاس مكتوب عليها. عموماً الريموتات الكبيرة غالباً AA والصغيرة الرفيعة AAA، لكن متعتمدش على التخمين وانت بتشتري."
+      },
+      {
+        "q": "ينفع أستخدم بطاريات قابلة للشحن في الريموت؟",
+        "a": "ينفع في أغلب الريموتات، لكن جهدها أقل بسيط من البطاريات العادية فممكن الريموت يبين ضعف بدري. لو استخدامك كتير هتوفر معاك، ولو الريموت بيستخدم قليل البطاريات العادية أبسط وأطول عمراً في الركنة."
+      },
+      {
+        "q": "البطارية سربت وسابت بودرة بيضا، الريموت باظ كده؟",
+        "a": "مش بالضرورة. نضّف الأطراف المعدنية بعود قطن مبلول بسيط بخل، ونشّف كويس، وركّب بطاريات جديدة. لو الصدأ واكل المعدن نفسه أو الريموت ميت بعد التنضيف، ساعتها الضرر وصل للريموت نفسه."
+      },
+      {
+        "q": "غيّرت البطاريات والريموت لسه ضعيف، أعمل إيه؟",
+        "a": "راجع اتجاه البطاريات، ونضّف أطراف التوصيل وعدسة الريموت الأمامية، واتأكد إن البطاريات الجديدة شغالة بتجربتها في جهاز تاني. لو كل ده تمام، العيب غالباً في الريموت أو حساس الجهاز ومحتاج فحص."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Does my remote take AA or AAA? How do I know without opening it?",
+        "a": "The reliable way is to open the cover and read the size printed on the old battery. In general, large remotes usually take AA and slim ones AAA, but do not rely on guessing when you buy."
+      },
+      {
+        "q": "Can I use rechargeable batteries in a remote?",
+        "a": "In most remotes, yes, though their voltage is slightly lower than ordinary batteries, so the remote may seem weak sooner. They save money if you use the remote a lot; for a rarely used remote, ordinary batteries are simpler and last longer in storage."
+      },
+      {
+        "q": "A battery leaked and left white powder. Is the remote ruined?",
+        "a": "Not necessarily. Clean the metal contacts with a cotton bud lightly dampened with vinegar, dry thoroughly, and fit new batteries. If corrosion has eaten into the metal itself, or the remote stays dead after cleaning, the damage has reached the remote itself."
+      },
+      {
+        "q": "I changed the batteries and the remote is still weak. What now?",
+        "a": "Recheck the battery direction, clean the contacts and the remote's front lens, and confirm the new batteries work by testing them in another device. If all that is fine, the fault is probably in the remote or the device's sensor and needs inspection."
+      }
+    ],
+    "tipsAr": "خلي عندك في درج معروف طقم بطاريات احتياطي من المقاسات اللي بتستخدمها في البيت، هتوفر على نفسك مشوار مفاجئ بالليل. واكتب على الريموت من ورا بلزقة صغيرة مقاس بطاريته، خصوصاً لو عندك ريموتات كتير بمقاسات مختلفة. ولو زرار معين بس هو اللي مش بيستجيب وباقي الزراير شغالة، المشكلة غالباً تراب أو وسخ تحت الزرار مش بطارية.",
+    "tipsEn": "Keep a spare set of the battery sizes your home uses in a known drawer; it saves you a sudden trip out at night. Stick a small label on the back of each remote with its battery size, especially if you have many remotes with different sizes. And if only one button fails while the rest work, the problem is probably dirt under that button, not the batteries.",
+    "warningAr": "البطاريات الصغيرة الدائرية خطر حقيقي على الأطفال لو اتبلعت، فخلي البطاريات الجديدة والقديمة دايماً بعيد عن متناولهم ومقفول عليها، ولو شكيت إن طفل بلع بطارية روح الطوارئ فوراً. ومتحاولش تشحن بطارية عادية مش قابلة للشحن، ومتعرضش البطاريات للنار أو الحرارة العالية أبداً.",
+    "warningEn": "Small round batteries are a real danger to children if swallowed, so always keep new and old batteries out of their reach and locked away, and if you suspect a child has swallowed one, go to emergency care immediately. Never try to recharge an ordinary non-rechargeable battery, and never expose batteries to fire or high heat.",
+    "image": "change-remote-batteries.jpg",
+    "stepImages": [
+      "steps/change-remote-batteries-step1.jpg",
+      "steps/change-remote-batteries-step2.jpg",
+      "steps/change-remote-batteries-step3.jpg",
+      "steps/change-remote-batteries-step4.jpg",
+      "steps/change-remote-batteries-step5.jpg",
+      "steps/change-remote-batteries-step6.jpg",
+      "steps/change-remote-batteries-step7.jpg",
+      "steps/change-remote-batteries-step8.jpg",
+      "steps/change-remote-batteries-step9.jpg",
+      "steps/change-remote-batteries-step10.jpg"
+    ],
+    "conclusionAr": "أغلب الريموتات اللي بنفتكرها باظت هي بس بطارياتها خلصت. غيّر البطاريات كلها مرة واحدة بنفس المقاس والنوع، وركّبها بالاتجاه الصح، ونضّف أطراف التوصيل لو فيها تسريب، وهيرجع الريموت يستجيب من أول ضغطة. واتخلص من القديمة بأمان بعيد عن الأطفال، وخلي طقم احتياطي في درج معروف عشان المرة الجاية تخلص في دقيقة.",
+    "conclusionEn": "Most remotes we think are broken simply have flat batteries. Replace all the batteries at once with the same size and type, fit them the right way round, clean the contacts if there is leakage, and the remote will respond at the first press again. Dispose of the old ones safely away from children, and keep a spare set in a known drawer so next time takes a minute."
   }
 ]

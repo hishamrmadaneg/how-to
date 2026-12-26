@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-17. إزاي تركّب رف على الحيطة | How to Mount a Shelf on the Wall
-18. إزاي تغيّر لمبة النجفة | How to Change a Chandelier Bulb
-19. إزاي تصلّح صنبور بينقط | How to Fix a Dripping Tap
-20. إزاي تغيّر بطارية الريموت | How to Change Remote Control Batteries
 21. إزاي تنضّف لوحة المفاتيح | How to Clean a Keyboard
 22. إزاي تنضّف سماعات الموبايل | How to Clean Phone Speakers
 23. إزاي تحمي موبايلك من السرقة | How to Protect Your Phone From Theft
