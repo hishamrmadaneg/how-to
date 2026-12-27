@@ -17820,5 +17820,715 @@
     ],
     "conclusionAr": "أغلب الريموتات اللي بنفتكرها باظت هي بس بطارياتها خلصت. غيّر البطاريات كلها مرة واحدة بنفس المقاس والنوع، وركّبها بالاتجاه الصح، ونضّف أطراف التوصيل لو فيها تسريب، وهيرجع الريموت يستجيب من أول ضغطة. واتخلص من القديمة بأمان بعيد عن الأطفال، وخلي طقم احتياطي في درج معروف عشان المرة الجاية تخلص في دقيقة.",
     "conclusionEn": "Most remotes we think are broken simply have flat batteries. Replace all the batteries at once with the same size and type, fit them the right way round, clean the contacts if there is leakage, and the remote will respond at the first press again. Dispose of the old ones safely away from children, and keep a spare set in a known drawer so next time takes a minute."
+  },
+  {
+    "slug": "clean-a-keyboard",
+    "titleAr": "إزاي تنضّف لوحة المفاتيح",
+    "titleEn": "How to Clean a Keyboard",
+    "introAr": "لوحة المفاتيح من أكتر الحاجات اللي بنلمسها كل يوم، ومع الوقت بتتجمع تحت الزراير تراب وفتافيت أكل وشعر وبقايا دهنية من صوابعنا. الوسخ ممكن يخلي زرار يعلق ويعمل ريحة مش لطيفة. التنضيف الصح بيخلي الكتابة أريح وبيحافظ على اللوحة، من غير ما تحتاج تفكها أو تغرقها في سوائل.\n\nفي الدليل ده هنفرق بين لوحة المكتب المنفصلة ولوحة اللابتوب واللوحة الميكانيكية، لأن كل واحدة ليها حدود مختلفة في الفك والتنضيف. الفكرة الأساسية بسيطة: ابدأ بالأخف والأجف، ومتروحش لخطوة أقوى إلا لو محتاجها فعلًا واللوحة مصممة لها.\n\nمش لازم تشتري أدوات غالية ولا تعمل تنضيف عميق كل أسبوع. فرشة ناعمة وقماشة نضيفة وشوية صبر غالبًا يكفوا، والتنضيف الخفيف المنتظم أسهل بكتير من محاولة إنقاذ لوحة مليانة وسخ متراكم.",
+    "introEn": "A keyboard is one of the things we touch most often, and over time dust, crumbs, hair, and oils from our fingers collect on the keys and underneath them. Dirt can make a key stick, feel gritty, or need a harder press, and food residue can leave an unpleasant smell, especially if you eat or drink near your computer.\n\nThis guide distinguishes between a separate desktop keyboard, a laptop keyboard, and a mechanical keyboard, because each one has different limits when it comes to removal and cleaning. The basic principle is simple: start with the gentlest and driest method, and only move to a stronger step when you truly need it and the keyboard is designed for it.\n\nYou do not need expensive tools or a deep clean every week. A soft brush, a clean cloth, and a little patience are usually enough, and light regular cleaning is far easier than trying to rescue a keyboard full of built-up grime. Work on a stable surface, take your time, and if a key resists you, stop instead of using more force.",
+    "needsAr": [
+      "فرشة ناعمة صغيرة أو فرشة أسنان قديمة نضيفة وناشفة",
+      "قماشة مايكروفايبر نضيفة، وقماشة تانية جافة للتجفيف",
+      "هواء مضغوط مخصص للإلكترونيات أو منفاخ هواء يدوي، لو متوفر",
+      "أعواد قطن جافة للحواف الضيقة",
+      "كحول أيزوبروبيل وقماشة أو عود قطن، فقط لو الشركة المصنعة بتسمح بيه",
+      "أداة فك أغطية زراير، فقط للوحة ميكانيكية مصممة لفك الأغطية",
+      "طبق صغير أو علبة لحفظ الأغطية بالترتيب لو هتفكها",
+      "سطح ثابت وإضاءة كويسة عشان تشوف الوسخ من غير ما تخبط اللوحة"
+    ],
+    "needsEn": [
+      "A small soft brush or clean dry toothbrush",
+      "A clean microfiber cloth, plus a dry one",
+      "Compressed air for electronics or a hand blower",
+      "Dry cotton swabs",
+      "Isopropyl alcohol, only if the manufacturer allows it",
+      "A keycap puller, only for removable mechanical keycaps",
+      "A small tray to keep keycaps in order",
+      "A stable surface and good light"
+    ],
+    "stepsAr": [
+      {
+        "title": "اعرف نوع لوحتك الأول",
+        "text": "قبل ما تبدأ، حدد هل دي لوحة مكتب منفصلة، ولا لوحة لابتوب، ولا لوحة ميكانيكية بأغطية زراير قابلة للفك. لوحة المكتب أسهل لأنك تقدر تقلبها وتحركها بحرية، أما اللابتوب فزرايره رفيعة وتحته بطارية وأجزاء داخلية، فالتعامل معاه لازم يكون أهدى. لو مش متأكد إن الأغطية بتتفك، اعتبرها مش بتتفك ومتجربش بالقوة."
+      },
+      {
+        "title": "افصل الكهربا واقفل الجهاز",
+        "text": "لو اللوحة سلكية، افصل الكابل من الكمبيوتر، ولو لاسلكية اقفل مفتاح التشغيل ولو بطاريتها بتتشال شيلها حسب تعليمات الشركة. في اللابتوب، اقفل الجهاز تمامًا وافصل الشاحن قبل التنضيف، عشان ضغطة غلط متعملش أوامر وانت شغال وعشان تقلل خطر أي سائل يوصل لجزء شغال. متبدأش المسح والجهاز لسه شغال أو صاحي من وضع النوم."
+      },
+      {
+        "title": "اقلِب اللوحة وهزها بلطف",
+        "text": "لوحة المكتب المنفصلة امسكها فوق سلة أو على قماشة واقلِبها بزاوية، وبعدين هزها هزات خفيفة وخبط ضهرها براحة إيدك بلطف عشان الفتافيت تقع. في اللابتوب، متقلبوش بعنف ومتخبطش عليه؛ اميله بحذر شديد بس لو الشاشة والجسم ثابتين ومفيش خطر إنه يقع."
+      },
+      {
+        "title": "شيل الوسخ الجاف بالفرشة",
+        "text": "مرر الفرشة الناعمة بين صفوف الزراير وحولين الحواف بحركات قصيرة، واشتغل من النص لبره عشان متزقش التراب لجوه أكتر. لو لقيت حاجة لازقة، فكها بالفرشة أو عود قطن جاف، ومتستخدمش سكينة أو مفك معدني ممكن يخربش أو يكسر مشبك زرار."
+      },
+      {
+        "title": "استخدم الهواء بزاوية وبنبضات قصيرة",
+        "text": "لو هتستخدم هواء مضغوط، امسك العلبة واقفة زي ما مكتوب عليها، ووجه الفوهة بزاوية مائلة بين الزراير مش عمودي لتحت. اضغط نبضات قصيرة وحرك الفوهة ببطء، لأن النفخة الطويلة ممكن تزق الوسخ أعمق أو تبرد السطح وتعمل رطوبة. المنفاخ اليدوي أهدى ومناسب للابتوب، وبرضه استخدمه بزاوية ومن مسافة معقولة."
+      },
+      {
+        "title": "امسح أغطية الزراير بقماشة شبه جافة",
+        "text": "بلل قماشة المايكروفايبر بشوية مية صغيرين واعصرها كويس جدًا لحد ما تبقى رطبة بالكاد، وبعدين امسح وشوش الزراير والجسم حوالينها من غير ما تخلي مية تتجمع بين الزراير. اشتغل على أجزاء صغيرة ونشف وراك بالقماشة الجافة، ومتخليش القماشة تقطر أبدًا."
+      },
+      {
+        "title": "الكحول بحذر وفقط لو مسموح",
+        "text": "بعض الشركات بتسمح بكحول أيزوبروبيل على قماشة أو عود قطن لتنضيف بقع دهنية على الزراير، وبعضها بيحذر منه لأنه ممكن يأثر على الطباعة أو الخامة. راجع تعليمات لوحتك، ولو مسموح حط نقطة صغيرة على القماشة مش على اللوحة نفسها، وامسح مكان البقعة بس. متستخدمش منظفات قوية أو مبيض أو خل أو عطر، ومتغرقش عود القطن."
+      },
+      {
+        "title": "فك الأغطية فقط لو اللوحة مصممة لكده",
+        "text": "في اللوحات الميكانيكية اللي أغطيتها قابلة للفك، صور ترتيب الزراير قبل ما تبدأ، وبعدين استخدم أداة الفك واسحب الغطا لفوق باستقامة من غير لف أو ميل عنيف. رتب الأغطية في طبق بنفس أماكنها، خصوصًا زراير الصفوف المختلفة والمسطرة اللي ممكن يكون تحتها مثبت. لو غطا مقاوم أو سمعت صوت كسر، وقف ومتكملش بالقوة، ومتفكش زراير لابتوب أو لوحة عادية لمجرد إنها اتحركت شوية."
+      },
+      {
+        "title": "نضف تحت الأغطية ورجعها بهدوء",
+        "text": "بعد فك الأغطية المسموح بيها، شيل التراب والشعر بالفرشة والهواء الخفيف، وامسح السطح الظاهر بقماشة شبه جافة لو محتاج. الأغطية نفسها ممكن تتمسح لوحدها بعيد عن جسم اللوحة، لكن متغسلهاش وتغرقها إلا لو الشركة بتقول إن ده آمن، ونشفها تمامًا قبل التركيب. رجع كل غطا في مكانه واضغط من النص لحد ما يقعد مستوي، وجرب حركته قبل ما تنقل للي بعده."
+      },
+      {
+        "title": "نشف واختبر كل زرار",
+        "text": "سيب اللوحة في مكان جاف وجيد التهوية لحد ما تتأكد إن مفيش رطوبة على السطح أو بين الزراير، ومتستخدمش حرارة قوية أو مجفف شعر سخن. بعدين وصلها أو شغل اللابتوب واكتب كل الحروف والأرقام والمسطرة والأسهم وزراير الوظائف، ولاحظ أي زرار بيعلق أو بيكرر أو مش بيستجيب. لو المشكلة فضلت بعد التنضيف الجاف، ممكن يكون العطل في مفتاح أو مشبك أو دائرة، وساعتها الصيانة أأمن من الفك العشوائي."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Identify your keyboard type first",
+        "text": "Before you begin, work out whether you have a separate desktop keyboard, a laptop keyboard, or a mechanical keyboard with removable keycaps. If you are not sure the keycaps are meant to come off, assume they are not and do not test them with force."
+      },
+      {
+        "title": "Turn everything off and unplug it",
+        "text": "If the keyboard is wired, unplug its cable from the computer; if it is wireless, switch it off and remove the battery only if the manufacturer designed it to be removed. On a laptop, shut the machine down completely and disconnect the charger before cleaning, so stray presses do not trigger commands and any accidental moisture meets a powered-down device."
+      },
+      {
+        "title": "Turn it over and shake gently",
+        "text": "Hold a separate desktop keyboard over a bin or a cloth, tilt it at an angle, and shake it lightly while tapping the back gently with your palm so crumbs fall out. With a laptop, do not flip or bang it; tilt it only with great care if the screen and body are stable and there is no risk of dropping it."
+      },
+      {
+        "title": "Brush out the dry dirt",
+        "text": "Run the soft brush between the rows of keys and around the edges in short strokes, working from the middle outward so you do not push dust further in. If something is stuck, loosen it with the brush or a dry cotton swab, and never use a knife or metal screwdriver that could scratch plastic or snap a key clip."
+      },
+      {
+        "title": "Use air at an angle in short bursts",
+        "text": "If you use compressed air, hold the can upright as its label directs and aim the nozzle at a slanted angle between the keys rather than straight down. Use short bursts and move slowly, because one long blast can drive debris deeper or chill the surface enough to create moisture."
+      },
+      {
+        "title": "Wipe the keycaps with a barely damp cloth",
+        "text": "Dampen the microfiber cloth with a little water and wring it out thoroughly until it is only slightly moist, then wipe the tops of the keys and the frame around them without letting water pool between keys. Work in small sections and dry behind yourself with the second cloth, and never let the cloth drip."
+      },
+      {
+        "title": "Use isopropyl alcohol only where it is safe",
+        "text": "Some manufacturers allow isopropyl alcohol on a cloth or cotton swab for greasy marks on keycaps, while others warn against it because it can affect printing or the plastic finish. Check the instructions for your keyboard, and if it is allowed, put a small amount on the cloth rather than on the keyboard and wipe only the mark."
+      },
+      {
+        "title": "Remove keycaps only if they are designed for it",
+        "text": "On a mechanical keyboard with removable keycaps, photograph the layout before you start, then use a keycap puller and lift each cap straight up without twisting or levering hard. Keep the caps in a tray in their original order. If a cap resists or you hear cracking, stop; never pry laptop keys or ordinary keyboard keys just because they wiggle a little."
+      },
+      {
+        "title": "Clean underneath and refit calmly",
+        "text": "Once the permitted keycaps are off, brush and blow away dust and hair, and wipe the exposed surface with a barely damp cloth if needed. The caps themselves can be wiped separately away from the keyboard body, but do not wash or soak them unless the manufacturer says that is safe, drying them fully first. Put each cap back in its place, press in the center until it sits level, and check its movement before moving on."
+      },
+      {
+        "title": "Dry fully, then test every key",
+        "text": "Leave the keyboard in a dry, ventilated place until you are sure no moisture remains on the surface or between the keys. Then reconnect it or start the laptop and type all the letters, numbers, spacebar, arrows, and function keys, watching for any key that sticks, repeats, or does not respond. If a problem remains after dry cleaning, the fault may be a switch, clip, or circuit, and proper service is safer than random disassembly."
+      }
+    ],
+    "mistakesAr": [
+      "رش المنظف أو المية مباشرة على اللوحة، لأن السائل بيجري بين الزراير ويوصل لأماكن مش شايفها؛ حط السائل على القماشة واعصرها كويس.",
+      "فك زراير اللابتوب أو اللوحة العادية بالقوة، لأن المشابك الصغيرة ممكن تتكسر وساعتها الزرار مش هيرجع ثابت حتى لو نضفته.",
+      "استخدام هواء مضغوط عمودي وبنفخات طويلة، لأنه ممكن يزق الفتافيت أعمق أو يعمل رطوبة على السطح البارد.",
+      "التنضيف والجهاز شغال أو نايم، فتتضغط أوامر بالغلط ويزيد خطر أي رطوبة بسيطة على أجزاء فيها كهربا.",
+      "تركيب أغطية الزراير وهي لسه مبلولة أو من غير ترتيب، فيرجع الوسخ والرطوبة لجوه وتتلخبط أماكن الحروف."
+    ],
+    "mistakesEn": [
+      "Spraying cleaner or water directly onto the keyboard; put it on the cloth and wring the cloth out well instead.",
+      "Forcing laptop keys or ordinary keyboard keys off.",
+      "Using compressed air straight down in long blasts.",
+      "Cleaning while the computer is on or asleep.",
+      "Refitting keycaps while they are still damp or without keeping their order."
+    ],
+    "faqAr": [
+      {
+        "q": "كل قد إيه أنضف لوحة المفاتيح؟",
+        "a": "مسح خفيف وإخراج الفتافيت كل أسبوع أو أسبوعين مناسب لمعظم الناس. التنضيف الأعمق أو فك الأغطية المسموح بيه يتعمل بس لما تلاحظ وسخ متراكم أو زراير بتعلق، مش كعادة يومية."
+      },
+      {
+        "q": "هل ممكن أغسل أغطية الزراير بالماء والصابون؟",
+        "a": "فقط لو الشركة المصنعة بتسمح بده للأغطية القابلة للفك، وبعيد تمامًا عن جسم اللوحة والمفاتيح. لو مش متأكد، اكتفي بمسحها بقماشة رطبة بالكاد ونشفها تمامًا قبل التركيب."
+      },
+      {
+        "q": "وقع مشروب على اللوحة، أعمل إيه؟",
+        "a": "افصل الكهربا فورًا، واقلِب لوحة المكتب بحيث السائل يخرج بعيد عن الداخل، ومتشغلهاش وهي مبلولة. في اللابتوب اقفله وافصل الشاحن واطلب صيانة بسرعة، لأن السائل ممكن يوصل للبطارية واللوحة الداخلية حتى لو الزراير نشفت من بره."
+      },
+      {
+        "q": "زرار لسه بيعلق بعد التنضيف، هل أكمل فك؟",
+        "a": "لا، متزودش القوة. جرب تنضيف جاف حوالين الزرار واختبار بعد التجفيف الكامل، ولو فضل بيعلق أو مش بيستجيب فالمشكلة غالبًا مشبك أو مفتاح أو عطل داخلي محتاج فني أو استبدال."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How often should I clean my keyboard?",
+        "a": "A light wipe and crumb shake every week or two suits most people. A deeper clean, or removing keycaps where that is allowed, is only needed when you see built-up dirt or feel keys sticking, not as a daily habit."
+      },
+      {
+        "q": "Can I wash removable keycaps with water and soap?",
+        "a": "Only if the manufacturer allows it for those removable caps, and always away from the keyboard body and switches."
+      },
+      {
+        "q": "What should I do if a drink spills on the keyboard?",
+        "a": "Disconnect the power immediately and turn a desktop keyboard so liquid drains away from the inside, and do not use it while it is wet. On a laptop, shut it down, unplug the charger, and seek service quickly."
+      },
+      {
+        "q": "A key still sticks after cleaning. Should I keep prying?",
+        "a": "No, do not increase the force. Try dry cleaning around the key and test again after complete drying, and seek service if it still sticks."
+      }
+    ],
+    "tipsAr": "خلي الأكل والمشروبات بعيد عن اللوحة على قد ما تقدر، واغسل إيدك وجففها قبل جلسة كتابة طويلة عشان تقلل الدهون اللي بتتنقل للزراير. غطا تراب خفيف مفيد لو المكتب بيترب بسرعة، بس شيله وانت بتستخدم اللوحة عشان الحرارة والرطوبة متتحبسش. لو لوحتك لاسلكية، افتكر تقفلها قبل التنضيف وتشغلها بعد الاختبار بس. وأخيرًا، التنضيف القصير المنتظم أرحم بكتير من جلسة عنيفة بعد شهور من الإهمال، وبيخلي إحساس الزراير ثابت ومريح.",
+    "tipsEn": "Keep food and drinks away from the keyboard as much as you can, and wash and dry your hands before a long typing session to reduce the oils transferred to the keys. A light dust cover helps if your desk gets dusty quickly, but remove it while you type so heat and moisture are not trapped. If your keyboard is wireless, remember to switch it off before cleaning and back on only for testing. Above all, short regular cleaning is much kinder than one aggressive session after months of neglect, and it keeps the feel of the keys consistent and comfortable.",
+    "warningAr": "تحذير: متصبش سوائل ومتستخدمش رشاشات منظفة على اللوحة، ومتفكش زراير اللابتوب ولا تفتح جسمه عشان توصل للبطارية أو الأجزاء الداخلية. لو وقع سائل، أو في ريحة شياط، أو بطارية منفوخة، أو زراير كتير وقفت فجأة، اقفل الجهاز وافصل الشاحن وروح لصيانة مختصة بدل ما تجرب بنفسك.",
+    "warningEn": "Warning: never pour liquid or spray cleaner onto a keyboard, and do not pry off laptop keys or open the laptop body to reach the battery or internal parts. If liquid has spilled inside, you smell burning, the battery looks swollen, or many keys suddenly stop working, shut the device down, unplug the charger, and seek qualified service.",
+    "image": "clean-a-keyboard.jpg",
+    "stepImages": [
+      "steps/clean-a-keyboard-step1.jpg",
+      "steps/clean-a-keyboard-step2.jpg",
+      "steps/clean-a-keyboard-step3.jpg",
+      "steps/clean-a-keyboard-step4.jpg",
+      "steps/clean-a-keyboard-step5.jpg",
+      "steps/clean-a-keyboard-step6.jpg",
+      "steps/clean-a-keyboard-step7.jpg",
+      "steps/clean-a-keyboard-step8.jpg",
+      "steps/clean-a-keyboard-step9.jpg",
+      "steps/clean-a-keyboard-step10.jpg"
+    ],
+    "conclusionAr": "تنضيف لوحة المفاتيح مش محتاج مغامرة ولا أدوات معقدة؛ محتاج ترتيب صح وحدود واضحة لنوع لوحتك. افصل الكهربا، طلع الوسخ الجاف الأول، امسح بسطح شبه جاف، ومتفكش غير اللي مصمم للفك. لو عملت كده بهدوء ونشفت واختبرت في الآخر، هترجع الزراير أنضف وأريح من غير ما تعرض اللوحة لخطر السائل أو كسر المشابك.",
+    "conclusionEn": "Cleaning a keyboard does not need to be an adventure or require complicated tools; it needs the right order and clear respect for the limits of your keyboard type. Disconnect the power, remove dry debris first, wipe with a barely damp surface, and only remove parts that are designed to come off."
+  },
+  {
+    "slug": "clean-phone-speakers",
+    "titleAr": "إزاي تنضّف سماعات الموبايل",
+    "titleEn": "How to Clean Phone Speakers",
+    "introAr": "لما صوت الموبايل يضعف أو يبقى مكتوم، أول حاجة بنفكر فيها إن السماعة باظت، لكن كتير من المرات السبب أبسط: تراب ونسالة جيب ودهون جلد سدت فتحات صغيرة جدًا. الموبايل فيه عادة سماعة أذن فوق الشاشة للمكالمات، وسماعة تانية تحت أو على الجنب للموسيقى والفيديو، وكل واحدة ممكن تتسد لوحدها.\n\nالتنضيف الآمن هنا هو تنضيف جاف وخفيف جدًا، لأن ورا الشبكة المعدنية أو البلاستيكية فيه غشاء رقيق بيهتز عشان يطلع الصوت. دبوس أو سائل أو نفخة هواء قوية ممكن يبوظ الغشاء أو يزق الوسخ لجوه، وساعتها المشكلة تكبر بدل ما تتحل.\n\nلو الموبايل وقع في مية أو الصوت اتغير بعد خبطة، التنضيف مش هو الحل الأول. جفف الجهاز وسيبه في حاله، ولو الصوت فضل ضعيف أو مشوه أو بيقطع، الصيانة أأمن من محاولات متكررة.",
+    "introEn": "When a phone starts sounding quiet or muffled, the first thought is often that the speaker has failed, but many times the cause is simpler: dust, pocket lint, and skin oils have blocked very small openings. Most phones have an earpiece above the screen for calls and another speaker at the bottom or side for music and video, and each one can clog on its own.\n\nSafe cleaning here means dry, very gentle cleaning, because behind the metal or plastic mesh there is a thin membrane that vibrates to produce sound. A pin, a liquid, or a strong blast of air can damage that membrane or push dirt further inside, turning a small blockage into a bigger problem.\n\nIf the phone has been dropped in water or the sound changed after a knock, cleaning is not the first answer. Dry the device and leave it alone, and if the sound stays weak, distorted, or intermittent, service is safer than repeated attempts.",
+    "needsAr": [
+      "فرشة ناعمة جافة صغيرة، زي فرشة أسنان ناعمة نضيفة",
+      "قماشة مايكروفايبر جافة ونضيفة",
+      "منفاخ هواء يدوي صغير، لو متوفر، لاستخدامه بلطف شديد",
+      "معجون تنضيف لاصق مخصص للإلكترونيات، اختياري وللاستخدام السطحي الحذر فقط",
+      "كشاف الموبايل أو إضاءة قوية لفحص الشبكة",
+      "مقطع صوت أو نغمة تعرف مستواها كويس للاختبار قبل وبعد",
+      "مكان جاف وهادي تقدر تسمع فيه الفرق بوضوح"
+    ],
+    "needsEn": [
+      "A small, dry, soft brush",
+      "A clean, dry microfiber cloth",
+      "A small hand air blower, if available",
+      "Electronics cleaning putty (optional, surface use only)",
+      "A flashlight or bright light",
+      "A familiar sound clip for testing",
+      "A dry, quiet place"
+    ],
+    "stepsAr": [
+      {
+        "title": "حدد السماعة اللي فيها المشكلة",
+        "text": "شغل مقطع صوت وانت ماسك الموبايل بعيد عن ودنك عشان تعرف صوت الموسيقى والفيديو جاي من السماعة اللي تحت أو على الجنب، وبعدين اعمل مكالمة تجريبية أو اسمع رسالة صوتية من سماعة الأذن اللي فوق الشاشة. لو واحدة بس ضعيفة، ركز عليها ومتلمسش التانية من غير سبب."
+      },
+      {
+        "title": "شيل الجراب وافحص الفتحات",
+        "text": "شيل الجراب وأي لاصقة أو غطا ممكن يكون مغطي فتحة السماعة، لأن جراب مش مقاسه مظبوط أو متركب غلط ممكن يكتم الصوت لوحده. تحت إضاءة كويسة، بص على الشبكة من زاوية ومن غير ما تضغط عليها، ودور على نسالة أو تراب أو بقايا لاصقة. لو الشبكة مخبوطة أو مكسورة أو فيها صدأ، وقف التنضيف وفكر في الصيانة."
+      },
+      {
+        "title": "راجع الإعدادات قبل التنضيف",
+        "text": "اتأكد إن مستوى الصوت عالي فعلًا، وإن وضع الصامت أو عدم الإزعاج مش مؤثر على اللي بتجربه، وإن الموبايل مش موصل بسماعة بلوتوث أو عربية وبيبعت الصوت لمكان تاني. راجع إعدادات التوازن بين الشمال واليمين والصوت الأحادي لو موجودة، لأن تغيير بسيط فيها ممكن يخلي الصوت يبان ضعيف."
+      },
+      {
+        "title": "امسح السطح بقماشة جافة",
+        "text": "مرر قماشة المايكروفايبر الجافة على حوالين فتحة السماعة بحركات خفيفة عشان تشيل الدهون والتراب السطحي. متضغطش القماشة جوه الفتحات ومتستخدمهاش مبلولة، لأن الرطوبة ممكن تدخل وتخلي التراب يلزق أكتر. الخطوة دي لوحدها ممكن تحسن الصوت لو الوسخ كان طبقة خفيفة على السطح."
+      },
+      {
+        "title": "نضف الشبكة بفرشة ناعمة جافة",
+        "text": "امسك الموبايل بحيث فتحة السماعة تبقى لتحت على قد ما تقدر، ومرر الفرشة الناعمة الجافة على الشبكة بحركات قصيرة وخفيفة جدًا في اتجاهات مختلفة. خلي شعيرات الفرشة هي اللي تلمس السطح، ومتدوسش بجسم الفرشة ولا تحك بعنف، لأن الشبكة والغشاء اللي وراها حساسين."
+      },
+      {
+        "title": "الهواء اليدوي بلطف، وتجنب النفخ القوي",
+        "text": "لو عندك منفاخ يدوي، استخدم نفخات صغيرة من مسافة وبزاوية، والموبايل مائل بحيث الوسخ يقع لبره مش يدخل لجوه. الهواء المضغوط من علبة ممكن يكون أقوى مما تحتاجه شبكة صغيرة، فلو الشركة المصنعة مش موصية بيه، بلاش منه، ومتقربش الفوهة من الفتحة. ومتستخدمش مجفف شعر سخن ولا تنفخ ببقك، لأن النفس فيه رطوبة والحرارة مش صديقة للإلكترونيات."
+      },
+      {
+        "title": "المعجون اللاصق سطحي فقط وبحذر",
+        "text": "معجون التنضيف المخصص للإلكترونيات ممكن يلقط نسالة سطحية لو اتضغط بخفة شديدة على الشبكة واتشال على طول من غير ما يتدفع جوه الفتحات. متستخدمش صلصال لعب أو علكة أو شريط لاصق قوي، لأن بقاياها ممكن تسد الشبكة أكتر وتبقى صعبة الإزالة."
+      },
+      {
+        "title": "لو الموبايل مبلول، جفف ومتجربش كتير",
+        "text": "لو المشكلة بدأت بعد مية أو مطر أو حمام سباحة، نشف جسم الموبايل من بره بقماشة جافة وسيبه في مكان جيد التهوية، ومتشحنش لو فيه تحذير رطوبة أو المنفذ مبلول. بعض الموبايلات فيها خاصية رسمية لطرد المية بصوت أو اهتزاز؛ استخدمها فقط لو موجودة في جهازك أو الشركة موصية بيها، ومتعتمدش على تطبيقات عشوائية بتوعد بإصلاح السماعة. متدخلش رز أو حرارة أو هواء قوي في الفتحات، ولو الصوت فضل مكتوم بعد الجفاف الكامل، روح لصيانة."
+      },
+      {
+        "title": "اختبر بنفس الصوت وقارن",
+        "text": "شغل نفس المقطع اللي جربته في الأول، بنفس مستوى الصوت ومن غير الجراب، واسمع هل الوضوح والقوة رجعوا ولا لسه في كتم أو تشويش. جرب كمان مكالمة لسماعة الأذن لو هي اللي كانت ضعيفة، وجرب الصوت وانت بتحرك الموبايل حركة بسيطة عشان تلاحظ أي تقطيع."
+      },
+      {
+        "title": "اعرف إمتى تروح لصيانة",
+        "text": "لو الصوت لسه ضعيف جدًا أو مشوه أو بيخروش أو بيقطع بعد التنضيف الجاف الخفيف ومراجعة الإعدادات، فالمشكلة ممكن تكون غشاء تالف أو وسخ داخلي أو عطل في السماعة نفسها. كمان روح لصيانة لو الشبكة مكسورة، أو الموبايل وقع خبطة قوية، أو دخلته مية وظهرت أعراض تانية. الفني يقدر يفتح ويغير الشبكة أو السماعة بأدوات مناسبة، وده أأمن من دبوس أو سائل يبوظ مقاومة المية."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Work out which speaker is the problem",
+        "text": "Play a sound clip while holding the phone away from your ear to hear the bottom or side speaker used for music and video, then make a test call or listen to a voice message through the earpiece above the screen. If only one is weak, focus on that one and leave the other alone."
+      },
+      {
+        "title": "Remove the case and inspect the openings",
+        "text": "Take off the case and any sticker or cover that might be blocking a speaker opening, because a poorly fitting or misaligned case can muffle sound by itself. Under good light, look at the mesh from an angle without pressing on it. If the mesh is dented, torn, or corroded, stop cleaning and consider service instead."
+      },
+      {
+        "title": "Check the settings before cleaning",
+        "text": "Make sure the volume is genuinely turned up, that silent or do-not-disturb modes are not affecting what you are testing, and that the phone is not sending audio to Bluetooth earbuds or a car. Check the left-right balance and mono audio settings if your phone has them, because a small change there can make sound seem weak."
+      },
+      {
+        "title": "Wipe the surface with a dry cloth",
+        "text": "Pass the dry microfiber cloth lightly around the speaker opening to lift surface oils and dust. Do not press the cloth into the holes and do not use it damp, because moisture can enter and make dirt stick even more."
+      },
+      {
+        "title": "Brush the mesh with a dry soft brush",
+        "text": "Hold the phone so the speaker opening faces downward as much as possible, and move the dry soft brush over the mesh in very light, short strokes in different directions. Let only the bristle tips touch the surface, and do not press with the body of the brush or scrub hard, because the mesh and the membrane behind it are delicate."
+      },
+      {
+        "title": "Use gentle hand-blown air, avoid strong blasts",
+        "text": "If you have a hand air blower, use small puffs from a distance and at an angle, with the phone tilted so debris falls out rather than being driven in. Canned compressed air can be stronger than a tiny speaker mesh needs, so skip it unless the manufacturer recommends it, and never hold a nozzle close to the opening."
+      },
+      {
+        "title": "Cleaning putty only on the surface, carefully",
+        "text": "Putty made for electronics can pick up surface lint if it is pressed extremely lightly onto the mesh and lifted away at once, without being pushed into the holes. Never use modeling clay, chewing gum, or strong adhesive tape, because their residue can clog the mesh further and be very hard to remove."
+      },
+      {
+        "title": "If the phone is wet, dry it and stop experimenting",
+        "text": "If the problem began after water, rain, or a pool, dry the outside of the phone with a dry cloth and leave it in a ventilated place, and do not charge it if there is a moisture warning or the port is wet. Some phones have an official water-eject sound or vibration feature; use it only if your device provides it or the manufacturer recommends it, and do not rely on random apps promising to fix speakers."
+      },
+      {
+        "title": "Test with the same sound and compare",
+        "text": "Play the same clip you used at the start, at the same volume and without the case, and listen for whether clarity and strength have returned or whether muffling and distortion remain. Also test a call through the earpiece if that was the weak one, and move the phone slightly while listening to notice any cutting out."
+      },
+      {
+        "title": "Know when to seek service",
+        "text": "If the sound is still very weak, distorted, crackling, or intermittent after gentle dry cleaning and checking the settings, the problem may be a damaged membrane, internal dirt, or a faulty speaker. Also seek service if the mesh is broken, the phone took a hard knock, or water got in and other symptoms appeared. A technician can open the phone and replace the mesh or speaker with proper tools."
+      }
+    ],
+    "mistakesAr": [
+      "إدخال دبوس أو إبرة أو مشبك ورق في فتحات السماعة، لأنه ممكن يخرم الشبكة أو الغشاء اللي وراها ويحول انسداد بسيط لعطل دائم.",
+      "استخدام كحول أو منظف أو مية جوه الفتحات، لأن السائل ممكن يدخل ويأثر على السماعة ومقاومة المية حتى لو الموبايل مكتوب عليه إنه مقاوم.",
+      "نفخ هواء مضغوط قوي من قريب، لأنه ممكن يزق النسالة لجوه أو يضر الغشاء الرقيق بدل ما يطلع الوسخ لبره.",
+      "الحك العنيف بالفرشة أو استخدام فرشة خشنة، فتتخربش الشبكة وتتفتح فتحاتها أو تتقطع مع الوقت.",
+      "تجاهل الجراب والإعدادات والبلوتوث، فتفضل تنضف سماعة سليمة بينما الصوت أصلًا رايح لسماعة تانية أو مكتوم بجراب مش مظبوط."
+    ],
+    "mistakesEn": [
+      "Pushing a pin, needle, or paperclip into the speaker holes.",
+      "Using alcohol, cleaner, or water inside the openings.",
+      "Blasting strong compressed air from close range.",
+      "Scrubbing hard with a brush or using a stiff brush.",
+      "Ignoring the case, settings, and Bluetooth."
+    ],
+    "faqAr": [
+      {
+        "q": "هل صوت طرد المية بيصلح السماعة المسدودة بالتراب؟",
+        "a": "لا، الصوت ده مصمم في بعض الأجهزة لطرد قطرات مية بعد البلل، ومش بديل لتنضيف النسالة الجافة بالفرشة. استخدمه فقط لو جهازك فيه الخاصية رسميًا أو الشركة موصية بيه."
+      },
+      {
+        "q": "سماعة المكالمات ضعيفة لكن صوت الفيديو كويس، ده معناه إيه؟",
+        "a": "غالبًا المشكلة في سماعة الأذن اللي فوق الشاشة لوحدها، سواء وسخ على شبكتها أو إعداد أو عطل فيها. نضف شبكتها بلطف شديد بنفس الطريقة الجافة، ولو فضلت ضعيفة بعد مراجعة الإعدادات، فالصيانة هي الخطوة اللي بعدها."
+      },
+      {
+        "q": "هل ممكن أستخدم كحول على عود قطن حوالين السماعة؟",
+        "a": "الأأمن لا، خصوصًا عند الفتحات نفسها، لأن السائل ممكن يتسرب لجوه ويأثر على الغشاء أو المواد اللاصقة ومقاومة المية. اكتفي بقماشة وفرشة جافين حوالين الشبكة، وسيب أي تنضيف بسائل للفني لو احتاجه."
+      },
+      {
+        "q": "الصوت اتحسن شوية بس لسه مكتوم، أكمل تنضيف؟",
+        "a": "ممكن تعيد الفرشة الجافة الخفيفة مرة تانية لو لسه شايف نسالة على السطح، وبعدين اختبر. لو مفيش وسخ ظاهر والصوت لسه مكتوم أو مشوه، وقف؛ التكرار العنيف مش هيصلح عطل داخلي وممكن يضر الشبكة."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Does a water-eject sound fix a speaker clogged with dust?",
+        "a": "No, that sound is designed on some devices to push out water droplets after getting wet, and it is not a substitute for dry lint removal with a brush. Use it only if your device officially provides the feature or the manufacturer recommends it."
+      },
+      {
+        "q": "Call audio is weak but video sound is fine. What does that mean?",
+        "a": "The problem is probably with the earpiece above the screen alone. Clean its mesh extremely gently with the same dry method, and if it stays weak after checking settings, service is the next step."
+      },
+      {
+        "q": "Can I use alcohol on a cotton swab around the speaker?",
+        "a": "The safer answer is no, especially at the openings themselves. Stick to a dry cloth and brush around the mesh, and leave any liquid cleaning to a technician if it is ever needed."
+      },
+      {
+        "q": "The sound improved a little but is still muffled. Should I keep cleaning?",
+        "a": "You can repeat the light dry brushing once more if you still see lint on the surface, then test again. If no dirt is visible and the sound remains muffled or distorted, stop."
+      }
+    ],
+    "tipsAr": "نضف جيبك أو شنطتك من النسالة من وقت للتاني، لأن الموبايل بيقضي ساعات طويلة هناك وبيجمعها في فتحاته الصغيرة. اختار جراب فتحاته واسعة ومظبوطة على السماعة والميكروفون، وراجع تركيبه بعد أي خبطة. مسحة جافة خفيفة حوالين الفتحات كل فترة أأمن من جلسة تنضيف عنيفة بعد ما الصوت يختفي تقريبًا. افتكر دايمًا إن الهدف تشيل اللي على السطح بس، مش توصل للي جوه.",
+    "tipsEn": "Clear lint out of your pocket or bag from time to time, because the phone spends long hours there collecting it in tiny openings. Choose a case whose cutouts are wide and correctly aligned with the speaker and microphone, and check its fit after any knock. A light dry wipe around the openings now and then is safer than one aggressive cleaning session after the sound has almost disappeared. Always remember that the goal is to remove what is on the surface, not to reach what is inside.",
+    "warningAr": "تحذير: متدخلش أي أداة حادة في شبكة السماعة ومتحطش سوائل أو كحول في الفتحات، لأنك ممكن تخرم الغشاء وتبوظ مقاومة المية. لو الموبايل مبلول من جوه، أو الصوت مشوه وبيخروش، أو الشبكة مكسورة، وقف التنضيف وروح لصيانة مختصة.",
+    "warningEn": "Warning: never insert a sharp tool into the speaker mesh and never put liquid or alcohol into the openings, because you can puncture the membrane and destroy the water resistance. If the phone is wet inside, the sound is distorted and crackling, or the mesh is broken, stop cleaning and take it to qualified service.",
+    "image": "clean-phone-speakers.jpg",
+    "stepImages": [
+      "steps/clean-phone-speakers-step1.jpg",
+      "steps/clean-phone-speakers-step2.jpg",
+      "steps/clean-phone-speakers-step3.jpg",
+      "steps/clean-phone-speakers-step4.jpg",
+      "steps/clean-phone-speakers-step5.jpg",
+      "steps/clean-phone-speakers-step6.jpg",
+      "steps/clean-phone-speakers-step7.jpg",
+      "steps/clean-phone-speakers-step8.jpg",
+      "steps/clean-phone-speakers-step9.jpg",
+      "steps/clean-phone-speakers-step10.jpg"
+    ],
+    "conclusionAr": "صوت الموبايل المكتوم غالبًا بيتحل بفحص هادي وتنضيف جاف خفيف، مش بأدوات حادة أو سوائل. حدد السماعة الضعيفة، راجع الجراب والإعدادات، شيل النسالة السطحية بفرشة ناعمة، واختبر بنفس الصوت. لو مفيش تحسن حقيقي، اقبل إن المشكلة ممكن تكون داخلية وروح لصيانة بدل ما تحول انسداد بسيط لتلف في الشبكة أو الغشاء.",
+    "conclusionEn": "A muffled phone speaker is often fixed by calm checking and light dry cleaning, not by sharp tools or liquids. Identify the weak speaker, review the case and settings, lift surface lint with a soft brush, and test with the same sound."
+  },
+  {
+    "slug": "protect-phone-from-theft",
+    "titleAr": "إزاي تحمي موبايلك من السرقة",
+    "titleEn": "How to Protect Your Phone From Theft",
+    "introAr": "الموبايل مبقاش مجرد وسيلة مكالمات، ده بقى محفظة وصور وشغل وحسابات بنكية ومفاتيح دخول لحياتك كلها تقريباً. عشان كده سرقة الموبايل مش خسارة جهاز بس، دي ممكن تبقى باب مفتوح لسرقة حساباتك وفلوسك وخصوصيتك لو الإعدادات مش مظبوطة من الأول.\n\nالخبر الحلو إن أغلب الحماية الحقيقية بتتعمل قبل ما المشكلة تحصل، وفي دقايق معدودة: قفل قوي، تتبع شغال، نسخة احتياطية، وحسابات مقفولة بتحقق بخطوتين. الحاجات دي بتخلي الموبايل المسروق عديم القيمة تقريباً للي سرقه، وبتديك فرصة ترجعه أو على الأقل تحمي بياناتك.\n\nفي الدليل ده هتمشي خطوة بخطوة على إعدادات الحماية الأساسية، وبعدين هتعرف تعمل إيه بالترتيب في أول ساعة لو الموبايل اتسرق فعلاً، وإمتى تمسح بياناتك عن بُعد وإمتى تستنى.",
+    "introEn": "Your phone is no longer just for calls. It is your wallet, photo archive, work, bank access, and the key to almost every account you own. A stolen phone is therefore not only a lost device; with the wrong settings, it can open the door to your accounts, money, and private life.\n\nThe good news is that most real protection happens before anything goes wrong, in a few minutes: a strong lock, tracking switched on, a working backup, and two-factor authentication. Together these make a stolen phone almost useless to a thief and give you a chance to recover it, or at least protect your data.\n\nThis guide walks through the essential settings step by step, then explains what to do, in order, in the first hour after a theft, including when to erase remotely and when to wait.",
+    "needsAr": [
+      "موبايلك نفسه وهو مشحون ومتصل بالإنترنت عشان تظبط الإعدادات",
+      "حسابك الأساسي على الموبايل وكلمة سره، ويفضل تكون فاكرها ومش محفوظة على الموبايل بس",
+      "رقم موبايل أو بريد إلكتروني تاني لاسترداد الحساب لو الموبايل ضاع",
+      "مكان آمن بره الموبايل تحفظ فيه الرقم التسلسلي ورقم IMEI، زي دفتر أو ملف على كمبيوترك",
+      "مساحة نسخ احتياطي سحابية أو كمبيوتر تنقل عليه نسخة من بياناتك",
+      "رقم خدمة عملاء شركة الاتصالات بتاعتك عشان توقف الخط بسرعة عند الحاجة"
+    ],
+    "needsEn": [
+      "Your phone itself, charged and connected to the internet so you can change settings",
+      "Your main phone account and its password, which you should know by heart rather than store only on the phone",
+      "A second phone number or email address for account recovery if the phone disappears",
+      "A safe place outside the phone to keep the serial number and IMEI, such as a notebook or a file on your computer",
+      "Cloud backup space or a computer where you can keep a copy of your data",
+      "Your mobile carrier's customer service number so you can suspend the line quickly if needed"
+    ],
+    "stepsAr": [
+      {
+        "text": "أول خط دفاع هو قفل الشاشة، فاختار رمز طويل أو كلمة سر بدل أربع أرقام سهلة زي تاريخ ميلادك أو أرقام متكررة. فعّل بصمة الإصبع أو التعرف على الوجه عشان الفتح اليومي يبقى سريع، بس افتكر إن الرمز هو الأساس وبيتطلب بعد إعادة التشغيل. متشاركش الرمز مع أي حد، وغيّره لو حسيت إن حد شافه وانت بتكتبه.",
+        "title": "حط رمز قفل قوي وفعّل البصمة"
+      },
+      {
+        "text": "خلي الشاشة تقفل لوحدها بعد ٣٠ ثانية أو دقيقة بالكتير، عشان لو نسيت الموبايل مفتوح محدش يلحق يستغله. من إعدادات الإشعارات، اخفي محتوى الرسائل وأكواد التحقق من شاشة القفل وخليها تبان بس بعد الفتح. كمان اقفل الرد على الرسائل والوصول لمركز التحكم والمحفظة من الشاشة المقفولة لو جهازك بيسمح بكده.",
+        "title": "قصّر مدة القفل التلقائي واخفي إشعارات شاشة القفل"
+      },
+      {
+        "text": "شغّل خدمة التتبع الرسمية في جهازك، زي Find My في آيفون أو Find Hub في أندرويد، واتأكد إن الموقع شغال وإن الخدمة مسموح لها تبعت آخر موقع قبل ما البطارية تخلص. بعد التفعيل ادخل من كمبيوتر أو موبايل تاني وجرّب تشوف موقع جهازك على الخريطة بنفسك. التجربة دي مهمة عشان تتأكد إن كل حاجة شغالة وإنك فاكر بيانات دخولك.",
+        "title": "فعّل خدمة العثور على الموبايل وجرّبها"
+      },
+      {
+        "text": "حسابك الأساسي على الموبايل هو مفتاح كل حاجة، فحط له كلمة سر قوية ومختلفة وفعّل التحقق بخطوتين عليه وعلى بريدك وحساباتك المهمة. ضيف رقم أو بريد استرداد تقدر توصله من غير الموبايل، عشان لو ضاع متبقاش مقفول بره حساباتك. ومتخليش أكواد التحقق تبان على شاشة القفل زي ما ظبطنا في الخطوة اللي فاتت.",
+        "title": "اقفل حساباتك بالتحقق بخطوتين"
+      },
+      {
+        "text": "هتلاقي رقم IMEI في إعدادات الجهاز أو على علبة الموبايل أو بطلب كود النجمة شباك صفر ستة شباك من لوحة الاتصال. اكتب الرقم ده والرقم التسلسلي في مكان آمن بره الموبايل، وصوّر العلبة والفاتورة واحفظهم على كمبيوترك أو بريدك. الأرقام دي بتساعدك تثبت الملكية عند الشرطة وشركة الاتصالات، وممكن تساعد في حظر الجهاز على الشبكات.",
+        "title": "سجّل رقم IMEI والرقم التسلسلي بره الموبايل"
+      },
+      {
+        "text": "فعّل النسخ الاحتياطي التلقائي للصور وجهات الاتصال والمحادثات والملفات المهمة، وخليه يشتغل وانت على واي فاي والشاحن عشان ميتنسيش. النسخة الاحتياطية بتخليك تمسح الموبايل المسروق وانت مطمن، وترجع بياناتك على جهاز جديد من غير ما تخسر ذكرياتك وشغلك. كل فترة اتأكد إن آخر نسخة حديثة فعلاً وإنك عارف ترجع منها.",
+        "title": "اعمل نسخة احتياطية تلقائية وجرّب استرجاعها"
+      },
+      {
+        "text": "لو السارق طلع الشريحة وحطها في موبايل تاني، ممكن توصله رسائل وأكواد تحقق باسمك. فعّل رقم PIN للشريحة من إعدادات الأمان، واحفظ الرقم في مكان آمن عشان لو غلطت فيه كذا مرة الشريحة هتتقفل وهتحتاج كود فك من الشركة. الشريحة الإلكترونية eSIM أصعب في النقل السريع، لكنها مش حماية لوحدها، فكمّل باقي الخطوات عادي.",
+        "title": "احمي الشريحة برقم PIN وفكّر في الشريحة الإلكترونية"
+      },
+      {
+        "text": "فعّل قفل البصمة أو الرقم السري جوه تطبيقات البنوك والمحافظ الإلكترونية وتطبيقات التسوق اللي فيها كارت محفوظ، حتى لو الموبايل نفسه مقفول. راجع حدود التحويل اليومية وقللها لو مش محتاج حدود كبيرة، وفعّل إشعارات فورية لأي عملية سحب أو شراء. كده حتى لو حد فتح الموبايل، هيصطدم بحاجز تاني قبل ما يوصل لفلوسك.",
+        "title": "اقفل تطبيقات البنوك والمحافظ بقفل إضافي"
+      },
+      {
+        "text": "متسيبش الموبايل على ترابيزة كافيه وانت بعيد عنه، ومتحطوش في جيب خلفي سايب في الزحمة والمواصلات. استخدم جراب وحبل تعليق أو خليه في جيب قدام مقفول، وقلل إخراج الموبايل الغالي في أماكن مش مريحة أو وانت ماشي جنب طريق سريع. ولو حد طلب يعمل مكالمة من موبايلك، اعملها انت بنفسك ومتسلمش الجهاز لحد متعرفوش.",
+        "title": "خد بالك من عاداتك في الأماكن العامة"
+      },
+      {
+        "text": "أول حاجة ادخل خدمة التتبع من جهاز تاني، فعّل وضع الفقدان عشان تقفل الموبايل وتعرض رسالة ورقم للتواصل، وشغّل صوت التنبيه لو قريب منك. بعدين كلم شركة الاتصالات توقف الخط، وغيّر كلمات سر حساباتك المهمة من جهاز آمن، واعمل بلاغ رسمي برقم IMEI. المسح عن بُعد بيحمي بياناتك نهائياً لكنه بيوقف التتبع، فامسح لو فقدت الأمل في الرجوع أو البيانات حساسة جداً، ومهما حصل متروحش تواجه السارق بنفسك.",
+        "title": "لو اتسرق: حدد مكانه واقفله وبلّغ، ومتواجهش السارق"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "The lock screen is your first defense, so use a long PIN or password instead of your birth date or repeated numbers. Turn on fingerprint or face unlock for daily speed, but remember the passcode is required after a restart. Never share it, and change it if someone may have seen you type it.",
+        "title": "Set a strong passcode and turn on biometrics"
+      },
+      {
+        "text": "Set the screen to lock after thirty seconds or one minute at most, so a phone left unlocked cannot be grabbed and used. Hide message contents and verification codes on the lock screen so they appear only after unlocking. If possible, also block replies, the control center, and wallet access while locked.",
+        "title": "Shorten auto-lock and hide lock-screen previews"
+      },
+      {
+        "text": "Enable the official tracking service, Find My on iPhone or Find Hub on Android, with location on and last-location sending enabled before the battery dies. Then sign in from a computer or another phone and confirm you can see the device on the map. This test proves it works and that you remember your sign-in details.",
+        "title": "Turn on Find My or Find Hub and test it"
+      },
+      {
+        "text": "Your main phone account is the key to everything, so give it a strong, unique password and enable two-factor authentication there, on your email, and on other important accounts. Add a recovery number or email reachable without the phone, so losing it does not lock you out. Keep verification codes hidden from the lock screen.",
+        "title": "Protect your accounts with two-factor authentication"
+      },
+      {
+        "text": "Find the IMEI in device settings, on the box, or by dialing star-hash-zero-six-hash. Store it and the serial number safely outside the phone, with photos of the box and receipt on your computer or in email. These numbers help prove ownership to police and your carrier and may help block the device on networks.",
+        "title": "Record the IMEI and serial number outside the phone"
+      },
+      {
+        "text": "Turn on automatic backup for photos, contacts, chats, and important files, running on Wi-Fi while charging so it is never forgotten. A good backup lets you erase a stolen phone confidently and restore everything onto a new device. Check occasionally that the latest backup is recent and that you know how to restore it.",
+        "title": "Set up automatic backups and test restoring"
+      },
+      {
+        "text": "If a thief puts your SIM in another phone, your messages and verification codes could reach them. Enable a SIM PIN in security settings and store it safely, because repeated wrong entries lock the SIM and require a carrier unlock code. An eSIM is harder to move quickly, but it is not protection by itself.",
+        "title": "Protect the SIM with a PIN and consider eSIM"
+      },
+      {
+        "text": "Enable fingerprint or PIN locking inside banking apps, mobile wallets, and shopping apps with a saved card, even though the phone is already locked. Lower daily transfer limits if you do not need high ones, and turn on instant alerts for withdrawals and purchases. Anyone who opens the phone then hits a second barrier before your money.",
+        "title": "Add an extra lock to banking and wallet apps"
+      },
+      {
+        "text": "Do not leave your phone on a cafe table while you step away, or in a loose back pocket in crowds and transport. Use a strap case or a closed front pocket, and avoid showing an expensive phone in unsafe places or beside a fast road. If a stranger asks for a call, dial it yourself instead of handing over the device.",
+        "title": "Watch your habits in public places"
+      },
+      {
+        "text": "Open tracking from another device, enable lost mode to lock the phone and show a contact message, and play a sound if it is nearby. Call your carrier to suspend the line, change important passwords from a safe device, and file a report with the IMEI. Remote erase protects data but ends tracking, so erase when recovery looks hopeless or data is very sensitive. Never confront the thief.",
+        "title": "If it is stolen: locate, lock, report, and never confront the thief"
+      }
+    ],
+    "mistakesAr": [
+      "الاعتماد على رمز قفل سهل أو مشاركته مع الناس، لأن أول ما الجهاز يتفتح بتقع أغلب الحمايات التانية.",
+      "تفعيل التتبع من غير تجربته، واكتشاف وقت السرقة إن الحساب أو كلمة السر مش فاكرهم.",
+      "حفظ أكواد التحقق ورسائل البنك ظاهرة على شاشة القفل، فالسارق يقراها من غير ما يفتح الموبايل أصلاً.",
+      "تأجيل النسخ الاحتياطي لحد ما يحصل مكروه، وبعدين اكتشاف إن آخر نسخة من شهور.",
+      "الجري ورا السارق أو الذهاب لمكان الموبايل على الخريطة لوحدك، وده خطر على سلامتك أهم من أي جهاز."
+    ],
+    "mistakesEn": [
+      "Relying on an easy passcode or sharing it with people, because once the device opens, most other protections fall with it.",
+      "Turning on tracking without ever testing it, then discovering during a theft that you cannot remember the account or password.",
+      "Leaving verification codes and bank messages visible on the lock screen, so a thief reads them without unlocking anything.",
+      "Postponing backups until something goes wrong, then finding the last copy is months old.",
+      "Chasing the thief or going alone to the location shown on the map, which risks your safety for the sake of a device."
+    ],
+    "faqAr": [
+      {
+        "a": "بعض الأجهزة الحديثة تقدر تبعت موقع تقريبي لفترة بعد القفل أو نفاد البطارية عن طريق أجهزة قريبة، لكن ده مش مضمون وبيختلف حسب الجهاز والإعدادات. عشان كده فعّل إرسال آخر موقع وجرّب الخدمة بنفسك قبل ما تحتاجها.",
+        "q": "هل التتبع بيشتغل لو الموبايل مقفول أو البطارية خلصت؟"
+      },
+      {
+        "a": "ابدأ بوضع الفقدان والقفل وعرض رسالة تواصل، لأن المسح بيوقف التتبع وبيضيع فرصة الرجوع. لو البيانات حساسة جداً أو الموقع بيتحرك لأماكن بعيدة وفقدت الأمل، امسح فوراً عشان تحمي حساباتك، خصوصاً لو عندك نسخة احتياطية حديثة.",
+        "q": "أمسح الموبايل عن بُعد على طول ولا أستنى؟"
+      },
+      {
+        "a": "تغيير الشريحة مبيفتحش قفل الشاشة، وحسابك الأساسي بيضل مربوط بالجهاز وبيطلب بياناتك عند إعادة التفعيل في أغلب الأجهزة الحديثة. الخطر الأكبر هو استقبال أكواد التحقق على شريحتك، وعشان كده رقم PIN للشريحة وإيقاف الخط بسرعة مهمين.",
+        "q": "لو السارق غيّر الشريحة، هل يقدر يفتح الموبايل؟"
+      },
+      {
+        "a": "اقفل الجهاز بوضع الفقدان من خدمة التتبع، وبعدين كلم شركة الاتصالات توقف الخط، وبعدين غيّر كلمات سر حسابك الأساسي والبنك من جهاز آمن. بعد كده اعمل بلاغ رسمي برقم IMEI، وخليك هادي ومتواجهش أي حد بنفسك.",
+        "q": "إيه أول حاجة أعملها في أول عشر دقايق بعد السرقة؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Does tracking work if the phone is off or the battery is dead?",
+        "a": "Some modern devices can report an approximate location for a while after shutdown or battery loss using nearby devices, but this is not guaranteed and varies by model and settings. Enable last-location sending and test the service before you need it."
+      },
+      {
+        "q": "Should I erase the phone remotely right away or wait?",
+        "a": "Start with lost mode, locking, and a contact message, because erasing ends tracking and removes the chance of recovery. If data is very sensitive, the location is moving far away, or hope is gone, erase immediately, especially with a recent backup."
+      },
+      {
+        "q": "If the thief swaps the SIM, can they unlock the phone?",
+        "a": "Swapping the SIM does not open the lock screen, and on most modern devices your account stays tied to the phone and is required during reactivation. The bigger risk is verification codes arriving on your SIM, hence the SIM PIN and quickly suspending the line."
+      },
+      {
+        "q": "What should I do in the first ten minutes after a theft?",
+        "a": "Lock the device in lost mode, call your carrier to suspend the line, then change your main account and bank passwords from a safe device. File an official report with the IMEI, stay calm, and do not confront anyone."
+      }
+    ],
+    "tipsAr": "راجع إعدادات الحماية كل كام شهر، خصوصاً بعد تحديث كبير أو تغيير الموبايل، لأن بعض الخيارات بتتغير أماكنها. احفظ نسخة من الفاتورة والعلبة وصورة لرقم IMEI بره الموبايل، وعلّم أهلك مكان خدمة التتبع عشان يساعدوك بسرعة وقت الطوارئ. جرّب تدخل حسابك من كمبيوتر مرة عشان تتأكد إنك فاكر كلمة السر، وفعّل تنبيهات تسجيل الدخول على حساباتك المهمة. وأخيراً، اعتبر الموبايل محفظة: كل ما قللت اللي شايله فيه من كروت وحدود تحويل كبيرة، قلت الخسارة لو وقع في إيد غلط.",
+    "tipsEn": "Review these settings every few months, especially after a major update or new phone, because options sometimes move or reset. Keep the receipt, box, and IMEI copies outside the phone, and show a family member the tracking service so they can help in an emergency. Practice signing in from a computer, enable sign-in alerts, and treat the phone like a wallet: fewer saved cards and lower limits mean a smaller loss.",
+    "warningAr": "سلامتك أهم من الموبايل مهما كان تمنه: متواجهش السارق ولا تروح لمكان ظاهر على الخريطة لوحدك، وسيب التعامل للشرطة. وكمان احذر رسائل ورسائل بريد مزيفة بعد السرقة تدّعي إنها من الشركة وبتطلب كلمة سر حسابك عشان تلاقي الجهاز، دي حيلة مشهورة لفتح الموبايل المسروق.",
+    "warningEn": "Your safety matters more than any phone: never confront the thief or go alone to a location on the map; leave that to the police. Beware fake messages after a theft claiming to be from the manufacturer and asking for your account password to locate the device. That is a known trick to unlock stolen phones.",
+    "image": "protect-phone-from-theft.jpg",
+    "stepImages": [
+      "steps/protect-phone-from-theft-step1.jpg",
+      "steps/protect-phone-from-theft-step2.jpg",
+      "steps/protect-phone-from-theft-step3.jpg",
+      "steps/protect-phone-from-theft-step4.jpg",
+      "steps/protect-phone-from-theft-step5.jpg",
+      "steps/protect-phone-from-theft-step6.jpg",
+      "steps/protect-phone-from-theft-step7.jpg",
+      "steps/protect-phone-from-theft-step8.jpg",
+      "steps/protect-phone-from-theft-step9.jpg",
+      "steps/protect-phone-from-theft-step10.jpg"
+    ],
+    "conclusionAr": "حماية الموبايل من السرقة مش خطوة واحدة، دي منظومة صغيرة: قفل قوي، إشعارات مخفية، تتبع مجرّب، حسابات مقفولة بتحقق بخطوتين، ونسخة احتياطية حديثة. اعمل الإعدادات دي النهاردة وانت هادي، عشان لو حصل مكروه تبقى خطواتك واضحة وسريعة بدل الارتباك. الموبايل ممكن يتعوض، لكن حساباتك وذكرياتك وسلامتك لا، وده بالظبط اللي الإعدادات دي بتحميه.",
+    "conclusionEn": "Protecting your phone is a small system, not one step: a strong lock, hidden notifications, tested tracking, two-factor authentication, and a recent backup. Set it up today while calm, so any response is clear and fast instead of panicked. A phone can be replaced; your accounts, memories, and safety cannot."
+  },
+  {
+    "slug": "recover-deleted-photos-from-phone",
+    "titleAr": "إزاي تسترجع صور محذوفة من الموبايل",
+    "titleEn": "How to Recover Deleted Photos From Your Phone",
+    "introAr": "لحظة حذف صور بالغلط من الموبايل لحظة مرعبة، خصوصاً لو الصور دي ذكريات عيلة أو شغل مهم. بس قبل ما تيأس، اعرف إن أغلب الصور المحذوفة مش بتختفي فوراً: بتقعد فترة في سلة محذوفات أو في السحابة، وفرص رجوعها بتكون كويسة لو اتحركت بسرعة وبالترتيب الصح.\n\nالمشكلة الحقيقية بتحصل لما نكمل استخدام الموبايل ونصور وننزل تطبيقات، لأن البيانات الجديدة ممكن تكتب فوق مكان الصور المحذوفة وتمسحها نهائياً. عشان كده أول خطوة دايماً هي الهدوء وإيقاف الاستخدام قدر الإمكان، وبعدين التفتيش في الأماكن السهلة قبل أي حلول معقدة.\n\nفي الدليل ده هتمشي من الأسهل للأصعب: سلة المحذوفات، السحابة، النسخ الاحتياطية، الأماكن المنسية زي المحادثات والتنزيلات، وبعدين كارت الذاكرة، مع تحذيرات واضحة من التطبيقات الوهمية والحلول الخطرة.",
+    "introEn": "Deleting photos by mistake is frightening, especially family memories or important work. Before giving up, know that most deleted photos do not vanish instantly: they sit for a while in a trash folder or the cloud, and recovery chances are good if you act quickly and in the right order.\n\nReal damage happens when you keep using the phone, taking photos and installing apps, because new data can overwrite the deleted photos and erase them for good. So stay calm, stop using the phone as much as possible, and search the easy places before anything complicated.\n\nThis guide moves from easiest to hardest: trash, cloud, backups, forgotten places such as chats and downloads, then the memory card, with clear warnings about fake apps and risky fixes.",
+    "needsAr": [
+      "موبايلك نفسه، ويفضل توصله بالشاحن وتقلل استخدامه على قد ما تقدر",
+      "بيانات دخول حسابك السحابي اللي الصور بتتزامن عليه، زي حساب جوجل أو حساب آبل",
+      "كمبيوتر أو لابتوب لو هتدور في نسخ قديمة أو هتوصل كارت ذاكرة",
+      "قارئ كروت ذاكرة لو الصور كانت على كارت خارجي",
+      "مكان آمن تنقل عليه الصور بعد استرجاعها، زي كمبيوتر أو تخزين سحابي",
+      "صبر وترتيب: جرّب الحلول السهلة الأول قبل أي برامج أو إعدادات خطرة"
+    ],
+    "needsEn": [
+      "Your phone itself, ideally plugged into its charger and used as little as possible",
+      "The sign-in details for the cloud account your photos sync to, such as your Google or Apple account",
+      "A computer or laptop if you will search old copies or connect a memory card",
+      "A memory card reader if the photos were stored on an external card",
+      "A safe place to copy recovered photos to, such as a computer or cloud storage",
+      "Patience and order: try the easy solutions first before any programs or risky settings"
+    ],
+    "stepsAr": [
+      {
+        "text": "أول ما تكتشف الحذف، وقف تصوير وتنزيل تطبيقات وتحديثات على قد ما تقدر، لأن أي بيانات جديدة ممكن تتكتب فوق مكان الصور المحذوفة. متعملش إعادة ضبط مصنع ومتثبتش تطبيقات استرجاع عشوائية، لأن التثبيت نفسه بيكتب بيانات جديدة. خلي الموبايل على الشاحن واشتغل بهدوء خطوة خطوة من الأسهل للأصعب.",
+        "title": "وقف استخدام الموبايل فوراً"
+      },
+      {
+        "text": "افتح تطبيق الصور أو المعرض ودور على ألبوم اسمه المحذوفة مؤخراً أو سلة المهملات، وغالباً هتلاقيه في الألبومات أو الإعدادات. الصور بتقعد هناك فترة محدودة بتختلف حسب الجهاز والخدمة، وبعدين بتتمسح نهائياً، فلو لقيت صورك حددها واضغط استرجاع فوراً. بعد الاسترجاع اتأكد إن الصور رجعت لمكانها وافتح كام واحدة للتأكد إنها سليمة.",
+        "title": "دور في سلة المحذوفات داخل معرض الصور"
+      },
+      {
+        "text": "لو صورك بتتزامن سحابياً، ادخل خدمة الصور السحابية بتاعتك من كمبيوتر أو متصفح، زي صور جوجل أو صور آي كلاود، وراجع سلة المحذوفات هناك كمان. الحذف من الموبايل ممكن يكون حذف من السحابة أو العكس حسب إعدادات المزامنة، فالتفتيش في المكانين مهم. لو لقيت الصور، استرجعها وبعدين نزّل نسخة منها على الكمبيوتر كمان للأمان.",
+        "title": "راجع سلة محذوفات السحابة من جهاز تاني"
+      },
+      {
+        "text": "أحياناً الصور مش محذوفة أصلاً، هي بس اتنقلت أو اتخفت: راجع الألبومات المخفية والمؤرشفة والمحمية بقفل، وألبومات التطبيقات المختلفة. راجع كمان الألبومات المشتركة مع العيلة أو الأصدقاء، لأن نسخة ممكن تكون موجودة عند حد شاركته الصور قبل كده. استخدم بحث التطبيق بتاريخ أو مكان الصورة لو فاكرهم، ده بيختصر وقت كتير.",
+        "title": "فتش في الألبومات والمخفية والمشتركة والمؤرشفة"
+      },
+      {
+        "text": "لو عندك نسخة احتياطية للموبايل من قبل الحذف، الصور ممكن تكون جواها، سواء نسخة سحابية أو نسخة على كمبيوتر. لكن استرجاع نسخة كاملة ممكن يمسح بيانات أحدث من تاريخ النسخة، فمتعملش الخطوة دي إلا وانت فاهم نتيجتها وواخد نسخة من وضعك الحالي الأول. بعض الخدمات بتسمح باسترجاع الصور بس من غير باقي الجهاز، ودي دايماً الخيار الأفضل لو متاحة.",
+        "title": "راجع النسخ الاحتياطية القديمة بحذر"
+      },
+      {
+        "text": "فكر في أي مكان الصور عدت عليه قبل كده: كمبيوتر وصلت الموبايل بيه، لابتوب الشغل، هارد خارجي، أو موبايل قديم لسه عندك. راجع مجلدات التنزيلات والصور على الكمبيوتر، وابحث باسم ملف أو بتاريخ تقريبي لو فاكر. كمان اسأل أهلك وأصحابك اللي بعت لهم الصور، ممكن تكون عندهم نسخة بجودة كويسة.",
+        "title": "دور في الكمبيوتر والأجهزة التانية"
+      },
+      {
+        "text": "الصور اللي بعتها أو استقبلتها في تطبيقات المحادثة غالباً لسه موجودة جوه المحادثة نفسها أو في مجلد وسائط التطبيق، حتى لو اتمسحت من المعرض. راجع مجلد التنزيلات ولقطات الشاشة ومجلدات التطبيقات اللي بتحفظ صور، زي تطبيقات التعديل والسوشيال ميديا. جودة نسخ المحادثات ممكن تكون أقل من الأصلية، لكنها أفضل بكتير من فقدان الصورة خالص.",
+        "title": "راجع المحادثات والتنزيلات والتطبيقات"
+      },
+      {
+        "text": "لو الصور كانت على كارت ذاكرة خارجي، طلع الكارت من الموبايل ووصله بكمبيوتر عن طريق قارئ كروت، ومتكتبش عليه أي حاجة جديدة. انسخ اللي تقدر عليه الأول، ولو احتجت برنامج استرجاع اختار برنامج معروف واشتغل بوضع القراءة فقط أو على نسخة من الكارت. أي كتابة جديدة على الكارت ممكن تدمر الصور اللي بتحاول ترجعها.",
+        "title": "لو الصور على كارت ذاكرة، اقرأه بحذر"
+      },
+      {
+        "text": "متاجر التطبيقات مليانة برامج بتوعد باسترجاع كل حاجة، وكتير منها مجرد إعلانات أو بيطلب صلاحيات خطرة أو فلوس من غير نتيجة. تجنب تماماً عمل روت أو جيلبريك عشان الاسترجاع، لأنه بيكسر حماية الجهاز وممكن يمسح البيانات ويعرضك لاختراق. ولو حد طلب منك تبعت صورك أو بيانات حسابك لموقع مجهول، ده نصب، اقفل فوراً.",
+        "title": "احذر تطبيقات الاسترجاع الوهمية والروت والجيلبريك"
+      },
+      {
+        "text": "أول ما تلاقي صورك، انقل نسخة منها لمكان تاني غير الموبايل قبل أي حاجة، وبعدين فعّل النسخ الاحتياطي التلقائي للصور سحابياً أو على كمبيوترك بانتظام. افتكر إن الاسترجاع مش مضمون أبداً: لو عدت مدة سلة المحذوفات، أو البيانات اتكتب فوقها، أو الجهاز اتعمل له إعادة ضبط مصنع، الصور غالباً راحت نهائياً بسبب التشفير الحديث. الوقاية بالنسخ الاحتياطي هي الحل الحقيقي الوحيد.",
+        "title": "استرجع وبعدين اعمل نسخة احتياطية على طول"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "As soon as you notice the deletion, stop taking photos, installing apps, and updating as much as possible, because new data may overwrite the deleted photos. Do not factory reset or install random recovery apps, since installing writes new data. Keep the phone charging and work calmly from the easiest options to the hardest.",
+        "title": "Stop using the phone immediately"
+      },
+      {
+        "text": "Open Photos or Gallery and look for Recently Deleted or Trash, usually under Albums or in app settings. Photos stay there for a limited period that varies by device and service, then are permanently erased, so restore yours immediately if found. Afterwards, confirm they are back and open a few to check they are intact.",
+        "title": "Check the trash folder inside your photo gallery"
+      },
+      {
+        "text": "If photos sync to the cloud, open Google Photos or iCloud Photos from a computer or browser and check the trash there too. Deleting on the phone may or may not delete from the cloud, depending on sync settings, so search both places. If found, restore them and download a computer copy for safety.",
+        "title": "Check the cloud trash from another device"
+      },
+      {
+        "text": "Sometimes photos are only moved or hidden: check hidden, archived, and locked albums, plus albums created by other apps. Look through albums shared with family or friends, where a copy may exist. Search by date or place if you remember them; it can save much time.",
+        "title": "Search hidden, shared, and archived albums"
+      },
+      {
+        "text": "If a backup predates the deletion, the photos may be inside it, in the cloud or on a computer. Restoring a full backup can erase newer data, so understand the result first and back up your current state. Restoring photos only, when a service allows it, is always the better option.",
+        "title": "Review old backups carefully"
+      },
+      {
+        "text": "Think of every place the photos passed through: a connected computer, work laptop, external drive, or old phone. Check Downloads and Pictures folders, searching by file name or approximate date. Ask family and friends you sent them to; they may hold a good-quality copy.",
+        "title": "Search your computer and other devices"
+      },
+      {
+        "text": "Photos sent or received in messaging apps often remain inside the chat or the app's media folder, even after gallery deletion. Check Downloads, screenshots, and folders of editing and social apps that save images. Chat copies may be lower quality, but they beat losing the photo completely.",
+        "title": "Check chats, downloads, and app folders"
+      },
+      {
+        "text": "If photos were on an external card, remove it and connect it to a computer with a card reader, writing nothing new to it. Copy whatever you can first; if recovery software is needed, choose a well-known program and use read-only mode or a copy of the card. New writing can destroy the photos you are saving.",
+        "title": "If photos were on a memory card, read it carefully"
+      },
+      {
+        "text": "App stores are full of programs promising total recovery; many are advertisements, demand dangerous permissions, or take money with no result. Avoid rooting or jailbreaking for recovery, as it breaks device protection and can erase data or enable hacking. Requests to upload photos or account details to unknown sites are scams; close them immediately.",
+        "title": "Beware fake recovery apps, rooting, and jailbreaking"
+      },
+      {
+        "text": "Once found, copy photos somewhere other than the phone before anything else, then enable regular automatic backup to the cloud or computer. Recovery is never guaranteed: after trash expiry, overwriting, or a factory reset, photos are usually gone because of modern encryption. Prevention through backups is the only real solution.",
+        "title": "Recover, then back up right away"
+      }
+    ],
+    "mistakesAr": [
+      "الاستمرار في التصوير وتنزيل التطبيقات بعد الحذف، فالبيانات الجديدة تكتب فوق الصور المحذوفة وتمسحها نهائياً.",
+      "تثبيت تطبيقات استرجاع عشوائية من متجر التطبيقات، وهي غالباً إعلانات أو طلبات صلاحيات خطرة من غير نتيجة حقيقية.",
+      "عمل إعادة ضبط مصنع أو روت أو جيلبريك على أمل الاسترجاع، وده بيقلل الفرص وبيكسر حماية الجهاز.",
+      "استرجاع نسخة احتياطية كاملة قديمة من غير نسخ الوضع الحالي، فتخسر بيانات أحدث من اللي بتحاول ترجعه.",
+      "الكتابة على كارت الذاكرة أو تهيئته قبل نسخ اللي عليه، وده بيدمر الصور القابلة للاسترجاع."
+    ],
+    "mistakesEn": [
+      "Continuing to take photos and install apps after the deletion, so new data overwrites the deleted photos and erases them permanently.",
+      "Installing random recovery apps from the app store, which are usually advertisements or dangerous permission requests with no real result.",
+      "Factory resetting, rooting, or jailbreaking in the hope of recovery, which reduces your chances and breaks the device's protection.",
+      "Restoring an old full backup without first saving your current state, losing newer data than what you are trying to recover.",
+      "Writing to the memory card or formatting it before copying its contents, which destroys photos that could have been recovered."
+    ],
+    "faqAr": [
+      {
+        "a": "المدة بتختلف حسب الجهاز والخدمة، وغالباً بتكون أسابيع محدودة وبعدها بتتمسح نهائياً من غير تحذير إضافي. عشان كده اتحرك في نفس اليوم اللي اكتشفت فيه الحذف، ومتأجلش التفتيش لبكرة.",
+        "q": "الصور بتقعد قد إيه في سلة المحذوفات؟"
+      },
+      {
+        "a": "في الأجهزة الحديثة شبه مستحيل، لأن التشفير بيمسح مفاتيح فك البيانات مع إعادة الضبط، فحتى لو البيانات موجودة فيزيائياً محدش يقدر يقراها. فرصتك الحقيقية وقتها هي النسخ السحابية أو النسخ الاحتياطية أو نسخ عند ناس بعت لهم الصور.",
+        "q": "هل ممكن أسترجع صور بعد إعادة ضبط المصنع؟"
+      },
+      {
+        "a": "أغلب التطبيقات اللي بتوعد باسترجاع صور محذوفة من ذاكرة الموبايل الداخلية من غير روت بتعرض بس الصور الموجودة أصلاً أو نسخ مصغرة منها. البرامج المحترفة على كمبيوتر ممكن تساعد مع كروت الذاكرة الخارجية، لكن ذاكرة الموبايل المشفرة قصة مختلفة تماماً.",
+        "q": "هل تطبيقات استرجاع الصور بتشتغل فعلاً؟"
+      },
+      {
+        "a": "فعّل النسخ الاحتياطي التلقائي للصور على السحابة أو انقلها لكمبيوترك بانتظام، وخلي عندك نسختين على الأقل في مكانين مختلفين للصور المهمة. وراجع سلة المحذوفات قبل ما تفضيها يدوياً، لأن التفريغ اليدوي بيلغي فترة الأمان كلها.",
+        "q": "إزاي أمنع المشكلة دي من الأساس؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "a": "The period varies by device and service, and it is usually a limited number of weeks, after which photos are permanently erased with no further warning. That is why you should act the same day you discover the deletion and never postpone the search until tomorrow.",
+        "q": "How long do photos stay in the trash folder?"
+      },
+      {
+        "a": "On modern devices it is nearly impossible, because encryption destroys the keys needed to read the data during the reset, so even if data remains physically, nobody can read it. Your real hope then is cloud copies, backups, or copies held by people you sent the photos to.",
+        "q": "Can I recover photos after a factory reset?"
+      },
+      {
+        "a": "Most apps promising to recover deleted photos from internal phone storage without root only display photos that still exist or thumbnail copies of them. Professional programs on a computer can help with external memory cards, but encrypted internal phone storage is a completely different story.",
+        "q": "Do photo recovery apps actually work?"
+      },
+      {
+        "a": "Enable automatic photo backup to the cloud or copy photos to your computer regularly, and keep at least two copies in different places for important pictures. Also review the trash before emptying it manually, because manual emptying cancels the entire safety period.",
+        "q": "How do I prevent this problem in the first place?"
+      }
+    ],
+    "tipsAr": "رتب بحثك من الأسهل للأصعب ومتقفزش للحلول الخطرة، لأن أغلب الصور بترجع من سلة المحذوفات أو السحابة. دوّر بتاريخ ومكان الصورة لو فاكرهم، وراجع النسخ المصغرة في المحادثات حتى لو الجودة أقل. لو الصور مهمة جداً ومفيش نسخ، فكر في متخصص استرجاع بيانات موثوق قبل ما تجرب بنفسك حلول ممكن تدمر الفرصة. وبعد ما تخلص، سواء رجعت الصور أو لا، فعّل النسخ الاحتياطي التلقائي النهاردة عشان متعيشش الموقف ده تاني.",
+    "tipsEn": "Search from easiest to hardest and do not jump to risky fixes, because most photos return from trash or the cloud. Search by date and place, and check chat copies even at lower quality. If photos are extremely important and no copies exist, consider a trusted recovery specialist before trying solutions that could destroy the chance. Afterwards, enable automatic backup today.",
+    "warningAr": "الاسترجاع مش مضمون أبداً، وخصوصاً بعد انتهاء مدة سلة المحذوفات أو الكتابة فوق البيانات أو إعادة ضبط المصنع، فمتدفعش فلوس لأي حد بيعدك بنتيجة مؤكدة. واحذر المواقع والتطبيقات اللي بتطلب بيانات حسابك أو رفع صورك الخاصة، لأنك ممكن تخسر خصوصيتك فوق خسارة الصور.",
+    "warningEn": "Recovery is never guaranteed, especially after the trash period expires, data is overwritten, or the device is factory reset, so never pay anyone who promises a certain result. Beware websites and apps that ask for your account details or want you to upload private photos, because you could lose your privacy on top of losing the pictures.",
+    "image": "recover-deleted-photos-from-phone.jpg",
+    "stepImages": [
+      "steps/recover-deleted-photos-from-phone-step1.jpg",
+      "steps/recover-deleted-photos-from-phone-step2.jpg",
+      "steps/recover-deleted-photos-from-phone-step3.jpg",
+      "steps/recover-deleted-photos-from-phone-step4.jpg",
+      "steps/recover-deleted-photos-from-phone-step5.jpg",
+      "steps/recover-deleted-photos-from-phone-step6.jpg",
+      "steps/recover-deleted-photos-from-phone-step7.jpg",
+      "steps/recover-deleted-photos-from-phone-step8.jpg",
+      "steps/recover-deleted-photos-from-phone-step9.jpg",
+      "steps/recover-deleted-photos-from-phone-step10.jpg"
+    ],
+    "conclusionAr": "استرجاع الصور المحذوفة سباق مع الوقت والكتابة فوق البيانات، فكل ما اتحركت أسرع وبهدوء وبالترتيب الصح، زادت فرصك. ابدأ بسلة المحذوفات والسحابة، وبعدين النسخ الاحتياطية والأماكن المنسية، وابتعد عن التطبيقات الوهمية والحلول الخطرة. ولو رجعت صورك، اعتبرها إنذار أخير: فعّل النسخ الاحتياطي التلقائي وخلي ذكرياتك في مكانين على الأقل من النهاردة.",
+    "conclusionEn": "Recovering deleted photos is a race against time and overwriting, so acting fast, calmly, and in the right order improves your chances. Start with trash and the cloud, then backups and forgotten places, avoiding fake apps and risky fixes. If photos return, treat it as a final warning: enable automatic backup and keep memories in at least two places."
   }
 ]

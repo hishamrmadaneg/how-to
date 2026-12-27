@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-21. إزاي تنضّف لوحة المفاتيح | How to Clean a Keyboard
-22. إزاي تنضّف سماعات الموبايل | How to Clean Phone Speakers
-23. إزاي تحمي موبايلك من السرقة | How to Protect Your Phone From Theft
-24. إزاي تسترجع صور محذوفة من الموبايل | How to Recover Deleted Photos From Your Phone
 25. إزاي تعمل نسخة احتياطية من موبايلك | How to Back Up Your Phone
 26. إزاي تشغّل البلوتوث | How to Turn On Bluetooth
 27. إزاي توصّل الموبايل بالتليفزيون | How to Connect Your Phone to the TV
