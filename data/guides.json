@@ -18530,5 +18530,697 @@
     ],
     "conclusionAr": "استرجاع الصور المحذوفة سباق مع الوقت والكتابة فوق البيانات، فكل ما اتحركت أسرع وبهدوء وبالترتيب الصح، زادت فرصك. ابدأ بسلة المحذوفات والسحابة، وبعدين النسخ الاحتياطية والأماكن المنسية، وابتعد عن التطبيقات الوهمية والحلول الخطرة. ولو رجعت صورك، اعتبرها إنذار أخير: فعّل النسخ الاحتياطي التلقائي وخلي ذكرياتك في مكانين على الأقل من النهاردة.",
     "conclusionEn": "Recovering deleted photos is a race against time and overwriting, so acting fast, calmly, and in the right order improves your chances. Start with trash and the cloud, then backups and forgotten places, avoiding fake apps and risky fixes. If photos return, treat it as a final warning: enable automatic backup and keep memories in at least two places."
+  },
+  {
+    "slug": "back-up-your-phone",
+    "titleAr": "إزاي تعمل نسخة احتياطية من موبايلك",
+    "titleEn": "How to Back Up Your Phone",
+    "introAr": "الموبايل بقى ألبوم الصور ودفتر التليفونات والمحفظة والمكتب الصغير اللي شايل حياتنا في جيبنا. صور العيال وأرقام الناس ومحادثات الشغل والملفات ممكن تضيع في ثانية لو الموبايل اتكسر أو اتسرق أو اضطررت تعمل ضبط مصنع. أغلب الناس ما بتفكرش في النسخة الاحتياطية إلا بعد ما الحاجة تضيع، وساعتها بيكون الوقت فات.\n\nالنسخة الاحتياطية هي نسخة تانية من حاجتك محفوظة في مكان غير الموبايل، زي حسابك على الإنترنت أو الكمبيوتر أو هارد خارجي. لو حصل للموبايل أي حاجة، ترجع صورك وأرقامك ومحادثاتك بدل ما تبدأ من الصفر. والموضوع مش صعب، لأن أغلب الموبايلات فيها أدوات جاهزة بتنسخ لوحدها لو شغلتها صح مرة واحدة.\n\nفي الدليل ده هتعرف إيه اللي لازم يتنسخ، وإزاي تشغل النسخ التلقائي على أندرويد وآيفون، وتحفظ الصور والمحادثات وجهات الاتصال، وتعمل نسخة تانية على الكمبيوتر، وتتأكد إن النسخة خلصت فعلا قبل ما تحتاجها.",
+    "introEn": "Your phone is now your photo album, address book, wallet, and the small office carrying your life in your pocket. Photos of your children, people's numbers, work chats, and files can vanish in a second if the phone breaks, is stolen, or must be reset. Most people only think about a backup after something is lost, when it is too late.\n\nA backup is a second copy of your things kept somewhere other than the phone, such as your online account, a computer, or an external drive. If anything happens to the phone, you can restore your photos, numbers, and chats instead of starting from zero. It is not hard, because most phones have built-in tools that back up automatically once you turn them on correctly.\n\nIn this guide you will learn what to copy, how to turn on automatic backup on Android and iPhone, how to save photos, chats, and contacts, how to make a second copy on a computer, and how to confirm the backup really finished before you need it.",
+    "needsAr": [
+      "الموبايل مشحون، والأفضل توصله بالشاحن أثناء النسخ",
+      "اتصال واي فاي ثابت، لأن النسخة الأولى كبيرة وتاكل الباقة",
+      "حساب جوجل للأندرويد أو حساب آبل للآيفون وكلمة سره",
+      "مساحة فاضية كفاية في التخزين السحابي",
+      "كمبيوتر وكابل الموبايل لعمل نسخة محلية تانية",
+      "هارد خارجي أو فلاشة كبيرة لنسخة إضافية"
+    ],
+    "needsEn": [
+      "Your phone charged, ideally plugged in while backing up",
+      "A stable Wi-Fi connection, as the first backup is large",
+      "A Google account for Android or Apple account for iPhone, with its password",
+      "Enough free space in cloud storage",
+      "A computer and phone cable for a second local copy",
+      "An external drive or large USB stick for an extra copy"
+    ],
+    "stepsAr": [
+      {
+        "title": "افهم إيه اللي لازم يتنسخ وليه",
+        "text": "حدد الحاجات اللي لو ضاعت هتزعلك فعلا: الصور والفيديوهات وجهات الاتصال والمحادثات والملاحظات والتقويم وملفات الشغل. التطبيقات تقدر تنزلها تاني من المتجر، لكن البيانات اللي جواها ما بتتعوضش. ما تنساش الحاجات اللي مش بتتزامن لوحدها، زي تسجيلات الصوت والملفات المحفوظة على الموبايل بس."
+      },
+      {
+        "title": "وصل الموبايل بالواي فاي والشاحن",
+        "text": "النسخة الأولى أكبر نسخة لأنها بتنقل كل حاجة مرة واحدة، فبتاخد وقت وبطارية وبيانات كتير. وصل الموبايل بواي فاي ثابت وحطه على الشاحن وسيبه في مكان إشارته كويسة. لو النت بطيء اعملها بالليل، وما تبدأش وانت خارج أو البطارية قربت تخلص عشان النسخة ما تتقطعش في النص."
+      },
+      {
+        "title": "شوف المساحة الفاضية في التخزين السحابي",
+        "text": "شوف المساحة المستخدمة والفاضية في حساب جوجل على أندرويد، أو في الإعدادات ثم اسمك ثم آي كلاود على الآيفون. لو المساحة مليانة النسخة هتقف، فامسح الملفات الكبيرة والفيديوهات المكررة اللي مش محتاجها. ولو صورك المهمة أكبر من المساحة المجانية، فكر في باقة تخزين صغيرة أو اعتمد على نسخة محلية منتظمة."
+      },
+      {
+        "title": "شغل النسخ التلقائي على أندرويد أو آيفون",
+        "text": "على أندرويد ادخل الإعدادات ثم جوجل ثم النسخ الاحتياطي، وشغله واضغط نسخ الآن لأول مرة. على الآيفون ادخل الإعدادات ثم اسمك ثم آي كلاود ثم نسخ آي كلاود الاحتياطي، وشغل النسخ لهذا الآيفون واضغط نسخ احتياطي الآن. اتأكد إنك داخل بالحساب الصح واحفظ كلمة سره، لأن نسخة على حساب مش عارف تدخله ملهاش لازمة."
+      },
+      {
+        "title": "انسخ الصور والفيديوهات لوحدها",
+        "text": "الصور أغلى حاجة عند أغلب الناس، فما تعتمدش على نسخة النظام بس. شغل المزامنة في صور جوجل على أندرويد، أو صور آي كلاود على الآيفون، واختار جودة تناسب مساحتك. بعدها افتح التطبيق واتأكد إن أحدث صورة ظهرت والمزامنة خلصت، وخد بالك إن حذف صورة متزامنة ممكن يحذفها من السحابة كمان."
+      },
+      {
+        "title": "انسخ المحادثات المهمة",
+        "text": "محادثات واتساب مش دايما داخلة في نسخة النظام، فشغل نسختها من إعدادات التطبيق نفسه. في واتساب ادخل الإعدادات ثم الدردشات ثم النسخ الاحتياطي للدردشات، واختار جوجل درايف أو آي كلاود وحدد التكرار اليومي أو الأسبوعي. قرر هتشمل الفيديوهات ولا لا لأنها بتكبر النسخة جدا، واحفظ محادثات الشغل المهمة بره التطبيق كمان."
+      },
+      {
+        "title": "اتأكد من جهات الاتصال والتقويم والملاحظات",
+        "text": "اتأكد إن جهات الاتصال محفوظة على حساب جوجل أو آي كلاود مش على الشريحة أو ذاكرة الموبايل بس. شغل مزامنة التقويم والملاحظات والتذكيرات على نفس الحساب. بعدين افتح الحساب من متصفح الكمبيوتر وشوف بعينك إن الأسماء والمواعيد موجودة هناك فعلا."
+      },
+      {
+        "title": "اعمل نسخة تانية على الكمبيوتر أو هارد خارجي",
+        "text": "الحاجة المهمة لازم يكون ليها نسختين في مكانين مختلفين، لأن الحساب السحابي ممكن يتقفل أو تنسى كلمة سره. وصل الموبايل بالكمبيوتر وانسخ الصور والفيديوهات والملفات المهمة، أو استخدم برنامج الشركة المصنعة لنسخة كاملة. بعدها انقل نسخة لهارد خارجي وافصله وحطه في مكان آمن بعيد عن الكمبيوتر."
+      },
+      {
+        "title": "اتأكد إن النسخة خلصت وشوف تاريخها",
+        "text": "تشغيل زرار النسخ مش معناه إنها خلصت، فرجع لنفس الإعدادات وشوف تاريخ ووقت آخر نسخة ناجحة وحجمها. لو فشلت، السبب غالبا مساحة مليانة أو واي فاي قطع أو بطارية خلصت أو حساب محتاج تسجيل دخول. صلح السبب واضغط نسخ الآن على الشاحن والواي فاي واستنى لحد ما يكتب إنها اكتملت."
+      },
+      {
+        "title": "حط جدول ثابت وجرب ترجع حاجة واحدة",
+        "text": "خلي النسخ التلقائي يومي أو أسبوعي، ويشتغل بالليل على الشاحن والواي فاي عشان ما ياكلش الباقة. مرة كل شهر جرب ترجع صورة قديمة من السحابة أو ملف من الهارد الخارجي عشان تتأكد إن الاسترجاع شغال. ولو غيرت موبايلك أو رقمك أو كلمة سر حسابك، حدث إعدادات النسخ على طول."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Understand what needs backing up and why",
+        "text": "List what would truly hurt to lose: photos, videos, contacts, chats, notes, calendar, and work files. Apps can be downloaded again from the store, but the data inside them cannot be replaced. Remember things that do not sync alone, such as voice recordings and files kept only on the phone."
+      },
+      {
+        "title": "Connect to Wi-Fi and plug in the charger",
+        "text": "The first backup is the biggest because it copies everything at once, using much time, battery, and data. Connect to stable Wi-Fi, plug in the charger, and leave the phone where the signal is good. If your internet is slow, run it overnight, and never start when leaving or when the battery is nearly empty."
+      },
+      {
+        "title": "Check the free space in your cloud storage",
+        "text": "Check used and free space in your Google account on Android, or in Settings, your name, then iCloud on iPhone. If storage is full the backup will stop, so delete large files and duplicated videos you do not need. If important photos exceed the free space, consider a small paid plan or regular local backups."
+      },
+      {
+        "title": "Turn on automatic backup on Android or iPhone",
+        "text": "On Android open Settings, then Google, then Backup, turn it on, and tap Back up now for the first run. On iPhone open Settings, your name, iCloud, then iCloud Backup, turn on Back Up This iPhone, and tap Back Up Now. Confirm you are in the correct account and keep its password safe, because a backup you cannot sign into is useless."
+      },
+      {
+        "title": "Back up photos and videos separately",
+        "text": "Photos are most people's most precious data, so do not rely on the system backup alone. Turn on backup in Google Photos on Android or iCloud Photos on iPhone, choosing quality that fits your storage. Then open the app and confirm your latest photo appears and syncing finished, remembering that deleting a synced photo may delete it from the cloud too."
+      },
+      {
+        "title": "Back up your important chats",
+        "text": "WhatsApp chats are not always in the system backup, so turn on backup inside the app itself. In WhatsApp go to Settings, Chats, then Chat backup, choose Google Drive or iCloud, and set daily or weekly frequency. Decide whether to include videos, which greatly enlarge the backup, and save important work chats outside the app too."
+      },
+      {
+        "title": "Check contacts, calendar, and notes",
+        "text": "Make sure contacts are saved to your Google or iCloud account, not only to the SIM or phone memory. Turn on syncing for calendar, notes, and reminders on the same account. Then open the account in a computer browser and see for yourself that names and appointments are really there."
+      },
+      {
+        "title": "Make a second copy on a computer or external drive",
+        "text": "Anything important should exist in two copies in two places, because a cloud account can be locked or its password forgotten. Connect the phone to a computer and copy photos, videos, and important files, or use the manufacturer's program for a full backup. Then copy it to an external drive, unplug it, and store it safely away from the computer."
+      },
+      {
+        "title": "Confirm the backup finished and check its date",
+        "text": "Turning on the switch does not prove a backup completed, so return to the same settings and check the date, time, and size of the last successful one. Failures usually mean full storage, dropped Wi-Fi, a dead battery, or an account needing sign-in. Fix the cause, tap Back up now on charger and Wi-Fi, and wait for the completion message."
+      },
+      {
+        "title": "Set a regular schedule and test restoring one item",
+        "text": "Let automatic backup run daily or weekly, ideally overnight on charger and Wi-Fi so it does not eat your data. Once a month, restore one old photo from the cloud or a file from the external drive to prove restoring works. If you change phone, number, or account password, update backup settings right away."
+      }
+    ],
+    "stepImages": [
+      "steps/back-up-your-phone-step1.jpg",
+      "steps/back-up-your-phone-step2.jpg",
+      "steps/back-up-your-phone-step3.jpg",
+      "steps/back-up-your-phone-step4.jpg",
+      "steps/back-up-your-phone-step5.jpg",
+      "steps/back-up-your-phone-step6.jpg",
+      "steps/back-up-your-phone-step7.jpg",
+      "steps/back-up-your-phone-step8.jpg",
+      "steps/back-up-your-phone-step9.jpg",
+      "steps/back-up-your-phone-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تشغيل النسخ التلقائي ونسيانه من غير مراجعة تاريخ آخر نسخة، فتكتشف إنها واقفة من شهور.",
+      "حفظ جهات الاتصال على الشريحة أو الموبايل بس، فتضيع كلها مع الجهاز.",
+      "عمل النسخة الأولى على باقة الموبايل بدل الواي فاي، فتخلص الباقة وتقف في النص.",
+      "الاعتماد على نسخة واحدة، أو حذف صور متزامنة فتتحذف من السحابة كمان."
+    ],
+    "mistakesEn": [
+      "Turning on automatic backup and never checking the last backup date, then finding it stopped months ago.",
+      "Saving contacts only on the SIM or phone, so they all disappear with the device.",
+      "Running the first backup on mobile data instead of Wi-Fi, so the bundle ends and it stops halfway.",
+      "Relying on one copy only, or deleting synced photos so they vanish from the cloud too."
+    ],
+    "faqAr": [
+      {
+        "q": "النسخة الاحتياطية بتاخد وقت قد إيه؟",
+        "a": "أول نسخة هي الأطول وممكن تاخد من دقايق لساعات حسب حجم الصور وسرعة النت، فاعملها بالليل على الواي فاي والشاحن. النسخ بعد كده أسرع لأنها بتنقل الجديد والمتغير بس."
+      },
+      {
+        "q": "لو المساحة المجانية مش مكفية أعمل إيه؟",
+        "a": "امسح المكرر والكبير اللي مش محتاجه وانقل الأرشيف القديم لهارد خارجي. ولو المهم أكبر من المجاني فعلا، باقة صغيرة مدفوعة أو نسخ محلية منتظمة حل عملي."
+      },
+      {
+        "q": "لو جبت موبايل جديد هرجع حاجتي إزاي؟",
+        "a": "في أول تشغيل سجل دخول بنفس الحساب واختار الاسترجاع من النسخة، وسيبه على الواي فاي والشاحن لحد ما يخلص. المحادثات ترجع من نسخة تطبيقها لو كانت شغالة على نفس الرقم."
+      },
+      {
+        "q": "هل النسخة السحابية آمنة؟",
+        "a": "آمنة بشكل عام لو كلمة السر قوية ومش مكررة ومفعل التحقق بخطوتين. ما تشاركش كلمة السر، وخلي نسخة محلية للحساس جدا لو مش مرتاح لوجوده على الإنترنت."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long does a backup take?",
+        "a": "The first is longest and may take minutes to hours depending on photo size and internet speed, so run it overnight on Wi-Fi and charger. Later backups are faster because they copy only new and changed items."
+      },
+      {
+        "q": "What if free storage is not enough?",
+        "a": "Delete duplicates and large unneeded files and move old archives to an external drive. If important data truly exceeds free space, a small paid plan or regular local backups are practical."
+      },
+      {
+        "q": "How do I restore onto a new phone?",
+        "a": "During first setup sign in with the same account, choose restore from backup, and leave it on Wi-Fi and charger until finished. Chats return from the chat app backup if it was on with the same number."
+      },
+      {
+        "q": "Is a cloud backup safe?",
+        "a": "Generally yes if your password is strong, unique, and two-step verification is on. Never share the password, and keep a local copy of very sensitive items if you prefer them off the internet."
+      }
+    ],
+    "tipsAr": "فعل التحقق بخطوتين واحفظ كلمة السر في مكان آمن مش على الموبايل نفسه، لأن ضياع الحساب معناه ضياع النسخة. امسح لقطات الشاشة والمكرر أول بأول عشان النسخة تفضل خفيفة. وقبل تحديث كبير أو صيانة أو بيع الموبايل، اعمل نسخة يدوية جديدة واتأكد من تاريخها، وخلي نسخة من الصور العائلية الغالية في مكان تاني.",
+    "tipsEn": "Turn on two-step verification and keep the password somewhere safe, not only on the phone, because losing the account means losing the backup. Delete screenshots and duplicates regularly so backups stay light. Before a major update, repair, or selling the phone, run a fresh manual backup and check its date, and keep precious family photos in another place too.",
+    "warningAr": "النسخة مش هتحميك لو نسيت كلمة سر حسابك أو غيرت رقمك من غير تحديث بيانات الحساب، فحافظ عليها وحدثها أول بأول. ما تسلمش موبايلك لحد ينسخ على حسابه هو، لأن حاجتك هتبقى عنده. ولو الموبايل اتسرق، غير كلمات سر حساباتك المهمة من جهاز تاني واقفله عن بعد لو متاح.",
+    "warningEn": "A backup will not help if you forget your account password or change your number without updating account details, so keep them safe and current. Never let someone back up your phone to their own account, because your data would belong to them. If the phone is stolen, change important passwords from another device and lock it remotely if available.",
+    "image": "back-up-your-phone.jpg",
+    "conclusionAr": "النسخة الاحتياطية بتتعمل في وقت الهدوء عشان تنقذك في وقت الزنقة. ساعة واحدة النهارده تشغل فيها النسخ التلقائي وتتأكد من الصور والمحادثات وجهات الاتصال وتعمل نسخة تانية على الكمبيوتر، ممكن توفر عليك وجع قلب سنين. ابدأ دلوقتي: وصل الشاحن والواي فاي، اضغط نسخ الآن، وبص على تاريخ آخر نسخة قبل ما تنام، وخليها عادة ثابتة.",
+    "conclusionEn": "A backup is set up in calm times to rescue you in a crisis. One hour today turning on automatic backup, checking photos, chats, and contacts, and making a second copy on a computer can save years of heartache. Start now: plug in charger and Wi-Fi, tap Back up now, check the last backup date before sleep, and keep it as a fixed habit."
+  },
+  {
+    "slug": "turn-on-bluetooth",
+    "titleAr": "إزاي تشغّل البلوتوث",
+    "titleEn": "How to Turn On Bluetooth",
+    "introAr": "البلوتوث هو الطريقة اللي موبايلك بيكلم بيها الأجهزة اللي حواليه من غير أسلاك، زي السماعات اللاسلكية، والسبيكر، والساعة الذكية، وسماعة العربية، والكيبورد والماوس. من غيره هتفضل مربوط بسلك السماعة أو مضطر تنقل ملفاتك بالكابل، لكن لما تشغّله صح هتقدر تسمع وتتكلم وتتحرك بحرية، وكل ده بضغطة واحدة من موبايلك.\n\nناس كتير بتتلخبط لأن تشغيل البلوتوث لوحده مش كفاية، لازم الجهاز التاني يكون جاهز للاقتران، ولازم تختار اسمه من القايمة وتوافق على الربط أول مرة. لو خطوة من دول ناقصة، هتحس إن البلوتوث مش شغال رغم إنه شغال فعلًا. عشان كده الدليل ده هياخدك خطوة بخطوة من أول ما تفهم البلوتوث بيشتغل إزاي، لحد ما توصّل جهازك وتجرّبه بنفسك.\n\nهتتعلم في الدليل ده أسرع طريقة للتشغيل من الإعدادات السريعة، والطريقة الكاملة من تطبيق الإعدادات في أندرويد وآيفون، وإزاي تحط السماعة أو السبيكر في وضع الاقتران، وإزاي تتعامل مع كود التأكيد لو ظهر، وإيه تعمل لو الجهاز مش ظاهر في القايمة. وفي الآخر هتعرف إزاي تقفله وتوفّر بطاريتك وتحمي نفسك في الأماكن العامة.",
+    "introEn": "Bluetooth is how your phone talks to nearby devices without cables, such as wireless earbuds, a speaker, a smartwatch, a car hands-free system, a keyboard, and a mouse. When it is set up well, you can listen, talk, and move freely instead of staying tied to a wired headset or a cable.\n\nTurning Bluetooth on alone is not enough, though. The other device must be ready to pair, and you must choose its name and approve the connection the first time. If one step is missing, it can seem broken even when it is working.\n\nThis guide shows the quick way from quick settings, the full way through Settings on Android and iPhone, how to use pairing mode and confirmation codes, and what to do if a device does not appear. It also covers turning Bluetooth off, saving battery, and staying safe in public.",
+    "needsAr": [
+      "موبايل أندرويد أو آيفون مشحون كويس",
+      "الجهاز اللي عايز توصّله، زي سماعة لاسلكية أو سبيكر أو ساعة ذكية",
+      "الجهاز التاني يكون مشحون وقريب من الموبايل",
+      "معرفة اسم الجهاز أو موديله عشان تميّزه في القايمة",
+      "دقيقتين هدوء من غير استعجال في أول مرة توصيل"
+    ],
+    "needsEn": [
+      "An Android phone or iPhone with enough charge",
+      "The device to connect, such as earbuds, a speaker, or a smartwatch",
+      "That device charged and close to your phone",
+      "Its name or model, so you can recognise it in the list",
+      "Two quiet minutes for the first connection"
+    ],
+    "stepsAr": [
+      {
+        "text": "البلوتوث اتصال لاسلكي قصير المدى، يعني بيشتغل كويس لما الجهازين يكونوا قريبين من بعض، غالبًا في نفس الأوضة ومن غير حوائط كتير بينهم. هو مناسب للسماعات والسبيكر والساعات الذكية وسماعات العربية والكيبورد والماوس وبعض الطابعات. فكّر فيه كأنه سلك خفي بين جهازين، بس لازم الجهازين يوافقوا على الربط أول مرة، وبعد كده بيفتكروا بعض. لو فهمت الفكرة دي، هتعرف ليه القرب والموافقة الأولى مهمين جدًا.",
+        "title": "افهم البلوتوث بيوصّل إيه"
+      },
+      {
+        "text": "أسرع طريقة في أندرويد إنك تسحب من أعلى الشاشة لتحت، هتظهر أيقونات سريعة زي الواي فاي والكشاف ووضع الطيران، ومنهم أيقونة البلوتوث اللي شكلها حرف B مرسوم بخطوط. اضغط عليها مرة واحدة عشان تشتغل وتتلون، واضغط مطولًا عليها لو عايز تفتح قايمة الأجهزة على طول. في آيفون اسحب من أعلى الشاشة لتحت أو من الركن العلوي حسب موديل موبايلك عشان تفتح مركز التحكم، واضغط أيقونة البلوتوث بنفس الشكل. الطريقة دي ممتازة للتشغيل والقفل اليومي، لكن أول توصيل لجهاز جديد الأفضل تعمله من الإعدادات الكاملة.",
+        "title": "شغّله بسرعة من الإعدادات السريعة"
+      },
+      {
+        "text": "في أندرويد افتح تطبيق الإعدادات، وادخل على الأجهزة المتصلة أو الاتصالات، وبعدين اختار البلوتوث وشغّل المفتاح اللي جنبه. في آيفون افتح الإعدادات، وادخل على بلوتوث مباشرة، وشغّل المفتاح اللي في أول الشاشة. هتلاحظ إن الموبايل بيبدأ يدور لوحده على الأجهزة القريبة وبيعرض أسمائها تحت عنوان الأجهزة المتاحة أو أجهزة أخرى. خليك في الشاشة دي ومتقفلش الإعدادات، لأن القايمة بتتحدث كل ثواني واسم جهازك ممكن يظهر بعد لحظة.",
+        "title": "شغّله من تطبيق الإعدادات"
+      },
+      {
+        "text": "تشغيل البلوتوث في الموبايل نص الشغل بس، لأن السماعة أو السبيكر لازم يقول للموبايل أنا جاهز أتوصّل بجهاز جديد، وده اسمه وضع الاقتران. في أغلب السماعات بتفتح العلبة وتضغط مطولًا على زرار صغير فيها لحد ما اللمبة تومض، وفي السبيكر غالبًا فيه زرار مكتوب عليه بلوتوث أو علامته بتضغط عليه مطولًا. لو الجهاز كان متوصّل بموبايل تاني قبل كده، اقفل بلوتوث الموبايل القديم أو ابعده، لأنه ممكن يخطف الاتصال قبل موبايلك. راجع كتيب الجهاز أو الملصق اللي عليه لو مش عارف مكان الزرار بالظبط.",
+        "title": "حط الجهاز التاني في وضع الاقتران"
+      },
+      {
+        "text": "ارجع لشاشة البلوتوث في موبايلك واستنى ثواني لحد ما اسم الجهاز يظهر في قايمة الأجهزة المتاحة. اضغط على الاسم مرة واحدة بس، ومتضغطش على أسماء غريبة متعرفهاش، لأنك ممكن توصّل موبايلك بجهاز حد تاني بالغلط. لو ظهر أكتر من اسم شبه بعض، قرّب جهازك من الموبايل وابعد أي أجهزة تانية شغالة حواليك. بعد الضغط هيبدأ الاقتران، وغالبًا هتسمع صوت تأكيد في السماعة أو السبيكر، وهيظهر جنب الاسم كلمة متصل.",
+        "title": "اختار اسم الجهاز من القايمة"
+      },
+      {
+        "text": "بعض الأجهزة، خصوصًا سماعات العربية والكيبورد والطابعات، بتطلب تأكيدًا إضافيًا عشان تتأكد إنك موصّل الجهاز الصح. ممكن يظهر رقم على شاشة الموبايل ونفس الرقم على شاشة الجهاز التاني، وساعتها اضغط اقتران أو موافق في الموبايل لو الرقمين زي بعض بالظبط. وممكن الجهاز يطلب كودًا بسيطًا مكتوبًا في كتيبه، فادخله زي ما هو من غير تخمين. لو الأرقام مختلفة أو جالك طلب اقتران من جهاز متعرفوش، ارفض فورًا ومتوافقش.",
+        "title": "وافق على كود الاقتران لو ظهر"
+      },
+      {
+        "text": "متكتفيش بكلمة متصل، جرّب الاتصال فعليًا عشان تتأكد إن الصوت أو البيانات رايحة للجهاز الصح. شغّل أغنية أو فيديو واسمع الصوت طالع من السماعة أو السبيكر ولا لسه من الموبايل، وجرّب ترفع وتوطي الصوت من الموبايل ومن الجهاز نفسه. لو بتوصّل ساعة ذكية أو كيبورد، جرّب وظيفة بسيطة زي الإشعارات أو كتابة حرفين. التجربة السريعة دي بتكشف أي مشكلة وانت لسه في شاشة الإعدادات، فتقدر تصلحها في وقتها.",
+        "title": "جرّب الاتصال بنفسك"
+      },
+      {
+        "text": "بعد أول اقتران ناجح، الموبايل بيحفظ الجهاز في قايمة الأجهزة المقترنة، وفي المرات الجاية غالبًا هيتوصّل لوحده أول ما تشغّل البلوتوث وتفتح السماعة أو السبيكر. لو عندك أجهزة كتير، ادخل على إعدادات كل جهاز من أيقونة الترس أو علامة المعلومات وغيّر اسمه لاسم واضح زي سماعة الشغل أو سبيكر الأوضة. ولو بعت جهاز أو مبقتش تستخدمه، اختار نسيان هذا الجهاز أو إلغاء الاقتران عشان موبايلك ميحاولش يتوصّل بيه تاني. ترتيب القايمة بيوفّر عليك لخبطة كبيرة بعدين.",
+        "title": "خلّي التوصيل التلقائي يشتغل وسمّي أجهزتك"
+      },
+      {
+        "text": "لو اسم الجهاز مش بيظهر، قرّبه من الموبايل على مسافة متر أو اتنين، واتأكد إنه مشحون ولسه في وضع الاقتران، لأن وضع الاقتران بيقفل لوحده بعد دقائق في أجهزة كتير. اقفل البلوتوث في الموبايل وشغّله تاني، ولو لسه المشكلة موجودة اعمل إعادة تشغيل للموبايل وللجهاز التاني. لو كان الجهاز مقترنًا قبل كده وبيعمل مشاكل، اختار نسيان الجهاز من الموبايل وبعدين اعمل الاقتران من الأول كأنه جديد. وفي أغلب الحالات واحدة من الخطوات دي بتحل المشكلة من غير ما تحتاج فني.",
+        "title": "لو الجهاز مش ظاهر، جرّب الحلول دي"
+      },
+      {
+        "text": "لما تخلص استخدام، اقفل البلوتوث من الإعدادات السريعة أو مركز التحكم بضغطة واحدة، خصوصًا لو مش هتستخدم سماعة أو ساعة لفترة طويلة. قفله بيوفّر شوية بطارية وبيقلل فرص إن موبايلك يظهر لأجهزة غريبة في الأماكن الزحمة. بس خليك فاكر إن بعض الحاجات، زي الساعة الذكية أو سماعة العربية، محتاجة البلوتوث شغال عشان تشتغل، فاقفله بس لما تكون مش محتاجها فعلًا. ولو هتسافر بالطيارة، التزم بتعليمات شركة الطيران بخصوص وضع الطيران والبلوتوث.",
+        "title": "اقفله لما تخلص وحافظ على بطاريتك"
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Understand what Bluetooth connects",
+        "text": "Bluetooth is a short-range wireless link, so it works best when both devices are close, usually in the same room without many walls between them. It suits earbuds, speakers, smartwatches, car systems, keyboards, mice, and some printers. Think of it as an invisible cable, except both devices must agree the first time and then remember each other."
+      },
+      {
+        "title": "Turn it on from quick settings",
+        "text": "On Android, swipe down from the top of the screen to see quick icons such as Wi-Fi and the flashlight, then tap the Bluetooth icon, which looks like a stylised letter B. Press and hold it if you want to open the device list directly. On iPhone, open Control Centre by swiping down from the top or top corner, depending on the model, and tap the same icon. This is ideal for daily use, but a new device is best paired through Settings."
+      },
+      {
+        "title": "Turn it on from the Settings app",
+        "text": "On Android, open Settings, go to Connected devices or Connections, choose Bluetooth, and switch on its toggle. On iPhone, open Settings, tap Bluetooth, and switch on the toggle at the top. The phone then searches for nearby devices and lists them under Available devices or Other devices. Stay on this screen, because the list refreshes and your device may appear after a few seconds."
+      },
+      {
+        "title": "Put the other device in pairing mode",
+        "text": "The earbuds or speaker must also say it is ready for a new connection; this is pairing mode. Most earbuds need the case opened and a small button pressed and held until the light blinks, while speakers usually have a Bluetooth button to press and hold. If it was paired with another phone, turn Bluetooth off there or move that phone away so it does not grab the connection. Check the manual or label if you cannot find the button."
+      },
+      {
+        "title": "Tap the device name in the list",
+        "text": "Return to the Bluetooth screen and wait a few seconds for the device name to appear among available devices. Tap it once, and avoid unfamiliar names so you do not connect to someone else's device by mistake. If similar names appear, bring your device closer and move other active devices away. Pairing should begin, often with a confirmation sound, and Connected should appear beside the name."
+      },
+      {
+        "title": "Confirm the pairing code if shown",
+        "text": "Car systems, keyboards, and printers may ask for extra confirmation. If the same number appears on your phone and the other device, tap Pair or OK only when the numbers match exactly. Some devices use a simple code printed in their manual, so enter that code exactly instead of guessing. If numbers differ, or an unknown device asks to pair, refuse it at once."
+      },
+      {
+        "title": "Test the connection",
+        "text": "Do not rely only on the word Connected; test it properly. Play a song or video and check that sound comes from the earbuds or speaker, not the phone, and try the volume controls on both. For a smartwatch or keyboard, try notifications or typing a few letters. A quick test reveals problems while you are still in Settings."
+      },
+      {
+        "title": "Use automatic reconnection and rename devices",
+        "text": "After the first pairing, your phone remembers the device and usually reconnects automatically when Bluetooth is on and the device is opened or switched on. If you have several devices, rename each one clearly, such as Work earbuds or Room speaker, using its settings icon. Forget or unpair devices you sell or no longer use, so your phone stops trying to connect to them."
+      },
+      {
+        "title": "If the device does not appear",
+        "text": "Bring it within a metre or two, check its charge, and make sure pairing mode is still active, because it often switches off after a few minutes. Turn phone Bluetooth off and on again, then restart both devices if needed. If a previously paired device keeps failing, forget it on the phone and pair it again from scratch. One of these steps usually fixes the problem."
+      },
+      {
+        "title": "Turn it off and save battery",
+        "text": "When you finish, switch Bluetooth off from quick settings or Control Centre, especially if you will not use earbuds or a watch for a while. This saves a little battery and makes your phone less visible to unknown devices in crowded places. Remember that a smartwatch or car system needs Bluetooth on to work, so turn it off only when you do not need them. On a flight, follow the airline's instructions."
+      }
+    ],
+    "stepImages": [
+      "steps/turn-on-bluetooth-step1.jpg",
+      "steps/turn-on-bluetooth-step2.jpg",
+      "steps/turn-on-bluetooth-step3.jpg",
+      "steps/turn-on-bluetooth-step4.jpg",
+      "steps/turn-on-bluetooth-step5.jpg",
+      "steps/turn-on-bluetooth-step6.jpg",
+      "steps/turn-on-bluetooth-step7.jpg",
+      "steps/turn-on-bluetooth-step8.jpg",
+      "steps/turn-on-bluetooth-step9.jpg",
+      "steps/turn-on-bluetooth-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تشغيل بلوتوث الموبايل بس ونسيان وضع الاقتران في السماعة أو السبيكر، فالجهاز مش بيظهر أصلًا في القايمة.",
+      "الضغط على اسم غريب في قايمة الأجهزة المتاحة من غير ما تتأكد إنه جهازك، فتتوصّل بجهاز حد تاني.",
+      "ترك الجهاز بعيد أو ورا حوائط كتير وقت أول اقتران، فالاتصال يفشل أو يقطع بسرعة.",
+      "الموافقة على أي طلب اقتران ييجي فجأة في مكان عام من غير ما تعرف مصدره."
+    ],
+    "mistakesEn": [
+      "Turning on phone Bluetooth but forgetting pairing mode on the earbuds or speaker, so the device never appears.",
+      "Tapping an unfamiliar name without checking it is yours, and connecting to someone else's device.",
+      "Leaving the device far away or behind walls during first pairing, so the connection fails or drops.",
+      "Approving a sudden pairing request in public without knowing where it came from."
+    ],
+    "faqAr": [
+      {
+        "a": "غالبًا لأنها كانت مقترنة بالموبايل التاني قبل كده ولسه بلوتوثه شغال وقريب منها، فبتتوصّل بيه هو الأول. اقفل بلوتوث الموبايل التاني أو ابعده، وبعدين حط السماعة في وضع الاقتران ووصّلها بموبايلك.",
+        "q": "ليه السماعة بتتوصّل بموبايل تاني ومش بموبايلي؟"
+      },
+      {
+        "a": "البلوتوث الحديث استهلاكه قليل مقارنة بالشاشة والبيانات، لكن تركه شغال طول اليوم من غير استخدام بيستهلك جزءًا صغيرًا من البطارية على الفاضي. اقفله لما تكون مش محتاج سماعة أو ساعة، وشغّله وقت الاستخدام بس لو عايز توفّر على قد ما تقدر.",
+        "q": "هل البلوتوث بيستهلك البطارية بسرعة؟"
+      },
+      {
+        "a": "قفل البلوتوث بيوقف الاتصال مؤقتًا والموبايل بيفتكر الجهاز عادي، أما نسيان الجهاز أو إلغاء الاقتران فبيمسح الربط خالص وهتحتاج تعمل اقتران من الأول. استخدم القفل للاستخدام اليومي، والنسيان لما الجهاز يعمل مشاكل أو تبطّل تستخدمه.",
+        "q": "إيه الفرق بين إلغاء الاقتران وقفل البلوتوث؟"
+      },
+      {
+        "a": "قرّب الموبايل من السماعة ومتحطوش في جيب بعيد أو شنطة مقفولة عليها حاجات كتير، وابعد عن مصادر تشويش زي الراوتر القوي أو أجهزة لاسلكية كتير شغالة حواليك. لو التقطيع استمر، اشحن السماعة كويس وجرّب تنسى الجهاز وتقترن بيه من جديد.",
+        "q": "الصوت بيقطع وأنا ماشي، أعمل إيه؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Why do my earbuds connect to another phone, not mine?",
+        "a": "They were probably paired with that phone before, and its Bluetooth is still on nearby, so they connect there first. Turn Bluetooth off on that phone or move it away, then put the earbuds in pairing mode and connect them to yours."
+      },
+      {
+        "q": "Does Bluetooth drain the battery quickly?",
+        "a": "Modern Bluetooth uses little power compared with the screen and mobile data, but leaving it on unused still wastes some battery. Switch it off when you do not need earbuds or a watch."
+      },
+      {
+        "q": "What is the difference between unpairing and switching off?",
+        "a": "Switching off pauses the connection and the phone remembers the device. Forgetting or unpairing deletes the link, so you must pair again. Use switching off daily, and forgetting for faulty or unused devices."
+      },
+      {
+        "q": "The sound keeps cutting out while I walk. What can I do?",
+        "a": "Keep the phone closer and out of a closed, crowded bag, and move away from strong routers or many wireless devices. If it continues, charge the earbuds fully, forget them, and pair again."
+      }
+    ],
+    "tipsAr": "اشحن السماعة أو السبيكر قبل أول اقتران عشان اللمبة ووضع الاقتران يشتغلوا بوضوح، وخلي الموبايل والجهاز على ترابيزة واحدة قدامك وانت بتوصّل أول مرة. لو عندك جهازين بنفس الاسم، سمّي كل واحد باسم مختلف من إعدادات البلوتوث عشان متتلخبطش، واحذف من القايمة أي جهاز قديم مبقتش تستخدمه. جرّب الصوت بمقطع قصير قبل ما تبدأ مكالمة مهمة أو مشوار طويل، ولو بتستخدم سماعة العربية اقترن وانت واقف في مكان آمن مش وانت سايق. وأخيرًا، حدّث نظام موبايلك لما يتوفر تحديث رسمي، لأن التحديثات أحيانًا بتصلّح مشاكل اتصال البلوتوث.",
+    "tipsEn": "Charge the device before first pairing and keep it beside your phone on the same table. Rename similar devices differently, remove old ones from the list, and test sound with a short clip before an important call or long trip. Pair a car system only while parked safely, never while driving. Keep your phone updated, as official updates sometimes fix Bluetooth problems.",
+    "warningAr": "متوافقش أبدًا على طلب اقتران جاي من جهاز متعرفوش، خصوصًا في الأماكن العامة والمواصلات والمقاهي، وارفض الطلب فورًا لو ظهر فجأة وانت مش بتوصل حاجة. الموافقة العشوائية ممكن توصّل موبايلك بجهاز غريب من غير ما تنتبه، فخليك دايمًا انت اللي تبدأ الاقتران من قايمة الأجهزة وتختار اسم جهازك بنفسك.",
+    "warningEn": "Never approve a pairing request from an unknown device, especially in public places, on transport, or in cafes. Refuse sudden requests when you are not connecting anything. Always start pairing yourself and choose your own device name from the list.",
+    "image": "turn-on-bluetooth.jpg",
+    "conclusionAr": "تشغيل البلوتوث في الحقيقة خطوتين بس: تشغّله في موبايلك، وتحط الجهاز التاني في وضع الاقتران، وبعدين تختار اسمه وتوافق أول مرة. بعد كده الموبايل بيفتكر جهازك وبيتوصّل بيه لوحده في أغلب المرات، فالموضوع بيبقى أسهل كل مرة. جرّب دلوقتي بسماعتك أو السبيكر بتاعك على مهلك، ولو الجهاز مش ظاهر ارجع لخطوة الحلول وجرّبها واحدة واحدة. مع شوية ممارسة هتلاقي نفسك بتوصل أي جهاز جديد في أقل من دقيقة ومن غير أي لخبطة.",
+    "conclusionEn": "Bluetooth really takes two moves: switch it on in your phone, put the other device in pairing mode, then choose its name and approve the first connection. After that, your phone remembers it and usually reconnects automatically. Try it calmly with your earbuds or speaker, and use the troubleshooting step if the name does not appear. With a little practice, connecting a new device takes under a minute."
+  },
+  {
+    "slug": "connect-phone-to-tv",
+    "titleAr": "إزاي توصّل الموبايل بالتليفزيون",
+    "titleEn": "How to Connect Your Phone to the TV",
+    "introAr": "أوقات كتير بيكون عندك فيديو أو صور أو ماتش على الموبايل، وتتمنى تشوفه على شاشة كبيرة بدل ما تتفرج على شاشة صغيرة، خصوصاً لو العيلة كلها قاعدة معاك. توصيل الموبايل بالتليفزيون بيحل المشكلة دي، وبيخليك تعرض اللي على موبايلك على التليفزيون في ثواني، سواء كان فيلم، أو صور من رحلة، أو حتى لعبة بتلعبها. والخبر الحلو إن الموضوع مش محتاج أجهزة غالية في أغلب الحالات، لأن معظم التليفزيونات الحديثة فيها إمكانية الاتصال اللاسلكي جاهزة من المصنع.\n\nفي الدليل ده هنتعلم الطريقتين الأساسيتين: التوصيل اللاسلكي عن طريق الواي فاي، وهو الأسهل والأسرع، والتوصيل بسلك HDMI لو التليفزيون قديم أو الواي فاي ضعيف. هنمشي خطوة بخطوة من أول ما تتأكد إن تليفزيونك بيدعم أنهي طريقة، لحد ما تشغّل الفيديو على الشاشة الكبيرة وتفصل الاتصال بأمان. وكمان هنتكلم عن أشهر المشاكل اللي بتقابل الناس زي التأخير في الصورة أو مفيش صوت، وإزاي تحلها بسرعة من غير ما تحتار.",
+    "introEn": "Sometimes you have a video, photos, or a match on your phone and wish you could watch it on a big screen, especially with the whole family around. Connecting your phone to the TV does exactly that, showing what is on your phone on the television in seconds. In most cases you need no expensive equipment, because most modern TVs already have wireless connection built in.\n\nIn this guide we will learn the two main methods: wireless over Wi-Fi, the easiest and fastest, and wired HDMI for older TVs or weak Wi-Fi. We will go step by step from checking what your TV supports to playing your video and disconnecting safely, and we will fix common problems like lag or missing sound.",
+    "needsAr": [
+      "موبايل أندرويد أو آيفون مشحون كويس",
+      "تليفزيون سمارت بيدعم انعكاس الشاشة أو AirPlay، أو تليفزيون عادي فيه مدخل HDMI",
+      "شبكة واي فاي شغالة في البيت لو هتوصّل لاسلكي",
+      "ريموت التليفزيون عشان تفعّل الإعدادات وتقبل الاتصال",
+      "محول HDMI مناسب لموبايلك وكابل HDMI لو هتوصّل بسلك",
+      "تطبيق فيديو أو صور جاهز على الموبايل للتجربة"
+    ],
+    "needsEn": [
+      "An Android phone or iPhone, well charged",
+      "A smart TV with screen mirroring or AirPlay, or any TV with an HDMI port",
+      "Working home Wi-Fi for the wireless method",
+      "The TV remote to enable settings and accept the connection",
+      "An HDMI adapter that fits your phone, plus an HDMI cable, for the wired method",
+      "A video or photos app ready to test with"
+    ],
+    "stepsAr": [
+      {
+        "text": "قبل أي حاجة، قرر هتوصّل لاسلكي ولا بسلك. التوصيل اللاسلكي أريح لأنك بتتحرك بالموبايل بحرية، لكنه محتاج تليفزيون سمارت وواي فاي كويس. التوصيل بسلك HDMI بيشتغل على أي تليفزيون تقريباً وبيكون ثابت من غير تأخير، لكنه بيقيّدك بمكان قريب من التليفزيون. بص في إعدادات التليفزيون أو كتيب التعليمات على كلمات زي انعكاس الشاشة أو Screen Mirroring أو Miracast أو AirPlay، ولو لقيتها يبقى اللاسلكي متاح عندك.",
+        "title": "اختار الطريقة واتأكد إن تليفزيونك بيدعمها"
+      },
+      {
+        "text": "لو اخترت اللاسلكي، أهم شرط إن الموبايل والتليفزيون يكونوا على نفس شبكة الواي فاي بالظبط، مش شبكتين مختلفتين في نفس البيت. افتح إعدادات الشبكة في التليفزيون واتأكد من اسم الشبكة المتصل بيها، وبعدين قارنه باسم الشبكة اللي على موبايلك. خلي بالك من شبكات 5GHz و2.4GHz لأن بعض الأجهزة بتعتبرهم شبكتين منفصلين رغم إنهم من نفس الراوتر. وكمان قرّب من الراوتر على قد ما تقدر عشان الإشارة تكون قوية والصورة ما تقطّعش.",
+        "title": "وصّل الموبايل والتليفزيون على نفس شبكة الواي فاي"
+      },
+      {
+        "text": "بعض التليفزيونات بتحتاج تفعّل خاصية الاستقبال الأول قبل ما الموبايل يشوفها. افتح إعدادات التليفزيون ودور على انعكاس الشاشة أو Screen Share أو AirPlay وشغّلها، وفي تليفزيونات تانية هتلاقيها في قائمة مصادر الإدخال Input. سيب الشاشة واقفة على وضع الانتظار ده، لأن التليفزيون في اللحظة دي بيعلن عن نفسه للموبايلات اللي حواليه. لو الخاصية مش موجودة أصلاً، ممكن تستخدم جهاز بث خارجي صغير بيتوصل بمدخل HDMI، أو تروح لطريقة السلك في الخطوة التامنة.",
+        "title": "شغّل انعكاس الشاشة أو البث على التليفزيون"
+      },
+      {
+        "text": "على أندرويد، اسحب شريط الإشعارات لتحت ودور على زرار Cast أو Smart View أو انعكاس الشاشة، واضغط عليه واختار اسم تليفزيونك من القائمة اللي هتظهر. على آيفون، افتح مركز التحكم بالسحب من أعلى الشاشة واضغط على انعكاس الشاشة Screen Mirroring، وبعدين اختار التليفزيون. استنى ثواني بسيطة لحد ما الاتصال يتم، وهتلاقي شاشة موبايلك ظهرت على التليفزيون زي ما هي. لو اسم التليفزيون ما ظهرش، ارجع اتأكد من نفس شبكة الواي فاي وإن خاصية الاستقبال شغالة على التليفزيون.",
+        "title": "ابدأ انعكاس الشاشة من الموبايل"
+      },
+      {
+        "text": "في أول مرة توصّل فيها، التليفزيون ممكن يطلب تأكيد عشان يتأكد إنك موافق على عرض شاشة الموبايل عليه. هتظهر رسالة على الشاشة فيها اسم موبايلك، فاضغط موافق أو سماح بالريموت. بعض التليفزيونات بتعرض كود على الشاشة ولازم تكتبه على الموبايل عشان يكمل الاتصال. بعد أول مرة، أغلب الأجهزة بتحفظ موبايلك وبتتصل على طول من غير ما تطلب تأكيد كل مرة، لكن ده بيختلف حسب إعدادات الأمان عندك.",
+        "title": "اقبل الاتصال على التليفزيون لو طلب"
+      },
+      {
+        "text": "بعد ما الاتصال يتم، افتح الفيديو أو الصور اللي عايز تعرضها على موبايلك وهتظهر على التليفزيون في نفس اللحظة. لو الفيديو ظاهر صغير في النص وحواليه فراغ أسود، لف الموبايل على جنبه عشان يبقى بالعرض ويملأ الشاشة، واتأكد إن خاصية التدوير التلقائي شغالة. جرب تزود الصوت من الموبايل ومن التليفزيون معاً لحد ما توصل لمستوى مريح. ولو هتتفرج على فيلم طويل، وصّل الموبايل بالشاحن لأن انعكاس الشاشة بيستهلك البطارية بسرعة.",
+        "title": "شغّل الفيديو أو الصور ولف الموبايل للشاشة الكاملة"
+      },
+      {
+        "text": "في تطبيقات زي يوتيوب هتلاقي أيقونة بث صغيرة شكلها مستطيل وموجات، ودي أفضل من انعكاس الشاشة كله في أغلب الوقت. لما تضغط عليها وتختار التليفزيون، التليفزيون نفسه هو اللي بيشغّل الفيديو من الإنترنت، فالصورة بتكون أنقى ومفيش تأخير تقريباً. وكمان تقدر تستخدم موبايلك في حاجات تانية أو تقفله والفيديو شغال على التليفزيون عادي. استخدم انعكاس الشاشة بس لما تكون بتعرض حاجة مفيهاش زرار بث، زي الصور أو ملفات على الموبايل.",
+        "title": "ابعت من جوه التطبيقات بدل انعكاس الشاشة كله"
+      },
+      {
+        "text": "لو التليفزيون قديم أو الواي فاي ضعيف، هات محول HDMI مناسب لنوع موبايلك، سواء كان USB-C لأغلب موبايلات أندرويد الحديثة أو محول لايتنينج للآيفونات القديمة. وصّل المحول بالموبايل، وبعدين وصّل كابل HDMI من المحول لمدخل HDMI في التليفزيون، ولو المحول فيه مدخل شحن وصّله بالشاحن عشان البطارية ما تفضاش. بالريموت اختار مصدر الإدخال اللي رقمه نفس رقم المدخل اللي وصّلت فيه الكابل، زي HDMI 1 أو HDMI 2. في ثواني هتظهر شاشة الموبايل على التليفزيون، ودي أثبت طريقة خصوصاً للألعاب والفيديوهات الطويلة.",
+        "title": "الطريقة السلكية بمحول HDMI خطوة بخطوة"
+      },
+      {
+        "text": "لو الصورة بتتأخر عن الصوت أو بتقطّع، قرّب الموبايل من الراوتر، واقفل أي تنزيلات شغالة، وجرّب تقلل جودة الفيديو من إعدادات التطبيق. لو الصورة شغالة ومفيش صوت، اتأكد إن صوت الموبايل مش على الصامت وإن صوت التليفزيون مرفوع، وجرّب تفصل الاتصال وتوصّله تاني. أما الشاشة السوداء مع تطبيقات معينة فغالباً سببها حماية حقوق النشر في التطبيق نفسه، ودي مش عطل عندك، والحل إنك تستخدم زرار البث جوه التطبيق لو متاح. ولو كل حاجة وقفت، إعادة تشغيل الموبايل والتليفزيون بتحل مشاكل كتير غريبة.",
+        "title": "حل مشاكل التأخير وغياب الصوت والشاشة السوداء"
+      },
+      {
+        "text": "قبل ما تعرض شاشتك على أي حد، افتكر إن كل اللي بيظهر على موبايلك هيظهر على التليفزيون، بما فيه الإشعارات والرسايل الخاصة. فعّل وضع عدم الإزعاج قبل العرض، واقفل أي تطبيقات أو صور مش عايز حد يشوفها. ولما تخلص، افصل الاتصال من نفس المكان اللي بدأته منه: اضغط على زرار البث أو انعكاس الشاشة واختار إيقاف أو فصل، أو اسحب كابل HDMI لو موصّل بسلك. الفصل الصح بيحمي خصوصيتك وبيخلي التليفزيون جاهز لأي حد تاني يستخدمه بعدك.",
+        "title": "افصل الاتصال صح وراجع خصوصيتك"
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose wired or wireless and check your TV",
+        "text": "First decide: wireless or cable? Wireless is more comfortable because you can move freely with your phone, but it needs a smart TV and decent Wi-Fi. Wired HDMI works on almost any TV with no lag, but keeps you near the television. Look in the TV settings or manual for Screen Mirroring, Miracast, or AirPlay; if you find them, wireless is available."
+      },
+      {
+        "title": "Connect phone and TV to the same Wi-Fi",
+        "text": "For wireless, the key condition is that phone and TV are on exactly the same Wi-Fi network, not two different networks in the same home. Check the network name in the TV settings and compare it with the one on your phone. Watch out for 5GHz and 2.4GHz, which some devices treat as separate networks. Stay reasonably close to the router so the picture does not stutter."
+      },
+      {
+        "title": "Turn on mirroring or casting on the TV",
+        "text": "Some TVs need the receiving feature switched on before your phone can see them. Open the TV settings and enable Screen Mirroring, Screen Share, or AirPlay; on other TVs it sits in the Input source list. Leave the TV on that waiting screen, as it is now announcing itself to nearby phones. If the feature is missing, use a small streaming device in an HDMI port, or the wired method in step eight."
+      },
+      {
+        "title": "Start mirroring from your phone",
+        "text": "On Android, swipe down the notification shade and tap Cast, Smart View, or Screen Mirroring, then choose your TV from the list. On iPhone, open Control Center, tap Screen Mirroring, and choose the TV. Wait a few seconds and your phone screen will appear on the TV exactly as it is. If the TV is not listed, recheck the Wi-Fi network and the TV receiving setting."
+      },
+      {
+        "title": "Accept the connection on the TV if asked",
+        "text": "The first time you connect, the TV may ask you to confirm showing your phone screen on it. A message with your phone name appears; press Allow or Accept with the remote. Some TVs show a code you must type on the phone to continue. Afterwards, most devices remember your phone and connect straight away, depending on your security settings."
+      },
+      {
+        "title": "Play video or photos in full screen",
+        "text": "Once connected, open the video or photos on your phone and they appear on the TV at the same moment. If the video is small with black space around it, turn the phone sideways for landscape and make sure auto-rotate is on. Adjust volume on both phone and TV until it is comfortable. For a long film, plug in the charger, as mirroring drains the battery quickly."
+      },
+      {
+        "title": "Cast from inside apps instead of mirroring",
+        "text": "Apps like YouTube have a small cast icon, a rectangle with waves, which beats mirroring the whole screen most of the time. Tap it and choose the TV, and the TV itself plays the video from the internet, so the picture is cleaner with almost no lag. You can use or even lock your phone while it plays. Mirror only for things with no cast button, like photos or files."
+      },
+      {
+        "title": "The wired HDMI adapter option",
+        "text": "If the TV is old or Wi-Fi is weak, get an HDMI adapter that fits your phone: USB-C for most modern Android phones, Lightning for older iPhones. Plug the adapter into the phone, connect an HDMI cable from adapter to TV, and plug in charging if the adapter allows it. With the remote, select the matching input, such as HDMI 1 or HDMI 2. Your screen appears within seconds; this is the most stable method for games and long videos."
+      },
+      {
+        "title": "Fix lag, no sound, and black screen",
+        "text": "If the picture lags or stutters, move closer to the router, stop running downloads, and lower the video quality in the app. If there is picture but no sound, check the phone is not silent, raise the TV volume, and reconnect. A black screen in some apps is usually copyright protection inside the app, not your fault; use its cast button if available. Restarting phone and TV fixes many strange issues."
+      },
+      {
+        "title": "Disconnect properly and check privacy",
+        "text": "Remember that everything on your phone shows on the TV, including notifications and private messages. Turn on Do Not Disturb before presenting and close anything you do not want seen. When finished, disconnect where you started: tap the cast or mirroring button and choose Stop, or unplug the HDMI cable. Disconnecting properly protects your privacy and leaves the TV ready for the next person."
+      }
+    ],
+    "stepImages": [
+      "steps/connect-phone-to-tv-step1.jpg",
+      "steps/connect-phone-to-tv-step2.jpg",
+      "steps/connect-phone-to-tv-step3.jpg",
+      "steps/connect-phone-to-tv-step4.jpg",
+      "steps/connect-phone-to-tv-step5.jpg",
+      "steps/connect-phone-to-tv-step6.jpg",
+      "steps/connect-phone-to-tv-step7.jpg",
+      "steps/connect-phone-to-tv-step8.jpg",
+      "steps/connect-phone-to-tv-step9.jpg",
+      "steps/connect-phone-to-tv-step10.jpg"
+    ],
+    "mistakesAr": [
+      "توصيل الموبايل والتليفزيون على شبكتين واي فاي مختلفتين، وبعدين الاستغراب إن التليفزيون مش ظاهر في القائمة، والحل التأكد من اسم الشبكة على الجهازين.",
+      "استخدام انعكاس الشاشة لمشاهدة فيلم طويل بدل زرار البث جوه التطبيق، فتكون الصورة أضعف والبطارية تخلص بسرعة.",
+      "نسيان لف الموبايل بالعرض، فالفيديو يظهر صغير في نص الشاشة وحواليه فراغ أسود كبير.",
+      "عرض الشاشة من غير تفعيل وضع عدم الإزعاج، فتظهر إشعارات ورسايل خاصة قدام كل اللي قاعدين."
+    ],
+    "mistakesEn": [
+      "Putting phone and TV on two different Wi-Fi networks, then wondering why the TV never appears in the list.",
+      "Mirroring a long film instead of using the app cast button, giving a weaker picture and draining the battery.",
+      "Forgetting to turn the phone sideways, so the video stays small with black space around it.",
+      "Mirroring without Do Not Disturb, so private notifications appear in front of everyone."
+    ],
+    "faqAr": [
+      {
+        "a": "لا، مش لازم. لو التليفزيون مش سمارت لكن فيه مدخل HDMI، تقدر توصّل بسلك عن طريق محول HDMI مناسب لموبايلك، أو تستخدم جهاز بث خارجي صغير يتوصل بمدخل HDMI ويديك إمكانية البث اللاسلكي.",
+        "q": "هل لازم التليفزيون يكون سمارت عشان أوصّل الموبايل بيه؟"
+      },
+      {
+        "a": "أشهر سبب إن الجهازين مش على نفس شبكة الواي فاي، أو إن خاصية انعكاس الشاشة مش مفعّلة على التليفزيون. اتأكد من اسم الشبكة على الجهازين، وشغّل خاصية الاستقبال من إعدادات التليفزيون، وبعدين جرّب تاني.",
+        "q": "ليه اسم التليفزيون مش ظاهر على الموبايل؟"
+      },
+      {
+        "a": "أيوه، لو بتستخدم زرار البث جوه التطبيق زي يوتيوب، لأن التليفزيون هو اللي بيشغّل الفيديو بنفسه. أما مع انعكاس الشاشة، فكل اللي بتعمله على الموبايل بيظهر على التليفزيون، فمش هتقدر تستخدمه بحرية.",
+        "q": "هل أقدر أستخدم الموبايل في حاجة تانية والفيديو شغال على التليفزيون؟"
+      },
+      {
+        "a": "ده غالباً بسبب حماية حقوق النشر جوه التطبيق، اللي بتمنع عرض المحتوى عن طريق انعكاس الشاشة. جرّب تستخدم زرار البث جوه التطبيق نفسه لو موجود، لأن دي الطريقة الرسمية اللي التطبيق بيسمح بيها.",
+        "q": "ليه الصورة سوداء في بعض التطبيقات رغم إن الصوت شغال؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Does the TV have to be smart?",
+        "a": "No. If it has an HDMI port, connect by cable with an adapter that fits your phone, or add a small streaming device to an HDMI port for wireless casting."
+      },
+      {
+        "q": "Why does the TV not appear on my phone?",
+        "a": "Usually the devices are on different Wi-Fi networks, or mirroring is not enabled on the TV. Check the network name on both, switch on the TV receiving feature, and try again."
+      },
+      {
+        "q": "Can I use my phone while video plays on the TV?",
+        "a": "Yes, with the cast button inside an app like YouTube, because the TV plays the video itself. With mirroring, everything you do shows on the TV."
+      },
+      {
+        "q": "Why is the picture black in some apps?",
+        "a": "Copyright protection inside the app blocks mirroring. Use the cast button inside the app if there is one; that is the method the app allows."
+      }
+    ],
+    "tipsAr": "لو هتتفرج كتير من الموبايل على التليفزيون، خلّي الموبايل دايماً قريب من الراوتر أو وصّله بالشاحن أثناء العرض عشان البطارية ما تفضاش في نص الفيلم. سمّي تليفزيونك باسم واضح من الإعدادات عشان تعرفه بسرعة لو في أكتر من جهاز ظاهر في القائمة. ولو عندك ضيوف وعايز تعرض صور، جهّز ألبوم مخصوص للصور اللي عايز تعرضها بس، بدل ما تقلّب في كل صورك قدام الناس. وأخيراً، جرّب الاتصال مرة واحدة على الأقل قبل أي مناسبة مهمة، عشان ما تتفاجئش بمشكلة قدام ضيوفك.",
+    "tipsEn": "Keep the phone near the router or plugged into the charger while showing, so the battery does not die mid-film. Give your TV a clear name in its settings so you recognise it quickly in the list. For guests, prepare an album with only the photos you want to share instead of scrolling through everything. And test the connection once before any important occasion, so no problem surprises you in front of guests.",
+    "warningAr": "خلي بالك: أثناء انعكاس الشاشة، كل اللي بيظهر على موبايلك بيظهر على التليفزيون قدام الكل، بما فيه الإشعارات والرسايل الخاصة وأسماء المتصلين. فعّل وضع عدم الإزعاج قبل ما تبدأ، واقفل أي حاجة خاصة مش عايز حد يشوفها.",
+    "warningEn": "Be careful: while mirroring, everything on your phone appears on the TV in front of everyone, including notifications, private messages, and caller names. Turn on Do Not Disturb first and close anything private.",
+    "image": "connect-phone-to-tv.jpg",
+    "conclusionAr": "توصيل الموبايل بالتليفزيون بقى من أسهل الحاجات اللي تقدر تعملها في البيت، سواء اخترت اللاسلكي للراحة والحرية أو سلك HDMI للثبات والصورة النقية. أهم حاجة تفتكرها هي نفس شبكة الواي فاي للاسلكي، وزرار البث جوه التطبيقات للفيديوهات الطويلة، ووضع عدم الإزعاج عشان خصوصيتك. جرّب مرة واحدة النهارده بصورة أو فيديو قصير، وبعد ما تنجح هتلاقي نفسك بتستخدمها كل يوم من غير ما تفكر.",
+    "conclusionEn": "Connecting your phone to the TV is now one of the easiest things to do at home, wireless for comfort or HDMI for stability and a clean picture. Remember the same Wi-Fi network, the cast button in apps for long videos, and Do Not Disturb for privacy. Try it today with a photo or short video, and soon you will use it daily without thinking."
+  },
+  {
+    "slug": "make-whatsapp-group",
+    "titleAr": "إزاي تعمل جروب واتساب",
+    "titleEn": "How to Make a WhatsApp Group",
+    "introAr": "جروب الواتساب هو أسهل طريقة تجمع بيها ناس كتير في مكان واحد، سواء كانوا أهلك، صحابك، زمايلك في الشغل، أو أولياء أمور فصل ابنك في المدرسة. بدل ما تبعت نفس الرسالة لعشرين شخص واحد واحد، بتكتبها مرة واحدة في الجروب والكل بيشوفها ويرد عليها. وده بيخلي التنسيق لأي حاجة، من عزومة عائلية لاجتماع شغل، أسرع وأسهل بكتير.\n\nبس الجروب اللي يتعمل من غير تفكير بيتحول بسرعة لصداع: رسايل كتير ملهاش لازمة، ناس دخلت بالغلط، وأرقام تليفونات بقت باينة لناس ما تعرفهمش. عشان كده في الدليل ده هتمشي خطوة خطوة من أول ما تقرر هدف الجروب ومين يدخل فيه، لحد ما تظبط الإعدادات والقواعد اللي تخليه مفيد وهادي.\n\nهتتعلم كمان إزاي تضيف ناس بعد ما الجروب اتعمل، وإزاي تشارك لينك الدعوة بأمان، وإمتى تخلي حد أدمن يساعدك، وإزاي في الآخر تشيل عضو أو تسيب الجروب أو تمسحه خالص لو مبقاش له لازمة.",
+    "introEn": "A WhatsApp group is the easiest way to bring many people together in one place: family, friends, work colleagues, or the parents of your child's school class. Instead of sending the same message to twenty people one by one, you write it once and everyone sees it and can reply.\n\nBut a group created without thinking quickly becomes a headache, with too many useless messages, people added by mistake, and phone numbers visible to strangers. This guide walks you from deciding the group's purpose to setting the options and rules that keep it useful and calm.\n\nYou will also learn how to add people later, share the invite link safely, make someone an admin, and finally remove a member, leave, or delete the group when it is no longer needed.",
+    "needsAr": [
+      "تليفون عليه واتساب شغال برقمك",
+      "أرقام الناس اللي عاوز تضيفهم محفوظة في جهات الاتصال",
+      "اسم واضح للجروب وصورة مناسبة له لو حبيت",
+      "فكرة واضحة عن هدف الجروب ومين المفروض يكون فيه",
+      "اتصال بالإنترنت وقت إنشاء الجروب وإضافة الأعضاء"
+    ],
+    "needsEn": [
+      "A phone with WhatsApp working on your number",
+      "The numbers of the people you want to add, saved in your contacts",
+      "A clear name for the group and a suitable photo if you like",
+      "A clear idea of the group's purpose and who should be in it",
+      "An internet connection while creating the group and adding members"
+    ],
+    "stepsAr": [
+      {
+        "text": "قبل ما تلمس التليفون، اسأل نفسك الجروب ده معمول ليه بالظبط: تنسيق شغل، متابعة مدرسة، ولا لمّة عيلة؟ لما الهدف يكون واضح، هتعرف مين لازم يدخل ومين وجوده ملوش لازمة. الجروب الصغير المركز أحسن بكتير من جروب كبير مليان ناس مش مهتمة، لأن الرسايل المهمة بتضيع وسط الكلام الكتير. فكر كمان الجروب ده مؤقت لحاجة واحدة وخلاص، ولا هيكمل على طول، عشان ده بيفرق في طريقة إدارتك له بعدين.",
+        "title": "حدد هدف الجروب ومين المفروض يكون فيه"
+      },
+      {
+        "text": "واتساب بيخليك تختار أعضاء الجروب من جهات الاتصال المحفوظة عندك، فلو رقم حد مش محفوظ مش هيظهر لك بسهولة وقت الإنشاء. احفظ كل رقم باسم واضح تعرفه، خصوصا لو عندك ناس كتير بنفس الاسم الأول، عشان ما تضيفش الشخص الغلط. اتأكد كمان إن الرقم مكتوب صح وبكود الدولة لو الشخص من بره بلدك. الخطوة دي الصغيرة بتوفر عليك لخبطة كبيرة بعدين.",
+        "title": "احفظ أرقام الأعضاء في جهات الاتصال الأول"
+      },
+      {
+        "text": "على أندرويد، افتح واتساب وادخل على تبويب المحادثات، وبعدين دوس على زرار المحادثة الجديدة واختار مجموعة جديدة، وفي بعض النسخ هتلاقي الاختيار ده في قائمة النقط اللي فوق. على آيفون، افتح تبويب المحادثات ودوس على أيقونة المحادثة الجديدة اللي فوق، وبعدين اختار مجموعة جديدة. الشاشة اللي هتظهر بعد كده واحدة في الحالتين، وهي شاشة اختيار المشاركين. لو مش لاقي الاختيار، حدّث واتساب من متجر التطبيقات وجرب تاني.",
+        "title": "افتح واتساب وابدأ جروب جديد"
+      },
+      {
+        "text": "في شاشة اختيار المشاركين، دوس على اسم كل شخص عاوز تضيفه، وهتلاقي علامة ظهرت جنبه واسمه اتجمع فوق الشاشة. راجع الأسماء اللي اخترتها كويس قبل ما تدوس التالي، لأن إضافة شخص بالغلط ممكن تحرجه أو تحرجك، خصوصا في جروبات الشغل والعيلة. لو غلطت في حد، دوس على اسمه تاني عشان تشيله من الاختيار. وبعد ما تتأكد من القائمة، دوس على السهم أو كلمة التالي عشان تكمل.",
+        "title": "اختار المشاركين اللي هيدخلوا الجروب"
+      },
+      {
+        "text": "اكتب اسم يفهم منه أي حد الجروب ده بتاع إيه من أول نظرة، زي اسم العيلة أو اسم المشروع أو الفصل الدراسي، وابتعد عن الأسماء الغامضة اللي هتنساها بعد أسبوع. بعد كده دوس على مكان الصورة وحط صورة مناسبة من معرض التليفون أو صوّر واحدة جديدة، لأن الصورة بتخلي الجروب يتلاحظ بسرعة وسط محادثات كتير. لما تخلص، دوس على علامة الصح أو كلمة إنشاء، وبكده الجروب بقى موجود والأعضاء هيوصلهم إشعار إنهم اتضافوا.",
+        "title": "اختار اسم واضح وصورة مناسبة للجروب"
+      },
+      {
+        "text": "ادخل على إعدادات الجروب من اسمه اللي فوق، وحط وصف قصير بيشرح هدف الجروب وقواعده الأساسية، لأن الوصف بيبان لأي عضو جديد وبيوفر عليك تكرار نفس الكلام. بعدها ابعت أول رسالة ترحيب في الجروب تعرّف فيها الناس بنفسك وبسبب إنشاء الجروب، وقول بوضوح إيه نوع الرسايل المطلوبة هنا. الرسالة الأولى دي بتحدد نغمة الجروب كله، فخليها ودودة وواضحة في نفس الوقت. لو الجروب للشغل، حدد كمان أوقات الرد المتوقعة عشان محدش يستنى رد في نص الليل.",
+        "title": "اكتب وصف الجروب وأول رسالة ترحيب"
+      },
+      {
+        "text": "لو افتكرت حد بعد ما الجروب اتعمل، ادخل على معلومات الجروب ودوس على إضافة مشاركين واختاره من جهات الاتصال، وهيوصله إشعار إنه دخل. وفيه كمان اختيار دعوة عبر رابط، وده بيولد لينك أي حد يدوس عليه يقدر يدخل الجروب على طول. اللينك ده مفيد لو العدد كبير، بس ما تبعتوش في مكان عام ولا لحد ما تعرفوش، لأن أي شخص يوصله اللينك يقدر يدخل ويشوف أرقام كل الأعضاء. ولو اللينك اتسرب، ادخل على نفس المكان واعمل إعادة تعيين للرابط عشان اللينك القديم يبطل يشتغل.",
+        "title": "ضيف ناس تانية بعدين أو شارك لينك الدعوة بحذر"
+      },
+      {
+        "text": "الأدمن هو اللي يقدر يضيف ويشيل أعضاء ويغير إعدادات الجروب، فما تديش الصلاحية دي غير لناس تثق فيهم فعلا. وجود أدمن تاني أو اتنين بيحمي الجروب لو تليفونك ضاع أو سبت الجروب بالغلط، وبيساعدك في المتابعة لو الجروب كبير. من إعدادات الجروب تقدر كمان تحدد مين يقدر يبعت رسايل، الكل ولا الأدمن بس، وده مفيد في جروبات الإعلانات والمدرسة. وتقدر تحدد مين يقدر يعدل اسم الجروب وصورته ووصفه، والأفضل تخليها للأدمن بس عشان محدش يغيرها على مزاجه.",
+        "title": "خلي ناس موثوقة أدمن وظبط صلاحيات الجروب"
+      },
+      {
+        "text": "اتفق من الأول على قواعد بسيطة: الرسايل في موضوع الجروب بس، مفيش إعلانات ولا رسايل متسلسلة، واحترام الكل وعدم إرسال حاجة في أوقات متأخرة إلا للضرورة. القواعد الواضحة من البداية بتمنع أغلب المشاكل قبل ما تحصل. ولو الجروب بقى مزعج ورسايله كتير، دوس مطولا على الجروب في قائمة المحادثات واختار كتم الإشعارات لمدة تختارها، أو اعمل له أرشفة عشان يختفي من القائمة الرئيسية ويرجع يظهر لما توصلك رسالة جديدة أو تدور عليه. كده بتتابع على راحتك من غير ما تسيب الجروب.",
+        "title": "حط قواعد بسيطة واكتم الجروب لما يبقى مزعج"
+      },
+      {
+        "text": "لو عضو بقى بيسبب مشاكل، الأدمن يقدر يدخل على معلومات الجروب، ويدوس على اسم العضو، ويختار إزالة من المجموعة، ويفضل تنبهه على الخاص الأول لو الموضوع بسيط. ولو انت اللي عاوز تسيب جروب، ادخل على معلوماته وانزل لتحت واختار الخروج من المجموعة، وبعدها تقدر تمسح المحادثة من تليفونك. أما لو انت صاحب الجروب وعاوز تقفله نهائيا، فشيل كل الأعضاء الأول وبعدين اخرج انت آخر واحد، لأن الجروب بيكمل من غيرك لو خرجت والأعضاء لسه موجودين. وخليك فاكر إن الخروج بيبان لباقي الأعضاء في الجروبات الصغيرة، فلو الموضوع حساس، كلم صاحب الجروب على الخاص قبل ما تخرج.",
+        "title": "شيل عضو أو سيب الجروب أو امسحه صح"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "Before touching your phone, ask what this group is exactly for: coordinating work, school matters, or keeping family together. A clear purpose tells you who must be in and who adds nothing. A small, focused group beats a large one where important messages get lost. Decide too whether it is temporary or meant to last.",
+        "title": "Decide the group's purpose and who belongs in it"
+      },
+      {
+        "text": "WhatsApp lets you pick members from your saved contacts, so unsaved numbers will not appear easily. Save each number under a clear name, especially when several people share a first name, so you do not add the wrong person. Check each number is correct, with the country code if the person is abroad.",
+        "title": "Save the members' numbers in your contacts first"
+      },
+      {
+        "text": "On Android, open WhatsApp, go to Chats, tap the new chat button and choose New group; in some versions it is in the three-dot menu. On iPhone, open Chats, tap the new chat icon at the top, then choose New group. Both lead to the participant selection screen. If you cannot find it, update WhatsApp and try again.",
+        "title": "Open WhatsApp and start a new group"
+      },
+      {
+        "text": "Tap each person you want to add; a mark appears beside them and their names collect at the top. Review the list carefully before tapping Next, because adding someone by mistake can embarrass them or you, especially at work. Tap a wrong name again to remove it, then tap the arrow or Next.",
+        "title": "Select the participants who will join"
+      },
+      {
+        "text": "Choose a name that shows at a glance what the group is about, such as the family, project, or school class, and avoid vague names you will forget. Add a suitable photo from your gallery or take one, so the group is easy to spot among many chats. Then tap the check mark or Create.",
+        "title": "Choose a clear group name and a suitable photo"
+      },
+      {
+        "text": "Open the group settings from its name and add a short description of its purpose and basic rules, visible to every new member. Then send a welcome message explaining why the group exists and what messages belong here. This first message sets the tone, so keep it friendly and clear; for work, mention expected reply hours too.",
+        "title": "Write the group description and a first welcome message"
+      },
+      {
+        "text": "To add someone later, open the group info, tap Add participants, and choose them from your contacts. The Invite via link option creates a link anyone can tap to join immediately, which helps with large groups. Never post it publicly, since joiners see every member's number. If it leaks, reset the link so the old one stops working.",
+        "title": "Add more people later or share the invite link safely"
+      },
+      {
+        "text": "Admins can add and remove members and change settings, so give this power only to people you truly trust. A second admin protects the group if your phone is lost and helps with a large group. In settings, choose who can send messages, everyone or only admins, and limit editing the name, photo and description to admins.",
+        "title": "Make trusted people admins and set the group permissions"
+      },
+      {
+        "text": "Agree simple rules from the start: stay on topic, no advertisements or chain messages, respect everyone, and nothing late at night except real need. If messages become too many, long-press the group and mute notifications, or archive it so it leaves your main list. You can then read at your own pace without leaving.",
+        "title": "Set simple rules and mute or archive when it gets noisy"
+      },
+      {
+        "text": "If a member causes problems, an admin can open the group info, tap their name, and choose Remove from group, ideally after a private warning. To leave yourself, open the info and choose Exit group. To close your own group for good, remove all members first and exit last, because it continues without you otherwise.",
+        "title": "Remove a member, leave, or delete the group properly"
+      }
+    ],
+    "stepImages": [
+      "steps/make-whatsapp-group-step1.jpg",
+      "steps/make-whatsapp-group-step2.jpg",
+      "steps/make-whatsapp-group-step3.jpg",
+      "steps/make-whatsapp-group-step4.jpg",
+      "steps/make-whatsapp-group-step5.jpg",
+      "steps/make-whatsapp-group-step6.jpg",
+      "steps/make-whatsapp-group-step7.jpg",
+      "steps/make-whatsapp-group-step8.jpg",
+      "steps/make-whatsapp-group-step9.jpg",
+      "steps/make-whatsapp-group-step10.jpg"
+    ],
+    "mistakesAr": [
+      "إضافة ناس للجروب من غير ما تستأذنهم، خصوصا في جروبات الشغل، لأن رقمهم بيبان لكل الأعضاء وده ممكن يضايقهم.",
+      "نشر لينك الدعوة في مكان عام أو بعتانه لأي حد، فيدخل ناس غريبة الجروب وتشوف أرقام الكل وتزعجهم برسايل وإعلانات.",
+      "تسمية الجروب اسم غامض أو من غير صورة، فالأعضاء ما يعرفوش ده جروب إيه وبيسيبوه أو بيكتموه على طول.",
+      "تخلي كل الأعضاء أدمن أو تسيب أي حد يغير اسم الجروب وصورته، فتلاقي الجروب اتغير شكله وهدفه من غير ما تعرف مين عمل كده."
+    ],
+    "mistakesEn": [
+      "Adding people without asking first, especially at work, because their number becomes visible to every member.",
+      "Posting the invite link publicly, so strangers join, see everyone's numbers, and send advertisements.",
+      "Giving the group a vague name or no photo, so members cannot tell what it is and mute it.",
+      "Making everyone an admin, so the group's name, photo and purpose can change without you knowing who did it."
+    ],
+    "faqAr": [
+      {
+        "a": "أيوه، احفظ رقمه الأول في جهات الاتصال وبعدين ضيفه، أو ابعت له لينك الدعوة على الخاص وخليه يدخل بنفسه. اللينك أسهل لو العدد كبير، بس ابعته للأشخاص المقصودين بس وما تنشروش علنا.",
+        "q": "هل أقدر أضيف حد رقمه مش محفوظ عندي؟"
+      },
+      {
+        "a": "أيوه، أي عضو في الجروب يقدر يشوف أرقام باقي الأعضاء حتى لو مش محفوظة عنده. عشان كده فكر كويس قبل ما تدخل جروبات كبيرة فيها ناس ما تعرفهمش، وما تشاركش معلومات شخصية حساسة جواها.",
+        "q": "هل الأعضاء بيشوفوا رقم تليفوني لما أدخل جروب؟"
+      },
+      {
+        "a": "من إعدادات الجروب اختار إن الأدمن بس هم اللي يقدروا يبعتوا رسايل. كده الأعضاء هيستقبلوا الإعلانات ويقروها من غير ما الجروب يتملي ردود، ولو حد عنده سؤال يكلمك على الخاص.",
+        "q": "إزاي أخلي الجروب للإعلانات بس ومحدش يرد؟"
+      },
+      {
+        "a": "لو خرجت، ما تقدرش ترجع بنفسك، لازم أدمن يضيفك تاني أو يبعت لك لينك دعوة جديد. ولو كنت انت الأدمن الوحيد وخرجت، واتساب بيختار أدمن تاني من الأعضاء الموجودين عشان الجروب يكمل.",
+        "q": "لو خرجت من جروب بالغلط، أقدر أرجع؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I add someone whose number is not saved?",
+        "a": "Yes. Save the number in your contacts first, or send them the invite link privately to join themselves. Never post the link publicly."
+      },
+      {
+        "q": "Can members see my phone number in a group?",
+        "a": "Yes, every member can see the others' numbers, even if unsaved. Think before joining large groups of strangers, and share no sensitive information there."
+      },
+      {
+        "q": "How do I make the group announcements only?",
+        "a": "In the group settings, allow only admins to send messages. Members read the announcements, and questions come to you privately."
+      },
+      {
+        "q": "If I leave by mistake, can I get back in?",
+        "a": "Not by yourself; an admin must add you again or send a new invite link. If you were the only admin, WhatsApp picks another from the remaining members."
+      }
+    ],
+    "tipsAr": "خلي اسم الجروب قصير وواضح وحط له صورة تتلاحظ بسرعة، وابعت رسالة ترحيب فيها الهدف والقواعد من أول يوم عشان محدش يتلخبط. ثبّت الرسايل المهمة في الجروب لو الاختيار متاح عندك عشان أي عضو جديد يشوفها على طول، واستخدم الرد على رسالة معينة بدل ما تكتب رد عام يضيع وسط الكلام. لو الجروب كبر، عيّن أدمن تاني تثق فيه يساعدك، وراجع قائمة الأعضاء كل فترة وشيل اللي ملوش لازمة. ولو رسايل الجروب كترت عليك، اكتم الإشعارات وادخل اقرا على راحتك بدل ما تخرج وتخسر المعلومة.",
+    "tipsEn": "Keep the name short and clear with an easy-to-spot photo, and send the purpose and rules in a welcome message on day one. Pin important messages if available, reply to specific messages instead of generally, and appoint a trusted second admin as the group grows. Review the member list now and then, and mute notifications rather than leaving when messages pile up.",
+    "warningAr": "خلي بالك إن لينك دعوة الجروب زي مفتاح الباب بالظبط: أي حد يوصله يقدر يدخل الجروب ويشوف أرقام تليفونات كل الأعضاء وصورهم الشخصية. ما تنشرش اللينك على السوشيال ميديا ولا في جروبات عامة، ولو اتسرب اعمل إعادة تعيين للرابط فورا من إعدادات الجروب. وكمان ما تضيفش حد لجروب من غير إذنه، لأن رقمه هيبان لناس كتير وهو ممكن ما يكونش موافق على ده.",
+    "warningEn": "An invite link is like a house key: anyone who gets it can join and see every member's phone number and profile photo. Never post it on social media or in public groups, and reset it at once if it leaks. Never add anyone without permission, since their number will be visible to many people.",
+    "image": "make-whatsapp-group.jpg",
+    "conclusionAr": "عمل جروب واتساب بياخد دقايق، بس الجروب الناجح بيتبني على هدف واضح، وأعضاء مختارين بعناية، وقواعد بسيطة من أول يوم. ظبط الاسم والصورة والوصف، خلي الصلاحيات في إيد ناس موثوقة، واحمي لينك الدعوة زي ما بتحمي رقمك بالظبط. بكده الجروب هيبقى أداة بتسهل حياتك وتجمع الناس حوالين هدف واحد، بدل ما يبقى مصدر إزعاج بتكتمه وتنساه. ولو دوره خلص في يوم، اقفله بهدوء وبنفس السهولة اللي عملته بيها.",
+    "conclusionEn": "Creating a WhatsApp group takes minutes, but a good one rests on a clear purpose, carefully chosen members, and simple rules from day one. Set the name, photo and description well, keep permissions in trusted hands, and protect the invite link. Then the group makes life easier instead of becoming noise you mute and forget."
   }
 ]

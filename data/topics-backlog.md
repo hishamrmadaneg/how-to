@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-25. إزاي تعمل نسخة احتياطية من موبايلك | How to Back Up Your Phone
-26. إزاي تشغّل البلوتوث | How to Turn On Bluetooth
-27. إزاي توصّل الموبايل بالتليفزيون | How to Connect Your Phone to the TV
-28. إزاي تعمل جروب واتساب | How to Make a WhatsApp Group
 29. إزاي تحفظ رقم تليفون جديد | How to Memorize a New Phone Number
 30. إزاي تتعلم الكتابة على الكيبورد بسرعة | How to Learn to Type Fast
 31. إزاي تعمل إيميل جديد | How to Create a New Email Account
