@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-29. إزاي تحفظ رقم تليفون جديد | How to Memorize a New Phone Number
-30. إزاي تتعلم الكتابة على الكيبورد بسرعة | How to Learn to Type Fast
-31. إزاي تعمل إيميل جديد | How to Create a New Email Account
-32. إزاي تغيّر باسورد الواي فاي | How to Change Your Wi-Fi Password
 33. إزاي تعرف استهلاكك من النت | How to Check Your Internet Usage
 34. إزاي تشحن رصيد من الموبايل | How to Recharge Mobile Credit From Your Phone
 35. إزاي تحوّل رصيد لحد تاني | How to Transfer Credit to Someone Else

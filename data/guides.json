@@ -19222,5 +19222,731 @@
     "image": "make-whatsapp-group.jpg",
     "conclusionAr": "عمل جروب واتساب بياخد دقايق، بس الجروب الناجح بيتبني على هدف واضح، وأعضاء مختارين بعناية، وقواعد بسيطة من أول يوم. ظبط الاسم والصورة والوصف، خلي الصلاحيات في إيد ناس موثوقة، واحمي لينك الدعوة زي ما بتحمي رقمك بالظبط. بكده الجروب هيبقى أداة بتسهل حياتك وتجمع الناس حوالين هدف واحد، بدل ما يبقى مصدر إزعاج بتكتمه وتنساه. ولو دوره خلص في يوم، اقفله بهدوء وبنفس السهولة اللي عملته بيها.",
     "conclusionEn": "Creating a WhatsApp group takes minutes, but a good one rests on a clear purpose, carefully chosen members, and simple rules from day one. Set the name, photo and description well, keep permissions in trusted hands, and protect the invite link. Then the group makes life easier instead of becoming noise you mute and forget."
+  },
+  {
+    "slug": "memorize-new-phone-number",
+    "titleAr": "إزاي تحفظ رقم تليفون جديد",
+    "titleEn": "How to Memorize a New Phone Number",
+    "introAr": "كلنا مرينا بالموقف ده: حد يمليك رقم تليفونه في الشارع أو في الشغل، تقول في سرك «تمام، حفظته»، وبعد خمس دقايق تلاقي الأرقام اتلخبطت وطار الرقم كله من دماغك. المشكلة مش إن ذاكرتك ضعيفة، المشكلة إن الرقم الطويل بطبيعته صعب يتحفظ مرة واحدة، لأنه مجرد سلسلة أرقام مالهاش معنى، والمخ بيحب ينسى اللي مالوش معنى بسرعة. لكن فيه طرق بسيطة ومجربة بتخلي أي رقم يثبت في دماغك، حتى لو كان رقم غريب عليك تماما.\n\nحفظ رقم مهم في دماغك مش رفاهية. ممكن موبايلك يفصل شحن أو يضيع أو يتكسر في لحظة تحتاج فيها تكلم حد من أهلك، أو تحتاج رقمك الجديد نفسه وانت واقف قدام موظف بيطلب منك تقوله بسرعة. الرقم اللي انت حافظه بجد بيخليك مطمن ومش معتمد على جهاز واحد، وبيوفر عليك مواقف محرجة كتير في الشغل والحياة اليومية.\n\nفي الدليل ده هتتعلم طريقة عملية خطوة بخطوة: إزاي تستقبل الرقم صح من أول لحظة، وتقسمه لمجموعات صغيرة، وتربطه بحاجات تعرفها، وتختبر نفسك عليه لحد ما يثبت. الطريقة دي تنفع لرقمك الجديد، ورقم حد من أهلك، ورقم الشغل، وأي رقم تاني عاوز تحفظه من غير ما تعتمد على الموبايل.",
+    "introEn": "We have all been there: someone reads you their phone number in the street or at work, you tell yourself \"got it\", and five minutes later the digits have shuffled and the whole number has vanished from your head. The problem is not a weak memory. A long number is simply hard to hold all at once, because it is just a string of digits with no meaning, and the brain quickly forgets things that mean nothing. The good news is that there are simple, proven ways to make any number stick, even one that is completely new to you.\n\nKnowing an important number by heart is not a luxury. Your phone can run out of battery, get lost, or break at the exact moment you need to call a family member, or you may need your own new number while standing in front of a clerk who asks for it quickly. A number you truly remember keeps you calm and independent of a single device, and it saves you many awkward moments at work and in daily life.\n\nIn this guide you will learn a practical step-by-step method: how to take in the number correctly from the first moment, split it into small groups, link it to things you already know, and test yourself on it until it sticks. The method works for your own new number, a family member's number, a work number, and any other number you want to remember without relying on your phone.",
+    "needsAr": [
+      "الرقم مكتوب قدامك بشكل واضح، على ورقة أو في رسالة، عشان ترجعله وانت بتتدرب",
+      "ورقة وقلم أو كراسة صغيرة تكتب فيها الرقم بإيدك",
+      "موبايلك، عشان تكتبه على لوحة الاتصال وتجرب تطلبه من ذاكرتك",
+      "خمس دقايق هادية من غير دوشة في أول مرة، عشان تركز وانت بتحفظ",
+      "ورقة لاصقة صغيرة تلزقها في مكان بتشوفه كل يوم، زي المراية أو باب التلاجة",
+      "حد قريب منك يختبرك في الرقم بعد ما تحفظه، لو متاح"
+    ],
+    "needsEn": [
+      "The number written clearly in front of you, on paper or in a message, so you can check it while practicing",
+      "Paper and a pen, or a small notebook, to write the number by hand",
+      "Your phone, so you can type it on the dial pad and try calling it from memory",
+      "Five quiet minutes without noise the first time, so you can focus while memorizing",
+      "A small sticky note to put somewhere you see every day, such as a mirror or the fridge door",
+      "Someone close to you who can quiz you on the number afterwards, if available"
+    ],
+    "stepsAr": [
+      {
+        "title": "اكتب الرقم أول ما تسمعه",
+        "text": "أول ما حد يمليك رقم جديد، ما تعتمدش على ودنك بس، اكتبه فورا على ورقة أو في ملاحظة على الموبايل، وراجعه مع صاحبه رقم رقم عشان تتأكد إنه صح. الكتابة في اللحظة دي بتحميك من إن الرقم يضيع قبل ما تبدأ تحفظه أصلا، وبتديك مرجع صحيح ترجعله في كل مرة تتدرب. وخلي الورقة دي معاك لحد ما تحفظ الرقم تماما، مش ترميها بعد أول محاولة."
+      },
+      {
+        "title": "قوله بصوت عالي كذا مرة",
+        "text": "اقرا الرقم بصوت مسموع وانت باصص عليه، وكرره تلات أو أربع مرات ورا بعض بهدوء. لما بتسمع صوتك وانت بتقوله، مخك بيستقبل الرقم من طريقين: العين والودن، فبيثبت أسرع من القراية الصامتة. ولو انت في مكان ما ينفعش فيه صوت عالي، حرّك شفايفك وانت بتقراه أو همس بيه، المهم ما تكتفيش بإن عينك تعدي عليه بسرعة."
+      },
+      {
+        "title": "قسّم الرقم لمجموعات صغيرة",
+        "text": "المخ بيتلخبط لما يشوف حداشر رقم ورا بعض، لكنه بيحفظ تلات أو أربع مجموعات صغيرة بسهولة. قسّم الرقم على حسب ما يناسبك، مثلا أول تلات أرقام لوحدهم، وبعدين أربعة، وبعدين أربعة، وخليك ثابت على نفس التقسيمة كل مرة. التقسيمة الثابتة بتحول الرقم الطويل لتلات حتت قصيرة، وكل حتة فيهم بتتحفظ لوحدها وبعدين يتركبوا على بعض."
+      },
+      {
+        "title": "دوّر على نمط أو إيقاع في الأرقام",
+        "text": "بص على الرقم كويس ودور على أي حاجة مميزة: رقم مكرر، أو أرقام ماشية بالترتيب، أو مجموعتين شبه بعض، أو رقمين بيكملوا بعض. لو لقيت نمط، قوله لنفسك بصوت عالي، زي «بيبدأ بتلاتة وتلاتة، وبيخلص بسبعة وسبعة»، لأن الوصف ده بيبقى مفتاح تفتكر بيه. وحتى لو الرقم مالوش نمط واضح، اعمله إيقاع وانت بتقوله، زي ما بنحفظ أغنية، لأن الإيقاع بيخلي الأرقام تمشي ورا بعض من غير تفكير."
+      },
+      {
+        "title": "اربط كل مجموعة بحاجة تعرفها",
+        "text": "خد كل مجموعة صغيرة واربطها برقم مألوف عندك: سنة ميلاد، رقم شقة، تاريخ يوم مهم، أو حتى رقم لاعب بتحبه. مثلا لو مجموعة فيها «٨٣» ممكن تفتكرها بسنة ميلادك، ولو فيها «٢٥» تفتكرها بيوم خمسة وعشرين. الربط ده بيحول الأرقام الغريبة لحكاية صغيرة في دماغك، والحكايات بتتفتكر أسهل بكتير من الأرقام المجردة."
+      },
+      {
+        "title": "تخيّل الرقم مكتوب قدام عينك",
+        "text": "غمّض عينك ثواني وتخيّل الرقم مكتوب بخط كبير وواضح على حيطة أو على شاشة موبايل، وشوف كل مجموعة وهي بتظهر واحدة ورا التانية. الصورة الذهنية دي بتشتغل مع ناس كتير أحسن من التكرار، لأنهم بيفتكروا شكل الرقم قبل ما يفتكروا صوته. ولو تقدر، اكتب الرقم بخط كبير على ورقة لاصقة وحطه في مكان بتشوفه كل يوم، عشان عينك تقع عليه من غير مجهود."
+      },
+      {
+        "title": "اكتبه بإيدك على الموبايل من ذاكرتك",
+        "text": "بعد ما تقراه كذا مرة، اقلب الورقة واكتب الرقم على لوحة اتصال الموبايل من ذاكرتك، من غير ما تبص. الكتابة بالصوابع بتعلم عضلات إيدك ترتيب الأرقام، فبعد فترة هتلاقي صوابعك بتتحرك لوحدها على الأماكن الصح. قارن اللي كتبته بالأصل، ولو غلطت في رقم، ركز على المجموعة اللي فيها الغلطة وكررها لوحدها كذا مرة قبل ما تعيد الرقم كله."
+      },
+      {
+        "title": "اختبر نفسك بعد دقايق، مش بعد ثواني",
+        "text": "سيب الرقم واشغل نفسك بحاجة تانية عشر دقايق، وبعدين حاول تقوله أو تكتبه من غير ما تبص على الورقة. الاختبار بعد فاصل قصير هو اللي بيبين إذا كنت حفظت بجد ولا كنت بس مكرر وانت شايفه. لو نسيت حتة، بص عليها بس، واقفل الورقة وكرر الرقم كله من الأول، وكرر الاختبار ده كذا مرة في نفس اليوم على فترات متباعدة."
+      },
+      {
+        "title": "كرره على أيام متباعدة",
+        "text": "الحفظ الحقيقي بيتبني على التكرار المتباعد، مش على الحشو في مرة واحدة. راجع الرقم تاني يوم، وبعدين بعد تلات أيام، وبعدين بعد أسبوع، وكل مرة اختبر نفسك قبل ما تبص على الورقة. كل مراجعة ناجحة بتقوي الذاكرة وبتطول المدة اللي الرقم يفضل فيها في دماغك، لحد ما يبقى ثابت ومش محتاج مراجعة. وحط تذكير بسيط على الموبايل في أول أسبوع عشان ما تنساش تراجع."
+      },
+      {
+        "title": "استخدم الرقم فعليا واحفظ نسخة احتياطية",
+        "text": "أقوى طريقة تثبت الرقم إنك تستخدمه: اطلبه بنفسك من ذاكرتك كل ما تحتاج تكلم صاحبه، بدل ما تدوس على الاسم في جهات الاتصال. الاستخدام المتكرر بيحول الحفظ المؤقت لعادة ثابتة. وفي نفس الوقت، احفظ الرقم في جهات اتصال الموبايل وعلى الورقة اللي كتبتها في مكان أمين، عشان الحفظ في دماغك يبقى خط دفاع إضافي، مش البديل الوحيد لو نسيت في لحظة ضغط."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Write the number down as soon as you hear it",
+        "text": "The moment someone gives you a new number, do not rely on your ears alone: write it down right away on paper or in a phone note, and check it digit by digit with its owner to be sure it is correct. Writing it in that moment protects you from losing the number before you even start memorizing it, and it gives you a correct reference to return to every time you practice. Keep that paper with you until you know the number fully; do not throw it away after the first try."
+      },
+      {
+        "title": "Say it out loud several times",
+        "text": "Read the number in a clear voice while looking at it, and repeat it three or four times in a row, calmly. When you hear your own voice saying it, your brain receives the number through two paths, your eyes and your ears, so it sticks faster than silent reading. If you are somewhere you cannot speak loudly, move your lips as you read or whisper it; the important thing is not to let your eyes just slide over it quickly."
+      },
+      {
+        "title": "Split the number into small groups",
+        "text": "The brain gets confused by eleven digits in a row, but it easily holds three or four small groups. Split the number in a way that suits you, for example the first three digits alone, then four, then four, and always keep the same grouping. A fixed grouping turns the long number into three short pieces, each memorized on its own and then joined together."
+      },
+      {
+        "title": "Look for a pattern or rhythm in the digits",
+        "text": "Look at the number carefully and hunt for anything distinctive: a repeated digit, digits running in order, two similar groups, or two digits that complete each other. If you find a pattern, say it to yourself out loud, such as \"it starts with three-three and ends with seven-seven\", because that description becomes a key you can recall it by. Even if the number has no clear pattern, give it a rhythm as you say it, like a song, because rhythm makes the digits flow one after another without thinking."
+      },
+      {
+        "title": "Link each group to something you know",
+        "text": "Take each small group and tie it to a number that is already familiar to you: a birth year, an apartment number, an important date, or even a favorite player's number. For example, a group containing \"83\" might remind you of your birth year, and one containing \"25\" of the twenty-fifth day. This linking turns strange digits into a small story in your head, and stories are far easier to remember than bare numbers."
+      },
+      {
+        "title": "Picture the number written in front of your eyes",
+        "text": "Close your eyes for a few seconds and imagine the number written in big, clear digits on a wall or a phone screen, watching each group appear one after the other. This mental picture works better than repetition for many people, because they remember the shape of the number before its sound. If you can, write the number in large handwriting on a sticky note and put it somewhere you see every day, so your eyes land on it without effort."
+      },
+      {
+        "title": "Type it on your phone from memory",
+        "text": "After reading it several times, turn the paper over and type the number on your phone's dial pad from memory, without looking. Typing with your fingers teaches your hand muscles the order of the digits, so after a while your fingers will move to the right places on their own. Compare what you typed with the original, and if you got a digit wrong, focus on the group containing the mistake and repeat that group alone several times before redoing the whole number."
+      },
+      {
+        "title": "Test yourself after minutes, not seconds",
+        "text": "Put the number aside, busy yourself with something else for ten minutes, then try to say it or write it without looking at the paper. Testing after a short gap is what shows whether you truly memorized it or were only repeating while seeing it. If you forget a part, look at that part only, close the paper, and repeat the whole number from the start; repeat this test several times on the same day, spaced apart."
+      },
+      {
+        "title": "Repeat it over spaced-out days",
+        "text": "Real memorization is built on spaced repetition, not on cramming in one sitting. Review the number the next day, then after three days, then after a week, and each time test yourself before looking at the paper. Every successful review strengthens the memory and lengthens the time the number stays in your head, until it is fixed and needs no more review. Set a simple reminder on your phone for the first week so you do not forget to review."
+      },
+      {
+        "title": "Actually use the number, and keep a backup copy",
+        "text": "The strongest way to fix a number is to use it: dial it yourself from memory whenever you need to call its owner, instead of tapping the name in your contacts. Repeated use turns temporary memorization into a fixed habit. At the same time, save the number in your phone contacts and keep the paper you wrote in a safe place, so the copy in your head is an extra line of defense, not the only option if you blank under pressure."
+      }
+    ],
+    "stepImages": [
+      "steps/memorize-new-phone-number-step1.jpg",
+      "steps/memorize-new-phone-number-step2.jpg",
+      "steps/memorize-new-phone-number-step3.jpg",
+      "steps/memorize-new-phone-number-step4.jpg",
+      "steps/memorize-new-phone-number-step5.jpg",
+      "steps/memorize-new-phone-number-step6.jpg",
+      "steps/memorize-new-phone-number-step7.jpg",
+      "steps/memorize-new-phone-number-step8.jpg",
+      "steps/memorize-new-phone-number-step9.jpg",
+      "steps/memorize-new-phone-number-step10.jpg"
+    ],
+    "mistakesAr": [
+      "محاولة حفظ الرقم كله مرة واحدة من غير تقسيم، فتتلخبط الأرقام وتضيع من أول محاولة.",
+      "الاكتفاء بقراية الرقم بعينك بس، من غير ما تقوله بصوت عالي أو تكتبه بإيدك.",
+      "تغيير طريقة تقسيم الرقم كل مرة، مرة تلاتات ومرة أربعات، فالمخ ما يثبتش على شكل واحد.",
+      "تكرار الرقم عشرين مرة ورا بعض في دقيقة واحدة وبعدين نسيانه، بدل التكرار المتباعد على أيام.",
+      "الاعتماد على الذاكرة بس ورمي الورقة المكتوب عليها الرقم قبل ما تتأكد إنك حفظته فعلا."
+    ],
+    "mistakesEn": [
+      "Trying to memorize the whole number at once without splitting it, so the digits get mixed up from the first attempt.",
+      "Only reading the number with your eyes, without saying it out loud or writing it by hand.",
+      "Changing the way you group the number every time, sometimes in threes and sometimes in fours, so your brain never settles on one shape.",
+      "Repeating the number twenty times in a single minute and then forgetting it, instead of spaced repetition over days.",
+      "Relying on memory alone and throwing away the paper with the number before you are sure you truly know it."
+    ],
+    "faqAr": [
+      {
+        "q": "أقدر أحفظ رقم جديد في وقت قد إيه؟",
+        "a": "أغلب الناس يقدروا يثبتوا رقم جديد في جلسة قصيرة من خمس لعشر دقايق لو قسموه وكرروه بصوت عالي واختبروا نفسهم، وبعدين مراجعتين أو تلاتة على أيام متباعدة عشان يثبت على طول. المهم مش سرعة أول مرة، المهم المراجعات اللي بعدها، لأنها هي اللي بتمنع النسيان."
+      },
+      {
+        "q": "أنا بنسى الأرقام بسرعة، هل الطريقة دي تنفع معايا؟",
+        "a": "أيوه، لأن الطريقة معمولة أصلا للناس اللي بتنسى، وبتعتمد على التقسيم والربط والتكرار المتباعد مش على قوة ذاكرة خارقة. ابدأ برقم واحد مهم بس، وخد وقتك معاه، وهتلاقي إنك بقيت أسرع مع كل رقم جديد بعد كده."
+      },
+      {
+        "q": "إيه الفرق بين إني أحفظ الرقم وإني أحفظه في الموبايل؟",
+        "a": "حفظه في الموبايل ضروري وسريع، لكنه بيضيع لو الموبايل فصل أو ضاع أو اتكسر. الحفظ في دماغك بيخليك تقدر تتصرف من أي تليفون تاني وتقول رقمك أو رقم حد من أهلك وقت الحاجة. الأحسن تعمل الاتنين: نسخة في الموبايل ونسخة في دماغك."
+      },
+      {
+        "q": "إزاي أحفظ رقم طويل أو رقم دولي بمفتاح دولة؟",
+        "a": "عامل مفتاح الدولة كمجموعة لوحده في الأول، وبعدين قسم باقي الرقم مجموعات صغيرة زي ما هو مشروح، واربط كل مجموعة بحاجة تعرفها. واكتب الرقم كامل بصيغته الدولية على الورقة عشان ما تنساش ترتيب المفتاح، واختبر نفسك عليه بنفس طريقة التكرار المتباعد."
+      },
+      {
+        "q": "نسيت الرقم بعد ما حفظته، أعمل إيه؟",
+        "a": "ده طبيعي لو ما راجعتش من فترة، ارجع للورقة أو لجهات الاتصال، واقرا الرقم بصوت عالي مرة، وبعدين اختبر نفسك بعد عشر دقايق وبعد يوم. الرجوع التاني بيكون أسرع من الحفظ الأول، لأن أثر الرقم لسه موجود في ذاكرتك ومحتاج تنشيط بس."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long does it take to memorize a new number?",
+        "a": "Most people can fix a new number in a short session of five to ten minutes if they split it, repeat it out loud, and test themselves, followed by two or three reviews on spaced-out days so it stays for good. What matters is not the speed of the first session but the reviews afterwards, because they are what prevent forgetting."
+      },
+      {
+        "q": "I forget numbers quickly. Will this method work for me?",
+        "a": "Yes, because the method is made exactly for people who forget, and it relies on grouping, linking, and spaced repetition rather than a superhuman memory. Start with just one important number and take your time with it, and you will find yourself getting faster with each new number after that."
+      },
+      {
+        "q": "What is the difference between memorizing a number and saving it in my phone?",
+        "a": "Saving it in your phone is essential and fast, but it is gone if the phone runs out of battery, is lost, or breaks. Knowing it by heart lets you act from any other phone and give your number or a family member's number when needed. The best approach is both: a copy in your phone and a copy in your head."
+      },
+      {
+        "q": "How do I memorize a long number or an international number with a country code?",
+        "a": "Treat the country code as its own group at the start, then split the rest of the number into small groups as explained, and link each group to something you know. Write the full number in its international form on the paper so you do not forget the order of the code, and test yourself on it with the same spaced repetition."
+      },
+      {
+        "q": "I forgot the number after memorizing it. What should I do?",
+        "a": "That is normal if you have not reviewed it for a while. Go back to the paper or your contacts, read the number out loud once, then test yourself after ten minutes and again after a day. The second time is faster than the first, because the trace of the number is still in your memory and only needs refreshing."
+      }
+    ],
+    "tipsAr": "ابدأ برقم واحد بس هو الأهم عندك، زي رقم حد من أهلك أو رقمك الجديد، وما تحاولش تحفظ خمس أرقام في يوم واحد. حوّل الرقم لأغنية أو نغمة قصيرة على لحن تعرفه، هتلاقي نفسك بتقوله من غير تفكير. وعلّم الرقم لحد تاني أو قوله لحد من أهلك واطلب منه يختبرك، لأن الشرح والاختبار بيقووا الحفظ. وكل ما تستخدم الرقم في مكالمة حقيقية، اطلبه بإيدك بدل ما تدوس على الاسم، فالاستخدام اليومي هو أحسن مراجعة من غير ما تحس.",
+    "tipsEn": "Start with just one number, the most important one to you, such as a family member's number or your own new number, and do not try to memorize five numbers in one day. Turn the number into a short song or chant on a tune you know, and you will find yourself saying it without thinking. Teach the number to someone else, or say it to a family member and ask them to quiz you, because explaining and being tested strengthen memory. And whenever you use the number in a real call, dial it by hand instead of tapping the name; everyday use is the best review, without you even noticing.",
+    "warningAr": "خلي بالك: حفظ الرقم في دماغك مش بديل عن حفظه مكتوبا، فما ترميش الورقة ولا تمسح الرقم من جهات الاتصال اعتمادا على ذاكرتك بس، لأن أي حد ممكن ينسى تحت ضغط أو تعب. وكمان راجع الرقم مع صاحبه كويس قبل ما تحفظه، لأن حفظ رقم غلط بثقة أسوأ من نسيانه، وهتكتشف الغلطة وقت ما تحتاجه فعلا. ولو الرقم بتاع حد تاني، ما تشاركهوش مع ناس من غير إذنه، فأرقام الناس خصوصية مش للنشر.",
+    "warningEn": "Be careful: knowing a number by heart is not a substitute for keeping it written down, so do not throw away the paper or delete the contact relying on memory alone, because anyone can blank under pressure or tiredness. Also check the number carefully with its owner before memorizing it, because confidently memorizing a wrong number is worse than forgetting it, and you will only discover the mistake when you truly need it. And if the number belongs to someone else, do not share it with people without their permission; people's numbers are private, not for publishing.",
+    "image": "memorize-new-phone-number.jpg",
+    "conclusionAr": "حفظ رقم تليفون جديد مش موهبة ناس وناس لأ، دي مهارة بسيطة بتتبني بخطوات صغيرة: اكتب، وقول بصوت عالي، وقسّم، واربط، واختبر نفسك، وكرر على أيام. عشر دقايق تركيز في أول يوم ومراجعات خفيفة بعدها كفيلة تخلي الرقم ثابت في دماغك سنين. اختار أهم رقم عندك النهارده وابدأ بيه، وهتحس براحة كبيرة أول مرة تحتاجه وتلاقيه حاضر في دماغك من غير ما تدور في الموبايل.",
+    "conclusionEn": "Memorizing a new phone number is not a talent some people have and others do not; it is a simple skill built in small steps: write it, say it out loud, split it, link it, test yourself, and repeat it over days. Ten focused minutes on the first day and light reviews afterwards are enough to fix a number in your head for years. Choose your most important number today and start with it, and you will feel great relief the first time you need it and find it ready in your mind without searching your phone."
+  },
+  {
+    "slug": "learn-to-type-fast",
+    "titleAr": "إزاي تتعلم الكتابة على الكيبورد بسرعة",
+    "titleEn": "How to Learn to Type Fast",
+    "introAr": "الكتابة بسرعة على الكيبورد مش موهبة مولود بيها ناس وناس لأ، دي مهارة بتتبني بالتمرين الصح، زيها زي سواقة العربية أو العزف على آلة. الفكرة الأساسية اسمها الكتابة باللمس: صوابعك العشرة كل واحد فيهم مسؤول عن مجموعة مفاتيح معينة، وعينيك على الشاشة مش على الكيبورد، لحد ما إيدك تحفظ أماكن الحروف لوحدها من غير ما تفكر فيها. في الأول هتحس إنك أبطأ من طريقتك القديمة بصوبعين، وده طبيعي جداً وبيحصل مع كل اللي بيتعلموا، لكن بعد أسابيع قليلة من التمرين اليومي القصير هتلاقي نفسك بتكتب أسرع وأدق وبتعب أقل.\n\nالمهارة دي بتفرق في حاجات كتير في يومك: شغل المكتب، الدراسة، كتابة الإيميلات والرسائل، البحث على الإنترنت. لما الكتابة تبقى تلقائية، مخك بيركز على اللي عاوز تقوله بدل ما يضيع وقته في تدوير على كل حرف، فأفكارك بتطلع أسرع وشغلك بيخلص في وقت أقل. وكمان وضعية الإيد الصح بتقلل وجع الرسغ والرقبة اللي بييجي من الكتابة العشوائية لفترات طويلة.\n\nفي الدليل ده هتمشي خطوة خطوة: هتجهز مكانك وكرسيك صح، وتحط صوابعك على الصف الأساسي، وتتعلم توزيع الحروف على الصوابع، وتبطل تبص على الكيبورد، وتركز على الدقة قبل السرعة. وبعدين هتعرف إزاي تتدرب كل يوم بتمارين قصيرة، وإزاي تكتب عربي وإنجليزي على نفس الكيبورد، وإزاي تقيس تقدمك من غير ما تحبط نفسك. محتاج بس ربع ساعة يومياً وصبر أول أسبوعين.",
+    "introEn": "Typing fast is not a talent some people are born with. It is a skill built with the right practice, like driving a car. The core idea is touch typing: each of your ten fingers owns a certain group of keys, your eyes stay on the screen, and eventually your hands find every letter without you thinking about it. At first you will feel slower than your old two-finger method, which is normal, but after a few weeks of short daily practice you will type faster, more accurately, and with less effort.\n\nThe skill pays off everywhere: office work, studying, emails, searching the web. When typing becomes automatic, your mind focuses on what you want to say instead of hunting for each letter, so ideas come out faster and work finishes sooner. Correct hand position also reduces wrist and neck pain from long typing sessions.\n\nThis guide takes you step by step: setting up your desk, placing your fingers on the home row, learning each finger's zone, not looking at the keyboard, and putting accuracy before speed. You will also learn daily drills, typing Arabic and English on the same keyboard, and measuring progress. Just fifteen minutes a day and patience for two weeks.",
+    "needsAr": [
+      "كمبيوتر أو لابتوب بكيبورد مريح وحروفه واضحة",
+      "كرسي ومكتب بارتفاع مناسب لجسمك",
+      "ربع ساعة فاضية كل يوم للتمرين",
+      "موقع أو برنامج مجاني لتمارين الكتابة واختبارات السرعة",
+      "نصوص حقيقية تتدرب عليها: مقالات، رسائل، أو فقرات من كتاب",
+      "صبر في أول أسبوعين لحد ما إيدك تتعود"
+    ],
+    "needsEn": [
+      "A computer or laptop with a comfortable keyboard and clear letters",
+      "A chair and desk at a height that suits your body",
+      "About fifteen free minutes every day for practice",
+      "A free website or app for typing drills and speed tests",
+      "Real texts to practice on: articles, messages, or book paragraphs",
+      "Patience during the first two weeks while your hands adjust"
+    ],
+    "stepsAr": [
+      {
+        "text": "حط الكيبورد قدامك على طول في نص جسمك، مش مايل على جنب، وخلي المسافة بينك وبينه مريحة بحيث دراعاتك مرتاحة مش ممدودة لقدام. لو بتستخدم لابتوب، الكيبورد بتاعه كفاية للتعلم، لكن لو الحروف ممسوحة أو المفاتيح تقيلة، كيبورد خارجي بسيط هيفرق معاك جداً. خلي الشاشة قدامك على مستوى عينيك على قد ما تقدر عشان رقبتك متوجعكش.",
+        "title": "جهز مكانك والكيبورد"
+      },
+      {
+        "text": "اقعد وضهرك مسنود على الكرسي ورجليك على الأرض، وكوعك مثني بزاوية قريبة من تسعين درجة ودراعك موازي للأرض تقريباً. رسغك لازم يبقى مستقيم ومش متني لفوق أو لتحت، ومتسندش رسغك على حرف المكتب وانت بتكتب، خلي إيدك طايرة بخفة فوق المفاتيح. الوضعية الصح مش رفاهية، دي اللي هتحميك من وجع الرسغ والكتف لما جلسات الكتابة تطول.",
+        "title": "اقعد بوضعية صح"
+      },
+      {
+        "text": "الصف اللي في النص، اللي فيه الحروف اللي بنبدأ منها دايماً، اسمه الصف الأساسي. في الإنجليزي إيدك الشمال على A وS وD وF، وإيدك اليمين على J وK وL ونقطة الفاصلة المنقوطة، وإبهامك على المسافة. في العربي نفس الأماكن بالظبط بس الحروف مختلفة: شمالك على ش وس وي وب، ويمينك على ت ون وم وك. لاحظ النتوء الصغير اللي على حرف F وحرف J، وفي العربي على ب وت، دول علامات باللمس عشان تعرف مكانك من غير ما تبص.",
+        "title": "حط صوابعك على الصف الأساسي"
+      },
+      {
+        "text": "الفكرة كلها إن كل صوبع بيتحرك لفوق ولتحت في عمود معين ويرجع لمكانه في الصف الأساسي، بدل ما إيدك كلها تتنقل وتدور. السبابتين بيغطوا عمودين في النص، وكل صوبع تاني مسؤول عن عموده، والخنصر مسؤول عن الحروف اللي على الطرف وزراير زي الشيفت. في الأول هتحس إن صوابعك الضعيفة، خصوصاً الخنصر والبنصر، بتتلخبط، وده طبيعي، ومع التكرار هتقوى وتبقى دقيقة زي السبابة بالظبط.",
+        "title": "كل صوبع له منطقة مسؤول عنها"
+      },
+      {
+        "text": "دي أصعب خطوة نفسياً وأهم خطوة عملياً: عينيك على الشاشة طول الوقت، حتى لو غلطت كتير في الأول. كل مرة تبص لتحت، مخك بيوقف حفظ أماكن الحروف وبيعتمد على عينيك، فالتعلم بيبطأ جداً. لو تاهت إيدك، حسس على النتوءين اللي على F وJ أو ب وت ورجع صوابعك للصف الأساسي من غير ما تبص. ممكن كمان تغطي إيدك بفوطة خفيفة في التمرين عشان تجبر نفسك متبصش.",
+        "title": "بطل تبص على الكيبورد"
+      },
+      {
+        "text": "اكتب ببطء وبإيقاع ثابت، وركز إن كل حرف يطلع صح من أول مرة، لأن السرعة بتيجي لوحدها لما الحركة تبقى صحيحة ومتكررة. اللي بيجري ورا السرعة من أول يوم بيبني عادات غلط وبيضيع وقت أطول في تصليح الأخطاء بالباك سبيس. خلي هدفك في أول أسابيع إن أخطاءك تقل، مش إن الرقم يكبر، وهتلاحظ إن سرعتك بتزيد من نفسها أسبوع ورا أسبوع من غير ما تضغط على نفسك.",
+        "title": "الدقة قبل السرعة دايماً"
+      },
+      {
+        "text": "ربع ساعة أو عشرين دقيقة كل يوم أحسن بكتير من ساعتين مرة واحدة في الأسبوع، لأن الذاكرة العضلية بتتبني بالتكرار اليومي. ابدأ بتمارين الصف الأساسي بس، وبعدين ضيف الصف اللي فوق واللي تحت، وبعدين كلمات كاملة، ومواقع تعليم الكتابة المجانية مرتبة الدروس دي بالترتيب ده بالظبط. خلي التمرين في معاد ثابت، بعد الفطار مثلاً أو قبل الشغل، عشان يبقى عادة مش قرار بتاخده كل يوم من جديد.",
+        "title": "اتدرب كل يوم بتمارين قصيرة"
+      },
+      {
+        "text": "بعد ما تتعود على الحروف، انتقل لكتابة جمل ونصوص حقيقية: انسخ فقرة من مقال بتحبه بالطريقة الجديدة. ركز على الكلمات الأكثر تكراراً في اللغة لأنها هتغطي جزء كبير من أي نص بتكتبه، واتدرب على علامات الترقيم والأرقام في مرحلة بعد الحروف. الكتابة الحقيقية بتعلمك تسلسل الحروف جوه الكلمات، وده اللي بيخلي إيدك تسبق تفكيرك بعد فترة.",
+        "title": "اكتب نصوص حقيقية وكلمات شائعة"
+      },
+      {
+        "text": "الحلو إن أماكن الصوابع واحدة في اللغتين، اللي بيتغير هو الحرف اللي بيطلع من كل مفتاح، فالمهارة اللي بنيتها في لغة بتساعدك في التانية. بدّل لغة الكتابة من الإعدادات أو باختصار لوحة المفاتيح في نظامك، واتدرب على كل لغة لوحدها في جلسات منفصلة عشان متتلخبطش في الأول. لو حروف الكيبورد مش مطبوعة بالعربي، ممكن تلزق حروف عربية على المفاتيح في البداية، وبعد ما تحفظ الأماكن شيلها واعتمد على اللمس بس.",
+        "title": "اتعلم العربي والإنجليزي على نفس الكيبورد"
+      },
+      {
+        "text": "مرة كل أسبوع، اعمل اختبار سرعة قصير وسجل نتيجتك وعدد أخطاءك، عشان تشوف التقدم بعينيك وتتشجع تكمل. متقرنش نفسك بحد بيكتب من سنين، قارن نفسك بنفسك من أسبوعين، وافتكر إن الرقم بيطلع وينزل حسب تعبك وتركيزك في اليوم ده. لما الدقة تستقر، ابدأ اضغط على السرعة حبة حبة في التمارين، وخد فاصل قصير كل نص ساعة تحرك فيه صوابعك ورسغك وتريح عينيك من الشاشة.",
+        "title": "قيس تقدمك وزود السرعة بالتدريج"
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Set up your space and keyboard",
+        "text": "Place the keyboard directly in front of you, centered with your body, at a distance where your arms stay relaxed instead of stretched forward. A laptop keyboard is enough for learning, but if its letters are worn or keys stiff, a simple external keyboard helps a lot. Keep the screen at about eye level so your neck does not ache."
+      },
+      {
+        "title": "Sit with correct posture",
+        "text": "Sit with your back supported, feet flat on the floor, elbows bent at roughly ninety degrees and forearms nearly parallel to the floor. Keep your wrists straight and do not rest them on the desk edge while typing; let your hands float lightly over the keys. Good posture protects you from wrist and shoulder pain in long sessions."
+      },
+      {
+        "title": "Put your fingers on the home row",
+        "text": "In English your left hand rests on A, S, D, F and your right on J, K, L and the semicolon, thumbs on the space bar. In Arabic the positions are identical, only the letters differ: left hand on Sheen, Seen, Yeh, Beh; right hand on Teh, Noon, Meem, Kaf. The small bumps on F and J (Beh and Teh) let you find your place by touch."
+      },
+      {
+        "title": "Each finger owns its own zone",
+        "text": "Each finger moves up and down in its own column and returns to the home row, instead of the whole hand wandering around hunting for keys. Index fingers cover two middle columns, other fingers own one column each, and the pinky handles edge letters and Shift. Weaker fingers feel clumsy at first, which is normal; repetition makes them strong and accurate."
+      },
+      {
+        "title": "Stop looking at the keyboard",
+        "text": "Keep your eyes on the screen the whole time, even if you make many mistakes at first. Every glance down lets your eyes do the work instead of your brain memorizing positions, which slows learning badly. If your hands get lost, feel for the bumps on F and J (Beh and Teh) and reset without looking. Covering your hands with a light towel during practice helps."
+      },
+      {
+        "title": "Accuracy always comes before speed",
+        "text": "Type slowly with a steady rhythm and hit every letter correctly the first time; speed arrives on its own once the movement is correct and repeated. Chasing speed from day one builds bad habits and wastes time on backspace corrections. Aim for fewer mistakes in the first weeks, not a bigger number, and speed will rise by itself."
+      },
+      {
+        "title": "Practice daily with short drills",
+        "text": "Fifteen or twenty minutes daily beats two hours once a week, because muscle memory builds through daily repetition. Start with home-row drills, then add the top and bottom rows, then whole words; free typing sites arrange lessons in this order. Practice at a fixed time so it becomes a habit, not a fresh decision every day."
+      },
+      {
+        "title": "Type real texts and common words",
+        "text": "Once letters feel familiar, copy paragraphs from articles you like with the new method. Focus on the most common words, which make up much of any text, and add punctuation and numbers after the letters. Real writing teaches letter sequences inside words, letting your hands run ahead of your thoughts."
+      },
+      {
+        "title": "Learn Arabic and English on the same keyboard",
+        "text": "Finger positions are identical in both languages; only the letter each key produces changes, so skill in one language helps the other. Switch language from your system settings or its shortcut, and practice each language in separate sessions at first. If your keyboard lacks printed Arabic letters, stick labels on the keys early on, then remove them and rely on touch."
+      },
+      {
+        "title": "Measure progress and raise speed gradually",
+        "text": "Once a week, take a short speed test and note your result and errors, so progress stays visible and motivating. Compare yourself with yourself two weeks ago, not with someone typing for years, and expect the number to vary with tiredness. When accuracy is stable, push speed a little in drills, and break every half hour to move your fingers and rest your eyes."
+      }
+    ],
+    "stepImages": [
+      "steps/learn-to-type-fast-step1.jpg",
+      "steps/learn-to-type-fast-step2.jpg",
+      "steps/learn-to-type-fast-step3.jpg",
+      "steps/learn-to-type-fast-step4.jpg",
+      "steps/learn-to-type-fast-step5.jpg",
+      "steps/learn-to-type-fast-step6.jpg",
+      "steps/learn-to-type-fast-step7.jpg",
+      "steps/learn-to-type-fast-step8.jpg",
+      "steps/learn-to-type-fast-step9.jpg",
+      "steps/learn-to-type-fast-step10.jpg"
+    ],
+    "mistakesAr": [
+      "البص على الكيبورد كل شوية: دي الغلطة اللي بتوقف التعلم خالص، لأن عينك بتغني مخك عن حفظ الأماكن. اتحمل أخطاء الأول وخلي عينك على الشاشة.",
+      "الجري ورا السرعة من أول يوم: السرعة قبل الدقة بتبني عادات غلط وبتخليك تصلح أكتر ما بتكتب. ابدأ بطيء وصح، والسرعة هتيجي لوحدها.",
+      "استخدام صوابع معينة بس وترك الباقي: لو سبابتك بتعمل كل الشغل، سرعتك ليها سقف قريب. وزع الشغل على العشرة صوابع حتى لو الخنصر بطيء في الأول.",
+      "التمرين مرة طويلة وخلاص: ساعتين في يوم واحد وبعدين انقطاع أسبوع بينسي إيدك اللي اتعلمته. ربع ساعة كل يوم بتكسب أي جلسة طويلة متقطعة.",
+      "سند الرسغ على المكتب وانت بتكتب: ده بيقيد حركة صوابعك وبيضغط على رسغك مع الوقت. خلي إيدك خفيفة فوق المفاتيح ورسغك مستقيم."
+    ],
+    "mistakesEn": [
+      "Looking down at the keyboard: your eyes do the work instead of your brain memorizing positions, and learning stalls. Tolerate early errors and keep your eyes on the screen.",
+      "Chasing speed from day one: it builds bad habits and makes you correct more than you type. Start slow and correct; speed comes by itself.",
+      "Using only a few fingers: if index fingers do everything, your speed hits a low ceiling. Spread work across all ten fingers, even if the pinky is slow at first.",
+      "One long session, then stopping: two hours once, then a week off, makes hands forget. Fifteen minutes daily beats long, irregular sessions.",
+      "Resting wrists on the desk while typing: it restricts finger movement and strains the wrists. Keep hands light over the keys, wrists straight."
+    ],
+    "faqAr": [
+      {
+        "a": "مع ربع ساعة تمرين يومياً، معظم الناس بيحسوا بفرق واضح بعد أسبوعين لتلاتة وبثقة بعد شهر أو شهرين. السرعة العالية فعلاً بتاخد شهور من الاستخدام اليومي، لكن الهدف الأول، إنك تكتب صح ومن غير بص، أقرب مما تتخيل.",
+        "q": "هتعلم في قد إيه؟"
+      },
+      {
+        "a": "لو سرعتك الحالية مكفياك ومش بتتعب، مش لازم. لكن الكتابة باللمس سقفها أعلى بكتير وتعبها أقل على المدى الطويل، خصوصاً لو شغلك أو دراستك فيها كتابة كتير. توقع إنك تبقى أبطأ في أول أسبوعين من التغيير، وبعدين تتجاوز سرعتك القديمة وتكمل طالعة.",
+        "q": "أنا بكتب بسرعة بصوبعين، هل لازم أغير طريقتي؟"
+      },
+      {
+        "a": "ابدأ باللغة اللي بتكتب بيها أكتر في يومك، لأنك هتستخدمها وتتمرن عليها من غير ما تحس. بعد ما صوابعك تثبت على أماكنها في لغة، نقل المهارة للغة التانية بيبقى أسهل بكتير لأن أماكن الصوابع واحدة واللي بيتغير الحروف بس.",
+        "q": "أبدأ بالعربي ولا الإنجليزي؟"
+      },
+      {
+        "a": "لأ خالص، أي كيبورد سليم ومريح كفاية للتعلم والوصول لسرعات عالية. المهم المفاتيح تكون خفيفة وحروفها واضحة وحجمها مناسب لإيدك. الكيبوردات الغالية رفاهية وإحساس مختلف، مش شرط للسرعة.",
+        "q": "لازم كيبورد ميكانيكي غالي عشان أكتب بسرعة؟"
+      },
+      {
+        "a": "وجع بسيط في أول أيام طبيعي لأن عضلات جديدة بتشتغل، لكن الوجع الحاد أو التنميل علامة إن وضعيتك غلط أو بتضغط على المفاتيح جامد. خفف ضغطك، راجع قعدتك وارتفاع الكرسي، وخد فواصل، ولو الوجع استمر أو زاد روح لدكتور.",
+        "q": "أعمل إيه لو صوابعي بتوجعني وأنا بتمرن؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How long will it take me to learn?",
+        "a": "With fifteen minutes daily, most people feel a clear difference in two to three weeks and type without looking confidently within a month or two. Really high speed takes months, but typing correctly without looking is closer than you think."
+      },
+      {
+        "q": "I already type fast with two fingers. Must I change?",
+        "a": "If your speed is enough and does not tire you, no. But touch typing has a far higher ceiling and is less tiring long term. Expect two slower weeks, then you pass your old speed and keep climbing."
+      },
+      {
+        "q": "Should I start with Arabic or English?",
+        "a": "Start with the language you type most daily, since you will practice it without noticing. Once fingers settle in one language, transferring to the other is easy: positions are identical, only letters change."
+      },
+      {
+        "q": "Do I need an expensive mechanical keyboard?",
+        "a": "Not at all. Any sound, comfortable keyboard works for learning and high speeds. Light keys, clear letters, and a size fitting your hands matter; expensive keyboards are a luxury, not a requirement."
+      },
+      {
+        "q": "What if my fingers hurt while practicing?",
+        "a": "Mild soreness early on is normal, but sharp pain or numbness means bad posture or pressing too hard. Lighten your touch, check your chair, take breaks, and see a doctor if pain continues or worsens."
+      }
+    ],
+    "tipsAr": "خلي التمرين ممتع: ألعاب كتابة قصيرة، أو كلمات أغنية بتحبها، أو حوار من فيلم، لأن المتعة بتخليك تكمل من غير ما تحس. قص ضوافرك لو طويلة عشان متخبطش في المفاتيح اللي جنبها، وخلي إضاءة الأوضة كويسة لعينيك. لو غلطت في حرف، كمل الجملة وبعدين صلح، بدل ما تقف عند كل غلطة وتقطع إيقاعك. سجل سرعتك أسبوعياً، لأن رؤية الرقم بيكبر أقوى دافع للاستمرار. واستخدم الطريقة الجديدة في شغلك الحقيقي من بدري حتى لو أبطأ، لأن الاستخدام الحقيقي هو التمرين الأهم.",
+    "tipsEn": "Keep practice fun: short typing games, song lyrics, or film dialogue keep you going without noticing. Trim long nails so they do not hit neighboring keys, and keep room lighting good for your eyes. If you mistype, finish the sentence before fixing it, to protect your rhythm. Record your speed weekly; watching the number grow is strong motivation. Use the new method in real work early, even if slower, because real use is the best practice.",
+    "warningAr": "الكتابة لفترات طويلة بوضعية غلط ممكن تسبب وجع في الرسغ والرقبة والكتف، ومع الإهمال ممكن توصل لالتهاب في الأوتار. خد فاصل قصير كل نص ساعة تقوم فيه وتحرك صوابعك ورسغك وكتفك، ومتضغطش على المفاتيح بقوة، لمسة خفيفة كفاية. لو حسيت بتنميل أو وجع حاد أو ضعف في إيدك بيستمر بعد الراحة، وقف التمرين وروح لدكتور بدل ما تكمل على الوجع، لأن المشاكل دي علاجها سهل في أولها وصعب لو اتسابت.",
+    "warningEn": "Typing long hours with bad posture can cause wrist, neck, and shoulder pain, and ignored strain can inflame tendons. Break every half hour to move your fingers, wrists, and shoulders, and press keys lightly. If numbness, sharp pain, or hand weakness persists after resting, stop and see a doctor; these problems are easy to treat early and hard if left.",
+    "image": "learn-to-type-fast.jpg",
+    "conclusionAr": "الكتابة السريعة مهارة بتتبني بهدوء: وضعية صح، صوابع على الصف الأساسي، عين على الشاشة، دقة قبل سرعة، وربع ساعة تمرين كل يوم. أول أسبوعين هم الأصعب لأنك بتحارب عادة قديمة، لكن بعد ما إيدك تحفظ الأماكن هتلاقي الكلمات بتطلع لوحدها. ابدأ النهاردة بجلسة قصيرة، وخلي هدفك الاستمرار مش الكمال، وبعد شهر هتستغرب إزاي كنت بتكتب بصوبعين.",
+    "conclusionEn": "Fast typing is built calmly: correct posture, fingers on the home row, eyes on the screen, accuracy before speed, and fifteen minutes daily. The first two weeks are hardest because you are fighting an old habit, but once your hands memorize positions, words come out on their own. Start today with one short session, aim for consistency over perfection, and in a month you will wonder how you ever typed with two fingers."
+  },
+  {
+    "slug": "create-new-email-account",
+    "titleAr": "إزاي تعمل إيميل جديد",
+    "titleEn": "How to Create a New Email Account",
+    "introAr": "الإيميل هو عنوانك الرسمي على الإنترنت، وهو المفتاح اللي بيفتح لك أبواب كتير: التسجيل في المواقع والتطبيقات، التقديم على شغل أو دراسة، استلام الفواتير والإيصالات، واسترجاع حساباتك لو نسيت كلمة السر. من غير إيميل هتلاقي نفسك واقف برّه خدمات كتير بتعتبره أول خطوة للتسجيل، وحتى لو عندك إيميل قديم، إيميل جديد منظم ممكن يفصلك شغلك عن حياتك الشخصية ويخليك مرتب أكتر.\n\nعمل إيميل جديد مش صعب وبياخد دقايق، بس الفرق الحقيقي بين إيميل يعيش معاك سنين وإيميل تضيع منه بعد شهر هو طريقة الإنشاء من الأول: اسم مستخدم محترم وسهل، كلمة سر قوية ما تتخمنش، ووسيلة استرجاع مضبوطة، وتفعيل التحقق بخطوتين. الحاجات دي لو اتعملت صح من أول مرة، هتحميك من السرقة ومن نسيان الحساب ومن الرسايل المزعجة.\n\nفي الدليل ده هتمشي خطوة خطوة: تختار مقدم الخدمة المناسب، تختار اسم مستخدم يليق بيك، تعمل كلمة سر قوية وتحفظها بأمان، تضيف رقم تليفون وإيميل بديل للاسترجاع، تفعّل التحقق بخطوتين، وتبعت أول رسالة تجريبية عشان تتأكد إن كل حاجة شغالة. وفي الآخر هتعرف أخطاء شائعة تتجنبها ونصايح تحافظ بيها على حسابك طول العمر.",
+    "introEn": "An email address is your official address on the internet, and the key to many doors: signing up for websites and apps, applying for jobs or courses, receiving bills and receipts, and recovering accounts when you forget a password. Without one, many services simply will not let you register, and even with an old address, a new organized one can separate work from personal life.\n\nCreating an account takes only minutes, but the difference between an address that serves you for years and one you lose in a month is the setup: a clear, respectable username, a strong password, recovery options in place, and two-step verification on. Done right the first time, these protect you from theft and from being locked out.\n\nThis guide walks you through it: choosing a provider, picking a username, creating and safely storing a strong password, adding a recovery phone and backup email, turning on two-step verification, and sending a first test message. You will also find common mistakes to avoid and tips to keep the account safe.",
+    "needsAr": [
+      "تليفون أو كمبيوتر متصل بالإنترنت",
+      "رقم تليفون شغال تقدر تستقبل عليه رسايل نصية",
+      "إيميل بديل قديم لو موجود، عشان تستخدمه في الاسترجاع",
+      "اسم مستخدم مقترح في بالك وبدائل له لو كان محجوز",
+      "مكان آمن تحفظ فيه كلمة السر، زي دفتر خاص أو تطبيق إدارة كلمات سر"
+    ],
+    "needsEn": [
+      "A phone or computer with internet",
+      "A working phone number that receives text messages",
+      "An older backup email, if you have one, for recovery",
+      "A username idea, plus alternatives if it is taken",
+      "A safe place for your password, such as a private notebook or password manager"
+    ],
+    "stepsAr": [
+      {
+        "text": "ابدأ باختيار الشركة اللي هتعمل عندها الإيميل، زي Gmail من جوجل أو Outlook من مايكروسوفت أو Yahoo. فكر في اللي يناسبك: مساحة التخزين، سهولة الاستخدام على التليفون، وهل هتستخدم خدمات الشركة التانية زي التخزين السحابي والتقويم ولا لأ. الأهم تختار خدمة معروفة ومستقرة عشان إيميلك يعيش معاك سنين من غير ما يقفل أو يتغير. لو الإيميل للشغل الرسمي، الاسم المعروف بيدي انطباع أجدّى عند الناس.",
+        "title": "اختار مقدم الخدمة المناسب"
+      },
+      {
+        "text": "ادخل على الموقع الرسمي لمقدم الخدمة من المتصفح، أو نزّل التطبيق الرسمي بتاعه على تليفونك، ودور على زر إنشاء حساب أو التسجيل. اتأكد إنك على الموقع الرسمي نفسه مش صفحة شبيهة، لأن الصفحات المزيفة بتسرق البيانات اللي بتكتبها. لو عندك حساب قديم على نفس الخدمة، اختار إضافة حساب جديد بدل تسجيل الدخول. خليك في مكان هادي واتصال إنترنت ثابت عشان التسجيل ما يقطعش في النص.",
+        "title": "افتح صفحة إنشاء الحساب"
+      },
+      {
+        "text": "اسم المستخدم هو الجزء اللي قبل علامة @، وهو اللي الناس هتشوفه وتكتبه عشان تبعت لك. خليه بسيط وواضح، ويفضل يكون اسمك الحقيقي أو صورة قريبة منه، خصوصا لو هتستخدمه في شغل أو تقديمات رسمية. تجنب الأسماء المضحكة والأرقام العشوائية الطويلة والحروف اللي بتتلخبط. لو الاسم اللي عاوزه محجوز، جرب تضيف نقطة بين الاسم الأول والأخير أو حرف من اسمك الأوسط بدل ما تزود أرقام كتير.",
+        "title": "اختار اسم مستخدم يليق بيك"
+      },
+      {
+        "text": "كلمة السر هي قفل حسابك، فخليها طويلة وصعبة التخمين: جملة سرية من كلمات ما لهاش علاقة ببعض، مع أرقام ورموز، أحسن من كلمة واحدة قصيرة. ما تستخدمش اسمك ولا تاريخ ميلادك ولا رقم تليفونك، وما تكررش كلمة سر بتستخدمها في حساب تاني. اكتبها في مكان آمن بعيد عن التليفون أو احفظها في تطبيق إدارة كلمات سر. وافتكر: كلمة السر دي سرك لوحدك، ما تديهاش لأي حد مهما قال إنه من الدعم الفني.",
+        "title": "اعمل كلمة سر قوية"
+      },
+      {
+        "text": "هيطلب منك الاسم وتاريخ الميلاد وأحيانا الجنس، فاكتب بيانات حقيقية خصوصا تاريخ الميلاد، لأنه بيستخدم في إثبات هويتك لو حصلت مشكلة في الحساب بعدين. الاسم اللي بتكتبه هو اللي هيظهر للناس لما تبعت لهم رسايل، فخليه بالصيغة اللي تحب الناس تشوفك بيها. راجع كل خانة قبل ما تدوس التالي، لأن غلطة في حرف واحد ممكن تلخبطك بعدين. لو ظهرت شروط الاستخدام، اقراها بسرعة ووافق عليها عشان تكمل.",
+        "title": "املى بياناتك الأساسية صح"
+      },
+      {
+        "text": "دي أهم خطوة ناس كتير بتعديها وبعدين تندم: ضيف رقم تليفونك الحالي وإيميل بديل تملكه فعلا كوسائل استرجاع. لو نسيت كلمة السر أو حد حاول يدخل حسابك، الخدمة هتبعت لك كود أو تنبيه على الوسائل دي عشان ترجع حسابك. اتأكد إن الرقم شغال معاك وإن الإيميل البديل تقدر تدخله فعلا مش حساب منسي. ولو غيرت رقمك في يوم من الأيام، حدّث بيانات الاسترجاع على طول قبل ما الرقم القديم يروح لحد تاني.",
+        "title": "ضيف رقم تليفون وإيميل للاسترجاع"
+      },
+      {
+        "text": "بعد ما تدخل رقمك، هيوصلك كود تحقق في رسالة نصية أو مكالمة، اكتبه في الخانة المخصصة عشان تثبت إن الرقم بتاعك. الكود ده صالح لفترة قصيرة، فاكتبه بسرعة وما تطلبش أكواد كتير ورا بعض عشان الحساب ما يتعطلش مؤقتا. أهم قاعدة: ما تشاركش كود التحقق مع أي حد أبدا، لا صديق ولا حد بيقول إنه موظف في الشركة، لأن اللي معاه الكود يقدر يدخل حسابك. الشركات المحترمة عمرها ما هتطلب منك الكود في مكالمة أو رسالة.",
+        "title": "أكّد حسابك بكود التحقق"
+      },
+      {
+        "text": "أول ما الحساب يفتح، ادخل إعدادات الأمان وفعّل التحقق بخطوتين، وهو بيخلي تسجيل الدخول محتاج حاجتين: كلمة السر وكود بيوصلك على تليفونك أو من تطبيق مصادقة. كده حتى لو كلمة سرك اتسربت، الحرامي مش هيقدر يدخل من غير تليفونك. احفظ أكواد الاحتياط اللي الخدمة بتديهالك في مكان آمن، لأنها منقذك لو تليفونك ضاع أو اتغير. الخطوة دي بتاخد دقيقتين وبتفرق جدا في حماية حسابك على المدى الطويل.",
+        "title": "فعّل التحقق بخطوتين"
+      },
+      {
+        "text": "قبل ما تعتمد على الإيميل في حاجة مهمة، ابعت رسالة تجريبية لإيميلك البديل أو لصديق، واطلب منه يرد عليك، عشان تتأكد إن الإرسال والاستقبال شغالين. بص على شكل اسمك وهو ظاهر في الرسالة، ولو مش عاجبك عدّله من الإعدادات. جرب كمان تبعت مرفق صغير زي صورة عشان تتأكد إن المرفقات شغالة. ولو الرسالة وصلت في البريد المزعج عند الطرف التاني، علم عليها إنها ليست مزعجة عشان رسايلك الجاية توصل في مكانها الصح.",
+        "title": "ابعت أول رسالة تجريبية"
+      },
+      {
+        "text": "خد جولة سريعة في الإعدادات: حط صورة شخصية مناسبة لو حابب، واعمل توقيع بسيط باسمك ورقمك لو الإيميل للشغل، ونظم مجلدات أو تصنيفات للرسايل المهمة. ادخل حسابك كل فترة حتى لو مش بتستخدمه كتير، لأن الحسابات المهملة ممكن تتقفل بعد غياب طويل. راجع أجهزة تسجيل الدخول من إعدادات الأمان واخرج من أي جهاز ما تعرفوش. وحافظ على عادة بسيطة: أي رسالة تطلب بياناتك أو كلمة سرك، اعتبرها مشبوهة لحد ما تثبت العكس.",
+        "title": "ظبط حسابك وحافظ عليه"
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose the right provider",
+        "text": "Start by choosing the company that will host your email, such as Gmail, Outlook, or Yahoo. Consider storage space, ease of use on your phone, and whether you will use its other services, like cloud storage and calendar. Above all, pick a well-known, stable provider so your address lasts for years. For formal work, a familiar name also looks more serious."
+      },
+      {
+        "title": "Open the sign-up page",
+        "text": "Go to the provider's official website, or install its official app, and tap create account or sign up. Make sure it is the real site, not a look-alike, because fake pages steal whatever you type. If you already have an account there, choose add a new account instead of signing in. Use a stable connection so registration does not cut out halfway."
+      },
+      {
+        "title": "Pick a username that suits you",
+        "text": "The username is the part before the @ sign, what people see and type to reach you. Keep it simple and clear, ideally your real name or a close form of it, especially for work or formal applications. Avoid joke names and long random numbers. If your choice is taken, try a dot between first and last name, or your middle initial, instead of piling on numbers."
+      },
+      {
+        "title": "Create a strong password",
+        "text": "Your password is the lock on your account, so make it long and hard to guess: a phrase of unrelated words with numbers and symbols beats one short word. Never use your name, birth date, or phone number, and do not reuse a password from another account. Store it safely, away from your phone or in a password manager. Never give it to anyone, even someone claiming to be technical support."
+      },
+      {
+        "title": "Fill in your basic details correctly",
+        "text": "Enter your name and date of birth truthfully; your birth date helps prove your identity if the account ever has a problem. The name you enter is what recipients see, so write it as you want to appear. Check every field before pressing next, since one wrong letter can cause confusion later. Read the terms quickly and accept them to continue."
+      },
+      {
+        "title": "Add a recovery phone and email",
+        "text": "This is the step many people skip and later regret. Add your current phone number and a backup email you truly own. If you forget your password or someone tries to break in, codes and alerts go to these options so you can recover the account. Make sure both actually work, and update them at once if your number ever changes."
+      },
+      {
+        "title": "Confirm with the verification code",
+        "text": "A code will arrive by text or call; type it in the box to prove the number is yours. It expires quickly, so enter it promptly and do not request many codes in a row. Never share this code with anyone, friend or supposed company employee, because whoever holds it can enter your account. Real companies never ask for it."
+      },
+      {
+        "title": "Turn on two-step verification",
+        "text": "In the security settings, turn on two-step verification, so signing in needs your password plus a code from your phone or an authenticator app. Even if your password leaks, a thief cannot get in without your phone. Save the backup codes somewhere safe; they rescue you if your phone is lost. Two minutes here greatly improve long-term safety."
+      },
+      {
+        "title": "Send your first test message",
+        "text": "Before relying on the address, send a test message to your backup email or a friend and ask for a reply, confirming sending and receiving both work. Check how your name appears and adjust it in settings if needed. Attach a small photo to test attachments too. If it lands in spam, mark it not spam so future mail arrives correctly."
+      },
+      {
+        "title": "Set up your account and keep it safe",
+        "text": "Tour the settings: add a suitable photo, a simple work signature with your name and number, and folders or labels for important mail. Sign in regularly, because long-abandoned accounts can be closed. Review signed-in devices in security settings and sign out anything you do not recognize. Treat any message asking for your password as suspicious until proven otherwise."
+      }
+    ],
+    "stepImages": [
+      "steps/create-new-email-account-step1.jpg",
+      "steps/create-new-email-account-step2.jpg",
+      "steps/create-new-email-account-step3.jpg",
+      "steps/create-new-email-account-step4.jpg",
+      "steps/create-new-email-account-step5.jpg",
+      "steps/create-new-email-account-step6.jpg",
+      "steps/create-new-email-account-step7.jpg",
+      "steps/create-new-email-account-step8.jpg",
+      "steps/create-new-email-account-step9.jpg",
+      "steps/create-new-email-account-step10.jpg"
+    ],
+    "mistakesAr": [
+      "اختيار اسم مستخدم مضحك أو مليان أرقام، فيبقى شكله غير جدي وصعب يتحفظ أو يتكتب صح لما تديه لحد.",
+      "استخدام كلمة سر سهلة أو مكررة من حساب تاني، فلو اتسربت من مكان واحد، كل حساباتك تبقى في خطر.",
+      "تعدية خطوة رقم الاسترجاع والإيميل البديل، وبعدين نسيان كلمة السر واكتشاف إن مفيش طريقة ترجع بيها الحساب.",
+      "مشاركة كود التحقق مع حد بيتصل ويدعي إنه من الشركة، وهي دي أسرع طريقة لسرقة الحساب كله.",
+      "عمل الإيميل ونسيانه شهور طويلة من غير دخول، فالخدمة تعتبره مهمل وممكن تقفله وتضيع رسايلك المهمة."
+    ],
+    "mistakesEn": [
+      "A joke username full of numbers, which looks unprofessional and is hard to remember or type correctly.",
+      "An easy or reused password, so one leak puts all your accounts at risk.",
+      "Skipping recovery phone and backup email, then forgetting the password with no way back in.",
+      "Sharing your verification code with a caller claiming to be from the company, the fastest way to lose the account.",
+      "Not signing in for many months, so the service treats the account as abandoned and may close it."
+    ],
+    "faqAr": [
+      {
+        "a": "أيوه، الخدمات المعروفة بتديك حساب مجاني بمساحة تخزين محددة، وده كفاية لمعظم الناس. النسخ المدفوعة بتزود المساحة وبتضيف مزايا إضافية، ومش هتحتاجها غير لو رسايلك ومرفقاتك كبرت جدا مع الوقت.",
+        "q": "هل عمل إيميل جديد مجاني فعلا؟"
+      },
+      {
+        "a": "أيوه، تقدر تعمل أكتر من حساب، وده مفيد فعلا: واحد للشغل والتقديمات الرسمية، وواحد للتسجيل في المواقع والعروض عشان الرسايل المزعجة ما تغرقش إيميلك الأساسي. بس افتكر بيانات كل حساب وحافظ على وسائل استرجاعه محدثة.",
+        "q": "أقدر أعمل أكتر من إيميل واحد؟"
+      },
+      {
+        "a": "جرب صيغ قريبة: نقطة بين الاسم الأول والأخير، أو إضافة حرف من اسمك الأوسط، أو ترتيب الاسم بالعكس. تجنب الأرقام الطويلة العشوائية لأنها بتخلي الإيميل صعب الحفظ والكتابة، ولو الاسم مهم لشغلك جرب مقدم خدمة تاني.",
+        "q": "اسم المستخدم اللي عاوزه محجوز، أعمل إيه؟"
+      },
+      {
+        "a": "دوس على نسيت كلمة السر في صفحة الدخول، وهيبعت لك كود على رقم الاسترجاع أو الإيميل البديل اللي ضفته وقت الإنشاء. عشان كده خطوة الاسترجاع مهمة من الأول، ولو ما ضفتهاش هتبقى الاسترجاعة أصعب بكتير وممكن ما تنجحش.",
+        "q": "نسيت كلمة السر، أرجع حسابي إزاي؟"
+      },
+      {
+        "a": "مش لازم قانونيا في الحسابات الشخصية، بس الاسم الحقيقي أو القريب منه أفضل بكتير لو هتستخدمه في شغل أو دراسة أو تعاملات رسمية، لأنه بيدي ثقة وسهل على الناس تعرف إن الرسالة منك. للإيميلات الجانبية للتسجيلات، اسم مستعار مقبول.",
+        "q": "هل لازم أستخدم اسمي الحقيقي في الإيميل؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Is creating a new email account really free?",
+        "a": "Yes. Well-known services offer a free account with set storage, enough for most people. Paid plans add space and extras, needed only if your mail and attachments grow very large."
+      },
+      {
+        "q": "Can I create more than one email account?",
+        "a": "Yes, and it helps: one for work and formal applications, another for sign-ups and offers so junk mail stays out of your main inbox. Keep each account's recovery options updated."
+      },
+      {
+        "q": "The username I want is taken. What should I do?",
+        "a": "Try a dot between first and last name, your middle initial, or reversed name order. Avoid long random numbers, and if the name matters for work, try another provider."
+      },
+      {
+        "q": "I forgot my password. How do I get my account back?",
+        "a": "Tap forgot password on the sign-in page; a code goes to your recovery phone or backup email. Without those set up, recovery is far harder and may fail."
+      },
+      {
+        "q": "Do I have to use my real name?",
+        "a": "Not for personal accounts, but your real name builds trust for work, study, and formal dealings, and shows clearly who sent the message. An alias is fine for side sign-up accounts."
+      }
+    ],
+    "tipsAr": "اكتب عنوان إيميلك في مكان واضح واديه للناس بنفس الصيغة كل مرة عشان ما يحصلش لخبطة في الحروف. فعّل إشعارات الرسايل المهمة بس واقفل إشعارات العروض عشان ما تتعبش من التنبيهات. استخدم مجلدات أو تصنيفات من أول يوم، واعمل قاعدة بسيطة: أي رسالة مهمة تتصنف فورا، وأي رسالة مزعجة تتعلم كبريد مزعج بدل ما تمسحها بس، عشان الفلتر يتعلم. راجع إعدادات الأمان كل كام شهر، وحدّث رقم الاسترجاع لو غيرته، وغيّر كلمة السر فورا لو شكيت إن حد عرفها. ولو هتستخدم الإيميل في الشغل، اعمل توقيع قصير باسمك ومسماك ورقمك، بيخلي رسايلك شكلها احترافي من أول مرة.",
+    "tipsEn": "Give your address in exactly the same form every time so no letters get mixed up. Enable notifications only for important mail, and use folders or labels from day one: file important messages at once, and mark junk as spam rather than just deleting it, so the filter learns. Review security settings every few months, update your recovery number if it changes, and change your password immediately if you suspect anyone knows it. For work, a short signature with your name, role, and number looks professional from the first message.",
+    "warningAr": "خلي بالك من رسايل التصيد اللي بتتنكر في شكل شركات معروفة وتطلب منك تدخل كلمة سرك أو تبعت كود التحقق بحجة إن حسابك هيتقفل. أي رسالة مستعجلة بتخوفك وبتطلب بيانات سرية هي علامة خطر، فما تدوسش على روابطها، وادخل حسابك من التطبيق الرسمي أو الموقع الرسمي بنفسك عشان تتأكد. افتكر دايما: الشركة اللي عملت عندها الإيميل عمرها ما هتطلب كلمة سرك ولا كود التحقق في رسالة أو مكالمة، وأي حد يطلبهم فهو بيحاول يسرق حسابك مهما كان كلامه مقنع.",
+    "warningEn": "Watch out for phishing messages impersonating known companies, asking for your password or verification code and threatening to close your account. Any urgent message demanding secret details is a danger sign: do not tap its links, and open your account through the official app or site yourself. Your email provider will never ask for your password or code by message or call; anyone who does is trying to steal your account.",
+    "image": "create-new-email-account.jpg",
+    "conclusionAr": "عمل إيميل جديد بياخد دقايق، بس الإيميل المعمول صح بيعيش معاك سنين وبيفتح لك أبواب الشغل والدراسة والخدمات من غير وجع دماغ. اخترت مقدم خدمة موثوق، واسم مستخدم واضح، وكلمة سر قوية، وضفت وسائل استرجاع، وفعّلت التحقق بخطوتين، وبعت أول رسالة تجريبية. حافظ على سرية كلمة سرك وأكوادك، وادخل حسابك بانتظام، وراجع أمانه كل فترة، وهتلاقي إيميلك بقى عنوان رسمي ثابت تقدر تعتمد عليه في كل خطوة جاية.",
+    "conclusionEn": "Creating an email account takes minutes, but one set up properly serves you for years, opening doors to work, study, and online services. You chose a trusted provider, a clear username, and a strong password, added recovery options, enabled two-step verification, and sent a test message. Keep your password and codes secret, sign in regularly, and review security from time to time, and this address will stay a stable official contact you can rely on."
+  },
+  {
+    "slug": "change-wifi-password",
+    "titleAr": "إزاي تغيّر باسورد الواي فاي",
+    "titleEn": "How to Change Your Wi-Fi Password",
+    "introAr": "باسورد الواي فاي هو المفتاح اللي بيحمي شبكة النت في بيتك، ولو الباسورد ده انتشر بين ناس كتير أو لسه زي ما جه من الشركة، فأي حد قريب منك ممكن يدخل على شبكتك ويستهلك سرعتك وباقتك من غير ما تحس. تغيير الباسورد من وقت للتاني خطوة بسيطة بس مهمة، خصوصاً لو اديت الباسورد لضيوف أو جيران قبل كده، أو لو حسيت إن النت بقى بطيء فجأة من غير سبب واضح.\n\nناس كتير بتخاف تلمس إعدادات الراوتر لحسن تبوّظ حاجة، لكن الحقيقة إن تغيير باسورد الواي فاي بياخد حوالي عشر دقايق بس، ومش محتاج أي خبرة تقنية. كل اللي هتعمله إنك هتدخل على صفحة إعدادات الراوتر من المتصفح، وتكتب باسورد جديد، وتحفظ، وبعدين توصل أجهزتك تاني بالباسورد الجديد.\n\nفي الدليل ده هنمشي معاك خطوة بخطوة: هتعرف تلاقي بيانات الراوتر فين، وتدخل على صفحة الإدارة إزاي، وتختار باسورد قوي ونوع حماية آمن، وتوصل موبايلاتك وأجهزتك من جديد. وكمان هتعرف تعمل إيه لو نسيت الباسورد واتقفل عليك الباب، وإمتى تستخدم زرار الريست وإمتى تبعد عنه خالص.",
+    "introEn": "Your Wi-Fi password is the key that protects your home internet. If it has been shared with many people, or is still the one that came from the provider, anyone nearby could join your network and use your speed and data without you noticing. Changing it is especially important if guests or neighbours have had it, or if your internet suddenly slowed down for no clear reason.\n\nMany people fear touching the router settings, but changing the Wi-Fi password takes about ten minutes and needs no technical experience. You open the router settings page in your browser, type a new password, save it, and reconnect your devices.\n\nThis guide walks you through it step by step: where to find the router details, how to open the admin page, how to choose a strong password and safe security type, and how to reconnect everything. You will also learn what to do if you get locked out, and when to use the reset button.",
+    "needsAr": [
+      "الراوتر نفسه، ويفضل تكون قريب منه",
+      "موبايل أو لابتوب متصل بالشبكة حالياً",
+      "كابل نت (إيثرنت) لو متاح، عشان الاتصال يفضل ثابت أثناء التغيير",
+      "الملصق اللي على ضهر الراوتر أو تحته، لأنه مكتوب عليه بيانات الدخول",
+      "ورقة وقلم أو مكان آمن تكتب فيه الباسورد الجديد",
+      "عشر دقايق فاضية من غير ما حد يكون محتاج النت في شغل مهم"
+    ],
+    "needsEn": [
+      "The router itself, with you sitting near it",
+      "A phone or laptop currently connected to the network",
+      "An ethernet cable if you have one, for a stable connection while you work",
+      "The label on the back or bottom of the router, with the login details",
+      "A pen and paper, or a safe place to write the new password",
+      "Ten quiet minutes when nobody needs the internet for something important"
+    ],
+    "stepsAr": [
+      {
+        "title": "هات الراوتر واقرا الملصق اللي عليه",
+        "text": "ابدأ بإنك توصل للراوتر نفسه وتقلبه على ضهره أو تبص تحته، هتلاقي ملصق مكتوب عليه معلومات مهمة: اسم الشبكة الافتراضي، وباسورد الواي فاي الافتراضي، وعنوان صفحة الإعدادات، واسم المستخدم وكلمة سر الإدارة. صوّر الملصق بموبايلك عشان ترجعله بسرعة من غير ما تحرك الراوتر كل شوية. خلي بالك إن باسورد الواي فاي حاجة، وكلمة سر الإدارة حاجة تانية خالص، وهنحتاج الاتنين في خطوات جاية."
+      },
+      {
+        "title": "اتصل بالراوتر، والأفضل بكابل",
+        "text": "قبل ما تغيّر أي حاجة، اتأكد إن الجهاز اللي هتشتغل منه متصل بالراوتر فعلاً. الأفضل توصّل اللابتوب بالراوتر بكابل نت مباشرة، لأن أول ما الباسورد يتغير، الاتصال اللاسلكي هيتقطع عن كل الأجهزة، ولو كنت شغال واي فاي هتلاقي نفسك بره الصفحة في نص الشغل. لو مفيش كابل، اشتغل من الموبايل أو اللابتوب عادي، بس خليك قريب من الراوتر عشان الإشارة تبقى قوية ومستقرة."
+      },
+      {
+        "title": "اعرف عنوان صفحة إعدادات الراوتر",
+        "text": "صفحة الإعدادات ليها عنوان رقمي بتكتبه في المتصفح، وأشهر عنوانين هما 192.168.1.1 و192.168.0.1، وغالباً هتلاقي العنوان مكتوب على ملصق الراوتر نفسه. لو مش مكتوب، افتح إعدادات الواي فاي في موبايلك ودوس على اسم الشبكة المتصل بيها، هتلاقي خانة اسمها الراوتر أو البوابة الافتراضية فيها الرقم ده. اكتب الرقم في شريط عنوان المتصفح زي ما هو بالظبط، من غير ما تزود قبله أي حاجة."
+      },
+      {
+        "title": "سجّل دخولك لصفحة الإدارة",
+        "text": "أول ما تفتح العنوان، هتظهرلك صفحة بتطلب اسم مستخدم وكلمة سر، ودول بيانات الإدارة اللي على الملصق، مش باسورد الواي فاي. في راوترات كتير بيكون اسم المستخدم admin وكلمة السر admin أو مكتوبة على الملصق بشكل مخصوص لكل جهاز. لو البيانات دي اتغيرت قبل كده وانت مش فاكرها، متجربش تخمينات كتير ورا بعض عشان بعض الراوترات بتقفل الدخول مؤقتاً، وكمل قراية الدليل لحد خطوة الحل الأخير."
+      },
+      {
+        "title": "ادخل على إعدادات الواي فاي اللاسلكية",
+        "text": "جوه صفحة الإعدادات دور على قسم اسمه Wireless أو Wi-Fi أو الشبكة اللاسلكية، وهتلاقي فيه اسم الشبكة الحالي وخانة الباسورد. لو الراوتر عندك بيبث شبكتين، واحدة 2.4 جيجاهرتز وواحدة 5 جيجاهرتز، فكل واحدة ليها إعداداتها، ولازم تغيّر باسورد الاتنين أو تختار نفس الباسورد للاتنين عشان متتلخبطش. دي كمان فرصة كويسة تغيّر اسم الشبكة لاسم سهل تفتكره، من غير ما تحط فيه اسمك أو رقم موبايلك."
+      },
+      {
+        "title": "اختار نوع الحماية الصح: WPA2 أو WPA3",
+        "text": "قبل ما تكتب الباسورد الجديد، بص على خانة نوع الحماية أو الأمان، واختار WPA3 لو متاحة، أو WPA2 لو دي أقصى حاجة عندك، لأن دول أحدث وأأمن نوعين. ابعد تماماً عن اختيار WEP القديم أو الشبكة المفتوحة من غير باسورد، لأن حمايتهم ضعيفة جداً وسهل تتكسر. لو لقيت اختيار مدمج مكتوب WPA2/WPA3 فده اختيار كويس، لأنه بيسمح للأجهزة القديمة والجديدة تتصل مع بعض من غير مشاكل."
+      },
+      {
+        "title": "اكتب باسورد قوي وسهل تفتكره",
+        "text": "الباسورد القوي بيكون طويل، ويفضل 12 حرف أو أكتر، ومكوّن من كلمات وحروف وأرقام مش مرتبطة بيك، زي جملة قصيرة من كذا كلمة بينهم أرقام ورموز. ابعد عن تاريخ ميلادك ورقم موبايلك واسمك، لأن دول أول حاجة أي حد هيجربها. فعّل اختيار إظهار الباسورد وانت بتكتبه عشان تتأكد من كل حرف، واكتبه في مكان آمن عندك قبل ما تحفظ، لأنك هتحتاجه لكل جهاز في البيت."
+      },
+      {
+        "title": "احفظ الإعدادات واستنى الراوتر يرجع",
+        "text": "بعد ما تكتب الباسورد الجديد وتتأكد منه، دوس زرار الحفظ أو التطبيق، وغالباً الراوتر هيعيد تشغيل نفسه أو هيفصل الواي فاي لحظات ويرجع تاني. طبيعي جداً إن موبايلك واللابتوب يفصلوا عن الشبكة في اللحظة دي، لأنهم لسه بيحاولوا يدخلوا بالباسورد القديم. متلمسش الراوتر ولا تفصل عنه الكهربا أثناء الحفظ، واستنى دقيقة أو اتنين لحد ما لمباته تستقر وترجع زي ما كانت."
+      },
+      {
+        "title": "وصّل أجهزتك كلها بالباسورد الجديد",
+        "text": "دلوقتي امشِ على كل جهاز في البيت: الموبايلات، اللابتوب، التلفزيون الذكي، وأي جهاز تاني كان متصل قبل كده. في كل جهاز افتح قائمة شبكات الواي فاي، واختار اسم شبكتك، واكتب الباسورد الجديد، ولو الجهاز رفض أو فضل يحاول بالقديم، اختار نسيان الشبكة الأول وبعدين اتصل بيها من جديد. متنساش الأجهزة اللي بتشتغل في الخلفية زي الطابعة أو الكاميرات، لأنها هتفضل فاصلة لحد ما تحدّث باسوردها هي كمان."
+      },
+      {
+        "title": "غيّر كلمة سر الإدارة، واعرف حل القفل",
+        "text": "آخر خطوة للأمان: ارجع لصفحة الإعدادات وغيّر كلمة سر الإدارة الافتراضية لحاجة قوية خاصة بيك، لأن أي حد متصل بشبكتك يقدر يجرب الدخول بيها لو فضلت زي ما هي. ولو في يوم نسيت الباسورد واتقفل عليك الباب خالص، الحل الأخير هو زرار الريست الصغير اللي ورا الراوتر، وبتدوس عليه بدبوس حوالي عشر ثواني لحد ما اللمبات تطفي وتنور. خلي بالك إن الريست بيرجع الراوتر لإعدادات المصنع وبيشيل كل إعداداتك، فمتستخدموش إلا لو مفيش حل تاني، وبعده هتحتاج تظبط الشبكة من الأول."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Get the router and read its label",
+        "text": "Turn the router over or look underneath it. The label there lists the default network name, the default Wi-Fi password, the settings page address, and the admin username and password. Photograph the label with your phone so you can check it without moving the router each time. Note that the Wi-Fi password and the admin password are two different things, and you will need both."
+      },
+      {
+        "title": "Connect to the router, ideally by cable",
+        "text": "Make sure the device you work from is connected to the router. Best is plugging a laptop in with an ethernet cable, because the moment the password changes, Wi-Fi drops for every device, and working over Wi-Fi would throw you out of the page halfway. With no cable, a phone or laptop is fine, but stay close to the router for a strong, stable signal."
+      },
+      {
+        "title": "Find the address of the router settings page",
+        "text": "The settings page has a numeric address you type into your browser; the most common are 192.168.1.1 and 192.168.0.1, and it is often printed on the label. If not, open your phone's Wi-Fi settings, tap your network name, and look for the Router or Default Gateway field. Type the number into the browser address bar exactly as shown, adding nothing before it."
+      },
+      {
+        "title": "Log in to the admin page",
+        "text": "The page will ask for a username and password: these are the admin details from the label, not your Wi-Fi password. On many routers both are admin, or the password is printed uniquely on the label. If they were changed and you cannot remember them, do not keep guessing, as some routers temporarily block login attempts; read on to the last-resort step instead."
+      },
+      {
+        "title": "Open the wireless Wi-Fi settings",
+        "text": "Look for a section called Wireless or Wi-Fi, where the network name and password field live. If your router broadcasts two networks, 2.4 GHz and 5 GHz, each has its own settings, so change both passwords, or use the same one for both to avoid confusion. You can also rename the network to something easy to recognise, without your name or phone number in it."
+      },
+      {
+        "title": "Choose the right security type: WPA2 or WPA3",
+        "text": "Check the security or encryption field and choose WPA3 if available, or WPA2 if that is the best your router offers; these are the newest and safest options. Avoid the old WEP option and open networks with no password, whose protection is very weak. A combined WPA2/WPA3 option is also good, letting older and newer devices connect together without problems."
+      },
+      {
+        "title": "Write a strong password you can remember",
+        "text": "Make it long, ideally 12 characters or more, from words, letters and numbers not connected to you, such as a short phrase with numbers and symbols between the words. Avoid your birth date, phone number and name, the first things anyone would try. Turn on show-password while typing to check every character, and write it down somewhere safe before saving."
+      },
+      {
+        "title": "Save the settings and wait for the router",
+        "text": "Press Save or Apply. The router will usually restart, or drop the Wi-Fi for a few moments and bring it back. Your phone and laptop disconnecting now is completely normal, since they still try the old password. Do not touch the router or unplug it while it saves; wait a minute or two until its lights settle back to normal."
+      },
+      {
+        "title": "Reconnect all your devices with the new password",
+        "text": "Go through every device: phones, laptops, the smart TV, and anything else that was connected. On each, open the Wi-Fi list, choose your network, and type the new password. If a device keeps trying the old one, choose Forget This Network first, then connect from scratch. Remember background devices like the printer and cameras, which stay offline until updated too."
+      },
+      {
+        "title": "Change the admin password, and know the lockout fix",
+        "text": "Back in the settings page, change the default admin password to something strong of your own, since anyone on your network could otherwise try logging in with it. If you ever forget the password and are fully locked out, the last resort is the small reset button on the back, pressed with a pin for about ten seconds until the lights cycle. Reset wipes all settings back to factory defaults, so use it only when there is no other way."
+      }
+    ],
+    "stepImages": [
+      "steps/change-wifi-password-step1.jpg",
+      "steps/change-wifi-password-step2.jpg",
+      "steps/change-wifi-password-step3.jpg",
+      "steps/change-wifi-password-step4.jpg",
+      "steps/change-wifi-password-step5.jpg",
+      "steps/change-wifi-password-step6.jpg",
+      "steps/change-wifi-password-step7.jpg",
+      "steps/change-wifi-password-step8.jpg",
+      "steps/change-wifi-password-step9.jpg",
+      "steps/change-wifi-password-step10.jpg"
+    ],
+    "mistakesAr": [
+      "تغيير باسورد شبكة واحدة ونسيان الشبكة التانية لو الراوتر بيبث 2.4 و5 جيجاهرتز، فتفضل شبكة منهم بالباسورد القديم الضعيف.",
+      "استخدام باسورد سهل التخمين زي رقم الموبايل أو تاريخ الميلاد أو 12345678، وده بيخلي التغيير مالوش أي فايدة.",
+      "الشغل من الواي فاي نفسه من غير كابل، فالاتصال يقطع في نص الحفظ وتفتكر إن الراوتر باظ.",
+      "نسيان الأجهزة اللي في الخلفية زي الطابعة والكاميرات والتلفزيون، واكتشاف إنها فاصلة بعد أيام.",
+      "ترك كلمة سر الإدارة الافتراضية زي ما هي، فأي حد على الشبكة يقدر يدخل يغيّر إعداداتك."
+    ],
+    "mistakesEn": [
+      "Changing only one network's password when the router broadcasts both 2.4 GHz and 5 GHz, leaving the other on the old weak password.",
+      "Using an easy password like your phone number, birth date, or 12345678, which makes the change pointless.",
+      "Working over Wi-Fi with no cable, so the connection drops mid-save and you think the router broke.",
+      "Forgetting background devices like the printer, cameras and TV, and finding them offline days later.",
+      "Leaving the default admin password unchanged, so anyone on the network can alter your settings."
+    ],
+    "faqAr": [
+      {
+        "q": "نسيت باسورد الواي فاي الحالي، أعمل إيه؟",
+        "a": "لو في جهاز لسه متصل بالشبكة، تقدر تشوف الباسورد المحفوظ من إعدادات الواي فاي في الموبايل أو اللابتوب بعد تأكيد بصمتك أو كلمة سر الجهاز. ولو مفيش أي جهاز متصل، ادخل صفحة الإعدادات بكابل وبيانات الإدارة اللي على الملصق وغيّر الباسورد من هناك."
+      },
+      {
+        "q": "العنوان 192.168.1.1 مش بيفتح، ليه؟",
+        "a": "اتأكد الأول إنك متصل بالراوتر فعلاً، وجرب العنوان التاني المشهور 192.168.0.1، وبص على الملصق لأن بعض الراوترات ليها عنوان مختلف أو اسم موقع خاص بالإعدادات. كمان اكتب الرقم في شريط العنوان نفسه مش في خانة البحث."
+      },
+      {
+        "q": "هل تغيير الباسورد هيأثر على سرعة النت أو الباقة؟",
+        "a": "لا، تغيير الباسورد مش بيغيّر سرعة خطك ولا باقتك، هو بس بيقفل الباب على أي جهاز مش معاه الباسورد الجديد. بالعكس، لو كان في ناس بتستخدم شبكتك من غير ما تعرف، السرعة ممكن تتحسن بعد التغيير لأن الحمل هيقل."
+      },
+      {
+        "q": "كل قد إيه المفروض أغيّر الباسورد؟",
+        "a": "مفيش مدة ثابتة، لكن غيّره فوراً لو اديته لناس كتير، أو لو حد ساب البيت وكان معاه الباسورد، أو لو لاحظت أجهزة غريبة متصلة بشبكتك. ولو الباسورد قوي ومش منتشر، تغييره كل فترة طويلة كإجراء احتياطي كفاية."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "I forgot my current Wi-Fi password. What can I do?",
+        "a": "If a device is still connected, view the saved password in its Wi-Fi settings after confirming with your fingerprint or passcode. If nothing is connected, open the settings page over a cable with the admin details on the label and change it there."
+      },
+      {
+        "q": "The address 192.168.1.1 will not open. Why?",
+        "a": "Check you are connected to the router, try 192.168.0.1, and read the label, since some routers use a different address or a settings site name. Type the number in the address bar itself, not a search box."
+      },
+      {
+        "q": "Will changing the password affect my speed or data allowance?",
+        "a": "No, it changes neither; it only blocks devices without the new password. If others were secretly using your network, your speed may even improve once they are shut out."
+      },
+      {
+        "q": "How often should I change the password?",
+        "a": "There is no fixed schedule, but change it at once if many people have it, if someone who had it left the house, or if strange devices appear on your network. A strong, unshared password only needs occasional changing."
+      }
+    ],
+    "tipsAr": "نصايح هتسهل عليك الموضوع: اختار وقت هادي محدش فيه محتاج النت في اجتماع أو امتحان أونلاين، وجهّز الباسورد الجديد في دماغك قبل ما تبدأ عشان متقفش في النص. لو الراوتر بيدعم شبكة ضيوف، فعّلها للزوار بباسورد منفصل، وبكده شبكتك الأساسية تفضل مقفولة عليك وعلى أجهزتك بس. بعد التغيير، ادخل صفحة الإعدادات وبص على قائمة الأجهزة المتصلة عشان تتأكد إن مفيش جهاز غريب، ولو لقيت جهاز مش عارفه، غيّر الباسورد تاني وفعّل الحماية الأقوى المتاحة. وأخيراً، احفظ الباسورد الجديد في مدير كلمات سر على موبايلك بدل ما تبعته في رسايل تنتشر بين الناس.",
+    "tipsEn": "Pick a quiet time when nobody needs the internet for a meeting or online exam, and decide the new password before you start. If your router supports a guest network, enable it for visitors with a separate password, keeping your main network private. Afterwards, check the connected-devices list in the settings for anything unfamiliar, and store the new password in a password manager instead of sending it around in messages.",
+    "warningAr": "خلي بالك: أول ما تحفظ الباسورد الجديد، كل الأجهزة المتصلة هتفصل فوراً، بما فيها موبايلك اللي بتشتغل منه لو كنت متصل واي فاي، وده طبيعي ومش عطل. اكتب الباسورد الجديد في مكان آمن قبل الحفظ، لأن غلطة حرف واحد وانت بتكتبه هتقفل عليك كل الأجهزة وهتضطر ترجع لصفحة الإعدادات بكابل أو تستخدم الريست. ومتدوسش زرار الريست أبداً كحل سريع، لأنه بيمسح كل إعدادات الراوتر ويرجعه لضبط المصنع، وممكن تحتاج بيانات من شركة النت عشان تشغّله تاني.",
+    "warningEn": "The moment you save the new password, every device disconnects immediately, including the phone you are working from if it is on Wi-Fi; that is normal, not a fault. Write the password down safely before saving, because one wrong character locks out all your devices. Never press reset as a quick fix: it erases all settings back to factory defaults, and you may need your provider's details to get back online.",
+    "image": "change-wifi-password.jpg",
+    "conclusionAr": "تغيير باسورد الواي فاي من أبسط خطوات حماية بيتك الرقمي، وبياخد دقايق معدودة لو مشيت بالترتيب: اقرا الملصق، ادخل صفحة الإعدادات، اختار حماية WPA2 أو WPA3، وحط باسورد طويل وقوي، وبعدين وصّل أجهزتك من جديد. متنساش تغيّر كلمة سر الإدارة كمان، وتحتفظ بالباسورد الجديد في مكان آمن. اعمل الخطوة دي كل ما الباسورد ينتشر بين ناس كتير، وهتفضل شبكتك سريعة وآمنة ومقفولة على أهل البيت بس.",
+    "conclusionEn": "Changing your Wi-Fi password is one of the simplest ways to protect your digital home, and takes only minutes in the right order: read the label, open the settings page, choose WPA2 or WPA3, set a long strong password, and reconnect your devices. Change the admin password too, keep the new password somewhere safe, and repeat whenever it has spread too widely."
   }
 ]
