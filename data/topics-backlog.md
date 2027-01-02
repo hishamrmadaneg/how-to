@@ -2,10 +2,6 @@
 
 Simple everyday things for the ordinary person. One line per idea: Arabic title | English title.
 
-33. إزاي تعرف استهلاكك من النت | How to Check Your Internet Usage
-34. إزاي تشحن رصيد من الموبايل | How to Recharge Mobile Credit From Your Phone
-35. إزاي تحوّل رصيد لحد تاني | How to Transfer Credit to Someone Else
-36. إزاي تدفع فاتورة التليفون أونلاين | How to Pay Your Phone Bill Online
 37. إزاي تشترك في باقة نت | How to Subscribe to an Internet Bundle
 38. إزاي تعرف رقم شريحة جديدة | How to Find the Number of a New SIM Card
 39. إزاي تنقل الأسماء لموبايل جديد | How to Transfer Contacts to a New Phone

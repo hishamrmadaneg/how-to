@@ -19948,5 +19948,693 @@
     "image": "change-wifi-password.jpg",
     "conclusionAr": "تغيير باسورد الواي فاي من أبسط خطوات حماية بيتك الرقمي، وبياخد دقايق معدودة لو مشيت بالترتيب: اقرا الملصق، ادخل صفحة الإعدادات، اختار حماية WPA2 أو WPA3، وحط باسورد طويل وقوي، وبعدين وصّل أجهزتك من جديد. متنساش تغيّر كلمة سر الإدارة كمان، وتحتفظ بالباسورد الجديد في مكان آمن. اعمل الخطوة دي كل ما الباسورد ينتشر بين ناس كتير، وهتفضل شبكتك سريعة وآمنة ومقفولة على أهل البيت بس.",
     "conclusionEn": "Changing your Wi-Fi password is one of the simplest ways to protect your digital home, and takes only minutes in the right order: read the label, open the settings page, choose WPA2 or WPA3, set a long strong password, and reconnect your devices. Change the admin password too, keep the new password somewhere safe, and repeat whenever it has spread too widely."
+  },
+  {
+    "slug": "check-internet-usage",
+    "titleAr": "إزاي تعرف استهلاكك من النت",
+    "titleEn": "How to Check Your Internet Usage",
+    "introAr": "كتير مننا بيصحى يلاقي باقة النت خلصت فجأة، أو النت بقى بطيء من غير ما يفهم السبب، ويبدأ يسأل نفسه: أنا استهلكت قد إيه؟ ومين اللي خلّص الباقة؟ الحقيقة إن معرفة استهلاكك من النت مش حاجة صعبة، وكل موبايل فيه أدوات جاهزة بتقولك كل تطبيق سحب قد إيه، وانت استخدمت بيانات الموبايل قد إيه، والواي فاي قد إيه، من غير ما تحتاج تنزّل برامج غريبة أو تدفع فلوس زيادة.\n\nفي الدليل ده هتتعلم خطوة بخطوة إزاي تعرف استهلاكك سواء موبايلك أندرويد أو آيفون، وإزاي تراجع استهلاكك عند شركة الاتصالات نفسها عن طريق التطبيق الرسمي بتاعها، لأن ده هو الرقم اللي بيتحسب منه باقتك فعلاً. كمان هتفهم الفرق بين استهلاك بيانات الموبايل واستهلاك الواي فاي، وإزاي تظبط تاريخ بداية دورة الباقة عشان الأرقام تبقى مظبوطة، وإزاي تحط حد أو تنبيه يحذرك قبل ما الباقة تخلص.\n\nولما تعرف الأرقام دي بوضوح، هتقدر تاخد قرارات صح: تقفل التطبيقات اللي بتسحب نت على الفاضي، وتأجل التحديثات الكبيرة لحد ما تبقى على واي فاي، وتختار حجم باقة يناسب استخدامك الحقيقي بدل ما تدفع في باقة أكبر من احتياجك أو تفضل تخلص منك كل شهر في نص المدة.",
+    "introEn": "Many of us wake up to find the internet package suddenly finished, or the connection has become slow for no clear reason, and we start asking: how much have I actually used, and what used it all up? The truth is that checking your internet usage is not difficult at all.\n\nIn this guide you will learn, step by step, how to check your usage whether your phone is Android or iPhone, and how to review your usage with your carrier itself through its official app, because that is the number your package is really counted from. You will also understand the difference between mobile data usage and Wi-Fi usage, how to set the start date of your billing cycle so the numbers match your package, and how to set a limit or a warning that alerts you before the package runs out.\n\nOnce you can see these numbers clearly, you can make better decisions: stop the apps that quietly eat data in the background, postpone large updates until you are on Wi-Fi, and choose a package size that fits your real usage instead of paying for more than you need or running out halfway through every month.",
+    "needsAr": [
+      "موبايلك نفسه، أندرويد أو آيفون، مشحون كويس",
+      "معرفة تاريخ تجديد باقتك أو بداية دورة الفاتورة",
+      "تطبيق شركة الاتصالات الرسمي مثبّت على الموبايل ومسجّل دخولك فيه",
+      "دقيقتين هدوء عشان تراجع الأرقام من غير استعجال",
+      "ورقة وقلم أو ملاحظة على الموبايل لو حابب تسجل الأرقام وتقارنها كل أسبوع"
+    ],
+    "needsEn": [
+      "Your phone itself, Android or iPhone, reasonably charged",
+      "Knowing your package renewal date or billing cycle start date",
+      "Your carrier's official app installed and signed in",
+      "Two quiet minutes to review the numbers without rushing",
+      "A note on paper or on your phone if you want to record the numbers and compare them each week"
+    ],
+    "stepsAr": [
+      {
+        "text": "قبل ما تبص على أي رقم، لازم تعرف إن موبايلك بيحسب نوعين مختلفين من الاستهلاك: بيانات الموبايل اللي بتتخصم من باقتك، والواي فاي اللي بييجي من الراوتر في البيت أو الشغل ومش بيأثر على باقة الموبايل. لو خلطت بينهم هتفتكر إنك استهلكت كتير من الباقة وانت في الحقيقة كنت على الواي فاي طول الوقت. عشان كده كل خطوة جاية هنفرّق فيها بين الرقمين بوضوح.",
+        "title": "افهم الفرق بين بيانات الموبايل والواي فاي"
+      },
+      {
+        "text": "باقتك ليها يوم بداية ويوم نهاية، والاستهلاك بيتحسب من يوم البداية لحد يوم التجديد. لو بصيت على أرقام الموبايل من غير ما تظبط التاريخ ده، هتلاقي أرقام مش ماشية مع الباقة وهتتلخبط. اعرف التاريخ من تطبيق شركة الاتصالات أو من رسالة التجديد، واكتبه عندك، لأنك هتحتاجه وانت بتظبط إعدادات الموبايل في الخطوات الجاية.",
+        "title": "اعرف تاريخ بداية دورة باقتك"
+      },
+      {
+        "text": "على أغلب موبايلات أندرويد افتح الإعدادات، وبعدين ادخل على الشبكة والإنترنت أو الاتصالات، وبعدين استخدام البيانات. هناك هتلاقي إجمالي الاستهلاك في الفترة الحالية، وتحتة قايمة بالتطبيقات مرتبة من الأكتر استهلاكاً للأقل. أسماء القوايم ممكن تختلف شوية من شركة للتانية، لكن الفكرة واحدة: دور على كلمة استخدام البيانات أو استهلاك البيانات وهتوصل.",
+        "title": "شوف استهلاك بيانات الموبايل على أندرويد"
+      },
+      {
+        "text": "على الآيفون افتح الإعدادات، وبعدين ادخل على خلوي أو بيانات الهاتف، وانزل لتحت هتلاقي إجمالي الاستهلاك وقايمة بكل تطبيق والرقم اللي استهلكه. خلي بالك إن الرقم اللي في الآيفون بيتحسب من آخر مرة عملت فيها إعادة تعيين للإحصائيات، مش بالضرورة من بداية الباقة. عشان كده مهم تظبطه بنفسك في يوم تجديد الباقة زي ما هنقول بعد شوية.",
+        "title": "شوف استهلاك بيانات الموبايل على آيفون"
+      },
+      {
+        "text": "بص على أول خمس تطبيقات في القايمة، لأنهم غالباً مسؤولين عن الجزء الأكبر من استهلاكك، وغالباً هتلاقي تطبيقات الفيديو والسوشيال ميديا والألعاب في المقدمة. اسأل نفسك عن كل تطبيق: هل أنا بستخدمه فعلاً بالقدر ده، ولا هو بيشتغل في الخلفية وبيحمّل حاجات من غير ما آخد بالي؟ الإجابة دي هي اللي هتحدد إيه اللي محتاج يتظبط.",
+        "title": "راجع التطبيقات الأكتر استهلاكاً"
+      },
+      {
+        "text": "في صفحة استخدام البيانات على أندرويد تقدر تحدد يوم بداية الدورة عشان الأرقام تتماشى مع باقتك، وتقدر كمان تحط تنبيه عند رقم معين وحد أقصى يوقف البيانات لما توصله. حط التنبيه عند نسبة تسيبلك هامش أمان قبل نهاية الباقة، زي ما توصل لحوالي تلات أرباعها، عشان يبقى عندك وقت تهدّي الاستخدام. الحد الأقصى مفيد لو باقتك صغيرة ومش عايز تتفاجئ بخصم من الرصيد.",
+        "title": "ظبط دورة الفاتورة والتنبيه على أندرويد"
+      },
+      {
+        "text": "بما إن الآيفون مش بيظبط الدورة لوحده، اعمل عادة بسيطة: في يوم تجديد الباقة ادخل على إعدادات بيانات الهاتف وانزل لآخر الصفحة واختار إعادة تعيين الإحصائيات. كده الأرقام اللي هتشوفها بعد كده هتبقى استهلاك الدورة الحالية بس، وتقدر تقارنها بالباقة بسهولة. لو نسيت في يوم التجديد، اعملها أول ما تفتكر واكتب التاريخ عشان تبقى عارف الأرقام دي من إمتى.",
+        "title": "اعمل إعادة تعيين للإحصائيات على آيفون يوم التجديد"
+      },
+      {
+        "text": "رقم الموبايل تقريبي ومفيد للمتابعة اليومية، لكن الرقم اللي بيتحسب منه باقتك فعلاً هو اللي عند شركة الاتصالات. افتح التطبيق الرسمي للشركة وسجل دخولك برقمك، وهتلاقي المتبقي من الباقة والمستهلك وتاريخ التجديد معروضين بوضوح. لو لقيت فرق كبير بين رقم الموبايل ورقم الشركة، صدّق رقم الشركة في حساب الباقة، واستخدم رقم الموبايل بس عشان تعرف أنهي تطبيق بيستهلك.",
+        "title": "راجع الرقم الرسمي عند شركة الاتصالات"
+      },
+      {
+        "text": "لو عندك باقة إنترنت منزلي محدودة، راجع استهلاك الواي فاي كمان. على أندرويد هتلاقي استخدام الواي فاي في نفس صفحة استخدام البيانات، وعلى الآيفون بعض الأجهزة بتعرضه وبعضها لأ. والأدق لباقة البيت هو تطبيق أو صفحة شركة الإنترنت المنزلي، لأنه بيحسب كل الأجهزة اللي على الراوتر مش موبايلك بس، وده مهم لو في أجهزة تانية في البيت بتستهلك معاك.",
+        "title": "شوف استهلاك الواي فاي لوحده"
+      },
+      {
+        "text": "المتابعة مرة واحدة مش كفاية، الأحسن تبص على الاستهلاك مرة كل أسبوع في نفس اليوم تقريباً وتسجل الرقم. كده هتعرف معدل استهلاكك الطبيعي، وهتلاحظ بدري لو في تطبيق بدأ يسحب أكتر من المعتاد. وبناءً على الأرقام دي تقدر تقرر بهدوء: تقلل جودة الفيديو على بيانات الموبايل، أو تقفل التشغيل التلقائي، أو تكبّر الباقة لو استخدامك الحقيقي أكبر منها فعلاً.",
+        "title": "تابع الرقم أسبوعياً وعدّل عاداتك"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "Before looking at any number, know that your phone counts two different kinds of usage: mobile data, which is deducted from your package, and Wi-Fi, which comes from a router at home or work and does not touch your mobile package. If you mix them up, you may think you used a lot of your package when you were actually on Wi-Fi the whole time.",
+        "title": "Understand mobile data versus Wi-Fi"
+      },
+      {
+        "text": "Your package has a start day and an end day, and usage is counted from the start day until renewal. If you look at your phone's numbers without setting that date, the figures will not line up with your package and you will get confused.",
+        "title": "Know your package cycle start date"
+      },
+      {
+        "text": "On most Android phones, open Settings, then go to Network and internet or Connections, then Data usage. There you will find the total usage for the current period, with a list of apps below it sorted from highest to lowest consumption.",
+        "title": "Check mobile data usage on Android"
+      },
+      {
+        "text": "On an iPhone, open Settings, then go to Cellular or Mobile Data, and scroll down to see the total usage and a list of every app with the amount it consumed. Keep in mind that the iPhone figure is counted from the last time you reset the statistics, not necessarily from the start of your package.",
+        "title": "Check mobile data usage on iPhone"
+      },
+      {
+        "text": "Look at the first five apps in the list, because they are usually responsible for most of your consumption, and video, social media, and game apps are often at the top. Ask yourself about each app: do I really use it this much, or is it working in the background and downloading things without me noticing?",
+        "title": "Review the heaviest apps"
+      },
+      {
+        "text": "On the Android data usage page you can set the cycle start day so the numbers match your package, and you can also set a warning at a chosen amount and a hard limit that stops data when you reach it. Set the warning with a safety margin before the package ends, such as around three quarters of it, so you have time to slow down.",
+        "title": "Set the cycle and a warning on Android"
+      },
+      {
+        "text": "Since the iPhone does not align the cycle by itself, build a simple habit: on the day your package renews, open the mobile data settings, scroll to the bottom, and choose Reset Statistics. From then on, the numbers you see cover only the current cycle, and you can compare them with your package easily.",
+        "title": "Reset iPhone statistics on renewal day"
+      },
+      {
+        "text": "Your phone's figure is approximate and useful for daily tracking, but the number your package is actually counted from is the one held by your carrier. Open the carrier's official app, sign in with your number, and you will see the remaining and used amounts and the renewal date shown clearly.",
+        "title": "Check the official number with your carrier"
+      },
+      {
+        "text": "If you have a limited home internet package, review Wi-Fi usage too. On Android you will find Wi-Fi usage on the same data usage page, while on iPhone some devices show it and some do not.",
+        "title": "Check Wi-Fi usage separately"
+      },
+      {
+        "text": "Checking once is not enough; it is better to look at your usage once a week, on roughly the same day, and record the number. That way you learn your normal consumption rate and notice early if an app starts using more than usual.",
+        "title": "Track weekly and adjust your habits"
+      }
+    ],
+    "stepImages": [
+      "steps/check-internet-usage-step1.jpg",
+      "steps/check-internet-usage-step2.jpg",
+      "steps/check-internet-usage-step3.jpg",
+      "steps/check-internet-usage-step4.jpg",
+      "steps/check-internet-usage-step5.jpg",
+      "steps/check-internet-usage-step6.jpg",
+      "steps/check-internet-usage-step7.jpg",
+      "steps/check-internet-usage-step8.jpg",
+      "steps/check-internet-usage-step9.jpg",
+      "steps/check-internet-usage-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الخلط بين استهلاك الواي فاي واستهلاك بيانات الموبايل، وبعدين الاستغراب إن الأرقام مش ماشية مع الباقة، والحل إنك دايماً تبص على كل رقم لوحده.",
+      "عدم ظبط تاريخ بداية الدورة على أندرويد أو نسيان إعادة تعيين الإحصائيات على آيفون، فتفضل الأرقام تجمع من فترة قديمة وتبان أكبر من الحقيقة.",
+      "الاعتماد على رقم الموبايل بس وتجاهل تطبيق شركة الاتصالات، مع إن رقم الشركة هو اللي بيتحسب منه المتبقي في الباقة فعلاً.",
+      "تنزيل تطبيقات مجهولة لقياس الاستهلاك واعطاؤها صلاحيات كبيرة، مع إن إعدادات الموبايل الأصلية وتطبيق الشركة الرسمي كفاية تماماً وأأمن."
+    ],
+    "mistakesEn": [
+      "Mixing up Wi-Fi usage with mobile data usage, then wondering why the numbers do not match the package; the fix is to always look at each figure separately.",
+      "Not setting the cycle start date on Android, or forgetting to reset the statistics on iPhone, so the numbers keep adding up from an old period and look bigger than reality.",
+      "Relying only on the phone's figure and ignoring the carrier's app, even though the carrier's number is the one your remaining package is really calculated from.",
+      "Downloading unknown usage-measuring apps and granting them wide permissions, when the phone's built-in settings and the carrier's official app are completely enough and much safer."
+    ],
+    "faqAr": [
+      {
+        "a": "لأن الموبايل بيقيس الاستهلاك من ناحيته وبطريقته، وممكن تختلف فترة الحساب أو طريقة التقريب بينه وبين الشركة. الفرق البسيط طبيعي، لكن لو الفرق كبير راجع تاريخ بداية الدورة عندك الأول. وفي كل الأحوال، رقم الشركة هو المعتمد في حساب المتبقي من باقتك.",
+        "q": "ليه رقم الموبايل مختلف عن رقم شركة الاتصالات؟"
+      },
+      {
+        "a": "افتح صفحة استخدام البيانات في الإعدادات وبص على قايمة التطبيقات مرتبة من الأكتر استهلاكاً. التطبيق اللي في الأول برقم كبير هو غالباً السبب، خصوصاً لو كان تطبيق فيديو أو سوشيال ميديا. ولو الرقم مش ماشي مع استخدامك، راجع إعدادات التشغيل التلقائي والتحميل في الخلفية جوّه التطبيق نفسه.",
+        "q": "إزاي أعرف أنهي تطبيق خلّص الباقة؟"
+      },
+      {
+        "a": "لأ، طول ما انت متصل بالواي فاي فعلاً، الاستهلاك بيروح على شبكة الواي فاي مش على باقة الموبايل. المشكلة بتحصل لما الواي فاي يفصل وانت مش واخد بالك، فيكمل الموبايل على بيانات الموبايل. عشان كده اتأكد إن علامة الواي فاي ظاهرة قبل ما تشغّل فيديو طويل أو تنزّل ملف كبير.",
+        "q": "هل الواي فاي بيخصم من باقة الموبايل؟"
+      },
+      {
+        "a": "راجع أولاً التطبيقات الأكتر استهلاكاً وقلل جودة الفيديو على بيانات الموبايل واقفل التشغيل التلقائي. ثانياً، أجّل تحديثات التطبيقات والنسخ الاحتياطي لحد ما تبقى على واي فاي. ولو بعد كل ده استهلاكك الحقيقي أكبر من الباقة، يبقى الحل الصادق إنك تكبّر الباقة بدل ما تعيش في قلق كل شهر.",
+        "q": "أعمل إيه لو الباقة بتخلص بسرعة كل شهر؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "a": "Because the phone measures usage from its own side and in its own way, and the counting period or rounding method may differ from the carrier's. A small difference is normal, but if the gap is large, check your cycle start date first.",
+        "q": "Why is my phone's number different from my carrier's number?"
+      },
+      {
+        "a": "Open the data usage page in Settings and look at the app list sorted from highest consumption. The app at the top with a large figure is usually the cause, especially if it is a video or social media app.",
+        "q": "How do I know which app finished my package?"
+      },
+      {
+        "a": "No. As long as you are actually connected to Wi-Fi, usage goes through the Wi-Fi network, not your mobile package. The problem happens when Wi-Fi disconnects without you noticing and the phone continues on mobile data.",
+        "q": "Does Wi-Fi deduct from my mobile package?"
+      },
+      {
+        "a": "First, review the heaviest apps, lower video quality on mobile data, and turn off autoplay. Second, postpone app updates and backups until you are on Wi-Fi.",
+        "q": "What should I do if my package runs out quickly every month?"
+      }
+    ],
+    "tipsAr": "نصايح سريعة توفر عليك كتير: اقفل تحديث التطبيقات التلقائي على بيانات الموبايل وخليه على الواي فاي بس، وقلل جودة تشغيل الفيديو وانت برّه البيت لأن الفرق في الاستهلاك كبير، واقفل المزامنة التلقائية للصور والملفات على بيانات الموبايل. كمان راجع إعدادات كل تطبيق تقيل لوحده، لأن أغلب التطبيقات فيها خيار توفير البيانات. وخلي عندك عادة أسبوعية ثابتة تبص فيها على الرقم وتسجله، لأن اللي بيتراقب بيتلحق قبل ما يبقى مشكلة.",
+    "tipsEn": "Quick tips that save a lot: turn off automatic app updates on mobile data and allow them on Wi-Fi only, lower video playback quality when you are out because the difference in consumption is large, and disable automatic syncing of photos and files over mobile data. Also check the settings inside each heavy app individually, since most apps have a data saver option.",
+    "warningAr": "خلي بالك: ما تدخلش بياناتك أو رقمك في أي موقع أو تطبيق مجهول بيوعدك يعرفك استهلاكك أو يديك باقة مجانية، لأن دي غالباً محاولات نصب أو سرقة حسابات. الطرق الآمنة هي إعدادات موبايلك نفسه والتطبيق الرسمي لشركة الاتصالات اللي منزّله من متجر التطبيقات الرسمي. ولو لقيت استهلاك غريب مش مفهوم ومستمر، كلم خدمة عملاء الشركة من الرقم الرسمي واسألهم عن تفاصيل الاستهلاك.",
+    "warningEn": "Be careful: never enter your details or number into an unknown website or app that promises to show your usage or give you a free package, because those are usually scams or account-theft attempts. The safe routes are your phone's own settings and your carrier's official app downloaded from the official app store.",
+    "image": "check-internet-usage.jpg",
+    "conclusionAr": "معرفة استهلاكك من النت مهارة بسيطة لكنها بتفرق جداً في جيبك وفي راحة بالك. بمجرد ما تعرف الفرق بين بيانات الموبايل والواي فاي، وتظبط تاريخ الدورة، وتراجع التطبيقات التقيلة، وتقارن برقم شركة الاتصالات الرسمي، هتبقى شايف الصورة كاملة ومفيش مفاجآت في نص الشهر. ابدأ النهاردة بخمس دقايق بس: افتح الإعدادات، بص على الأرقام، وحط تنبيه يحذرك بدري، وبعدها خلي المتابعة الأسبوعية عادة ثابتة عندك.",
+    "conclusionEn": "Knowing your internet usage is a simple skill, but it makes a real difference to your wallet and your peace of mind. Once you understand the difference between mobile data and Wi-Fi, set your cycle date, review the heavy apps, and compare with your carrier's official number, you will see the full picture with no surprises in the middle of the month."
+  },
+  {
+    "slug": "recharge-mobile-credit-from-phone",
+    "titleAr": "إزاي تشحن رصيد من الموبايل",
+    "titleEn": "How to Recharge Mobile Credit From Your Phone",
+    "introAr": "شحن الرصيد من الموبايل نفسه بقى من أسهل الحاجات اللي ممكن تعملها في يومك، ومش محتاج تنزل لحد الكشك أو تدور على محل فاتح، خصوصاً لو الرصيد خلص وانت في البيت بالليل أو في مشوار ومحتاج تعمل مكالمة مهمة. كل اللي محتاجه هو إنك تعرف الطريقة المناسبة ليك، سواء بتطبيق شركة الاتصالات، أو بمحفظة إلكترونية، أو بكارت شحن، أو بكود الشحن اللي الشركة موفراه.\n\nفي الدليل ده هنمشي معاك خطوة بخطوة في كل الطرق المتاحة للشحن من الموبايل، وهنوضح إزاي تتأكد من الرقم قبل ما تدفع، وإزاي تختار قيمة الشحن المناسبة، وإزاي تحتفظ برسالة التأكيد عشان لو حصلت أي مشكلة تقدر ترجع لها. كمان هننبهك لأهم الغلطات اللي بتضيّع الرصيد أو بتشحنه لرقم غلط، وإزاي تتجنبها من الأول.\n\nوالأهم من الشحن نفسه إنك تشحن وانت مطمن: من قنوات رسمية بس، وببيانات صح، ومن غير ما تشارك أي كود سري مع أي حد. لما تتعلم الطريقة مرة واحدة صح، هتبقى عملية الشحن كلها بتاخد منك دقيقة أو دقيقتين بالكتير في أي وقت ومن أي مكان.",
+    "introEn": "Recharging mobile credit from your phone itself has become one of the easiest things you can do in your day. You no longer need to walk to a kiosk or look for an open shop, especially if your credit runs out at home at night or while you are out and need to make an important call.\n\nIn this guide we will walk with you step by step through every available way to recharge from your phone, and explain how to verify the number before you pay, how to choose the right recharge amount, and how to keep the confirmation message so you can refer back to it if anything goes wrong. We will also point out the most common mistakes that waste credit or send it to the wrong number, and how to avoid them from the start.\n\nMore important than the recharge itself is doing it safely: only through official channels, with correct details, and without sharing any secret code with anyone. Once you learn the method properly, the whole recharge will take you a minute or two at most, at any time and from anywhere.",
+    "needsAr": [
+      "موبايلك اللي هتشحن عليه أو اللي هتشحن منه، وفيه شبكة كويسة",
+      "الرقم اللي هتشحنه مكتوب صح، ويفضل يكون محفوظ في جهات الاتصال",
+      "وسيلة دفع جاهزة: كارت بنكي، أو محفظة إلكترونية فيها رصيد كافي، أو كارت شحن",
+      "تطبيق شركة الاتصالات الرسمي أو تطبيق المحفظة مثبّت ومسجّل دخولك فيه",
+      "دقيقة تركيز عشان تراجع الرقم والقيمة قبل ما تأكد العملية"
+    ],
+    "needsEn": [
+      "Your phone, either the one being recharged or the one you recharge from, with a good signal",
+      "The number you want to recharge written correctly, ideally saved in your contacts",
+      "A ready payment method: a bank card, an electronic wallet with enough balance, or a scratch card",
+      "Your carrier's official app or your wallet app installed and signed in",
+      "One minute of focus to review the number and amount before confirming"
+    ],
+    "stepsAr": [
+      {
+        "text": "قبل أي حاجة، اكتب الرقم اللي هتشحنه وراجعه رقم رقم، لأن غلطة واحدة في رقم واحد ممكن تبعت الشحن لشخص تاني خالص. لو بتشحن لنفسك، اتأكد إن الرقم هو رقم الخط اللي في موبايلك فعلاً، خصوصاً لو عندك خطين. ولو بتشحن لحد تاني، خليه يبعتلك الرقم مكتوب في رسالة بدل ما يقولهولك شفوياً عشان تتجنب أي لخبطة.",
+        "title": "اتأكد من الرقم اللي هتشحنه"
+      },
+      {
+        "text": "قبل الشحن، اعرف رصيدك الحالي وحالة باقتك عشان تحدد انت محتاج تشحن قد إيه فعلاً. تقدر تعرف ده من تطبيق شركة الاتصالات أو بالكود الرسمي اللي الشركة موفراه للاستعلام. الخطوة دي بتمنعك تشحن مبلغ أكبر من احتياجك، أو تكتشف بعد الشحن إن المشكلة كانت في الباقة مش في الرصيد أصلاً.",
+        "title": "اعرف رصيدك الحالي الأول"
+      },
+      {
+        "text": "عندك أكتر من طريقة: تطبيق شركة الاتصالات الرسمي، أو تطبيق محفظة إلكترونية، أو كارت شحن تدخل رقمه بنفسك، أو كود شحن من لوحة الاتصال حسب ما الشركة موفرة. التطبيق والمحفظة أسرع وبيوصلك تأكيد فوري، وكارت الشحن مفيد لو مش عايز تستخدم وسيلة دفع إلكترونية. اختار الطريقة اللي انت مرتاح لها ومتأكد من بياناتها.",
+        "title": "اختار طريقة الشحن المناسبة ليك"
+      },
+      {
+        "text": "افتح التطبيق الرسمي لشركتك وسجل دخولك، ودور على اختيار الشحن أو إعادة الشحن في الصفحة الرئيسية. اختار الرقم اللي هتشحنه، سواء رقمك أو رقم تاني، وبعدين اختار قيمة الشحن أو اكتب المبلغ اللي انت عايزه. راجع الشاشة الأخيرة كويس قبل التأكيد، لأنها بتعرض الرقم والمبلغ ووسيلة الدفع، وبعد التأكيد استنى رسالة نجاح العملية.",
+        "title": "اشحن من تطبيق شركة الاتصالات"
+      },
+      {
+        "text": "لو عندك محفظة إلكترونية، افتح تطبيقها وادخل على خدمات الشحن أو دفع الفواتير، واختار شركة الاتصالات والرقم والمبلغ. اتأكد إن رصيد المحفظة يكفي قيمة الشحن وأي رسوم خدمة ممكن تتضاف، وراجع الرقم مرة أخيرة قبل ما تدخل الرقم السري وتأكد. المحفظة مريحة خصوصاً لو بتشحن لأكتر من رقم أو لأكتر من شركة من مكان واحد.",
+        "title": "اشحن من المحفظة الإلكترونية"
+      },
+      {
+        "text": "لو معاك كارت شحن، اخدش الطبقة اللي مغطية الرقم السري بحرص عشان الأرقام ما تتمسحش، وبعدين ادخل الرقم بالطريقة اللي الشركة موضحاها على الكارت نفسه، سواء بكود من لوحة الاتصال أو من التطبيق. اكتب الرقم على مهلك وراجعه قبل الإرسال، لأن إدخال الرقم غلط كذا مرة ممكن يوقف المحاولات مؤقتاً. واحتفظ بالكارت لحد ما تتأكد إن الرصيد وصل فعلاً.",
+        "title": "اشحن بكارت شحن من الموبايل"
+      },
+      {
+        "text": "في شاشة التأكيد بص على تلات حاجات: الرقم، وقيمة الشحن، والمبلغ الإجمالي اللي هيتخصم من وسيلة الدفع، لأن ممكن يكون في رسوم خدمة أو ضريبة بتخلي الرصيد اللي يوصلك مختلف عن المبلغ المدفوع. لو لقيت أي رقم مش مفهوم أو أكبر من المتوقع، وقف وارجع خطوة بدل ما تأكد وانت مش متأكد. دقيقة المراجعة دي بتوفر عليك مشاكل كتير بعدين.",
+        "title": "راجع القيمة والرسوم قبل التأكيد"
+      },
+      {
+        "text": "بعد نجاح الشحن هتوصلك رسالة تأكيد، سواء في التطبيق أو برسالة نصية، وفيها الرقم والمبلغ ووقت العملية. ما تمسحش الرسالة دي على طول، وخد لقطة شاشة لو العملية من تطبيق، واحتفظ بيها كام يوم على الأقل. لو الرصيد ما وصلش أو حصل أي اختلاف، الرسالة دي هي دليلك وانت بتكلم خدمة العملاء.",
+        "title": "احتفظ برسالة التأكيد"
+      },
+      {
+        "text": "بعد الشحن بدقيقة، استعلم عن رصيدك تاني من التطبيق أو بالكود الرسمي واتأكد إن المبلغ اتضاف. لو بتشحن لحد تاني، خليه هو كمان يأكدلك وصول الرصيد من عنده. ولو الرصيد ما ظهرش بعد وقت معقول، ما تكررش الشحن على طول، كلم خدمة عملاء الشركة الأول ومعاك بيانات العملية ورسالة التأكيد.",
+        "title": "اتأكد إن الرصيد وصل فعلاً"
+      },
+      {
+        "text": "عشان ما تلاقيش نفسك من غير رصيد في وقت حرج، حط لنفسك تذكير قبل ميعاد تجديد الباقة بيوم، أو فعّل الشحن التلقائي من التطبيق لو الشركة موفراه وانت مرتاح له. كمان احفظ أرقام أهلك اللي بتشحنلهم دايماً في جهات الاتصال بأسماء واضحة عشان ما تلخبطش بينهم. التنظيم البسيط ده بيخلي الشحن عملية هادية بدل ما تبقى طوارئ كل مرة.",
+        "title": "نظّم شحنك عشان ما تتزنقش تاني"
+      }
+    ],
+    "stepsEn": [
+      {
+        "text": "Before anything else, write down the number you will recharge and check it digit by digit, because one wrong digit can send the credit to a completely different person. If you are recharging your own line, make sure it is the number of the SIM actually in your phone, especially if you have two lines.",
+        "title": "Verify the number you will recharge"
+      },
+      {
+        "text": "Before recharging, check your current balance and package status so you know how much you really need to add. You can do this in your carrier's app or with the official inquiry code your carrier provides.",
+        "title": "Check your current balance first"
+      },
+      {
+        "text": "You have several options: your carrier's official app, an electronic wallet app, a scratch card whose number you enter yourself, or a recharge code from the dial pad as provided by your carrier. The app and the wallet are faster and give instant confirmation, while a scratch card is useful if you prefer not to use an electronic payment method.",
+        "title": "Choose the recharge method that suits you"
+      },
+      {
+        "text": "Open your carrier's official app, sign in, and look for the recharge or top-up option on the home screen. Choose the number to recharge, whether yours or someone else's, then pick the recharge value or type the amount you want.",
+        "title": "Recharge from your carrier's app"
+      },
+      {
+        "text": "If you have an electronic wallet, open its app, go to recharge or bill payment services, and choose the carrier, the number, and the amount. Make sure the wallet balance covers the recharge value and any service fees that may be added, and check the number one last time before entering your PIN and confirming.",
+        "title": "Recharge from an electronic wallet"
+      },
+      {
+        "text": "If you have a scratch card, scratch the covering layer carefully so the digits are not damaged, then enter the secret number the way the carrier explains on the card itself, whether by a dial-pad code or through the app. Type the number slowly and review it before sending, because entering it wrong several times can pause further attempts temporarily.",
+        "title": "Recharge with a scratch card from your phone"
+      },
+      {
+        "text": "On the confirmation screen, look at three things: the number, the recharge value, and the total amount that will be deducted from your payment method, because service fees or tax may make the credit you receive different from the amount paid. If any figure looks unclear or larger than expected, stop and go back a step instead of confirming while unsure.",
+        "title": "Review the amount and fees before confirming"
+      },
+      {
+        "text": "After a successful recharge you will receive a confirmation, either in the app or by text message, showing the number, the amount, and the time of the transaction. Do not delete that message right away, and take a screenshot if the transaction was in an app, keeping it for at least a few days.",
+        "title": "Keep the confirmation message"
+      },
+      {
+        "text": "A minute after recharging, check your balance again in the app or with the official code and make sure the amount was added. If you recharged for someone else, ask them to confirm from their side that the credit arrived.",
+        "title": "Confirm the credit actually arrived"
+      },
+      {
+        "text": "So you do not find yourself without credit at a critical moment, set yourself a reminder a day before your package renewal, or enable automatic recharge in the app if your carrier offers it and you are comfortable with it. Also save the numbers of family members you often recharge in your contacts with clear names so you do not mix them up.",
+        "title": "Organize your recharging so you are not stuck again"
+      }
+    ],
+    "stepImages": [
+      "steps/recharge-mobile-credit-from-phone-step1.jpg",
+      "steps/recharge-mobile-credit-from-phone-step2.jpg",
+      "steps/recharge-mobile-credit-from-phone-step3.jpg",
+      "steps/recharge-mobile-credit-from-phone-step4.jpg",
+      "steps/recharge-mobile-credit-from-phone-step5.jpg",
+      "steps/recharge-mobile-credit-from-phone-step6.jpg",
+      "steps/recharge-mobile-credit-from-phone-step7.jpg",
+      "steps/recharge-mobile-credit-from-phone-step8.jpg",
+      "steps/recharge-mobile-credit-from-phone-step9.jpg",
+      "steps/recharge-mobile-credit-from-phone-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الشحن لرقم غلط بسبب الاستعجال وعدم مراجعة الأرقام، وده أصعب غلطة في إصلاحها لأن الرصيد بيروح لصاحب الرقم التاني، والحل مراجعة الرقم رقم رقم قبل التأكيد.",
+      "تكرار عملية الشحن لما الرصيد يتأخر في الظهور، فتتخصم القيمة مرتين، والأصح الانتظار شوية والاستعلام عن الرصيد وكلم خدمة العملاء قبل أي محاولة تانية.",
+      "رمي كارت الشحن أو مسح رسالة التأكيد فوراً، فلو حصلت مشكلة ما يبقاش معاك أي دليل على العملية ولا رقمها ولا وقتها.",
+      "الشحن من روابط أو صفحات مجهولة بتوعد برصيد مضاعف أو عروض خيالية، ودي غالباً صفحات نصب بتسرق بيانات الدفع أو الرقم السري."
+    ],
+    "mistakesEn": [
+      "Recharging the wrong number because of rushing and not checking the digits; this is the hardest mistake to fix because the credit goes to the other number's owner, and the solution is checking the number digit by digit before confirming.",
+      "Repeating the recharge when the credit is slow to appear, so the amount gets deducted twice; the right move is to wait a little, check the balance, and contact customer service before any second attempt.",
+      "Throwing away the scratch card or deleting the confirmation message immediately, leaving you with no proof of the transaction, its reference, or its time if a problem occurs.",
+      "Recharging through unknown links or pages promising doubled credit or unbelievable offers, which are usually scam pages that steal payment details or your PIN."
+    ],
+    "faqAr": [
+      {
+        "a": "استنى كام دقيقة الأول وبعدين استعلم عن رصيدك، لأن الإضافة ممكن تتأخر شوية وقت الضغط. لو الرصيد لسه ما ظهرش، ما تشحنش تاني، وكلم خدمة عملاء الشركة أو المحفظة اللي شحنت منها ومعاك رسالة التأكيد ووقت العملية والمبلغ. هم يقدرون يتتبعوا العملية برقمها ويقولولك حالتها بالظبط.",
+        "q": "شحنت والرصيد ما وصلش، أعمل إيه؟"
+      },
+      {
+        "a": "أيوه، أغلب التطبيقات والمحافظ بتسمح تشحن لأي رقم على نفس الشركة أو شركات تانية حسب الخدمة المتاحة. المهم إنك تكتب الرقم صح وتراجعه كويس قبل التأكيد، لأن الشحن اللي بيروح لرقم غلط صعب استرجاعه. وخلي صاحب الرقم يأكدلك وصول الرصيد بعد العملية.",
+        "q": "ينفع أشحن لرقم حد تاني من موبايلي؟"
+      },
+      {
+        "a": "الشحن من التطبيق أو المحفظة بيتم إلكترونياً وبيوصلك تأكيد فوري وسجل للعملية تقدر ترجع له، وبيسمحلك تشحن لنفسك أو لغيرك بمبالغ مرنة. كارت الشحن بيعتمد على رقم سري تدخله بنفسك، وهو مناسب لو مش عايز تستخدم وسيلة دفع إلكترونية. في الحالتين، القناة الرسمية ومراجعة الرقم هما أساس الأمان.",
+        "q": "إيه الفرق بين الشحن من التطبيق والشحن بكارت؟"
+      },
+      {
+        "a": "الشحن التلقائي مريح لو باقتك بتتجدد في ميعاد ثابت وانت عايز تضمن إن الرصيد موجود قبل التجديد، وبيوفر عليك النسيان والزنقة. لكنه محتاج وسيلة دفع شغالة ومتابعة منك عشان ما يحصلش خصم وانت مش مستعد له. لو ظروفك متغيرة، التذكير اليدوي قبل التجديد بيوم ممكن يكون أنسب ليك.",
+        "q": "هل الشحن التلقائي فكرة كويسة؟"
+      }
+    ],
+    "faqEn": [
+      {
+        "a": "Wait a few minutes first, then check your balance, because the addition can be delayed a little at busy times. If the credit still has not appeared, do not recharge again; contact the customer service of the carrier or wallet you used, with the confirmation message, transaction time, and amount ready.",
+        "q": "I recharged but the credit did not arrive. What should I do?"
+      },
+      {
+        "a": "Yes, most apps and wallets let you recharge any number, on the same carrier or others depending on the service available. The important thing is to type the number correctly and review it well before confirming, because credit sent to a wrong number is hard to recover.",
+        "q": "Can I recharge someone else's number from my phone?"
+      },
+      {
+        "a": "Recharging from an app or wallet happens electronically, gives you instant confirmation and a transaction record you can return to, and lets you recharge for yourself or others with flexible amounts. A scratch card relies on a secret number you enter yourself, and suits you if you prefer not to use an electronic payment method.",
+        "q": "What is the difference between recharging from an app and with a card?"
+      },
+      {
+        "a": "Automatic recharge is convenient if your package renews on a fixed date and you want to guarantee credit is available before renewal, saving you from forgetting and getting stuck. But it needs a working payment method and your attention so no deduction happens when you are not ready for it.",
+        "q": "Is automatic recharge a good idea?"
+      }
+    ],
+    "tipsAr": "نصايح تخلي الشحن أسهل وأأمن: احفظ أرقام الخطوط اللي بتشحنها دايماً في جهات الاتصال بأسماء واضحة، وخلي تطبيق الشركة أو المحفظة محدّث دايماً ومسجل دخولك فيه قبل وقت الزنقة، وراجع رصيدك وباقتك مرة قبل التجديد بيوم عشان تشحن على مهلك. كمان فعّل إشعارات التطبيق عشان توصلك رسالة التأكيد فوراً، واحتفظ بلقطات شاشة لعمليات الشحن المهمة في ألبوم لوحده. ولو بتشحن بمبالغ صغيرة كتير، فكر تشحن مرة واحدة بمبلغ يكفي احتياجك بدل مرات كتير ورسوم متكررة.",
+    "tipsEn": "Tips that make recharging easier and safer: save the lines you recharge often in your contacts with clear names, keep your carrier or wallet app updated and signed in before you are in a hurry, and check your balance and package a day before renewal so you can recharge calmly. Also enable app notifications so the confirmation reaches you instantly, and keep screenshots of important recharges in their own album.",
+    "warningAr": "تحذير مهم: ما تشاركش الرقم السري بتاع محفظتك أو كارت الشحن أو أي كود بيوصلك في رسالة مع أي شخص، حتى لو قال إنه من خدمة العملاء، لأن الشركات الحقيقية ما بتطلبش الأكواد السرية من العملاء. واشحن دايماً من التطبيق الرسمي أو المحفظة الرسمية أو الكارت الأصلي، وابعد عن الروابط اللي بتوصلك في رسايل مجهولة وبتوعدك برصيد مجاني أو مضاعف. لو شكيت في أي عملية، وقف وكلم الشركة من رقمها الرسمي قبل ما تكمل.",
+    "warningEn": "Important warning: never share your wallet PIN, your scratch card secret number, or any code sent to you by message with anyone, even if they claim to be from customer service, because real companies do not ask customers for secret codes. Always recharge through the official app, the official wallet, or an original card, and stay away from links arriving in unknown messages promising free or doubled credit.",
+    "image": "recharge-mobile-credit-from-phone.jpg",
+    "conclusionAr": "الشحن من الموبايل عملية بسيطة لو مشيت عليها بالترتيب الصح: اتأكد من الرقم، اعرف رصيدك، اختار الطريقة الرسمية المناسبة، راجع القيمة قبل التأكيد، واحتفظ برسالة التأكيد لحد ما تتأكد إن الرصيد وصل. بالخطوات دي هتشحن لنفسك أو لغيرك في دقايق ومن أي مكان، من غير زنقة ومن غير غلطات تضيّع رصيدك. جرّب الطريقة مرة واحدة على مهلك، وبعدها هتبقى من أبسط الحاجات في يومك.",
+    "conclusionEn": "Recharging from your phone is a simple process if you follow the right order: verify the number, check your balance, choose the suitable official method, review the amount before confirming, and keep the confirmation message until you are sure the credit arrived. With these steps you can recharge for yourself or for others in minutes from anywhere, without stress and without mistakes that waste your credit."
+  },
+  {
+    "slug": "transfer-credit-to-someone-else",
+    "titleAr": "إزاي تحوّل رصيد لحد تاني",
+    "titleEn": "How to Transfer Credit to Someone Else",
+    "introAr": "تحويل الرصيد من خطك لخط حد تاني من أسرع الحلول لما حد قريب منك رصيده يخلص فجأة، أو لما ابنك أو والدك أو صاحبك يحتاج يعمل مكالمة مهمة ومش قادر يشحن في اللحظة دي. بدل ما تنزل تدور على محل شحن أو تستنى لما الشخص يوصل لمكان يقدر يشحن منه، تقدر تبعتله جزء من رصيدك في ثواني من موبايلك نفسه، سواء من تطبيق شركة الاتصالات أو من خدمة الأكواد القصيرة أو من محفظة إلكترونية مرتبطة بخطك.\n\nلكن السهولة دي فيها فخ صغير ناس كتير بتقع فيه: رقم واحد غلط في رقم المستلم، والرصيد بيروح لشخص تاني خالص، وغالباً مفيش طريقة ترجعه بيها. عشان كده تحويل الرصيد مش مجرد ضغطة زرار، هو خطوات بسيطة لو عملتها بتركيز هتوصل الرصيد لصاحبه من أول مرة، وتعرف الرسوم قبل ما تأكد، ويبقى معاك دليل على العملية لو حصلت أي مشكلة.\n\nفي الدليل ده هتعرف الطرق الرسمية المختلفة للتحويل وإمتى تستخدم كل واحدة، وإزاي تتأكد إن خطك وخط المستلم مؤهلين للخدمة، وإزاي تراجع الرقم والمبلغ والرسوم قبل التأكيد النهائي. وكمان هتعرف تعمل إيه لو الرصيد موصلش، وإزاي تحمي نفسك من الرسايل والمكالمات اللي بتطلب منك تحويل رصيد بحجة جوائز أو عروض وهمية.",
+    "introEn": "Transferring credit from your line to someone else is one of the fastest fixes when a family member or friend suddenly runs out of balance, or needs to make an important call and cannot top up at that moment. Instead of going out to find a recharge shop, or waiting until that person reaches a place where they can buy credit, you can send part of your own balance in seconds from your phone, whether through your carrier's official app, a short-code service, or a mobile wallet linked to your line.\n\nThat convenience hides one small trap that catches many people: a single wrong digit in the recipient's number sends the credit to a complete stranger, and usually there is no way to get it back. That is why transferring credit is not just pressing a button. Done carefully, a few simple steps get the credit to the right person the first time, show you any fee before you confirm, and leave you with proof of the transaction if anything goes wrong.",
+    "needsAr": [
+      "موبايلك اللي عليه الخط اللي هتحوّل منه، وفيه رصيد كفاية للمبلغ والرسوم لو موجودة",
+      "رقم المستلم كامل وصحيح، ويفضل يكون مكتوب قدامك أو جايلك في رسالة من صاحبه",
+      "تطبيق شركة الاتصالات الرسمي مثبّت على موبايلك، أو معرفة خدمة الأكواد القصيرة الخاصة بالتحويل من مصدر رسمي",
+      "اتفاق واضح مع المستلم على المبلغ المطلوب قبل ما تبدأ",
+      "مكان تحفظ فيه لقطة شاشة أو رسالة التأكيد بعد ما العملية تخلص"
+    ],
+    "needsEn": [
+      "Your phone and line, with enough balance for the amount and any fee",
+      "The recipient's full, correct number, ideally sent by them in writing",
+      "Your carrier's official app, or its official short-code service",
+      "Agreement with the recipient on the amount before you start",
+      "A place to keep a screenshot or the confirmation message"
+    ],
+    "stepsAr": [
+      {
+        "title": "تأكد إن خدمة التحويل متاحة لخطك",
+        "text": "مش كل الخطوط والباقات بتسمح بتحويل الرصيد بنفس الشروط، فبعض الشركات بتشترط إن الخط يكون عدّى عليه فترة معينة، أو إن الرصيد اللي هتحوّله يكون رصيد أساسي مش رصيد هدية أو رصيد باقة. ادخل تطبيق الشركة الرسمي ودور على خدمة تحويل الرصيد، ولو مش لاقيها أو ظهرتلك رسالة إن الخدمة غير متاحة، كلم خدمة العملاء من الرقم الرسمي واسأل عن السبب."
+      },
+      {
+        "title": "اتفق مع المستلم على الرقم والمبلغ",
+        "text": "قبل ما تفتح أي تطبيق، كلّم الشخص اللي هيستلم أو ابعتله رسالة، واتفقوا على المبلغ اللي محتاجه بالظبط، وخليه يبعتلك رقمه مكتوب في رسالة بدل ما يقوله في مكالمة ممكن تسمع فيها رقم غلط. لو الرقم محفوظ عندك في جهات الاتصال، اسأله برضه هل ده رقمه الحالي ولا غيّره، لأن ناس كتير عندها أكتر من خط."
+      },
+      {
+        "title": "راجع رصيدك الحالي",
+        "text": "اعرف رصيدك الحالي قبل التحويل من التطبيق الرسمي أو من خدمة الاستعلام عن الرصيد، وتأكد إنه يكفي المبلغ اللي هتبعته زائد أي رسوم تحويل ممكن تتخصم. فكّر كمان في احتياجك انت: لو حوّلت أغلب رصيدك ممكن تلاقي نفسك مش قادر تجدد باقتك أو تعمل مكالماتك المهمة."
+      },
+      {
+        "title": "اختار الطريقة الرسمية المناسبة ليك",
+        "text": "عندك عادة أكتر من طريق رسمي: تطبيق شركة الاتصالات وهو الأوضح لأنه بيوريك الرقم والمبلغ والرسوم على شاشة تأكيد قبل التنفيذ، أو خدمة الأكواد القصيرة من لوحة الاتصال وهي مفيدة لو النت ضعيف أو معندكش التطبيق، أو المحفظة الإلكترونية لو مرتبطة بخطك وبتدعم الشحن أو التحويل لغيرك. اختار الطريقة اللي بتفهم شاشاتها كويس، وابعد تماماً عن أي موقع أو شخص وسيط بيطلب منك بيانات خطك بحجة إنه هيحوّل عنك."
+      },
+      {
+        "title": "افتح خدمة التحويل من القائمة الصح",
+        "text": "لو بتستخدم التطبيق، سجّل دخولك بحسابك وادخل على قسم الخدمات أو الرصيد ودور على اختيار تحويل الرصيد أو إرسال رصيد لرقم آخر، وخد بالك إن بعض التطبيقات فيها اختيار شحن لغيرك بوسيلة دفع واختيار تاني لتحويل رصيد من رصيدك، ودول حاجتين مختلفتين. ولو بتستخدم خدمة الأكواد، اكتب الكود الرسمي زي ما هو منشور من الشركة بالظبط وراجع الأرقام والنجوم والشبابيك قبل ما تدوس اتصال."
+      },
+      {
+        "title": "اكتب رقم المستلم رقم رقم",
+        "text": "دي أهم خطوة في العملية كلها. اكتب رقم المستلم بنفسك رقم رقم، وبعدين قارنه بالرقم المكتوب قدامك من الآخر للأول كمان، لأن العين بتعدي على الأرقام المتشابهة بسرعة من غير ما تلاحظ."
+      },
+      {
+        "title": "حدد المبلغ وراجع الرسوم والحدود",
+        "text": "اكتب المبلغ اللي اتفقتوا عليه، وانتبه إن بعض الشركات بتحط حد أدنى وحد أقصى لمبلغ التحويل في المرة الواحدة أو في اليوم، وإن فيه رسوم خدمة ممكن تتخصم منك أو من المبلغ المُحوّل حسب نظام الشركة. اقرأ الشاشة أو الرسالة اللي بتظهرلك كويس قبل التأكيد، ولو الرسوم أو المبلغ النهائي مش واضحين، وقّف واسأل خدمة العملاء بدل ما تخمن."
+      },
+      {
+        "title": "راجع شاشة التأكيد قبل التنفيذ",
+        "text": "قبل ما تدوس تأكيد، اقرأ شاشة أو رسالة المراجعة كلمة كلمة: رقم المستلم، والمبلغ، والرسوم لو مذكورة، والمبلغ اللي هيتخصم منك في النهاية. لو أي حاجة مش مطابقة لاتفاقك، ارجع وعدّلها أو ألغي العملية خالص، لأن بعد التأكيد النهائي العملية غالباً مش بتتلغي ولا بتتعدل."
+      },
+      {
+        "title": "أكّد واستنى رسالة النجاح واحفظ الدليل",
+        "text": "بعد التأكيد، استنى رسالة أو إشعار نجاح العملية من الشركة، ومتكررش التحويل لو الرسالة اتأخرت شوية، لأن التكرار ممكن يبعت المبلغ مرتين. خد لقطة شاشة لشاشة النجاح واحتفظ برسالة التأكيد، لأن فيها عادة الرقم والمبلغ والوقت، ودي أدلّتك لو احتجت تراجع الشركة بعدين."
+      },
+      {
+        "title": "تأكد مع المستلم وتابع لو فيه مشكلة",
+        "text": "ابعت للمستلم إنك حوّلت، وخليه يراجع رصيده ويأكدلك إن المبلغ وصله، لأن تأكيده هو الدليل الأخير إن العملية تمت صح. لو قالك إن الرصيد موصلش رغم رسالة النجاح، استنى وقت قصير ثم كلم خدمة عملاء الشركة من قناة رسمية ومعاك لقطة الشاشة ووقت العملية ورقم المستلم، واطلب مراجعة العملية."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Check that transfers are available on your line",
+        "text": "Not every line and plan allows credit transfers on the same terms. Some carriers require the line to have been active for a certain period, or require the balance you send to be main balance rather than gift or bundle balance."
+      },
+      {
+        "title": "Agree the number and amount with the recipient",
+        "text": "Before opening any app, call or message the person who will receive the credit and agree exactly how much they need, and ask them to send their number written in a message rather than saying it on a call where you might mishear a digit. Even if the number is saved in your contacts, ask whether it is still their current number, because many people have more than one line."
+      },
+      {
+        "title": "Check your current balance",
+        "text": "Find out your current balance through the official app or the balance enquiry service, and make sure it covers the amount you plan to send plus any transfer fee that may be deducted. Think about your own needs too: sending most of your balance could leave you unable to renew your bundle or make your own important calls."
+      },
+      {
+        "title": "Choose the right official method",
+        "text": "You usually have more than one official route: the carrier's app, which is the clearest because it shows the number, amount, and fee on a confirmation screen before anything happens; a short-code service from the dial pad, which helps when your internet is weak or you do not have the app; or a mobile wallet linked to your line, if it supports topping up or sending to others. Pick the method whose screens you understand well, and stay away from any website or middleman who asks for your line details in order to transfer for you."
+      },
+      {
+        "title": "Open the transfer service from the right menu",
+        "text": "If you use the app, sign in and go to the services or balance section and look for an option like transfer credit or send credit to another number. Note that some apps have one option for topping up someone else with a payment method and a different one for sending credit from your own balance, and these are not the same thing."
+      },
+      {
+        "title": "Type the recipient's number digit by digit",
+        "text": "This is the most important step of the whole process. Type the recipient's number yourself, digit by digit, then compare it with the written number in front of you, including reading it backwards, because your eyes skip over similar digits quickly without noticing."
+      },
+      {
+        "title": "Set the amount and review fees and limits",
+        "text": "Enter the amount you agreed on, keeping in mind that some carriers set a minimum and maximum for each transfer or for the day, and that a service fee may be deducted from you or from the transferred amount depending on the carrier's system. Read the screen or message shown to you carefully before confirming, and if the fee or the final amount is not clear, stop and ask customer service instead of guessing."
+      },
+      {
+        "title": "Review the confirmation screen before executing",
+        "text": "Before pressing confirm, read the review screen or message word by word: the recipient's number, the amount, any fee mentioned, and the total that will be deducted from you. If anything does not match what you agreed, go back and fix it or cancel the whole transaction, because after final confirmation the transfer usually cannot be cancelled or changed."
+      },
+      {
+        "title": "Confirm, wait for the success message, and keep proof",
+        "text": "After confirming, wait for the carrier's success message or notification, and do not repeat the transfer if the message is a little late, because repeating it can send the amount twice. Take a screenshot of the success screen and keep the confirmation message, since it usually shows the number, the amount, and the time, and that is your evidence if you need to follow up with the carrier later."
+      },
+      {
+        "title": "Confirm with the recipient and follow up on problems",
+        "text": "Tell the recipient you have sent the credit and ask them to check their balance and confirm it arrived, because their confirmation is the final proof the transfer worked. If they say nothing arrived despite your success message, wait a short while, then contact the carrier's customer service through an official channel with your screenshot, the time of the transaction, and the recipient's number, and ask them to trace it."
+      }
+    ],
+    "stepImages": [
+      "steps/transfer-credit-to-someone-else-step1.jpg",
+      "steps/transfer-credit-to-someone-else-step2.jpg",
+      "steps/transfer-credit-to-someone-else-step3.jpg",
+      "steps/transfer-credit-to-someone-else-step4.jpg",
+      "steps/transfer-credit-to-someone-else-step5.jpg",
+      "steps/transfer-credit-to-someone-else-step6.jpg",
+      "steps/transfer-credit-to-someone-else-step7.jpg",
+      "steps/transfer-credit-to-someone-else-step8.jpg",
+      "steps/transfer-credit-to-someone-else-step9.jpg",
+      "steps/transfer-credit-to-someone-else-step10.jpg"
+    ],
+    "mistakesAr": [
+      "كتابة رقم المستلم من الذاكرة أو من مكالمة سريعة، فيروح الرصيد لشخص تاني بسبب رقم واحد غلط، والحل إن الرقم يوصلك مكتوب وتراجعه رقم رقم قبل التأكيد.",
+      "التأكيد من غير قراءة شاشة المراجعة، فتكتشف بعدين إن الرسوم خصمت أكتر ما توقعت أو إن المبلغ مختلف، والحل قراءة الرقم والمبلغ والرسوم بهدوء قبل أي تأكيد نهائي.",
+      "تكرار التحويل لما رسالة النجاح تتأخر، فيتبعت المبلغ مرتين، والحل الانتظار ومراجعة رصيدك وسجل العمليات في التطبيق قبل أي محاولة تانية.",
+      "الاستجابة لرسالة أو مكالمة بتطلب تحويل رصيد بحجة جائزة أو عرض أو إن المتصل من الشركة، والحل إنك متحوّلش غير لشخص تعرفه ومتفق معاه، والشركات مش بتطلب رصيد ولا أكواد تأكيد من العملاء."
+    ],
+    "mistakesEn": [
+      "Typing the recipient's number from memory or from a quick call, so one wrong digit sends the credit to someone else; the fix is to get the number in writing and check it digit by digit before confirming.",
+      "Confirming without reading the review screen, then discovering the fee took more than expected or the amount was different; the fix is to read the number, amount, and fee calmly before any final confirmation.",
+      "Repeating the transfer when the success message is slow, so the amount is sent twice; the fix is to wait and check your balance and transaction history in the app before trying again.",
+      "Responding to a message or call asking you to transfer credit for a prize or offer, or claiming to be from the carrier; only send credit to someone you know and have agreed with."
+    ],
+    "faqAr": [
+      {
+        "q": "هل أقدر أرجّع الرصيد لو حوّلته لرقم غلط؟",
+        "a": "في أغلب الحالات التحويل بعد تنفيذه مش بيتلغي، لأن الرصيد بيكون وصل لخط تاني وبقى من حق صاحبه. مع ذلك بلّغ خدمة عملاء الشركة فوراً ومعاك بيانات العملية، لأن الشركة هي الجهة الوحيدة اللي تقدر تراجع اللي حصل، وأحياناً ممكن تساعد لو الرقم غير مستخدم أو العملية لسه مسجلة عندها."
+      },
+      {
+        "q": "هل تحويل الرصيد عليه رسوم؟",
+        "a": "ده بيختلف من شركة للتانية ومن باقة للتانية، وبعض الشركات بتخصم رسوم خدمة وبعضها بيحط حدود للمبلغ أو عدد المرات. عشان كده اقرأ شاشة التأكيد كويس قبل التنفيذ، لأنها المفروض توضح الرسوم والمبلغ النهائي، ولو مش واضحة اسأل خدمة العملاء من قناة رسمية قبل ما تأكد."
+      },
+      {
+        "q": "ليه خدمة التحويل رفضت العملية رغم إن رصيدي كفاية؟",
+        "a": "أسباب الرفض ممكن تكون إن رصيدك الأساسي أقل من المبلغ والباقي رصيد هدية أو باقة مش قابل للتحويل، أو إن خطك أو خط المستلم لسه مش مؤهل للخدمة، أو إنك وصلت للحد اليومي، أو إن فيه عطل مؤقت. اقرأ رسالة الرفض كويس لأنها غالباً بتقول السبب، ولو مش واضحة كلم خدمة العملاء واشرحلهم الرسالة اللي ظهرتلك بالظبط."
+      },
+      {
+        "q": "أحوّل من التطبيق ولا من الأكواد القصيرة؟",
+        "a": "التطبيق أوضح لمعظم الناس لأنه بيوريك شاشة مراجعة فيها الرقم والمبلغ والرسوم قبل التنفيذ، وبيحتفظ بسجل للعملية تقدر ترجعله. الأكواد القصيرة مفيدة لو النت مش متاح أو التطبيق مش معاك، بس محتاجة تركيز أكبر في كتابة الأرقام."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I get the credit back if I sent it to a wrong number?",
+        "a": "In most cases a completed transfer cannot be reversed, because the credit has reached another line and belongs to its owner. Still, report it to customer service immediately with the transaction details."
+      },
+      {
+        "q": "Is there a fee for transferring credit?",
+        "a": "That varies from carrier to carrier and from plan to plan; some carriers deduct a service fee and some set limits on the amount or the number of transfers. Read the confirmation screen carefully before you confirm."
+      },
+      {
+        "q": "Why was my transfer refused even though my balance is enough?",
+        "a": "A refusal can happen because your main balance is less than the amount and the rest is gift or bundle balance that cannot be transferred, because your line or the recipient's line is not yet eligible, because you reached a daily limit, or because of a temporary fault."
+      },
+      {
+        "q": "Should I transfer through the app or short codes?",
+        "a": "The app is clearer for most people because it shows a review screen with the number, amount, and fee before anything happens, and keeps a record of the transaction you can return to."
+      }
+    ],
+    "tipsAr": "خلي تحويل الرصيد عادة هادية مش رد فعل سريع: اتفق مع المستلم الأول، وخلي الرقم مكتوب قدامك، وراجع شاشة التأكيد على مهلك. لو بتحوّل لنفس الأشخاص باستمرار، احفظ أرقامهم في جهات الاتصال بأسماء واضحة ومميزة عشان متتلخبطش بين الأسماء المتشابهة، وحدّث الرقم فوراً لو حد فيهم غيّر خطه. احتفظ بلقطات شاشة العمليات المهمة في ألبوم أو مجلد واحد على موبايلك، عشان لو احتجت تراجع أي عملية تلاقي دليلك بسرعة.",
+    "tipsEn": "Make transferring credit a calm habit rather than a rushed reaction: agree with the recipient first, keep the number written in front of you, and review the confirmation screen at your own pace. If you regularly send credit to the same people, save their numbers in your contacts under clear, distinct names so similar names do not confuse you, and update a number immediately if someone changes their line.",
+    "warningAr": "تحويل الرصيد بعد تأكيده غالباً نهائي ومش بيتلغي، فمتأكدش أي عملية وانت مستعجل أو مش متأكد من الرقم. ومتشاركش أبداً أي كود تأكيد أو رقم سري يوصلك مع أي شخص، حتى لو قال إنه من شركة الاتصالات، لأن الشركة مش هتطلبه منك، ومشاركته ممكن تخلي حد تاني ينفذ عمليات على خطك.",
+    "warningEn": "A credit transfer is usually final once confirmed and cannot be undone, so never confirm while rushed or unsure of the number. Never share any confirmation code or PIN sent to you with anyone, even someone claiming to be from the carrier, because the carrier will not ask for it, and sharing it can let someone else carry out transactions on your line.",
+    "image": "transfer-credit-to-someone-else.jpg",
+    "conclusionAr": "تحويل الرصيد خدمة بسيطة ومفيدة فعلاً لما تتعمل صح: تتأكد إن خطك مؤهل، وتتفق مع المستلم على الرقم والمبلغ، وتراجع الرقم رقم رقم والرسوم على شاشة التأكيد، وبعدين تحتفظ بدليل العملية وتتأكد إن الرصيد وصل. الدقايق القليلة اللي هتاخدها في المراجعة هي الفرق بين رصيد يوصل لصاحبه من أول مرة ومبلغ يضيع على رقم غريب. خليك دايماً مع القنوات الرسمية، ومتستعجلش عند زرار التأكيد، وبكده تبقى الخدمة دي في صفك وقت ما تحتاجها انت أو حد من أهلك.",
+    "conclusionEn": "Transferring credit is a simple and genuinely useful service when it is done properly: check your line is eligible, agree the number and amount with the recipient, review the number digit by digit and the fee on the confirmation screen, then keep proof of the transaction and confirm the credit arrived. The few minutes you spend checking are the difference between credit reaching its owner the first time and money lost to a stranger's number."
+  },
+  {
+    "slug": "pay-phone-bill-online",
+    "titleAr": "إزاي تدفع فاتورة التليفون أونلاين",
+    "titleEn": "How to Pay Your Phone Bill Online",
+    "introAr": "دفع فاتورة التليفون أونلاين بقى أسهل بكتير من النزول والوقوف في طابور، سواء كانت فاتورة خط محمول بنظام الفاتورة الشهرية أو فاتورة تليفون أرضي ونت منزلي. من موبايلك أو الكمبيوتر تقدر تعرف المبلغ المستحق، وتدفعه ببطاقة بنكية أو محفظة إلكترونية، ويوصلك تأكيد فوري بالدفع، وكل ده في دقايق ومن غير ما تتحرك من مكانك، وده بيفرق جداً لو ميعاد الاستحقاق قرب وخايف الخدمة تتوقف أو تتفرض غرامة تأخير.\n\nلكن الدفع أونلاين محتاج نفس الحذر اللي بتحطه وانت بتدفع كاش: تتأكد إنك على الموقع أو التطبيق الرسمي فعلاً، وإن الرقم أو رقم الحساب اللي بتدفعله هو رقمك، وإن المبلغ والفترة صح قبل ما تأكد. غلطة واحدة في رقم الخط ممكن تخليك تدفع فاتورة حد تاني، والدخول على موقع مزيف شبه الرسمي ممكن يعرّض بيانات بطاقتك للسرقة.\n\nفي الدليل ده هتمشي خطوة بخطوة من تجهيز بيانات الفاتورة ووسيلة الدفع، لاختيار القناة الرسمية، ومراجعة المبلغ المستحق، وإتمام الدفع بأمان، وحفظ الإيصال ومتابعة انعكاس الدفع على حسابك. وكمان هتعرف تعمل إيه لو الدفع اتخصم والفاتورة لسه ظاهرة غير مدفوعة، وإزاي تظبط تنبيهات أو دفع تلقائي عشان متنساش الفاتورة تاني.",
+    "introEn": "Paying your phone bill online is far easier than going out and standing in a queue, whether it is a monthly mobile bill or a landline and home internet bill. From your phone or computer you can see the amount due, pay it with a bank card or a mobile wallet, and get instant confirmation, all in a few minutes without leaving your place. That matters a lot when the due date is close and you are worried about the service being cut or a late fee being added.\n\nOnline payment still needs the same care you would use with cash: making sure you are really on the official website or app, that the number or account you are paying for is yours, and that the amount and billing period are correct before you confirm. One mistake in the line number can mean paying someone else's bill, and landing on a fake site that imitates the official one can put your card details at risk of theft.",
+    "needsAr": [
+      "رقم التليفون أو رقم الحساب اللي الفاتورة صادرة عليه، مكتوب قدامك من فاتورة سابقة أو من حسابك عند الشركة",
+      "وسيلة دفع شغالة: بطاقة بنكية مفعّلة للشراء أونلاين، أو محفظة إلكترونية فيها رصيد كفاية",
+      "موبايل أو كمبيوتر متصل بالنت، ويفضل شبكة خاصة بيك مش واي فاي عام",
+      "بيانات تسجيل الدخول لحسابك في تطبيق أو موقع شركة الاتصالات لو عندك حساب، أو الاستعداد للدفع كضيف برقم الخط",
+      "مكان تحفظ فيه إيصال الدفع أو لقطة الشاشة بعد إتمام العملية"
+    ],
+    "needsEn": [
+      "The phone or account number the bill is for, from a previous bill or your account",
+      "A bank card enabled for online purchases, or a mobile wallet with enough balance",
+      "A phone or computer on your own private internet connection",
+      "Your carrier app or website login, or the line number for guest payment",
+      "A place to keep the payment receipt or a screenshot"
+    ],
+    "stepsAr": [
+      {
+        "title": "اعرف نوع الفاتورة ورقم الحساب الصح",
+        "text": "أول حاجة حدد انت بتدفع إيه بالظبط: فاتورة خط محمول شهري، ولا تليفون أرضي، ولا نت منزلي، لأن كل خدمة ممكن يكون ليها رقم حساب أو رقم خط مختلف حتى لو عند نفس الشركة. هات الرقم من فاتورة ورقية سابقة أو من تطبيق الشركة وانت مسجل دخولك، واكتبه قدامك زي ما هو من غير ما تعتمد على ذاكرتك."
+      },
+      {
+        "title": "جهّز وسيلة الدفع وتأكد إنها شغالة",
+        "text": "قرر هتدفع بإيه: بطاقة بنكية أو محفظة إلكترونية، وتأكد إن فيها رصيد يكفي مبلغ الفاتورة وأي رسوم خدمة ممكن تضاف. لو هتستخدم بطاقة، اتأكد إنها مفعّلة للشراء أونلاين من البنك، لأن بطاقات كتير بتكون مقفولة للمعاملات الإلكترونية لحد ما صاحبها يفعّلها من تطبيق البنك أو خدمة العملاء."
+      },
+      {
+        "title": "ادخل من القناة الرسمية بس",
+        "text": "افتح تطبيق شركة الاتصالات الرسمي اللي انت منزّله من متجر التطبيقات، أو اكتب عنوان الموقع الرسمي بنفسك في المتصفح، ومتدخلش من روابط جايالك في رسايل أو إعلانات أو نتائج بحث مش متأكد منها، لأن المواقع المزيفة بتقلد شكل الرسمي بالظبط عشان تسرق بيانات البطاقات. اتأكد إن عنوان الموقع هو العنوان المعروف للشركة وإن الاتصال آمن، ولو أي حاجة شكلها غريب أو الموقع طلب بيانات مش منطقية، اقفل الصفحة فوراً وادخل من التطبيق."
+      },
+      {
+        "title": "سجّل دخولك أو ادفع كضيف برقم الخط",
+        "text": "لو عندك حساب في التطبيق أو الموقع، سجّل دخولك ببياناتك، وبكده هتشوف فواتيرك وخدماتك مرتبطة بحسابك على طول وده بيقلل غلطات كتابة الأرقام. ولو معندكش حساب، شركات كتير بتسمح بالدفع كضيف بإدخال رقم التليفون أو رقم الحساب بس، وفي الحالة دي راجع الرقم رقم رقم قبل ما تكمل، واتأكد إن الاسم أو بيانات الخدمة اللي هتظهر بعد كده تخصك فعلاً."
+      },
+      {
+        "title": "اختار الفاتورة والمبلغ المستحق",
+        "text": "ادخل على قسم الفواتير أو الدفع، واختار الخدمة والفاتورة اللي عايز تسددها، وراجع المبلغ المستحق المعروض قدامك. بعض الشركات بتسمح بدفع المبلغ كامل أو دفع جزء منه، فاختار اللي يناسبك وانت فاهم إن الدفع الجزئي ممكن يسيب باقي مستحق وغرامات لو عدّى ميعاد الاستحقاق."
+      },
+      {
+        "title": "راجع تفاصيل الفاتورة وفترة الاستحقاق",
+        "text": "افتح تفاصيل الفاتورة واقرأ الفترة اللي بتغطيها وميعاد الاستحقاق وأي مبالغ مرحّلة من شهور فاتت أو غرامات تأخير لو موجودة، وقارنها باستهلاكك المعتاد. لو لقيت بند مش فاهمه أو مبلغ أكبر بكتير من الطبيعي، تواصل مع خدمة العملاء واسأل قبل الدفع، وخد رقم للشكوى أو الاستفسار لو الموضوع محتاج متابعة."
+      },
+      {
+        "title": "اختار وسيلة الدفع وادخل بياناتها بأمان",
+        "text": "اختار وسيلة الدفع اللي جهزتها، وادخل بيانات البطاقة أو المحفظة بنفسك على الصفحة الرسمية، وراجع الأرقام قبل الإرسال عشان العملية متترفضش بسبب رقم ناقص. متدخلش بيانات بطاقتك وانت على واي فاي عام في مكان مفتوح، ومتحفظش بيانات البطاقة في المتصفح لو الجهاز بيستخدمه غيرك."
+      },
+      {
+        "title": "أكّد الدفع ودخّل كود التأكيد بنفسك",
+        "text": "راجع شاشة التأكيد الأخيرة: رقم الخط أو الحساب، والمبلغ، ووسيلة الدفع، وبعدين أكّد العملية. لو البنك بعتلك كود تأكيد في رسالة، دخّله بنفسك في صفحة الدفع بس، ومتقولهوش لأي حد ولا تبعته في رسالة لأي رقم، لأن الكود ده هو توقيعك على خصم المبلغ."
+      },
+      {
+        "title": "استنى تأكيد النجاح واحفظ الإيصال",
+        "text": "بعد الدفع لازم تظهرلك شاشة أو رسالة نجاح فيها مبلغ الدفع ورقم العملية أو رقم مرجعي، خد لقطة شاشة واحتفظ بالإيصال اللي بيوصلك في التطبيق أو الإيميل أو الرسايل. لو العملية فشلت أو الصفحة علّقت، متكررش الدفع فوراً، لأن الخصم ممكن يكون تم فعلاً والتكرار هيخصم المبلغ مرتين؛ راجع كشف حسابك أو محفظتك الأول وشوف هل فيه خصم مسجل."
+      },
+      {
+        "title": "تابع انعكاس الدفع وظبّط تنبيه للشهر الجاي",
+        "text": "بعد وقت قصير، ادخل حسابك تاني واتأكد إن حالة الفاتورة بقت مدفوعة وإن المبلغ المستحق بقى صفر أو اتخصم منه اللي دفعته، لأن تسجيل الدفع ممكن ياخد وقت بسيط عند بعض الشركات. لو الفاتورة لسه ظاهرة غير مدفوعة رغم الخصم، كلم خدمة عملاء الشركة ومعاك الرقم المرجعي ووقت الدفع واطلب تسجيل العملية على حسابك، ولو المشكلة من البنك كلم البنك بنفس البيانات."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Know the bill type and the correct account number",
+        "text": "First, be clear about exactly what you are paying: a monthly mobile bill, a landline, or home internet, because each service can have a different account or line number even with the same provider. Get the number from a previous paper bill or from the provider's app while signed in, and write it in front of you exactly as it appears instead of relying on memory."
+      },
+      {
+        "title": "Prepare your payment method and check it works",
+        "text": "Decide how you will pay, by bank card or mobile wallet, and make sure it holds enough for the bill amount plus any service fee that may be added. If you use a card, confirm it is enabled for online purchases with your bank, because many cards are blocked for electronic transactions until the owner activates them through the banking app or customer service."
+      },
+      {
+        "title": "Use only the official channel",
+        "text": "Open the carrier's official app that you installed from the app store, or type the official website address yourself in the browser. Do not enter through links in messages, adverts, or search results you are not sure about, because fake sites copy the official look exactly to steal card details."
+      },
+      {
+        "title": "Sign in, or pay as a guest with the line number",
+        "text": "If you have an account in the app or on the website, sign in with your details; your bills and services will then be linked to your account automatically, which reduces number-typing mistakes. If you have no account, many providers allow guest payment by entering just the phone or account number, and in that case check the number digit by digit before continuing, and confirm that the name or service details shown afterwards really belong to you."
+      },
+      {
+        "title": "Choose the bill and the amount due",
+        "text": "Go to the bills or payment section, choose the service and the bill you want to settle, and review the amount due shown in front of you. Some providers let you pay the full amount or part of it, so choose what suits you while understanding that a partial payment can leave a remainder due and penalties if the due date passes."
+      },
+      {
+        "title": "Review the bill details and due date",
+        "text": "Open the bill details and read the period it covers, the due date, and any amounts carried over from previous months or late fees if present, and compare them with your usual usage. If you find an item you do not understand or an amount far above normal, contact customer service and ask before paying, and take a reference number for the query or complaint if it needs follow-up."
+      },
+      {
+        "title": "Choose the payment method and enter details safely",
+        "text": "Select the payment method you prepared and enter the card or wallet details yourself on the official page, checking the digits before submitting so the transaction is not refused over a missing number. Do not enter card details while on public Wi-Fi in an open place, and do not save card details in the browser if other people use the device."
+      },
+      {
+        "title": "Confirm the payment and enter the code yourself",
+        "text": "Review the final confirmation screen: the line or account number, the amount, and the payment method, then confirm the transaction. If the bank sends you a confirmation code by message, enter it yourself only in the payment page, and never tell it to anyone or send it in a message to any number, because that code is your signature authorising the deduction."
+      },
+      {
+        "title": "Wait for success confirmation and keep the receipt",
+        "text": "After paying, you should see a success screen or message showing the payment amount and a transaction or reference number; take a screenshot and keep the receipt sent to the app, your email, or your messages. If the transaction fails or the page freezes, do not repeat the payment immediately, because the deduction may already have happened and repeating it would take the amount twice; check your bank statement or wallet first to see whether a deduction is recorded."
+      },
+      {
+        "title": "Check the payment reflects and set a reminder",
+        "text": "After a short while, open your account again and confirm the bill status shows as paid and the amount due is now zero, or reduced by what you paid, because recording a payment can take a little time with some providers. If the bill still shows as unpaid despite the deduction, call the provider's customer service with the reference number and payment time and ask them to record the transaction on your account, and if the problem is on the bank's side, call the bank with the same details."
+      }
+    ],
+    "stepImages": [
+      "steps/pay-phone-bill-online-step1.jpg",
+      "steps/pay-phone-bill-online-step2.jpg",
+      "steps/pay-phone-bill-online-step3.jpg",
+      "steps/pay-phone-bill-online-step4.jpg",
+      "steps/pay-phone-bill-online-step5.jpg",
+      "steps/pay-phone-bill-online-step6.jpg",
+      "steps/pay-phone-bill-online-step7.jpg",
+      "steps/pay-phone-bill-online-step8.jpg",
+      "steps/pay-phone-bill-online-step9.jpg",
+      "steps/pay-phone-bill-online-step10.jpg"
+    ],
+    "mistakesAr": [
+      "الدخول من رابط جاي في رسالة أو إعلان بدل التطبيق أو الموقع الرسمي، فتقع في موقع مزيف يسرق بيانات بطاقتك، والحل كتابة العنوان الرسمي بنفسك أو استخدام التطبيق الرسمي دايماً.",
+      "كتابة رقم الخط أو الحساب غلط وانت بتدفع كضيف، فتدفع فاتورة حد تاني، والحل مراجعة الرقم رقم رقم والتأكد إن بيانات الخدمة اللي ظهرت تخصك قبل الدفع.",
+      "تكرار الدفع لما الصفحة تعلّق أو التأكيد يتأخر، فيتخصم المبلغ مرتين، والحل مراجعة كشف الحساب أو المحفظة وسجل العمليات قبل أي محاولة دفع تانية.",
+      "مشاركة كود التأكيد أو الرقم السري مع حد بيتصل ويدّعي إنه من الشركة أو البنك، والحل إن الكود يتدخل في صفحة الدفع بس وميتقالش لأي إنسان مهما كانت حجته."
+    ],
+    "mistakesEn": [
+      "Entering through a link in a message or advert instead of the official app or website, landing on a fake site that steals your card details; the fix is to type the official address yourself or always use the official app.",
+      "Typing the line or account number wrongly while paying as a guest, so you pay someone else's bill; the fix is to check the number digit by digit and confirm the service details shown belong to you.",
+      "Repeating the payment when the page freezes or confirmation is slow, so the amount is deducted twice; the fix is to check your bank statement or wallet and transaction history before any second attempt.",
+      "Sharing the confirmation code or PIN with a caller claiming to be from the provider or the bank; the fix is that the code goes only into the payment page and is never told to any person."
+    ],
+    "faqAr": [
+      {
+        "q": "الدفع اتخصم من بطاقتي بس الفاتورة لسه ظاهرة غير مدفوعة، أعمل إيه؟",
+        "a": "استنى وقت قصير الأول لأن تسجيل الدفع عند الشركة ممكن يتأخر، وبعدين راجع حسابك تاني. لو الحالة متغيرتش، كلم خدمة عملاء شركة الاتصالات ومعاك لقطة شاشة النجاح والرقم المرجعي ووقت الدفع والمبلغ، واطلب تسجيل العملية على حسابك."
+      },
+      {
+        "q": "هل الدفع أونلاين آمن لبيانات بطاقتي؟",
+        "a": "الدفع من التطبيق أو الموقع الرسمي مع كود تأكيد من البنك آمن في الظروف العادية، والخطر الحقيقي بييجي من المواقع المزيفة ومن مشاركة الأكواد مع أشخاص. عشان كده ادخل من القناة الرسمية بس، واتأكد من عنوان الموقع، ومتدفعش من واي فاي عام، ومتقولش كود التأكيد أو الرقم السري لأي حد."
+      },
+      {
+        "q": "أقدر أدفع جزء من الفاتورة بس؟",
+        "a": "بعض الشركات بتسمح بالدفع الجزئي وبعضها بتشترط دفع المبلغ كامل، وده بيظهرلك في شاشة الدفع نفسها. خليك فاهم إن دفع جزء بيقلل المستحق لكنه مش بالضرورة بيمنع غرامة التأخير أو توقف الخدمة لو الباقي عدّى ميعاد الاستحقاق، فاسأل خدمة العملاء عن أثر الدفع الجزئي على خطك قبل ما تعتمد عليه."
+      },
+      {
+        "q": "إيه الفرق بين الدفع من التطبيق والدفع كضيف؟",
+        "a": "الدفع وانت مسجل دخولك بيوريك فواتيرك وخدماتك جاهزة وبيقلل غلطات الأرقام، وبيحتفظ بسجل دفعاتك في حسابك. الدفع كضيف مفيد لو بتدفع لحد تاني أو معندكش حساب، لكنه بيحتاج تركيز أكبر في كتابة رقم الخط أو الحساب ومراجعة بيانات الخدمة اللي بتظهر."
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "The payment was deducted from my card but the bill still shows unpaid. What should I do?",
+        "a": "Wait a short while first, because recording the payment at the provider can be delayed, then check your account again."
+      },
+      {
+        "q": "Is paying online safe for my card details?",
+        "a": "Paying through the official app or website with a bank confirmation code is safe in normal circumstances; the real danger comes from fake sites and from sharing codes with people."
+      },
+      {
+        "q": "Can I pay only part of the bill?",
+        "a": "Some providers allow partial payment and some require the full amount, and the payment screen itself will show you which applies."
+      },
+      {
+        "q": "What is the difference between paying in the app and paying as a guest?",
+        "a": "Paying while signed in shows your bills and services ready-made, reduces number mistakes, and keeps a record of your payments in your account."
+      }
+    ],
+    "tipsAr": "اعمل لنفسك روتين ثابت كل شهر: راجع الفاتورة أول ما توصلك، وادفع قبل ميعاد الاستحقاق بأيام مش في آخر لحظة، عشان لو حصلت مشكلة في وسيلة الدفع أو الموقع يبقى عندك وقت تتصرف. احفظ إيصالات الدفع في مجلد واحد على موبايلك أو إيميلك مرتبة بالشهر، لأنك ممكن تحتاج إثبات دفع قديم في أي نزاع مع الشركة. فعّل تنبيهات التطبيق والإيميل الخاصة بالفواتير، ولو دخلك ثابت فكّر في الدفع التلقائي من بطاقة أو حساب بتراجعه بانتظام، مع متابعة كشف الحساب عشان تلاحظ أي خصم غريب بدري.",
+    "tipsEn": "Build a fixed monthly routine: review the bill as soon as it arrives and pay a few days before the due date rather than at the last moment, so if your payment method or the website has a problem you still have time to act. Keep payment receipts in one folder on your phone or in your email, organised by month, because you may need proof of an old payment in any dispute with the provider.",
+    "warningAr": "متدفعش أبداً من رابط يوصلك في رسالة أو مكالمة، ومتشاركش كود التأكيد أو الرقم السري لبطاقتك مع أي شخص مهما ادّعى إنه من الشركة أو البنك، لأن مشاركتهم بتدي غيرك القدرة يخصم من حسابك. ولو دفعت واتخصم المبلغ والفاتورة لسه غير مدفوعة، متكررش الدفع قبل ما تراجع كشف حسابك وتكلم الشركة بالرقم المرجعي.",
+    "warningEn": "Never pay through a link sent in a message, and never share your confirmation code or card PIN with anyone claiming to be from the provider or bank. If the amount was deducted but the bill still shows unpaid, check your statement and contact the provider with the reference number before paying again.",
+    "image": "pay-phone-bill-online.jpg",
+    "conclusionAr": "دفع فاتورة التليفون أونلاين بيختصر عليك المشاوير والطوابير وبيحميك من غرامات التأخير وتوقف الخدمة، بشرط تمشي عليه بهدوء: تجهز رقم الحساب ووسيلة الدفع، وتدخل من القناة الرسمية بس، وتراجع المبلغ والفترة قبل التأكيد، وتحفظ الإيصال وتتأكد إن الدفع اتسجل على حسابك. ومع تنبيه شهري أو دفع تلقائي مدروس، هتتحول الفاتورة من مصدر قلق كل شهر لخطوة صغيرة بتخلص في دقايق. خليك حذر مع الروابط والأكواد، وخلي إيصالاتك محفوظة، وبكده تستفيد من سهولة الدفع أونلاين من غير ما تعرّض فلوسك أو بياناتك لأي خطر.",
+    "conclusionEn": "Paying your phone bill online saves you trips and queues and protects you from late fees and service cuts, as long as you approach it calmly: prepare the account number and payment method, use only the official channel, review the amount and period before confirming, keep the receipt, and make sure the payment is recorded on your account. With a monthly reminder or a carefully chosen automatic payment, the bill turns from a monthly source of worry into a small step finished in minutes."
   }
 ]
